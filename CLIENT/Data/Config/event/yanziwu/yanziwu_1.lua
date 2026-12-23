@@ -1,0 +1,8 @@
+--MisDescBegin
+--½Å±¾ºÅ
+x401040_g_ScriptId = 401040
+x401040_g_Name = "Lý Cß½ng"
+
+
+
+--MisDescEnd
