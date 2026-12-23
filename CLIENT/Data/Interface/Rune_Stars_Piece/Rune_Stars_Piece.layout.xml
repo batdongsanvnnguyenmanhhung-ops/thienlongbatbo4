@@ -1,0 +1,138 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Rune_Stars_Piece_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,430.000000},{0.000000,200.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-145.000000},{0.500000,-100.000000}}"/>
+    <Event Name="Hidden" Function="Rune_Stars_Piece_OnHidden()"/>
+    <Window Type="TLBB_Frame_Lace68" Name="Rune_Stars_Piece_Frame2">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Window Type="TLBB_ButtonNULL" Name="Rune_Stars_Piece_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{0.000000,2.000000}}"/>
+        <Event Name="Clicked" Function="Rune_Stars_Piece_Close();" />
+        <Property Name="PushedImage" Value="set:Rune_Star01 image:Rune_ClosePush"/>
+        <Property Name="NormalImage" Value="set:Rune_Star01 image:Rune_CloseNomal"/>
+        <Property Name="HoverImage" Value="set:Rune_Star01 image:Rune_CloseHover"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="Rune_Stars_Piece_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="DragTarget" Value="Rune_Stars_Piece_Frame"/>
+      <Property Name="Text" Value="#{XZJC_200309_79}"/>
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+    </Window>
+    <Window Type="TLBB_MainFrame19" Name="Rune_Stars_Piece_ClientBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,22.000000}}"/>
+      <Window Type="TLBB_ActionButton" Name="Rune_Stars_PieceBtn">
+        <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,56.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Piece_ItemInfo">
+        <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,56.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+        <Property Name="Image" Value="set:Rune_Star06 image:Rune_ImageBK"/>
+        <Window Type="TLBB_SimpleText" Name="Rune_Stars_Piece_Text">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+          <Property Name="Text" Value="#{XZJC_200309_80}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Rune_Stars_Piece_Text2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,32.000000}}"/>
+          <Property Name="Text" Value="#{XZJC_200309_81}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Rune_Stars_Piece_Text3">
+        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,76.000000}}"/>
+        <Property Name="Text" Value="#{XZJC_200309_289}"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="Rune_Stars_Piece_UpDownNumberBk">
+        <Property Name="UnifiedSize" Value="{{1.000000,-260.000000},{0.000000,32.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,162.000000},{0.000000,74.000000}}"/>
+        <Window Type="TLBB_ButtonNULL" Name="Rune_Stars_Piece_Number_Dec">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-15.000000}}"/>
+          <Event Name="Clicked" Function="Rune_Stars_Piece_CalMin();" />
+          <Property Name="PushedImage" Value="set:DuanWu1 image:SubBtn_Push"/>
+          <Property Name="NormalImage" Value="set:DuanWu1 image:SubBtn_Normal"/>
+          <Property Name="HoverImage" Value="set:DuanWu1 image:SubBtn_Hover"/>
+          <Property Name="DisabledImage" Value="set:DuanWu1 image:SubBtn_Dis"/>
+          <Event Name="MouseEnter" Function="" />
+          <Event Name="MouseLeave" Function="" />
+          <Event Name="MouseLButtonDown" Function="" />
+        </Window>
+        <Window Type="TLBB_EditBoxInput2" Name="Rune_Stars_Piece_NumberInput">
+          <Property Name="ValidationString" Value="[0-9]*"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-70.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,36.000000},{0.500000,-10.000000}}"/>
+          <Property Name="Text" Value="1"/>
+          <Property Name="MaxTextLength" Value="6"/>
+          <Property Name="DefaultEditBox" Value="True"/>
+          <Event Name="TextChanged" Function="Rune_Stars_Piece_TextChanged();" />
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="Rune_Stars_Piece_Number_Add">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{0.500000,-15.000000}}"/>
+          <Event Name="Clicked" Function="Rune_Stars_Piece_CalMax();" />
+          <Property Name="PushedImage" Value="set:DuanWu1 image:AddBtn_Push"/>
+          <Property Name="NormalImage" Value="set:DuanWu1 image:AddBtn_Normal"/>
+          <Property Name="HoverImage" Value="set:DuanWu1 image:AddBtn_Hover"/>
+          <Property Name="DisabledImage" Value="set:DuanWu1 image:AddBtn_Dis"/>
+          <Event Name="MouseEnter" Function="" />
+          <Event Name="MouseLeave" Function="" />
+          <Event Name="MouseLButtonDown" Function="" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon22" Name="Rune_Stars_Piece_Number_Max">
+        <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-92.000000},{0.000000,78.000000}}"/>
+        <Property Name="Text" Value="#{XZJC_200309_82}"/>
+        <Property Name="Font" Value="YouYuan13"/>
+        <Event Name="Clicked" Function="Rune_Stars_Piece_Max()"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Rune_Stars_Piece_Text5">
+        <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-70.000000}}"/>
+        <Property Name="Text" Value="#{XZJC_200309_294}"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Rune_Stars_Piece_Text4">
+        <Property Name="UnifiedSize" Value="{{1.000000,-164.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,164.000000},{1.000000,-70.000000}}"/>
+        <Property Name="Text" Value="#{XZJC_200309_83}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Piece_Image">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-6.000000}}"/>
+          <Property Name="Image" Value="set:GuiShi_Clue_1 image:ClueType2"/>
+          <Property Name="Visible" Value="False"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon22" Name="Rune_Stars_Piece_Choose">
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{1.000000,-40.000000}}"/>
+        <Property Name="Text" Value="#{XZJC_200309_84}"/>
+        <Property Name="Font" Value="YouYuan13"/>
+        <Event Name="Clicked" Function="Rune_Stars_Piece_OK();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon22" Name="Rune_Stars_Piece_Waive">
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{1.000000,-40.000000}}"/>
+        <Property Name="Text" Value="#{XZJC_200309_85}"/>
+        <Property Name="Font" Value="YouYuan13"/>
+        <Event Name="Clicked" Function="Rune_Stars_Piece_Close();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

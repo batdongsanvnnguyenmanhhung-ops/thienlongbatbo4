@@ -1,0 +1,108 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame0" Name="ZM_Boss_Dps_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,560.000000},{0.000000,450.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-280.000000},{0.500000,-225.000000}}"/>
+    <Window Type="TLBB_DragTitle" Name="ZM_Boss_Dps_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,0.000000}}"/>
+      <Property Name="DragTarget" Value="ZM_Boss_Dps_Frame"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{ZMB_230124_82}" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="ZM_Boss_Dps_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,5.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonClose" />
+      <Event Name="Clicked" Function="ZM_Boss_Dps_CloseClicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="ZM_Boss_Dps_ListFrame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-85.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,29.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_Frame_Lace6" Name="ZM_Boss_Dps_Explain">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,80.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="ZM_Boss_Dps_ExplainText">
+          <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-10.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{ZMB_230124_83}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="ZM_Boss_Dps_ExplainText_Help">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-26.000000},{1.000000,-26.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="ZM_Boss_Dps_ExplainText_Help_Clicked();"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_MultiColumnList" Name="ZM_Boss_Dps_ListInfo">
+        <Property Name="UnifiedSize" Value="{{1.000000,-156.000000},{1.000000,-80.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,156.000000},{0.000000,80.000000}}"/>
+        <Property Name="ColumnHeader" Value="text:#{ZMB_230124_84} width:0.15 id:0" />
+        <Property Name="ColumnHeader" Value="text:#{ZMB_230124_85} width:0.40 id:1" />
+        <Property Name="ColumnHeader" Value="text:#{ZMB_230124_87} width:0.15 id:2" />
+        <Property Name="ColumnHeader" Value="text:#{ZMB_230124_88} width:0.30 id:3" />
+        <Property Name="ForceVertScrollbar" Value="True"/>
+        <Property Name="ColumnsSizable" Value="False"/>
+        <Property Name="ColumnsMovable" Value="False"/>
+        <Event Name="SelectionChanged" Function="ZM_Boss_Dps_ListInfo_On_SelectionChanged();"/>
+        <Window Type="TLBB_MenuItem" Name="ZM_Boss_Dps_ListInfo_FriendInfo">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,156.000000},{0.000000,80.000000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="Text" Value="#{INTERFACE_XML_158}" />
+          <Event Name="Clicked" Function="ContexMenu_OnFriendInfo();" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_NotSuperList" Name="ZM_Boss_Dps_MPList">
+        <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{1.000000,-80.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,80.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_NotSuperListItemCommon3" Name="AutoPickUpSet_TitListItem">
+          <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,30.000000}}"/>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="AutoPickUpSet_Tit">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-8.000000}}"/>
+            <Property Name="Text" Value="#{ZMB_230124_121}"/>
+          </Window>
+        </Window>
+      </Window>
+
+    </Window>
+    <Window Type="DefaultWindow" Name="ZM_Boss_Dps_ButtonFrame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-55.000000},{0.000000,24.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{1.000000,-45.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_SimpleText" Name="ZM_Boss_Dps_MyDpsInfo">
+        <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{ZMB_230124_89}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="ZM_Boss_Dps_NumInfo">
+        <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{ZMB_230124_90}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="ZM_Boss_Dps_FlashBtn">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{ZMB_230124_159}" />
+        <Event Name="Clicked" Function="ZM_Boss_Dps_TeamInfo_Clicked();"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="ZM_Boss_Dps_PlayerInfoBtn">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-170.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{ZMB_230124_242}" />
+        <Event Name="Clicked" Function="ZM_Boss_Dps_PlayerInfo_Clicked();"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

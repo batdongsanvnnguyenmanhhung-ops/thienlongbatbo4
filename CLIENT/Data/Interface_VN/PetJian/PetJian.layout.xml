@@ -1,0 +1,193 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame0" Name="PetJian_Frame">
+    <Property Name="UnifiedPosition" Value="{{0.000000,207.000000},{0.120000,86.360001}" />
+    <Property Name="AbsoluteSize" Value="w:540 h:350" />
+    <Event Name="Hidden" Function="PetJian_OnHiden();" />
+    <Window Type="TLBB_DragTitle" Name="PetJian_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="PetJian_Frame" />
+      <Window Type="TLBB_SimpleText" Name="PetJian_PageHeader">
+        <Property Name="Position" Value="x:0.0 y:0.0" />
+        <Property Name="Size" Value="w:1.0 h:1.0" />
+        <Property Name="Font" Value="YouYuan9.75" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="#{Pet_Jian_Title_Name}" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="PetJian_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*PetJian&quot;);' />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="PetJian_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="this:Hide();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="PetJian_Frame_Client">
+      <Property Name="AbsolutePosition" Value="x:10.000000 y:35.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-55.000000}" />
+      <Window Type="TLBB_FramePet" Name="PetJian_FakeObject_Frame">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,341.000000},{0.000000,292.000000}" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_MeshWindow" Name="PetJian_FakeObject">
+          <Property Name="Position" Value="x:0.100000 y:0.100000" />
+          <Property Name="Size" Value="w:0.800000 h:0.850000" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="ShowControl" Value="PetJian_Frame" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetJian_FakeObject_Frame_PetJianHead">
+          <Property Name="AbsolutePosition" Value="x:139.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:68.000000 h:26.000000" />
+          <Property Name="Image" Value="set:CommonItem image:PetFrame_Head" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetJianFood_Type">
+          <Property Name="Position" Value="x:0.046921 y:0.297710" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:15.000000" />
+          <Property Name="Image" Value="set:UIIcons image:PetFood_Type" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetJianAttack_Type">
+          <Property Name="UnifiedPosition" Value="{{1.000000,-31.000000},{0.000000,36.000000}" />
+          <Property Name="AbsoluteSize" Value="w:24.000000 h:23.000000" />
+          <Property Name="Image" Value="set:Button6 image:PetAttack_Type1" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PetJian_NeedLevel">
+          <Property Name="UnifiedSize" Value="{{0.350000,30.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.020000,4.000000},{0.050000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="Text" Value="" />
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PetJian_Proficient_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,127.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,16.000000},{0.000000,36.000000}}"/>
+          <Property Name="Text" Value="#{BSJT_130114_03}" />
+          <Property Name="Tooltip" Value="#{BSJT_130114_04}" />
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="PetJian_Model_TurnLeft">
+          <Property Name="UnifiedPosition" Value="{{0.100000,14.600000},{1.000000,-40.000000}" />
+          <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+          <Event Name="CaptureLost" Function="PetJian_Modle_TurnLeft(0);" />
+          <Event Name="MouseButtonDown" Function="PetJian_Modle_TurnLeft(1);" />
+          <Event Name="MouseButtonUp" Function="PetJian_Modle_TurnLeft(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="PetJian_Model_TurnRight">
+          <Property Name="UnifiedPosition" Value="{{0.790000,0.239995},{1.000000,-40.000000}" />
+          <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+          <Event Name="CaptureLost" Function="PetJian_Modle_TurnRight(0);" />
+          <Event Name="MouseButtonDown" Function="PetJian_Modle_TurnRight(1);" />
+          <Event Name="MouseButtonUp" Function="PetJian_Modle_TurnRight(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="PetJian_ZoomIn">
+          <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,-26.000000}}"/>
+          <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Add_P"/>
+          <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Add_N"/>
+          <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Add_H"/>
+          <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Add_D"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="PetJian_ChickCameraClose()"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="PetJian_ZoomOut">
+          <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,15.000000}}"/>
+          <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Sub_P"/>
+          <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Sub_N"/>
+          <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Sub_H"/>
+          <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Sub_D"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="PetJian_ChickCameraFar()"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="PetJian_ActionButton_Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,64.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{1.000000,-69.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonNULL" Name="PetJian_ActionButton_1">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="Tooltip" Value="#{TJYH_20231208_4}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Relax1_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Relax1_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Relax1_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Relax1_D"/>
+            <Event Name="Clicked" Function="PetJian_ChangePetAction(1);"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="PetJian_ActionButton_2">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="Tooltip" Value="#{TJYH_20231208_6}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Relax2_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Relax2_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Relax2_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Relax2_D"/>
+            <Event Name="Clicked" Function="PetJian_ChangePetAction(2);"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="PetJian_ActionButton_3">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+            <Property Name="Tooltip" Value="#{TJYH_20231208_8}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Run_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Run_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Run_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Run_D"/>
+            <Event Name="Clicked" Function="PetJian_ChangePetAction(4);"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="PetJian_ActionButton_4">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,32.000000}}"/>
+            <Property Name="Tooltip" Value="#{TJYH_20231208_10}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Attack1_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Attack1_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Attack1_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Attack1_D"/>
+            <Event Name="Clicked" Function="PetJian_ChangePetAction(162);"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="PetJian_ActionButton_5">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-25.000000},{0.000000,32.000000}}"/>
+            <Property Name="Tooltip" Value="#{TJYH_20231208_12}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Attack2_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Attack2_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Attack2_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Attack2_D"/>
+            <Event Name="Clicked" Function="PetJian_ChangePetAction(163);"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="PetJian_ActionButton_6">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,32.000000}}"/>
+            <Property Name="Tooltip" Value="#{TJYH_20231208_14}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_RangedAttack_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_RangedAttack_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_RangedAttack_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_RangedAttack_D"/>
+            <Event Name="Clicked" Function="PetJian_ChangePetAction(164);"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="PetJian_List_Text">
+	<Property Name="UnifiedPosition" Value="{{0.000000,350.000000},{0.000000,0.639999}}"/>
+	<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,41.000000}}"/>
+	<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_1048}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_ListBoxCommon" Name="PetJian_List">
+	<Property Name="UnifiedPosition" Value="{{0.000000,343.000000},{0.000000,46.000000}}"/>
+	<Property Name="UnifiedSize" Value="{{0.000000,178.000000},{0.000000,219.000000}}"/>
+        <Event Name="ItemSelectionChanged" Function="PetJian_List_Click();" />
+      </Window>
+    </Window>
+
+  </Window>
+</GUILayout>
+    

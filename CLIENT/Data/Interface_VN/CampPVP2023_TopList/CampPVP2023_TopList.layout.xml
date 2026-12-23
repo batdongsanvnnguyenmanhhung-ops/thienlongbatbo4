@@ -1,0 +1,669 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="CampPVP2023_TopList_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,780.000000},{0.000000,482.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-390.000000},{0.500000,-241.000000}}"/>
+    <Event Name="Hidden" Function="CampPVP2023_TopList_Hide()"/>
+    <Window Type="TLBB_DragTitle" Name="CampPVP2023_TopList_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-116.000000},{0.000000,32.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,8.000000}}"/>
+      <Property Name="Text" Value="#{ZYZC_220213_60}"/>
+      <Property Name="Font" Value="YouYuan18"/>
+      <Property Name="DragTarget" Value="CampPVP2023_TopList_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="CampPVP2023_TopList_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,28.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,12.000000}}"/>
+      <Property Name="PushedImage" Value="set:CampPVP2023_1 image:CampPVP2023_Close_Pushed"/>
+      <Property Name="NormalImage" Value="set:CampPVP2023_1 image:CampPVP2023_Close_Normal"/>
+      <Property Name="HoverImage" Value="set:CampPVP2023_1 image:CampPVP2023_Close_Hover"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="CampPVP2023_TopList_Close_Clicked()"/>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_FrameBK">
+      <Property Name="UnifiedSize" Value="{{0.000000,780.000000},{0.000000,482.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_TopList_BK"/>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerA_Win">
+      <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,130.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.000000,0.000000}}"/>
+      <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Win"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerB_Win">
+      <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,130.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-212.000000},{0.000000,0.000000}}"/>
+      <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Win"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="CampPVP2023_TopList_Prize">
+      <Property Name="UnifiedSize" Value="{{0.000000,124.000000},{0.000000,30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-52.000000},{1.000000,-34.000000}}"/>
+      <Property Name="PushedImage" Value="set:CampPVP2023_1 image:CampPVP2023_Prize_Pushed"/>
+      <Property Name="NormalImage" Value="set:CampPVP2023_1 image:CampPVP2023_Prize_Normal"/>
+      <Property Name="HoverImage" Value="set:CampPVP2023_1 image:CampPVP2023_Prize_Hover"/>
+      <Property Name="DisabledImage" Value="set:CampPVP2023_1 image:CampPVP2023_Prize_Disabled"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="CampPVP2023_TopList_Prize_Clicked();"/>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="CampPVP2023_TopList_Quit">
+      <Property Name="UnifiedSize" Value="{{0.000000,124.000000},{0.000000,30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-140.000000},{1.000000,-34.000000}}"/>
+      <Property Name="PushedImage" Value="set:CampPVP2023_1 image:CampPVP2023_Leave_Pushed"/>
+      <Property Name="NormalImage" Value="set:CampPVP2023_1 image:CampPVP2023_Leave_Normal"/>
+      <Property Name="HoverImage" Value="set:CampPVP2023_1 image:CampPVP2023_Leave_Hover"/>
+      <Property Name="DisabledImage" Value="set:CampPVP2023_1 image:CampPVP2023_Leave_Disabled"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="CampPVP2023_TopList_LeaveButtonClicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="CampPVP2023_TopList_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-32.000000},{1.000000,-80.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,26.000000},{0.000000,42.000000}}"/>
+      <Window Type="DefaultWindow" Name="CampPVP2023_TopList_TopClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,164.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_ButtonCheckNULL" Name="CampPVP2023_TopList_PlayerA_Icon">
+          <Property Name="UnifiedSize" Value="{{0.000000,76.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-22.000000}}"/>
+          <Property Name="PushedImage" Value="set:CampPVP2023_1 image:CampPVP2023_TopList_White_Hover"/>
+          <Property Name="HoverImage" Value="set:CampPVP2023_1 image:CampPVP2023_TopList_White_Hover"/>
+          <Property Name="NormalImage" Value="set:CampPVP2023_1 image:CampPVP2023_TopList_White_Pushed"/>
+          <Property Name="DisabledImage" Value="set:CampPVP2023_1 image:CampPVP2023_TopList_White_Disabled"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="Selected" Value="True"/>
+          <Event Name="Clicked" Function="CampPVP2023_TopList_Icon_Clicked(1)"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="CampPVP2023_TopList_PlayerB_Icon">
+          <Property Name="UnifiedSize" Value="{{0.000000,76.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,78.000000},{1.000000,-22.000000}}"/>
+          <Property Name="PushedImage" Value="set:CampPVP2023_1 image:CampPVP2023_TopList_Black_Hover"/>
+          <Property Name="HoverImage" Value="set:CampPVP2023_1 image:CampPVP2023_TopList_Black_Hover"/>
+          <Property Name="NormalImage" Value="set:CampPVP2023_1 image:CampPVP2023_TopList_Black_Pushed"/>
+          <Property Name="DisabledImage" Value="set:CampPVP2023_1 image:CampPVP2023_TopList_Black_Disabled"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="CampPVP2023_TopList_Icon_Clicked(2)"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="CampPVP2023_TopList_PlayerA">
+          <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,134.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_White_IsMe">
+            <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,30.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_White_Me"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_White_IsEnemy">
+            <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,30.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_White_Enemy"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerA_GetFlag1">
+            <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{1.000000,-27.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flaging"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerA_GetFlag2">
+            <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,41.000000},{1.000000,-27.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flaging"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerA_GetFlag3">
+            <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{1.000000,-27.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flaging"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerA_GetFlag4">
+            <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,109.000000},{1.000000,-27.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flaging"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerA_GetFlag5">
+            <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{1.000000,-27.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flaging"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerA_Flag1">
+            <Property Name="UnifiedSize" Value="{{0.000000,29.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-22.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flag"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerA_Flag2">
+            <Property Name="UnifiedSize" Value="{{0.000000,29.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{1.000000,-22.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flag"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerA_Flag3">
+            <Property Name="UnifiedSize" Value="{{0.000000,29.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,78.000000},{1.000000,-22.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flag"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerA_Flag4">
+            <Property Name="UnifiedSize" Value="{{0.000000,29.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,112.000000},{1.000000,-22.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flag"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerA_Flag5">
+            <Property Name="UnifiedSize" Value="{{0.000000,29.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,146.000000},{1.000000,-22.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flag"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="CampPVP2023_TopList_PlayerB">
+          <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,134.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,2.000000}}"/>
+
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_Black_IsMe">
+            <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,30.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Black_Me"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_Black_IsEnemy">
+            <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,30.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Black_Enemy"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerB_GetFlag1">
+            <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{1.000000,-27.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flaging"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerB_GetFlag2">
+            <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-76.000000},{1.000000,-27.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flaging"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerB_GetFlag3">
+            <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-110.000000},{1.000000,-27.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flaging"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerB_GetFlag4">
+            <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-144.000000},{1.000000,-27.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flaging"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerB_GetFlag5">
+            <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-178.000000},{1.000000,-27.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flaging"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerB_Flag1">
+            <Property Name="UnifiedSize" Value="{{0.000000,29.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{1.000000,-22.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flag"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerB_Flag2">
+            <Property Name="UnifiedSize" Value="{{0.000000,29.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-73.000000},{1.000000,-22.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flag"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerB_Flag3">
+            <Property Name="UnifiedSize" Value="{{0.000000,29.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-107.000000},{1.000000,-22.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flag"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerB_Flag4">
+            <Property Name="UnifiedSize" Value="{{0.000000,29.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-141.000000},{1.000000,-22.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flag"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_PlayerB_Flag5">
+            <Property Name="UnifiedSize" Value="{{0.000000,29.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-175.000000},{1.000000,-22.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_Flag"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_ResultA">
+          <Property Name="UnifiedSize" Value="{{0.000000,76.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-226.000000},{0.000000,10.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_TopList_White_1"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_ResultB">
+          <Property Name="UnifiedSize" Value="{{0.000000,76.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,150.000000},{0.000000,20.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_TopList_Black_1"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="CampPVP2023_TopList_Fresh_Button">
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-54.000000},{1.000000,-22.000000}}"/>
+          <Property Name="PushedImage" Value="set:CampPVP2023_1 image:CampPVP2023_Fresh_Pushed"/>
+          <Property Name="NormalImage" Value="set:CampPVP2023_1 image:CampPVP2023_Fresh_Normal"/>
+          <Property Name="HoverImage" Value="set:CampPVP2023_1 image:CampPVP2023_Fresh_Hover"/>
+          <Property Name="DisabledImage" Value="set:CampPVP2023_1 image:CampPVP2023_Fresh_Disabled"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="CampPVP2023_TopList_FreshButtonClicked()"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="CampPVP2023_TopList_List_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,194.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,166.000000}}"/>
+        <Window Type="DefaultWindow" Name="CampPVP2023_TopList_ListTitle">
+          <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,32.000000}}" />
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_Title_Rank">
+            <Property Name="UnifiedSize" Value="{{0.120000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{ZYZC_220213_69}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_Title_Name">
+            <Property Name="UnifiedSize" Value="{{0.180000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.120000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{ZYZC_220213_70}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_Title_Kill">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.300000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{ZYZC_220213_71}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_Title_Damage">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.400000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{ZYZC_220213_72}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_Title_Treat">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{ZYZC_220213_73}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_Title_Hurt">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.600000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{ZYZC_220213_74}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_Title_AvoidInjury">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{ZYZC_220213_75}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_Title_OtherScore">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.800000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{ZYZC_220213_173}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_Title_AllScore">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.900000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{ZYZC_220213_174}"/>
+          </Window>
+        </Window>
+
+        <Window Type="DefaultWindow" Name="CampPVP2023_TopList_List">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-33.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,33.000000}}"/>
+          <Window Type="TLBB_NotSuperList4" Name="CampPVP2023_TopList_ListFrame">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-4.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ElementLClick" Function=""/>
+            <Event Name="EventElementButton1Click" Function="();"/>
+            <Event Name="EventElementCheckButton1Click" Function="();"/>
+            <Event Name="ElementRClick" Function="();"/>
+            <Window Type="TLBB_NotSuperListItemCommon11" Name="CampPVP2023_TopList_AItem">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+
+              <Property Name="RiseOnClick" Value="False"/>
+              <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_Rank">
+                <Property Name="UnifiedSize" Value="{{0.12000,0.000000},{1.000000,-4.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="99"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_AItem_RankImg">
+                <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,24.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,3.000000}}"/>
+                <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_No1"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <!-- 按顺序调用CampPVP2023_No1、CampPVP2023_No2、CampPVP2023_No3 即可 -->
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_Name">
+                <Property Name="UnifiedSize" Value="{{0.180000,0.000000},{1.000000,-4.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.120000,0.000000},{0.000000,4.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="玩家名字六字"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_Kill">
+                <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,-4.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.300000,0.000000},{0.000000,4.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="999"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_Damage">
+                <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,-4.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.400000,0.000000},{0.000000,4.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="999"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_Treat">
+                <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,-4.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.5000000,0.000000},{0.000000,4.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="9999999999"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_Hurt">
+                <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,-4.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.600000,0.000000},{0.000000,4.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="9999999999"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_AvoidInjury">
+                <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,-4.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,4.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="9999999999"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_OtherScore">
+                <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,-4.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.800000,0.000000},{0.000000,4.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="AAA"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_AllScore">
+                <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,-4.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.900000,0.000000},{0.000000,4.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="99"/>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_NotSuperListItemCommon3" Name="CampPVP2023_TopList_AItem_MyClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{1.000000,-32.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_MyRank">
+          <Property Name="UnifiedSize" Value="{{0.12000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="99"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="CampPVP2023_TopList_AItem_MyRankImg">
+          <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,3.000000}}"/>
+          <Property Name="Image" Value="set:CampPVP2023_1 image:CampPVP2023_No1"/>
+          <!-- 按顺序调用CampPVP2023_No1、CampPVP2023_No2、CampPVP2023_No3 即可 -->
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_MyName">
+          <Property Name="UnifiedSize" Value="{{0.180000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.120000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="玩家名字六字"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_MyKill">
+          <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.300000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="999"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_MyDamage">
+          <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.400000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="999"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_MyTreat">
+          <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.5000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="9999999999"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_MyHurt">
+          <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.600000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="9999999999"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_MyAvoidInjury">
+          <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="9999999999"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_MyOtherScore">
+          <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.800000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="AAA"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="CampPVP2023_TopList_AItem_MyAllScore">
+          <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.900000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="99"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

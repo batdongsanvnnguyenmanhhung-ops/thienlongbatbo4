@@ -1,0 +1,1914 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="ZongMen_Shop_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,798.000000},{0.000000,520.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-399.000000},{0.500000,-260.000000}}"/>
+    <Event Name="Hidden" Function="ZongMen_Shop_OnHidden();" />
+    <Window Type="TLBB_DragTitle" Name="ZongMen_Shop_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,-4.000000}}"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{ZMSD_230625_14}" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="ZongMen_Shop_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="ZongMen_Shop_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*ZongMen_Shop&quot;);' />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="ZongMen_Shop_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="ZongMen_Shop_OnCloseClicked();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="ZongMen_Shop_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-36.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,29.000000}}"/>
+      <Window Type="TLBB_Frame_Lace3" Name="ZongMen_Shop_InfoClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,50.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Info">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{ZMSD_230625_18}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZongMen_Shop_PageClient">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,2.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_ButtonFenYe2" Name="ZongMen_Shop_PageButton1">
+          <Property Name="UnifiedSize" Value="{{0.000000,86.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{ZMSD_230625_15}"/>
+          <Property Name="Tooltip" Value="#{ZMSD_230625_27}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="MouseLButtonDown" Function="ZongMen_Shop_ChangeShowTab(1);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_PageButton1_LockedIcon">
+            <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-15.000000},{0.500000,-5.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:MissionAtrack image:MKlock_Normal"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="ZongMen_Shop_PageButton2">
+          <Property Name="UnifiedSize" Value="{{0.000000,86.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{ZMSD_230625_19}"/>
+          <Property Name="Tooltip" Value="#{ZMSD_230625_30}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="MouseLButtonDown" Function="ZongMen_Shop_ChangeShowTab(2);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_PageButton2_LockedIcon">
+            <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-15.000000},{0.500000,-5.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:MissionAtrack image:MKlock_Normal"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="ZongMen_Shop_PageButton3">
+          <Property Name="UnifiedSize" Value="{{0.000000,86.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,172.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{ZMSD_230625_23}"/>
+          <Property Name="Tooltip" Value="#{ZMSD_230625_33}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="MouseLButtonDown" Function="ZongMen_Shop_ChangeShowTab(3);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_PageButton3_LockedIcon">
+            <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-15.000000},{0.500000,-5.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:MissionAtrack image:MKlock_Normal"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="ZongMen_Shop_PageButton4">
+          <Property Name="UnifiedSize" Value="{{0.000000,86.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,258.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{ZMSD_230625_36}"/>
+          <Property Name="Tooltip" Value="#{ZMSD_230625_40}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="MouseLButtonDown" Function="ZongMen_Shop_ChangeShowTab(4);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_PageButton4_LockedIcon">
+            <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-15.000000},{0.500000,-5.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:MissionAtrack image:MKlock_Normal"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="ZongMen_Shop_PageButton5">
+          <Property Name="UnifiedSize" Value="{{0.000000,86.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,344.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{ZMSD_230625_43}"/>
+          <Property Name="Tooltip" Value="#{ZMSD_230625_47}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="MouseLButtonDown" Function="ZongMen_Shop_ChangeShowTab(5);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_PageButton5_LockedIcon">
+            <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-15.000000},{0.500000,-5.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:MissionAtrack image:MKlock_Normal"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_UnLockText">
+          <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-234.000000},{0.500000,-11.000000}}"/>
+          <Property Name="Text" Value="#{ZMSD_230625_18}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+        </Window>
+        <Window Type="TLBB_HLine" Name="ZongMen_Shop_HLine">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,2.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-2.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZongMen_Shop_IndexClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,30.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Visible" Value="False"/>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="ZongMen_Shop_IndexButton1">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{ZMSD_230625_16}"/>
+          <Property Name="Tooltip" Value="#{ZMSD_230625_28}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="MouseLButtonDown" Function="ZongMen_Shop_ChangeShowIndex(1);"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="ZongMen_Shop_IndexButton2">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,88.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{ZMSD_230625_17}"/>
+          <Property Name="Tooltip" Value="#{ZMSD_230625_29}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="MouseLButtonDown" Function="ZongMen_Shop_ChangeShowIndex(2);"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZongMen_Shop_ItemClient">
+        <Property Name="UnifiedSize" Value="{{0.000000,779.000000},{0.000000,398.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,55.000000}}"/>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item1Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item1">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(1);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item1_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item1_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item1_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item1_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item1Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item1_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item1_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item1_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item1_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item1_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item2Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,265.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item2">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(2);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item2_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item2_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item2_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item2_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item2Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item2_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item2_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item2_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item2_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item2_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item3Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,525.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item3">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(3);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item3_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item3_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item3_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item3_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item3Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item3_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item3_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item3_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item3_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item3_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item4Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,66.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item4">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(4);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item4_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item4_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item4_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item4_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item4Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item4_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item4_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item4_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item4_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item4_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item5Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,265.000000},{0.000000,66.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item5">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(5);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item5_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item5_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item5_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item5_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item5Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item5_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item5_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item5_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item5_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item5_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item6Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,525.000000},{0.000000,66.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item6">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(6);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item6_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item6_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item6_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item6_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item6Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item6_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item6_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item6_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item6_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item6_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item7Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,132.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item7">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(7);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item7_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item7_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item7_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item7_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item7Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item7_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item7_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item7_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item7_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item7_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item8Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,265.000000},{0.000000,132.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item8">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(8);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item8_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item8_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item8_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item8_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item8Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item8_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item8_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item8_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item8_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item8_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item9Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,525.000000},{0.000000,132.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item9">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(9);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item9_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item9_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item9_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item9_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item9Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item9_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item9_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item9_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item9_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item9_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item10Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,198.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item10">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(10);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item10_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item10_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item10_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item10_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item10Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item10_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item10_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item10_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item10_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item10_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item11Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,265.000000},{0.000000,198.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item11">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(11);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item11_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item11_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item11_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item11_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item11Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item11_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item11_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item11_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item11_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item11_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item12Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,525.000000},{0.000000,198.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item12">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(12);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item12_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item12_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item12_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item12_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item12Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item12_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item12_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item12_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item12_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item12_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item13Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,264.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item13">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(13);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item13_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item13_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item13_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item13_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item13Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item13_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item13_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item13_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item13_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item13_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item14Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,265.000000},{0.000000,264.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item14">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(14);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item14_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item14_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item14_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item14_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item14Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item14_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item14_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item14_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item14_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item14_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item15Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,525.000000},{0.000000,264.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item15">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(15);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item15_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item15_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item15_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item15_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item15Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item15_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item15_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item15_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item15_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item15_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item16Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,330.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item16">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(16);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item16_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item16_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item16_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item16_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item16Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item16_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item16_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item16_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item16_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item16_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item17Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,265.000000},{0.000000,330.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item17">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(17);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item17_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item17_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item17_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item17_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item17Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item17_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item17_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item17_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item17_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item17_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZongMen_Shop_Item18Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,525.000000},{0.000000,330.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ZongMen_Shop_Item18">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ZongMen_Shop_ItemButton_Clicked(18);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item18_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item18_BuyLimitNumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item18_BuyLimitNum">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item18_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_Item18Info">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item18_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZMSD_230625_55}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Item18_Price">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,43.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZMSD_230625_54}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item18_Limit1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item18_Limit2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZongMen_Shop_Item18_Limit3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZongMen_Shop_ItemPageClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-30.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_ButtonCommon2" Name="ZongMen_Shop_UpPage">
+          <Property Name="Visible" Value="False"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-85.000000},{0.500000,-11.000000}}"/>
+          <Property Name="Text" Value="#{XBGSD_202107_31}" />
+          <Event Name="Clicked" Function="ZongMen_Shop_PageUp();"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZongMen_Shop_CurrentlyPage">
+          <Property Name="Visible" Value="False"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-11.000000}}"/>
+          <Property Name="Text" Value="#{XBGSD_202107_33}" />
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon2" Name="ZongMen_Shop_DownPage">
+          <Property Name="Visible" Value="False"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,35.000000},{0.500000,-11.000000}}"/>
+          <Property Name="Text" Value="#{XBGSD_202107_32}" />
+          <Event Name="Clicked" Function="ZongMen_Shop_PageDown();"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Currency1">
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-11.000000}}"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+          <Property Name="HorzFormatting" Value="LeftAligned"/>
+          <Property Name="Text" Value="#{ZMSD_230625_57}" />
+          <Property Name="Tooltip" Value="#{ZMSD_230625_58}" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace3" Name="ZongMen_Shop_BottomClient">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-25.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <!-- <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Currency1">
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-11.000000}}"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+          <Property Name="HorzFormatting" Value="LeftAligned"/>
+          <Property Name="Text" Value="#{ZMSD_230625_57}" />
+          <Property Name="Tooltip" Value="#{ZMSD_230625_58}" />
+        </Window> -->
+        <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Currency2">
+          <Property Name="Visible" Value="False"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-75.000000},{0.500000,-11.000000}}"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+          <Property Name="Text" Value="#{ZMSD_230625_59}" />
+          <Property Name="Tooltip" Value="#{ZMSD_230625_60}" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ZongMen_Shop_Currency3">
+          <Property Name="Visible" Value="False"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-160.000000},{0.500000,-11.000000}}"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+          <Property Name="Text" Value="#{ZMSD_230625_61}" />
+          <Property Name="Tooltip" Value="#{ZMSD_230625_62}" />
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

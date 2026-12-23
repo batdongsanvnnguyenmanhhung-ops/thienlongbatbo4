@@ -1,0 +1,94 @@
+﻿<?xml version="1.0"?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Thanksgiving_Gift_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,368.000000},{0.000000,467.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-184.000000},{0.500000,-234.000000}}"/>
+    <Event Name="Hidden" Function="Thanksgiving_Gift_Close();"/>
+    <Window Type="TLBB_DragTitle" Name="Thanksgiving_Gift_DragTitle">
+      <Property Name="UnifiedSize" Value="{{0.000000,262.000000},{0.000000,50.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-154.000000},{0.000000,15.000000}}"/>
+      <Property Name="DragTarget" Value="Thanksgiving_Gift_Frame" />
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="Text" Value="" />
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="Thanksgiving_Gift_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-74.000000},{0.000000,18.000000}}"/>
+      <Property Name="PushedImage" Value="set:HolidayGift image:HolidayGift_CloseBtn_Pushed"/>
+      <Property Name="NormalImage" Value="set:HolidayGift image:HolidayGift_CloseBtn_Normal"/>
+      <Property Name="HoverImage" Value="set:HolidayGift image:HolidayGift_CloseBtn_Hover"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="Thanksgiving_Gift_Close();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="Thanksgiving_Gift_FrameBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="AttachEnabled" Value="True"/>
+      <Window Type="TLBB_StaticImageNULL" Name="Thanksgiving_Gift_LetterBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,368.000000},{0.000000,467.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Image" Value="set:HolidayGift image:HolidayGift_LetterBK"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Thanksgiving_Gift_LetterShanding">
+          <Property Name="UnifiedSize" Value="{{0.000000,295.000000},{0.000000,212.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,27.000000},{0.000000,219.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Thanksgiving12 image:Thanksgiving_Gift"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Thanksgiving_Gift_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,24.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Thanksgiving_Gift_LetterNameBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,186.000000},{0.000000,32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,38.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:HolidayGift image:HolidayGift_TextBK"/>
+          <Window Type="TLBB_SimpleText" Name="Thanksgiving_Gift_LetterName">
+            <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{GEHJ_181026_109}"/>
+            <Property Name="Font" Value="YouYuan13"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Thanksgiving_Gift_LetterText">
+          <Property Name="UnifiedSize" Value="{{0.000000,238.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,54.000000},{0.000000,86.000000}}"/>
+          <Property Name="Text" Value="#{GEHJ_181026_110}"/>
+          <Property Name="Font" Value="YouYuan13"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="VertFormatting" Value="TopAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Thanksgiving_Gift_LetterNpc">
+          <Property Name="UnifiedSize" Value="{{0.000000,186.000000},{0.000000,48.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.500000,70.000000}}"/>
+          <Property Name="Text" Value="#{GEHJ_181026_111}"/>
+          <Property Name="Font" Value="YouYuan13"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Thanksgiving_Gift_GiftItem">
+          <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,52.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-28.000000},{0.000000,194.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+		  <Event Name="Clicked" Function="Thanksgiving_Gift_GetClick();"/>
+          <Window Type="TLBB_Animate" Name="Thanksgiving_Gift_GiftItem_Animate">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Animate" Value="JFMZ_Light1"/>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,237 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame_FB" Name="HuaShanCompetition_ZhanKuang_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,342.000000},{0.000000,356.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{1.000000,-426.000000},{1.000000,-503.000000}}"/>
+    <Property Name="AttachEnabled" Value="true"/>
+    <Window Type="DefaultWindow" Name="HuaShanCompetition_ZhanKuang_Frame_BK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="TLBB_DragTitle" Name="HuaShanCompetition_ZhanKuang_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-120.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{HSLX_230720_48}"/>
+        <Property Name="Font" Value="YouYuan11.25"/>
+        <Property Name="DragTarget" Value="HuaShanCompetition_ZhanKuang_Frame"/>
+      </Window>
+      <Window Type="TLBB_ButtonFB_Help" Name="HuaShanCompetition_ZhanKuang_Help">
+        <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="HuaShanCompetition_ZhanKuang_Help_Clicked()"/>
+      </Window>
+      <Window Type="TLBB_ButtonFB_Mini" Name="HuaShanCompetition_ZhanKuang_OnClosed">
+        <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,2.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="HuaShanCompetition_ZhanKuang_OnClosed_Clicked()"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="HuaShanCompetition_ZhanKuang_Progress_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_FB_TimeBK" Name="HuaShanCompetition_ZhanKuang_InfoBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,60.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="DefaultWindow" Name="HuaShanCompetition_ZhanKuang_PersonalInfo">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_PersonalInfo_Rank">
+              <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{HSLX_230720_86}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_PersonalInfo_Score">
+              <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,176.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{HSLX_230720_69}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_ButtonFB_Detail" Name="HuaShanCompetition_ZhanKuang_PersonalInfo_Detail">
+              <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-58.000000},{0.000000,4.000000}}"/>
+              <Property Name="Tooltip" Value="#{HSLX_230720_60}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="HuaShanCompetition_ZhanKuang_AskGeRen()"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="HuaShanCompetition_ZhanKuang_CountdownIcon">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,10.000000}}"/>
+            <Property Name="Image" Value="set:CommonFrame38 image:FB_Time"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_CountdownInfo">
+            <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,8.000000}}"/>
+            <Property Name="Text" Value="#{HSLX_230720_56}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_StopWatch" Name="HuaShanCompetition_ZhanKuang_CountdownInfo_Time">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,225.000000},{0.000000,7.000000}}"/>
+            <Property Name="Text" Value="00:00"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ReachedZero" Function=""/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_CountdownInfo_TimeFinish">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,7.000000}}"/>
+            <Property Name="Text" Value="#{HSLX_230720_58}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ReachedZero" Function=""/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_FB_Other" Name="HuaShanCompetition_ZhanKuang_TopList_List_Frame">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,194.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,61.000000}}"/>
+          <Window Type="TLBB_FB_ListTitle" Name="HuaShanCompetition_ZhanKuang_TopList_ListTitleBK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="DefaultWindow" Name="HuaShanCompetition_ZhanKuang_TopList_ListTitle">
+              <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.000000,32.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_TopList_Title_Rank">
+                <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{HSLX_230720_50}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_TopList_Title_Name">
+                <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.300000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{HSLX_230720_51}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_TopList_Title_AllScore">
+                <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{HSLX_230720_52}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="HuaShanCompetition_ZhanKuang_TopList_List">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,32.000000}}"/>
+            <Window Type="TLBB_NotSuperList4" Name="HuaShanCompetition_ZhanKuang_TopList_ListFrame">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="EventElementCheckButton1Click" Function=""/>
+              <Event Name="EventElementButton1Click" Function=""/>
+              <Event Name="ElementRClick" Function=""/>
+              <Window Type="TLBB_NotSuperListItemCommon3" Name="HuaShanCompetition_ZhanKuang_TopList_AItem">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_TopList_AItem_Rank">
+                  <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="Text" Value="#{HSLX_230720_53}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_TopList_AItem_Name">
+                  <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.300000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="Text" Value="#{HSLX_230720_53}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_TopList_AItem_AllScore">
+                  <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="Text" Value="#{HSLX_230720_53}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_FB_Own" Name="HuaShanCompetition_ZhanKuang_MenpaiInfoBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,260.000000}}"/>
+          <Window Type="DefaultWindow" Name="HuaShanCompetition_ZhanKuang_MenpaiInfo">
+            <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_MenpaiInfo_Rank">
+              <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{HSLX_230720_158}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_MenpaiInfo_Name">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.300000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{HSLX_230720_158}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_MenpaiInfo_Score">
+              <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{HSLX_230720_158}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="HuaShanCompetition_ZhanKuang_MenpaiInfoTips">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-32.000000}}"/>
+          <Property Name="Text" Value="#{HSLX_230720_157}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

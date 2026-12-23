@@ -1,0 +1,805 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="ChongLou_DaibiShop_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,790.000000},{0.000000,471.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-385.000000},{0.500000,-240.000000}}"/>
+    <Event Name="Hidden" Function="ChongLou_DaibiShop_OnHidden()" />
+    <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Left">
+      <Property Name="UnifiedSize" Value="{{0.000000,133.000000},{0.000000,71.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-1.000000}}"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="Image" Value="set: image:"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Right">
+      <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,53.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-144.000000},{0.000000,15.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="Image" Value="set: image:"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="ChongLou_DaibiShop_Title">
+      <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.000000,22.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="ChongLou_DaibiShop_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-137.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,54.000000},{0.000000,26.000000}}"/>
+      <Property Name="Text" Value="#{CLDHDB_210510_09}"/>
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="ChongLou_DaibiShop_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="ChongLou_DaibiShop_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-74.000000},{0.000000,30.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="ChongLou_DaibiShop_CloseClicked();"/>
+    </Window>
+    <Window Type="TLBB_MainFrame1" Name="ChongLou_DaibiShop_Background_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-47.000000},{1.000000,-23.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,23.000000}}"/>
+      <Property Name="AttachEnabled" Value="False"/>
+      <Window Type="DefaultWindow" Name="ChongLou_DaibiShop_ClientBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{1.000000,-26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,19.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="ChongLou_DaibiShop_ClientHline">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,18.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="ChongLou_DaibiShop_Bk_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-11.000000},{0.000000,426.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.500000},{0.000000,19.000000}}"/>
+        <Window Type="DefaultWindow" Name="ChongLou_DaibiShop_Lac">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_DiBk">
+          <Property Name="UnifiedSize" Value="{{1.000000,-30.000000},{1.000000,-150.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,80.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="ChongLou_DaibiShop_Bk_Explain">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,10.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Bk_Explain1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-4.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,2.000000}}"/>
+            <Property Name="Text" Value="#{CLDHDB_210510_10}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_FenYe_Frame">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,48.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonFenYe2" Name="ChongLou_DaibiShop_FenYe_CardFragment">
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,28.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+            <Property Name="Text" Value="#{CLDHDB_210510_11}"/>
+            <Property Name="Selected" Value="True"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="Tooltip" Value="#{}"/>
+            <Event Name="MouseLButtonDown" Function="ChongLou_DaibiShop_ChangeShowTab(1);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="ChongLou_DaibiShop_FenYe_Skill">
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,28.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{0.000000,2.000000}}"/>
+            <Property Name="Text" Value="#{CLDHDB_210510_12}"/>
+            <Property Name="Selected" Value="True"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="Tooltip" Value="#{}"/>
+            <Event Name="MouseLButtonDown" Function="ChongLou_DaibiShop_ChangeShowTab(2);"/>
+          </Window>
+
+        </Window>
+        <Window Type="DefaultWindow" Name="ChongLou_DaibiShop_Item">
+          <Property Name="UnifiedSize" Value="{{1.000000,-34.000000},{0.650000,-8.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,19.000000},{0.000000,89.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item1">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(1);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item1_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item1_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo1">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,52.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo1_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo1_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item2">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,52.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(2);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item2_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item2_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo2">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,52.000000},{0.000000,52.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo2_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo2_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item3">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,104.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(3);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item3_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item3_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo3">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,52.000000},{0.000000,104.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo3_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo3_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item4">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,156.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(4);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item4_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item4_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo4">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,52.000000},{0.000000,156.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo4_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo4_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item5">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,208.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(5);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item5_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item5_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo5">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,52.000000},{0.000000,208.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo5_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo5_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item6">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{0.000000,0.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(6);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item6_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item6_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo6">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,287.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo6_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo6_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item7">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{0.000000,52.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(7);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item7_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item7_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo7">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,287.000000},{0.000000,52.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo7_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo7_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item8">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{0.000000,104.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(8);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item8_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item8_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo8">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,287.000000},{0.000000,104.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo8_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo8_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item9">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{0.000000,156.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(9);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item9_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item9_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo9">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,287.000000},{0.000000,156.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo9_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo9_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item10">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{0.000000,208.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(10);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item10_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item10_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo10">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,287.000000},{0.000000,208.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo10_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo10_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item11">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,470.000000},{0.000000,0.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(11);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item11_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item11_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo11">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,522.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo11_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo11_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item12">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,470.000000},{0.000000,52.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(12);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item12_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item12_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo12">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,522.000000},{0.000000,52.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo12_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo12_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item13">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,470.000000},{0.000000,104.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(13);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item13_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item13_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo13">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,522.000000},{0.000000,104.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo13_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo13_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item14">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,470.000000},{0.000000,156.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(14);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item14_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item14_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo14">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,522.000000},{0.000000,156.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo14_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo14_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ChongLou_DaibiShop_Item15">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,470.000000},{0.000000,208.000000}}"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_GoodButton_Clicked(15);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ChongLou_DaibiShop_Item15_NumBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+              <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Item15_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="99"/>
+                <Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ChongLou_DaibiShop_ItemInfo15">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,522.000000},{0.000000,208.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo15_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,147.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_ItemInfo15_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-20.000000}}"/>
+              <Property Name="Text" Value="#{CLDHDB_210510_15}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ChongLou_DaibiShop_DuiHuan">
+          <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-91.000000},{0.500000,153.000000}}"/>
+          <Property Name="Tooltip" Value="#{}"/>
+          <Property Name="Text" Value="#{CLDHDB_210510_58}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="ChongLou_DaibiShop_MBuy()"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="ChongLou_DaibiShop_Bk_New">
+          <Property Name="UnifiedSize" Value="{{0.000000,185.000000},{0.000000,33.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-92.000000},{1.000000,-66.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCommon" Name="ChongLou_DaibiShop_UpPage">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+            <Property Name="Text" Value="#{CLDHDB_210510_19}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_PageUp();"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ChongLou_DaibiShop_CurrentlyPage">
+            <Property Name="UnifiedSize" Value="{{0.000000,59.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,6.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="ChongLou_DaibiShop_DownPage">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,123.000000},{0.000000,6.000000}}"/>
+            <Property Name="Text" Value="#{CLDHDB_210510_20}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="ChongLou_DaibiShop_PageDown();"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ChongLou_DaibiShop_Bk1">
+          <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,27.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.500000},{1.000000,-30.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,6.000000}}"/>
+            <Property Name="Text" Value="#{}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ChongLou_DaibiShop_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,260.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,6.000000}}"/>
+            <Property Name="Text" Value="#{}"/>
+            <Property Name="Tooltip" Value="#{}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

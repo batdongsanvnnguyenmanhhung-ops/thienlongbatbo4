@@ -1,0 +1,357 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame0" Name="PayTopList_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,860.000000},{0.000000,596.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-430.000000},{0.500000,-298.000000}}"/>
+    <Window Type="TLBB_ButtonHelp" Name="PayTopList_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,29.000000},{0.000000,5.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="PayTopList_DragTitle">
+      <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,2.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,20.000000}}"/>
+      <Property Name="DragTarget" Value="PayTopList_Frame" />
+      <Window Type="TLBB_SimpleText" Name="PayTopList_Title">
+        <Property Name="Position" Value="x:0.0 y:0.0" />
+        <Property Name="Size" Value="w:1.0 h:1.0" />
+        <Property Name="Font" Value="YouYuan11.25" />
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+        <Property Name="Text" Value="#{MDJH_130507_36}" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="PayTopList_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,5.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="PayTopList_CloseClicked();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="PayTopList_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-46.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,29.000000}}"/>
+      <Window Type="TLBB_ButtonFenYe2" Name="PayTopList_Tab1">
+        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{MDJH_141014_26}"/>
+        <Event Name="Clicked" Function="PayTopList_SetCheckBox(1);" />
+      </Window>
+    <!--   <Window Type="TLBB_ButtonFenYe2" Name="PayTopList_Tab2">
+        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{MDJH_141014_27}"/>
+        <Event Name="Clicked" Function="PayTopList_SetCheckBox(2);" />
+      </Window> -->
+      <Window Type="TLBB_ButtonFenYe2" Name="PayTopList_Tab3">
+        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{MDJH_141014_34}"/>
+        <Event Name="Clicked" Function="PayTopList_DuiHuan();" />
+      </Window>
+      <Window Type="DefaultWindow" Name="PayTopList_TextFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-319.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_Laypage">
+          <Property Name="UnifiedSize" Value="{{1.0000000,-4.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.0000000,2.000000},{0.000000,2.000000}}"/>
+          <Property Name="Text" Value=""/>
+          <Window Type="TLBB_ButtonFenYe2" Name="PayTopList_Laypage1">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.0000000,0.000000},{0.000000,1.000000}}"/>
+            <Property Name="Text" Value="#{MDJH_221102_01}"/>
+            <Event Name="Clicked" Function="PayTopList_Laypage1SetCheckBox(1);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="PayTopList_Laypage2">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,1.000000}}"/>
+            <Property Name="Text" Value="#{MDJH_221102_02}"/>
+            <Event Name="Clicked" Function="PayTopList_Laypage1SetCheckBox(2);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="PayTopList_Laypage3">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,1.000000}}"/>
+            <Property Name="Text" Value="#{MDJH_221102_03}"/>
+            <Event Name="Clicked" Function="PayTopList_Laypage1SetCheckBox(3);"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_GetNumText">
+          <Property Name="UnifiedSize" Value="{{0.440000,3.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}}"/>
+          <Property Name="Text" Value="#{MDJH_130507_40}"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_AvailNumText">
+          <Property Name="UnifiedSize" Value="{{0.560000,-6.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.440000,5.000000},{1.000000,-20.000000}}"/>
+          <Property Name="Text" Value="#{MDJH_130507_41}"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_Intro">
+          <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{1.000000,-25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Text" Value="#{MDJH_130507_37}"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_Intro2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{1.000000,-27.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,24.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Text" Value="#{MDJH_141014_08}"/>
+          <Property Name="Visible" Value="False"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PayTopList_ListFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,214.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-299.000000}}"/>
+        <Window Type="TLBB_MultiColumnListNoScroll" Name="PayTopList_TopList">
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{1.000000,0.000000}" />
+          <Property Name="ForceHorzScrollbar" Value="False" />
+          <Property Name="ForceVertScrollbar" Value="False" />
+          <Property Name="SortSettingEnabled" Value="False" />
+          <Property Name="SelectionMode" Value="RowSingle" />
+          <Property Name="ColumnHeader" Value="text:#{MDJH_130507_81} width:0.061 id:0" />
+          <Property Name="ColumnHeader" Value="text: width:0.137 id:1" />
+          <Property Name="ColumnHeader" Value="text: width:0.062 id:2" />
+          <Property Name="ColumnHeader" Value="text:#{MDJH_130507_84} width:0.046 id:3" />
+          <Property Name="ColumnHeader" Value="text: width:0.139 id:4" />
+          <Property Name="ColumnHeader" Value="text: width:0.555 id:5" />
+          <Property Name="ColumnsSizable" Value="False" />
+          <Property Name="ColumnsAdjust" Value="True" />
+          <Property Name="ColumnsMovable" Value="False" />
+        </Window>
+        <Window Type="DefaultWindow" Name="PayTopList_TopListTitle">
+          <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_SimpleText" Name="PayTopList_TopListTitle_Name">
+            <Property Name="UnifiedSize" Value="{{0.137000,-3.000000},{1.000000,-1.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.091000,-17.000000},{0.000000,1.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+            <Property Name="Text" Value="#{MDJH_130507_82}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="PayTopList_TopListTitle_School">
+            <Property Name="UnifiedSize" Value="{{0.068200,-5.922405},{1.000000,-1.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.228000,-18.895996},{0.000000,1.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+            <Property Name="Text" Value="#{MDJH_130507_83}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="PayTopList_TopListTitle_Pay">
+            <Property Name="UnifiedSize" Value="{{0.182000,-39.224014},{1.000000,-1.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.342200,-20.490402},{0.000000,1.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+            <Property Name="Text" Value="#{MDJH_130507_85}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="PayTopList_TopListTitle_Gain">
+            <Property Name="UnifiedSize" Value="{{0.475800,-3.000000},{1.000000,-1.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.524200,-53.714417},{0.000000,1.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+            <Property Name="Text" Value="#{MDJH_130507_86}" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_LastTime2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-66.000000},{0.000000,21.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{1.000000,-23.000000}}"/>
+          <Property Name="Text" Value="" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="PayTopList_F5">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{1.000000,-23.000000}}"/>
+          <Property Name="Text" Value="#{MDJH_130507_87}" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="PayTopList_UpdataInfo();" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PayTopList_ListFrame2">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,214.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-299.000000}}"/>
+        <Property Name="Visible" Value="False"/>
+        <Window Type="TLBB_MultiColumnListNoScroll" Name="PayTopList_TopList2">
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{1.000000,0.000000}" />
+          <Property Name="ForceHorzScrollbar" Value="False" />
+          <Property Name="ForceVertScrollbar" Value="False" />
+          <Property Name="SortSettingEnabled" Value="False" />
+          <Property Name="SelectionMode" Value="RowSingle" />
+          <Property Name="ColumnHeader" Value="text:#{MDJH_130507_81} width:0.061 id:0" />
+          <Property Name="ColumnHeader" Value="text: width:0.247 id:1" />
+          <Property Name="ColumnHeader" Value="text: width:0.062 id:2" />
+          <Property Name="ColumnHeader" Value="text:#{MDJH_130507_84} width:0.046 id:3" />
+          <Property Name="ColumnHeader" Value="text: width:0.139 id:4" />
+          <Property Name="ColumnHeader" Value="text: width:0.120 id:5" />
+          <Property Name="ColumnHeader" Value="text: width:0.325 id:6" />
+          <Property Name="ColumnsSizable" Value="False" />
+          <Property Name="ColumnsAdjust" Value="True" />
+          <Property Name="ColumnsMovable" Value="False" />
+        </Window>
+        <Window Type="DefaultWindow" Name="PayTopList_TopListTitle2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_SimpleText" Name="PayTopList_TopListTitle_Name2">
+            <Property Name="UnifiedSize" Value="{{0.137000,-3.000000},{1.000000,-1.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.091000,-17.000000},{0.000000,1.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+            <Property Name="Text" Value="#{MDJH_130507_82}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="PayTopList_TopListTitle_School2">
+            <Property Name="UnifiedSize" Value="{{0.068200,-5.922405},{1.000000,-1.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.228000,71.024002},{0.000000,1.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+            <Property Name="Text" Value="#{MDJH_130507_83}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="PayTopList_TopListTitle_Pay2">
+            <Property Name="UnifiedSize" Value="{{0.182000,-39.224014},{1.000000,-1.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.342200,66.867584},{0.000000,1.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+            <Property Name="Text" Value="#{MDJH_130507_85}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="PayTopList_TopListTitle_Gain2">
+            <Property Name="UnifiedSize" Value="{{0.475800,-3.000000},{1.000000,-1.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,150.000000},{0.000000,2.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+            <Property Name="Text" Value="#{MDJH_141014_31}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="PayTopList_TopListTitle_Status2">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{1.000000,-1.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.50000,49.000000},{0.000000,1.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+            <Property Name="Text" Value="#{MDJH_221102_13}" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_LastTime3">
+          <Property Name="UnifiedSize" Value="{{1.000000,-66.000000},{0.000000,21.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{1.000000,-23.000000}}"/>
+          <Property Name="Text" Value="" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+          <Window Type="TLBB_ButtonCommon2" Name="PayTopList_UpPageBtn">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-85.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{MDJH_221102_04}"/>
+            <Event Name="Clicked" Function="PayTopList_UpPage();"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon2" Name="PayTopList_DownPageBtn">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,80.000000},{0.00000,0.000000}}"/>
+            <Property Name="Text" Value="#{MDJH_221102_06}"/>
+            <Event Name="Clicked" Function="PayTopList_DownPage();"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_CurrentlyPage">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-10.000000},{0.000000,0.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="#{MDJH_221102_05}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="PayTopList_F5_NEW">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{1.000000,-23.000000}}"/>
+          <Property Name="Text" Value="#{MDJH_130507_87}" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="PayTopList_UpdataInfo();" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PayTopList_ButtonFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,82.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-82.000000}}"/>
+        <Window Type="TLBB_ButtonNULL" Name="PayTopList_Get1">
+          <Property Name="UnifiedPosition" Value="{{0.180000,-80.000000},{0.000000,0.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:160.000000 h:42.000000" />
+          <Property Name="NormalImage" Value="set:PayTopListUI1 image:PayTopListUI_Get1_Normal" />
+          <Property Name="HoverImage" Value="set:PayTopListUI1 image:PayTopListUI_Get1_Hover" />
+          <Property Name="PushedImage" Value="set:PayTopListUI1 image:PayTopListUI_Get1_Pushed" />
+          <Event Name="Clicked" Function="PayTopList_GetFirstLoopPrize();" />
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="PayTopList_Get2">
+          <Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.000000,0.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:160.000000 h:42.000000" />
+          <Property Name="NormalImage" Value="set:PayTopListUI1 image:PayTopListUI_Get2_Normal" />
+          <Property Name="HoverImage" Value="set:PayTopListUI1 image:PayTopListUI_Get2_Hover" />
+          <Property Name="PushedImage" Value="set:PayTopListUI1 image:PayTopListUI_Get2_Pushed" />
+          <Event Name="Clicked" Function="PayTopList_GetSecondLoopPrize();" />
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="PayTopList_Get3">
+          <Property Name="UnifiedPosition" Value="{{0.820000,-80.000000},{0.000000,0.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:160.000000 h:42.000000" />
+          <Property Name="NormalImage" Value="set:PayTopListUI2 image:PayTopListUI_Get3_Normal" />
+          <Property Name="HoverImage" Value="set:PayTopListUI2 image:PayTopListUI_Get3_Hover" />
+          <Property Name="PushedImage" Value="set:PayTopListUI2 image:PayTopListUI_Get3_Pushed" />
+          <Event Name="Clicked" Function="PayTopList_GetFinalLoopPrize();" />
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_PlayerNameText1">
+          <Property Name="UnifiedSize" Value="{{0.00000,150.000000},{0.000000,35.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.180000,-75.000000},{1.000000,-35.000000}}"/>
+          <Property Name="Text" Value="#{MDJH_130507_59}" />
+          <Window Type="TLBB_SimpleText" Name="PayTopList_PlayerName1">
+            <Property Name="UnifiedSize" Value="{{1.00000,-58.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_PlayerNameText2">
+          <Property Name="UnifiedSize" Value="{{0.00000,150.000000},{0.000000,35.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.50000,-75.000000},{1.000000,-35.000000}}"/>
+          <Property Name="Text" Value="#{MDJH_130507_59}" />
+          <Window Type="TLBB_SimpleText" Name="PayTopList_PlayerName2">
+            <Property Name="UnifiedSize" Value="{{1.00000,-58.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_PlayerNameText3">
+          <Property Name="UnifiedSize" Value="{{0.00000,160.000000},{0.000000,35.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.820000,-80.000000},{1.000000,-35.000000}}"/>
+          <Property Name="Text" Value="#{MDJH_130507_60}" />
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PayTopList_ButtonFrame2">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,82.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-82.000000}}"/>
+        <Property Name="Visible" Value="False"/>
+        <Window Type="TLBB_SimpleText" Name="PayTopList_MyRankText">
+          <Property Name="UnifiedSize" Value="{{0.440000,3.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,540.000000},{1.000000,-80.000000}}"/>
+          <Property Name="Text" Value="#{MDJH_221102_07}" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PayTopList_AllSeverRankText">
+          <Property Name="UnifiedSize" Value="{{0.440000,3.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,540.000000},{1.000000,-60.000000}}"/>
+          <Property Name="Text" Value="#{MDJH_221102_09}" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PayTopList_RankStatusText">
+          <Property Name="UnifiedSize" Value="{{0.440000,3.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,540.000000},{1.000000,-40.000000}}"/>
+          <Property Name="Text" Value="#{MDJH_221102_11}" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PayTopList_RankGetNumText">
+          <Property Name="UnifiedSize" Value="{{0.440000,3.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,540.000000},{1.000000,-20.000000}}"/>
+          <Property Name="Text" Value="#{MDJH_221102_39}" />
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="PayTopList_Get5">
+          <Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.000000,0.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:160.000000 h:42.000000" />
+          <Property Name="NormalImage" Value="set:PayTopListUI3 image:PayTopListUI_Get5_Normal" />
+          <Property Name="HoverImage" Value="set:PayTopListUI3 image:PayTopListUI_Get5_Hover" />
+          <Property Name="PushedImage" Value="set:PayTopListUI3 image:PayTopListUI_Get5_Pushed" />
+          <Event Name="Clicked" Function="PayTopList_GetTServerPrize();" />
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PayTopList_PlayerNameText5">
+          <Property Name="UnifiedSize" Value="{{0.00000,160.000000},{0.000000,35.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.50000,-80.000000},{1.000000,-35.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="Text" Value="#{MDJH_141014_09}" />
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

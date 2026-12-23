@@ -1,0 +1,575 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="HuanLing_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,800.000000},{0.000000,510.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.120000,-2.000000}}"/>
+    <Property Name="AttachEnabled" Value="False"/>
+    <Event Name="Hidden" Function="HuanLing_OnHidden()"/>
+    <Window Type="TLBB_StaticImageNULL" Name="HuanLing_Icon">
+      <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="Image" Value="set:MainFrame2 image:MainFrame2_16" />
+      <Property Name="MouseHollow" Value="true" />
+      <Property Name="MouseMoveHollow" Value="true" />
+      <Property Name="MouseLButtonHollow" Value="true" />
+      <Property Name="MouseRButtonHollow" Value="true" />
+      <Property Name="AlwaysOnTop" Value="True" />
+    </Window>
+    <Window Type="TLBB_MainMenuFrame" Name="HuanLing_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-28.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,10.000000}}"/>
+      <Event Name="Hidden" Function=""/>
+      <Window Type="TLBB_DragTitle" Name="HuanLing_DragTitle">
+        <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-133.000000},{0.000000,25.000000}}"/>
+        <Property Name="DragTarget" Value="HuanLing_Frame" />
+        <Window Type="TLBB_SimpleText" Name="HuanLing_PageHeader">
+          <Property Name="Position" Value="x:0.0 y:0.0" />
+          <Property Name="Size" Value="w:1.0 h:1.0" />
+          <Property Name="Font" Value="YouYuan9.75"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Text" Value="#{ZSHP_180814_12}" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonHelp" Name="HuanLing_Help">
+        <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,29.000000}" />
+        <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+        <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*Pet&quot;);' />
+      </Window>
+      <Window Type="TLBB_ButtonClose" Name="HuanLing_Close">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,29.000000}" />
+        <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+        <Event Name="Clicked" Function="HuanLing_Close()" />
+      </Window>
+
+      <Window Type="TLBB_ButtonFenYe2" Name="HuanLing_Client_Button01">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,23.000000},{0.000000,54.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_854}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_Pet_Page_Switch();" />
+      </Window>
+
+      <Window Type="TLBB_ButtonFenYe2" Name="HuanLing_Client_Button02">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,117.000000},{0.000000,54.000000}}"/>
+        <Property Name="Text" Value="#{YSSJ_140818_4}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_YuShou_Page_Switch();" />
+      </Window>
+
+      <Window Type="TLBB_ButtonFenYe2" Name="HuanLing_Client_Button03">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,211.000000},{0.000000,54.000000}}"/>
+        <Property Name="Text" Value="#{ZSHP_180814_05}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="CheckMode" Value="1"/>
+      </Window>
+      <Window Type="TLBB_ButtonFenYe2" Name="HuanLing_Client_Button04">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,305.000000},{0.000000,54.000000}}"/>
+        <Property Name="Text" Value="#{ZSND_230428_22}" />
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Event Name="MouseButtonUp" Function="HuanLing_NeiDan_Page_Switch()"/>
+        <Window Type="TLBB_StaticImageNULL" Name="HuanLing_Client_Button04tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-14.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="HuanLing_Frame_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,-28.000000},{1.000000,-80.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,21.000000},{0.000000,73.000000}}"/>
+        <Window Type="TLBB_FramePet" Name="HuanLing_FakeObject_Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,387.000000},{0.000000,300.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_MeshWindow" Name="HuanLing_FakeObject">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20},{1.00000,-20}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10},{0.000000,10}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="HuanLing_FakeObject_Frame_PetHead">
+            <Property Name="UnifiedPosition" Value="{{0.500000,-34.000000},{0.000000,0.000000}" />
+            <Property Name="AbsoluteSize" Value="w:68.000000 h:26.000000" />
+            <Property Name="Image" Value="set:CommonItem image:PetFrame_Head" />
+            <Property Name="RiseOnClick" Value="False" />
+          </Window>
+          <Window Type="TLBB_ButtonTurnLeft" Name="HuanLing_Model_TurnLeft">
+            <Property Name="AbsolutePosition" Value="x:49.0 y:265.0" />
+            <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+            <Event Name="MouseButtonDown" Function="HuanLing_TurnLeft(1);" />
+            <Event Name="MouseButtonUp" Function="HuanLing_TurnLeft(0);" />
+            <Event Name="CaptureLost" Function="HuanLing_TurnLeft(0);" />
+          </Window>
+          <Window Type="TLBB_ButtonTurnRight" Name="HuanLing_Model_TurnRight">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-64.000000},{0.000000,265.000000}}"/>
+            <Event Name="MouseButtonDown" Function="HuanLing_TurnRight(1);" />
+            <Event Name="MouseButtonUp" Function="HuanLing_TurnRight(0);" />
+            <Event Name="CaptureLost" Function="HuanLing_TurnRight(0);" />
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="HuanLing_QualityIcon">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,40.000000}}"/>
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="AlwaysOnTop" Value="True" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="HuanLing_PetName">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.000000,240.000000}}"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="HuanLing_PetText">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{1.000000,-38.000000}}"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="HuanLing_Need_Client">
+          <Property Name="UnifiedSize" Value="{{0.000000,387.000000},{1.000000,80.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-100.000000}}"/>
+          <Window Type="TLBB_Frame_Lace16" Name="HuanLing_Need_ClientBK">
+            <Property Name="UnifiedSize" Value="{{0.500000,-1.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Need">
+              <Property Name="UnifiedSize" Value="{{0.000000,158.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_14}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="HuanLing_Need_WuXinglevel">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,28.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Need_WuXinglevel_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,28.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_22}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="HuanLing_Need_LingXinglevel">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,45.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_18}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Need_LingXinglevel_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,45.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_22}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="HuanLing_Need_BianYilevel">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,62.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_19}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Need_BianYilevel_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,62.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_22}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="HuanLing_Need_Quality">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,79.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_133}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Need_Quality_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,79.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_22}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace16" Name="HuanLing_AtPresent_ClientBK">
+            <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,193.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_AtPresent">
+              <Property Name="UnifiedSize" Value="{{0.000000,158.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_23}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="HuanLing_AtPresent_WuXinglevel">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,28.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_AtPresent_WuXinglevel_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,28.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_17}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="HuanLing_AtPresent_LingXinglevel">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,45.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_18}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_AtPresent_LingXinglevel_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,45.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_17}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="HuanLing_AtPresent_BianYilevel">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,62.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_19}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_AtPresent_BianYilevel_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,62.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_17}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="HuanLing_AtPresent_Quality">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,79.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_133}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_AtPresent_Quality_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,79.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{ZSHP_180814_22}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace16" Name="HuanLing_ListTitleBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,-386.000000},{0.000000,304.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,386.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="HuanLing_ListTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,23.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+            <Property Name="Text" Value="#{ZSHP_180814_24}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace3" Name="HuanLing_Pet_ListBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,366.000000},{1.000000,-128.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,388.000000},{0.000000,27.000000}}"/>
+        </Window>
+        <Window Type="TLBB_EventsWindow" Name="HuanLing_Pet_List">
+          <Property Name="UnifiedSize" Value="{{0.000000,380.000000},{1.000000,-130.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,389.000000},{0.000000,28.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Column" Value="5"/>
+          <Property Name="VerticalPadding" Value="10.0"/>
+          <Property Name="HorizontalPadding" Value="10.0"/>
+          <Event Name="ElementLClick" Function="HuanLing_OnItemClick()"/>
+        </Window>
+        <Window Type="TLBB_Frame_Lace3" Name="HuanLing_Pet_Choose">
+          <Property Name="UnifiedSize" Value="{{1.000000,-386.000000},{0.000000,97.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,386.000000},{0.000000,302.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="HuanLing_Pet_Choose_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,20.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Text" Value="#{ZSHP_180814_25}" />
+          </Window>
+          <Window Type="TLBB_ComboList" Name="HuanLing_Pet_Choose_Select">
+            <Property Name="UnifiedSize" Value="{{0.000000,145.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-170.000000},{0.000000,18.000000}}"/>
+            <Property Name="SingleClickMode" Value="True"/>
+            <Property Name="Text" Value="" />
+            <Event Name="ListSelectionAccepted" Function="HuanLing_OnSelectPet()"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon2" Name="HuanLing_HuanLingButton">
+            <Property Name="UnifiedSize" Value="{{0.000000,73.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{1.000000,-42.000000}}"/>
+            <Property Name="Text" Value="#{ZSHP_180814_28}"/>
+            <Property Name="Tooltip" Value="#{ZSHP_180814_29}"/>
+            <Event Name="Clicked" Function="HuanLing_HuanLingButton_Clicked()" />
+          </Window>
+          <Window Type="TLBB_ButtonCommon2" Name="HuanLing_RestoreButton">
+            <Property Name="UnifiedSize" Value="{{0.000000,73.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-98.000000},{1.000000,-42.000000}}"/>
+            <Property Name="Text" Value="#{ZSHP_180814_30}"/>
+            <Property Name="Tooltip" Value="#{ZSHP_180814_31}"/>
+            <Event Name="Clicked" Function="HuanLing_RestoreButton_Clicked()" />
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="HuanLing_Checkbox_Frame">
+      <Property Name="UnifiedPosition" Value="{{0.0,14.000000},{1.000000,-18.000000}" />
+      <Property Name="UnifiedSize" Value="{{1,0.000000},{0.000000,18.000000}" />
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_SelfEquip">
+        <Property Name="AbsolutePosition" Value="x:0.0 y:0.0" />
+        <Property Name="AbsoluteSize" Value="w:35.000000 h:18.000000" />
+        <Property Name="Text" Value="#{INTERFACE_XML_877}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_SelfEquip_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_SelfData">
+        <Property Name="AbsolutePosition" Value="x:36 y:0.0" />
+        <Property Name="AbsoluteSize" Value="w:35.000000 h:18.000000" />
+        <Property Name="Text" Value="#{INTERFACE_XML_882}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_SelfData_Page_Switch()" />
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_Pet">
+        <Property Name="AbsolutePosition" Value="x:72 y:0.0" />
+        <Property Name="AbsoluteSize" Value="w:35.000000 h:18.000000" />
+        <Property Name="CheckMode" Value="1" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="Text" Value="#{INTERFACE_XML_854}" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="HuanLing_Pet_Buttontips">
+        <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,100.000000},{0.000000,0.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_Infant">
+        <Property Name="AbsolutePosition" Value="x:108 y:0.0" />
+        <Property Name="AbsoluteSize" Value="w:35.000000 h:18.000000" />
+        <Property Name="Text" Value="#{ZNJCS_130825_7}"/>
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_Infant_Page_Switch()" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_Infant_tips">
+        <Property Name="AbsolutePosition" Value="x:108 y:0.0" />
+        <Property Name="AbsoluteSize" Value="w:35.000000 h:18.000000" />
+        <Property Name="Tooltip" Value="#{RWYQ_150707_01}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_Wuhun">
+        <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,144.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{WH_xml_XX(95)}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_Wuhun_Page_Switch()" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_Wuhun_tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,144.000000},{0.000000,0.000000}}"/>
+        <Property Name="Tooltip" Value="#{RWYQ_150707_02}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_Xiulian">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{XL_XML_35}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_Xiulian_Page_Switch()" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_Xiulian_tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,0.000000}}"/>
+        <Property Name="Tooltip" Value="#{RWYQ_150707_03}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_Miji">
+        <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,241.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{WLMJ_130121_54}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_Miji_Page_Switch()" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_Miji_tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,241.000000},{0.000000,0.000000}}"/>
+        <Property Name="Tooltip" Value="#{RWYQ_150707_04}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_ZhenYuan">
+        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,284.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{ZYXT_120528_154}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_ZhenYuan_Page_Switch()" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_ZhenYuan_tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,284.000000},{0.000000,0.000000}}"/>
+        <Property Name="Tooltip" Value="#{RWYQ_150707_05}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_JingMai">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,375.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{MPJJ_XT_XML_01}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_JingMai_Page_Switch()" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_JingMai_tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,375.000000},{0.000000,0.000000}}"/>
+        <Property Name="Tooltip" Value="#{RWYQ_150707_06}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_ShenDing">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,416.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{XLDL_140606_04}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_ShenDing_Page_Switch()" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_ShenDing_tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,416.000000},{0.000000,0.000000}}"/>
+        <Property Name="Tooltip" Value="#{RWYQ_150707_07}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_JueWei">
+        <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,477.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{JXJW_140822_22}"/>
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Event Name="MouseButtonUp" Function="HuanLing_JueWei_Page_Switch()"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_JueWei_tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,477.000000},{0.000000,0.000000}}"/>
+        <Property Name="Tooltip" Value="#{RWYQ_150707_08}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_BaoJian">
+        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,533.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{ZZZB_150811_113}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="CheckMode" Value="1" />
+        <Event Name="MouseButtonUp" Function="HuanLing_OpenBaoJian()" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_BaoJian_tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,533.000000},{0.000000,0.000000}}"/>
+        <Property Name="Tooltip" Value="#{ZZZB_150811_114}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_WuYi">
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,584.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{WYXT_20170807_86}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="CheckMode" Value="1" />
+        <Event Name="MouseButtonUp" Function="HuanLing_OpenWuYi()" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_WuYi_tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,584.000000},{0.000000,0.000000}}"/>
+        <Property Name="Tooltip" Value="#{WYXT_20170907_302}"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="HuanLing_WuYi_Buttontips">
+        <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,610.000000},{0.000000,0.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_ShenQi">
+        <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,620.000000},{0.000000,0.000000}}"/>
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="Text" Value="#{JXSQ_170829_216}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="CheckMode" Value="1" />
+        <Event Name="MouseButtonUp" Function="HuanLing_OpenShenQi()" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_ShenQi_tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,620.000000},{0.000000,0.000000}}"/>
+        <Property Name="Tooltip" Value="#{JXSQ_170829_217}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_Ride">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,620.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_497}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_Ride_Page_Switch()" />
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_Armor">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,676.000000},{0.000000,0.000000}}"/>
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="Text" Value="#{NJBZ_220816_11}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="CheckMode" Value="1" />
+        <Event Name="MouseButtonUp" Function="HuanLing_Armor_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="HuanLing_Armor_tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,676.000000},{0.000000,0.000000}}"/>
+        <Property Name="Tooltip" Value="#{NJBZ_220816_12}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="HuanLing_OtherInfo">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,736.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_496}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="HuanLing_OtherInfo_Page_Switch()" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

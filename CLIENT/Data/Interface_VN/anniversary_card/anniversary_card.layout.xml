@@ -1,0 +1,417 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Anniversary_Card_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,800.000000},{0.000000,512.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-400.000000},{0.500000,-256.000000}}"/>
+    <Event Name="Hidden" Function="Anniversary_Card_Close();" />
+    <Window Type="TLBB_DragTitle" Name="Anniversary_Card_DragTitle">
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,126.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="DragTarget" Value="Anniversary_Card_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="Anniversary_Card_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,28.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-59.000000},{0.000000,35.000000}}"/>
+      <Property Name="PushedImage" Value="set:Anniversary_Gift7 image:Close2_Pushed"/>
+      <Property Name="NormalImage" Value="set:Anniversary_Gift7 image:Close2_Normal"/>
+      <Property Name="HoverImage" Value="set:Anniversary_Gift7 image:Close2_Hover"/>
+      <Property Name="DisabledImage" Value="set:Anniversary_Gift7 image:Close2_Pushed"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="Anniversary_Card_Close();"/>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card_FrameBK">
+      <Property Name="UnifiedSize" Value="{{0.000000,800.000000},{0.000000,512.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="Image" Value="set:Anniversary_Gift7 image:BK"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_SimpleText" Name="Anniversary_Card_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,-231.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,156.000000},{0.000000,49.000000}}"/>
+        <Property Name="Text" Value="#{ZNQYJ_220215_46}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Anniversary_Card_LeftArrow_Btn">
+        <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,38.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,133.000000},{0.500000,-18.000000}}"/>
+        <Property Name="PushedImage" Value="set:Anniversary_Gift5 image:LAroow_Pushed"/>
+        <Property Name="NormalImage" Value="set:Anniversary_Gift5 image:LAroow_Normal"/>
+        <Property Name="HoverImage" Value="set:Anniversary_Gift5 image:LAroow_Hover"/>
+        <Property Name="DisabledImage" Value="set:Anniversary_Gift5 image:LAroow_Normal"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="Anniversary_Card_LeftArrowClick()"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Anniversary_Card_RightArrow_Btn">
+        <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,38.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-78.000000},{0.500000,-18.000000}}"/>
+        <Property Name="PushedImage" Value="set:Anniversary_Gift5 image:RAroow_Pushed"/>
+        <Property Name="NormalImage" Value="set:Anniversary_Gift5 image:RAroow_Normal"/>
+        <Property Name="HoverImage" Value="set:Anniversary_Gift5 image:RAroow_Hover"/>
+        <Property Name="DisabledImage" Value="set:Anniversary_Gift5 image:RAroow_Normal"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="Anniversary_Card_RightArrowClick()"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="Anniversary_Card_Client1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-236.000000},{0.000000,329.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,95.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="DefaultWindow" Name="Anniversary_Card1">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card1_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark1"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_47}"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card1_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img1"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card2">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.330000,-37.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card2_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_48}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark2"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card2_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img2"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card3">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.660000,-71.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card3_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_49}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark3"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card3_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card4">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-110.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card4_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_50}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark4"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card4_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img4"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card5">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-158.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card5_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_51}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark5"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card5_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img5"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card6">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.330000,-37.000000},{1.000000,-158.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card6_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_52}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark6"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card6_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img6"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card7">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.660000,-71.000000},{1.000000,-158.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card7_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_53}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark7"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card7_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img7"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card8">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-110.000000},{1.000000,-158.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card8_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_54}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark8"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card8_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img8"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Anniversary_Card_Client2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-236.000000},{0.000000,329.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,95.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="DefaultWindow" Name="Anniversary_Card9">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card9_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_55}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark9"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card9_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img9"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card10">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.330000,-37.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card10_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_56}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark10"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card10_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img10"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card11">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.660000,-71.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card11_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_57}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark11"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card11_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img11"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card12">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-110.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card12_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_58}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark12"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card12_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img12"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card13">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-158.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card13_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_59}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark13"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card13_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img13"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card14">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.330000,-37.000000},{1.000000,-158.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card14_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_60}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark14"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card14_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img14"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card15">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.660000,-71.000000},{1.000000,-158.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card15_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_61}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark15"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card15_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img15"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Anniversary_Card16">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-110.000000},{1.000000,-158.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card16_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_220215_62}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:ImgDark16"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card16_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img16"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Anniversary_Card_Client4">
+        <Property Name="UnifiedSize" Value="{{1.000000,-236.000000},{0.000000,329.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,95.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="DefaultWindow" Name="Anniversary_Card17">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,158.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card17_UnActive">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{ZNQYJ_240201_05}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift6 image:ImgDark17"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card17_Active">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Anniversary_Gift7 image:Img17"/>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="Anniversary_Card_Client3">
+      <Property Name="UnifiedSize" Value="{{0.000000,136.000000},{0.000000,100.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-136.000000},{1.000000,-95.000000}}"/>
+      <Window Type="DefaultWindow" Name="Anniversary_Card_Reward1">
+        <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,54.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.00000,-106.00000},{1.000000,-88.000000}}"/>
+        <Window Type="TLBB_ButtonNULL" Name="Anniversary_Card_Reward1Btn">
+          <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,54.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.500000,-27.000000}}"/>
+          <Property Name="PushedImage" Value="set:Anniversary_Gift6 image:Box_Pushed"/>
+          <Property Name="NormalImage" Value="set:Anniversary_Gift6 image:Box_Normal"/>
+          <Property Name="HoverImage" Value="set:Anniversary_Gift6 image:Box_Hover"/>
+          <Property Name="DisabledImage" Value="set:Anniversary_Gift6 image:Box_Disable"/>
+          <Property Name="Tooltip" Value="#{ZNQYJ_220215_124}"/>
+          <Event Name="Clicked" Function="Anniversary_Card_Reward_OnRewardClick(1)"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card_Reward1_tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-18.000000},{0.000000,5.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card_Reward1BtnOK">
+          <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-31.000000},{0.000000,14.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Anniversary_Card_Reward1Info">
+        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-138.000000},{1.000000,-38.000000}}"/>
+        <Property Name="Image" Value="set:Anniversary_Gift7 image:BKText"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_SimpleText" Name="Anniversary_Card_Reward1Info_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,136.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+          <Property Name="Text" Value="#{ZNQYJ_220215_125}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+        </Window>
+      </Window>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+  </Window>
+</GUILayout>

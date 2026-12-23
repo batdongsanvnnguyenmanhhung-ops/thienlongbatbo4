@@ -1,0 +1,2212 @@
+﻿<?xml version="1.0"?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="DongJi_Boat_Frame_BK">
+    <Property Name="UnifiedSize" Value="{{0.000000,1024.000000},{0.000000,600.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-512.000000},{0.500000,-300.000000}}"/>
+    <Event Name="Hidden" Function="DongJi_Boat_OnHide();" />
+    <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,44.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-126.000000},{0.000000,40.000000}}"/>
+      <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_Close_P"/>
+      <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_Close_N"/>
+      <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_Close_H"/>
+      <Property Name="DisabledImage" Value="set:DongJiBoat01 image:DongJiBoat_Close_D"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="DongJi_Boat_OnHide();" />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="DongJi_Boat_DragTitle">
+      <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,280.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,18.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="DragTarget" Value="DongJi_Boat_Frame_BK" />
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Frame">
+      <Property Name="UnifiedSize" Value="{{0.000000,1010.000000},{0.000000,564.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-505.000000},{0.500000,-282.000000}}"/>
+      <Property Name="Image" Value="set:DongJiBoat01 image:DongJiBoat_BK"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="AttachEnabled" Value="True"/>
+      <Window Type="DefaultWindow" Name="DongJi_Boat_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,24.000000}}"/>
+        <Window Type="DefaultWindow" Name="DongJi_Boat_TabClient">
+          <Property Name="UnifiedSize" Value="{{0.000000,1024.000000},{1.000000,-260.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,260.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="DongJi_Boat_tab1">
+            <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,94.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,138.000000},{0.000000,14.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_WLS_S"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_WLS_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_WLS_H"/>
+            <Property Name="Tooltip" Value="#{DWKC_190502_10}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="DongJi_Boat_ChangeFrame(1);" />
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_tab1Finish">
+              <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,44.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,50.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DuanWu1 image:DWBoatFinish"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="DongJi_Boat_tab2">
+            <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,94.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,190.000000},{0.000000,88.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_SS_S"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_SS_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_SS_H"/>
+            <Property Name="Tooltip" Value="#{DWKC_190502_11}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="DongJi_Boat_ChangeFrame(2);" />
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_tab2Finish">
+              <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,44.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,50.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DuanWu1 image:DWBoatFinish"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="DongJi_Boat_tab3">
+            <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,94.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,304.000000},{0.000000,128.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_CS_S"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_CS_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_CS_H"/>
+            <Property Name="Tooltip" Value="#{DWKC_190502_12}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="DongJi_Boat_ChangeFrame(3);" />
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_tab3Finish">
+              <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,44.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,50.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DuanWu1 image:DWBoatFinish"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="DongJi_Boat_tab4">
+            <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,94.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,418.000000},{0.000000,148.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_CBS_S"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_CBS_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_CBS_H"/>
+            <Property Name="Tooltip" Value="#{DWKC_190502_61}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="DongJi_Boat_ChangeFrame(4);" />
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_tab4Finish">
+              <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,44.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,50.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DuanWu1 image:DWBoatFinish"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="DongJi_Boat_tab5">
+            <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,94.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,540.000000},{0.000000,154.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_KLS_S"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_KLS_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_KLS_H"/>
+            <Property Name="Tooltip" Value="#{DWKC_190502_62}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="DongJi_Boat_ChangeFrame(5);" />
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_tab5Finish">
+              <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,44.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,50.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DuanWu1 image:DWBoatFinish"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="DongJi_Boat_tab6">
+            <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,94.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,670.000000},{0.000000,134.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_JBL_S"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_JBL_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_JBL_H"/>
+            <Property Name="Tooltip" Value="#{DWKC_190502_13}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="DongJi_Boat_ChangeFrame(6);" />
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_tab6_Tips">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{0.000000,2.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Jincheng01 image:Tips_Point"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_tab6Finish">
+              <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,44.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,50.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DuanWu1 image:DWBoatFinish"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="DongJi_Boat_tab7">
+            <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,102.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{1.000000,-140.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_Btn_H"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_Btn_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_Btn_H"/>
+            <Property Name="Tooltip" Value="#{DWKC_190502_67}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_tab7_Tips">
+              <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-38.000000},{0.000000,12.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Jincheng01 image:Tips_Point"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Event Name="Clicked" Function="DongJi_Boat_ChangeFrame(7);" />
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_tab7Finish">
+              <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,44.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,50.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DuanWu1 image:DWBoatFinish"/>
+            </Window>
+
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="DongJi_Boat_Client1">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client1BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1BK1">
+              <Property Name="UnifiedSize" Value="{{0.000000,698.000000},{0.000000,454.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-316.000000},{0.500000,-263.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat05 image:DongJiBoat_WLS_Bk"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client1Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-180.000000},{0.000000,70.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_Help();"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1_Hint">
+            <Property Name="UnifiedSize" Value="{{0.000000,600.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,246.000000},{0.000000,24.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_190502_14}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client1Item">
+            <Property Name="UnifiedSize" Value="{{0.000000,470.000000},{0.000000,210.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,300.000000},{0.000000,90.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client1Item1">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(1);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1Item1Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1Item1Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client1Item2">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-106.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(2);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1Item2Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1Item2Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client1Item3">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(3);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1Item3Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1Item3Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client1Item4">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,42.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(4);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1Item4Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1Item4Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client1Item5">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,116.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(5);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1Item5Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1Item5Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client1Item6">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(6);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1Item6Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1Item6Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client1Item7">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-106.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(7);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1Item7Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1Item7Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client1Item8">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(8);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1Item8Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1Item8Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client1Item9">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,42.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(9);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1Item9Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1Item9Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client1Item10">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,116.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(10);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1Item10Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1Item10Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client1_Num_Bk">
+              <Property Name="UnifiedSize" Value="{{1.000000,-300.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,150.000000},{1.000000,-30.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat02 image:DongJiBoat_BK_Bue"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client1_Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{DWKC_190502_15}"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+
+
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client1_Btn">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,42.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,456.000000},{1.000000,-216.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_OnClientBtnClick();" />
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="DongJi_Boat_Client2">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client2BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client2BK1">
+              <Property Name="UnifiedSize" Value="{{0.000000,698.000000},{0.000000,454.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-316.000000},{0.500000,-263.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat04 image:DongJiBoat_SC_Bk"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client2Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-180.000000},{0.000000,70.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_Help();"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client2_Hint">
+            <Property Name="UnifiedSize" Value="{{0.000000,600.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,246.000000},{0.000000,24.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_190502_18}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client2Item">
+            <Property Name="UnifiedSize" Value="{{0.000000,470.000000},{0.000000,210.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,300.000000},{0.000000,90.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client2Item1">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-143.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(1);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client2Item1Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client2Item1Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client2Item2">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-69.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(2);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client2Item2Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client2Item2Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client2Item3">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,5.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(3);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client2Item3Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client2Item3Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client2Item4">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,79.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(4);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client2Item4Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client2Item4Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client2Item5">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-143.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(5);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client2Item5Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client2Item5Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client2Item6">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-69.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(6);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client2Item6Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client2Item6Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client2Item7">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,5.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(7);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client2Item7Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client2Item7Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client2Item8">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,79.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(8);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client2Item8Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client2Item8Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client2_Num_Bk">
+              <Property Name="Visible" Value="False"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-300.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,150.000000},{1.000000,-30.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat02 image:DongJiBoat_BK_Bue"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client2_Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{DWKC_190502_19}"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client2_Btn">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,42.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,456.000000},{1.000000,-216.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_OnClientBtnClick();" />
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="DongJi_Boat_Client3">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client3BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client3BK1">
+              <Property Name="UnifiedSize" Value="{{0.000000,698.000000},{0.000000,454.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-316.000000},{0.500000,-263.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat03 image:DongJiBoat_CS_Bk"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client3Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-180.000000},{0.000000,70.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_Help();"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client3_Hint">
+            <Property Name="UnifiedSize" Value="{{0.000000,600.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,246.000000},{0.000000,24.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_190502_22}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client3Item">
+            <Property Name="UnifiedSize" Value="{{0.000000,470.000000},{0.000000,210.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,300.000000},{0.000000,90.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client3Item1">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-106.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(1);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client3Item1Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client3Item1Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client3Item2">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(2);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client3Item2Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client3Item2Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client3Item3">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,42.000000},{0.000000,25.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(3);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client3Item3Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client3Item3Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client3Item4">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-106.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(4);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client3Item4Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client3Item4Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client3Item5">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(5);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client3Item5Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client3Item5Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client3Item6">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,42.000000},{1.000000,-114.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(6);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client3Item6Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client3Item6Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client3Item6_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client3_Num_Bk">
+              <Property Name="Visible" Value="False"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-300.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,150.000000},{1.000000,-30.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat02 image:DongJiBoat_BK_Bue"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client3_Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{DWKC_190502_23}"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+
+
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client3_Btn">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,42.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,456.000000},{1.000000,-216.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_OnClientBtnClick();" />
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="DongJi_Boat_Client4">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client4BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client4BK1">
+              <Property Name="UnifiedSize" Value="{{0.000000,698.000000},{0.000000,454.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-316.000000},{0.500000,-263.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat05 image:DongJiBoat_CBS_Bk"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client4Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-180.000000},{0.000000,70.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_Help();"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client4_Hint">
+            <Property Name="UnifiedSize" Value="{{0.000000,600.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,246.000000},{0.000000,24.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_190502_22}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client4Item">
+            <Property Name="UnifiedSize" Value="{{0.000000,470.000000},{0.000000,210.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,300.000000},{0.000000,90.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client4Item1">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-173.000000},{0.000000,60.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(1);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client4Item1Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client4Item1Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client4Item2">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,60.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(2);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client4Item2Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client4Item2Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client4Item3">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-25.000000},{0.000000,60.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(3);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client4Item3Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client4Item3Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client4Item4">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,49.000000},{0.000000,60.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(4);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client4Item4Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client4Item4Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client4Item5">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,122.000000},{0.000000,60.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(5);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client4Item5Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client4Item5Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client4_Num_Bk">
+              <Property Name="Visible" Value="False"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-300.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,150.000000},{1.000000,-30.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat02 image:DongJiBoat_BK_Bue"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client4_Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{DWKC_190502_65}"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client4_Btn">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,42.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,456.000000},{1.000000,-216.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_OnClientBtnClick();" />
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="DongJi_Boat_Client5">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client5BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client5BK1">
+              <Property Name="UnifiedSize" Value="{{0.000000,698.000000},{0.000000,454.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-316.000000},{0.500000,-263.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat04 image:DongJiBoat_KLS_Bk"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client5Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-180.000000},{0.000000,70.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_Help();"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client5_Hint">
+            <Property Name="UnifiedSize" Value="{{0.000000,600.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,246.000000},{0.000000,24.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_190502_64}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client5Item">
+            <Property Name="UnifiedSize" Value="{{0.000000,470.000000},{0.000000,210.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,300.000000},{0.000000,90.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client5Item1">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-173.000000},{0.000000,60.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(1);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client5Item1Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client5Item1Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client5Item2">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,60.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(2);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client5Item2Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client5Item2Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client5Item3">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-25.000000},{0.000000,60.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(3);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client5Item3Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client5Item3Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client5Item4">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,49.000000},{0.000000,60.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(4);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client5Item4Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client5Item4Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client5Item5">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,122.000000},{0.000000,60.000000}}"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ChooseReward(5);" />
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client5Item5Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client5Item5Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client5Item5Show">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,44.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,423.000000},{1.000000,-152.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="PushedImage" Value="set:Token_Weapon image:Token_WeaponPre_Pushed"/>
+              <Property Name="NormalImage" Value="set:Token_Weapon image:Token_WeaponPre_Normal"/>
+              <Property Name="HoverImage" Value="set:Token_Weapon image:Token_WeaponPre_Hover"/>
+              <Property Name="DisabledImage" Value="set:Token_Weapon image:Token_WeaponPre_Disable"/>
+              <Event Name="Clicked" Function="DongJi_Boat_ShowPetEgg();"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client5_Num_Bk">
+              <Property Name="Visible" Value="False"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-300.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,150.000000},{1.000000,-30.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat02 image:DongJiBoat_BK_Bue"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client5_Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{DWKC_190502_65}"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+
+
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client5_Btn">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,42.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,456.000000},{1.000000,-216.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat02 image:DongJiBoat_Back_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_OnClientBtnClick();" />
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="DongJi_Boat_Client6">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client6BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6BK1">
+              <Property Name="UnifiedSize" Value="{{0.000000,698.000000},{0.000000,454.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-316.000000},{0.500000,-263.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat03 image:DongJiBoat_CBL_Bk"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-180.000000},{0.000000,70.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_Help();"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6_Hint">
+            <Property Name="UnifiedSize" Value="{{0.000000,600.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,246.000000},{0.000000,24.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_190502_26}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="DongJi_Boat_Client6_ItemClient">
+            <Property Name="UnifiedSize" Value="{{0.000000,470.000000},{0.000000,210.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,300.000000},{0.000000,90.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item1">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-217.000000},{0.000000,25.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item1Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item1Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item1_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item1_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item2">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-143.000000},{0.000000,25.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item2Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item2Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item2_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item2_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item3">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-69.000000},{0.000000,25.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item3Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item3Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item3_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item3_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item4">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,5.000000},{0.000000,25.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item4Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item4Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item4_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item4_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item5">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,79.000000},{0.000000,25.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item5Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item5Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item5_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item5_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item6">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,153.000000},{0.000000,25.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item6Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item6Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item6_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item6_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item7">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-217.000000},{1.000000,-114.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item7Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item7Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item7_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item7_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item8">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-143.000000},{1.000000,-114.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item8Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item8Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item8_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item8_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item9">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-69.000000},{1.000000,-114.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item9Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item9Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item9_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item9_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item10">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,5.000000},{1.000000,-114.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item10Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item10Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item10_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item10_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item11">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,79.000000},{1.000000,-114.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item11Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item11Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item11_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item11_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6Item12">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,153.000000},{1.000000,-114.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6Item12Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6Item12Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:DuanWu6 image:DuanWuItemMark"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6Item12_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="JFMZ_Light2"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6Item12_EyeSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,43.000000}}"/>
+                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Visible" Value="True"/>
+                <Event Name="Clicked" Function="DongJi_Boat_OnView();"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Clien6_Num_Bk">
+              <Property Name="UnifiedSize" Value="{{1.000000,-300.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,150.000000},{1.000000,-30.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:DongJiBoat02 image:DongJiBoat_BK_Yellow"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6_Num">
+                <Property Name="UnifiedSize" Value="{{1.000000,-30.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{DWKC_190502_66}"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>
+            </Window>
+
+
+
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6_NumClient">
+            <Property Name="UnifiedSize" Value="{{0.000000,178.000000},{0.000000,54.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,450.000000},{1.000000,-240.000000}}"/>
+            <Property Name="Image" Value="set:DongJiBoat02 image:DongJiBoat_BK_Yellow"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6_Num1">
+              <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,6.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              <Property Name="Text" Value="#{DWKC_190502_27}"/>
+              <Property Name="Tooltip" Value="#{DWKC_190502_30}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6_Num2">
+              <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{1.000000,-26.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              <Property Name="Text" Value="#{DWKC_190502_29}"/>
+              <Property Name="Tooltip" Value="#{DWKC_190502_30}"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6_Btn">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,42.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,454.000000},{1.000000,-170.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_DuiHuan_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_DuiHuan_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_DuiHuan_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat01 image:DongJiBoat_DuiHuan_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_StartLottery();" />
+          </Window>
+          <!-- <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6_Btn_Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-405.000000},{0.000000,362.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Jincheng01 image:Tips_Point"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window> -->
+
+        </Window>
+        <Window Type="DefaultWindow" Name="DongJi_Boat_Client6Get">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Visible" Value="False"/>
+          <Event Name="MouseLClick" Function="DongJi_Boat_CloseResult();" />
+          <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client6GetBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,512.000000},{0.000000,288.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-210.000000},{0.500000,-220.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Image" Value="set:LuckyBag_Qifu1 image:LuckyBay"/>
+            <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client6GetClose">
+              <Property Name="Visible" Value="False"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-140.000000},{0.000000,70.000000}}"/>
+              <Property Name="PushedImage" Value="set:CommonFrame36 image:Anniversary_Close_Pushed"/>
+              <Property Name="NormalImage" Value="set:CommonFrame36 image:Anniversary_Close_Normal"/>
+              <Property Name="HoverImage" Value="set:CommonFrame36 image:Anniversary_Close_Hover"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="DongJi_Boat_CloseResult();" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client6GetItem">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-52.000000},{0.500000,-24.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6GetItemNum">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Text" Value="12345"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="DongJi_Boat_Client6GetAnimate">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-55.000000},{0.500000,-28.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="JFMZ_Light2"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client6GetText">
+              <Property Name="UnifiedSize" Value="{{0.000000,300.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-170.000000},{1.000000,-80.000000}}"/>
+              <Property Name="Text" Value="#{DWKC_190502_79}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="DongJi_Boat_Client7">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client7_Hint">
+            <Property Name="UnifiedSize" Value="{{0.000000,600.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,246.000000},{0.000000,24.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_190502_46}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client7Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-180.000000},{0.000000,70.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat01 image:DongJiBoat_Help_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DongJi_Boat_Help();"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client7ListText">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,584.000000},{0.000000,88.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_190502_80}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+          <Window Type="TLBB_NotSuperList" Name="DongJi_Boat_Client7List">
+            <Property Name="UnifiedSize" Value="{{0.000000,450.000000},{1.000000,-256.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,325.000000},{0.000000,106.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_NotSuperListItemCommon3" Name="DongJi_Boat_Client7List_RewardContent">
+              <Property Name="UnifiedSize" Value="{{0.000000,418.000000},{0.000000,48.000000}}"/>
+              <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client7ListBK">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:DongJiBoat03 image:DJList_Bk"/>
+                <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client7ListBK_Btn">
+                  <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,24.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-88.000000},{0.500000,-12.000000}}"/>
+                  <Property Name="Tooltip" Value="#{DWKC_190502_06}"/>
+                  <Property Name="PushedImage" Value="set:DongJiBoat03 image:BJBoatBtn_P"/>
+                  <Property Name="NormalImage" Value="set:DongJiBoat03 image:BJBoatBtn_N"/>
+                  <Property Name="HoverImage" Value="set:DongJiBoat03 image:BJBoatBtn_H"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client7ListBK_Btn_Disable">
+                  <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,24.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-88.000000},{0.500000,-12.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:DongJiBoat03 image:BJBoatBtn_No"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client7ListBK_Btn_Done">
+                  <Property Name="UnifiedSize" Value="{{0.000000,76.000000},{0.000000,22.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-86.000000},{0.500000,-11.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:DongJiBoat03 image:BJBoatBtn_Yes"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_Client7List_Image">
+                  <Property Name="UnifiedSize" Value="{{0.000000,76.000000},{0.000000,38.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.500000,-19.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:DongJiBoat03 image:DJAward1"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client7List_Item1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.500000,-18.000000}}"/>
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client7List_Item2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.500000,-18.000000}}"/>
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="DongJi_Boat_Client7List_Item3">
+                  <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,160.000000},{0.500000,-18.000000}}"/>
+                  <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_Client7List_Item3_Eye">
+                    <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,18.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,16.000000}}"/>
+                    <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                    <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                    <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                    <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                    <Property Name="AlwaysOnTop" Value="True"/>
+                    <Event Name="Clicked" Function="DongJi_Boat_FanLiOnView();"/>
+                  </Window>
+
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="DongJi_Boat_Client7List_Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.500000,-10.000000}}"/>
+                  <Property Name="Text" Value="#{DWKC_190502_48}"/>
+                  <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                </Window>
+
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_DaibiBuy_Btn">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-410.000000},{1.000000,-230.000000}}"/>
+          <Property Name="Tooltip" Value="#{DWKC_20210508_06}"/>
+          <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_Buy_P"/>
+          <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_Buy_N"/>
+          <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_Buy_H"/>
+          <Property Name="DisabledImage" Value="set:DongJiBoat01 image:DongJiBoat_Buy_D"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="DongJi_Boat_DaibiBuy_BtnClicked();"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

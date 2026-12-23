@@ -1,0 +1,107 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrame1" Name="PetPossVisual_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,421.000000},{0.000000,348.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.000000,347.000000},{0.120000,52.840004}}"/>
+		<Event Name="Hidden" Function="PetPossVisual_Close();"/>
+		<Window Type="TLBB_DragTitle" Name="PetPossVisual_DragTitle">
+			<Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000"/>
+			<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+			<Property Name="DragTarget" Value="PetPossVisual_Frame"/>
+			<Window Type="TLBB_SimpleText" Name="PetPossVisual_PageHeader">
+				<Property Name="Position" Value="x:0.000000 y:0.000000"/>
+				<Property Name="Size" Value="w:1.000000 h:1.000000"/>
+				<Property Name="Font" Value="YouYuan9.75"/>
+				<Property Name="HorzFormatting" Value="HorzCentred"/>
+				<Property Name="VertFormatting" Value="VertCentred"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="Text" Value="#{FTWX_110511_18}"/>
+			</Window>
+		</Window>
+		<Window Type="TLBB_ButtonHelp" Name="PetPossVisual_Help">
+			<Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+			<Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000"/>
+			<Event Name="Clicked" Function="Helper:GotoHelper('*PetPossVisual');"/>
+		</Window>
+		<Window Type="TLBB_ButtonClose" Name="PetPossVisual_Close">
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+			<Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000"/>
+			<Event Name="Clicked" Function="PetPossVisual_Cancel_Clicked();"/>
+		</Window>
+		<Window Type="DefaultWindow" Name="PetPossVisual_Frame_Client">
+			<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-41.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,32.000000}}"/>
+			<Window Type="TLBB_FramePet" Name="PetPossVisual_FakeObject_Frame">
+				<Property Name="UnifiedSize" Value="{{0.800000,-107.800018},{0.850000,16.049988}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.100000,139.899994},{0.100000,-27.539997}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Window Type="DefaultWindow" Name="PetPossVisual_FakeObject_Frame1">
+					<Property Name="UnifiedSize" Value="{{0.800000,38.919994},{0.850000,33.507504}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.100000,-19.960012},{0.100000,-28.005003}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Window Type="TLBB_MeshWindow" Name="PetPossVisual_FakeObject">
+						<Property Name="UnifiedSize" Value="{{0.800000,20.919998},{0.850000,57.507507}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.100000,-11.960012},{0.100000,-17.025000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="ShowControl" Value="PetPossVisual_Frame"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="PetPossVisual_Pet_Type">
+						<Property Name="UnifiedSize" Value="{{0.400000,25.031998},{0.000000,20.000015}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,48.760010},{0.000000,247.699997}}"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="PetPossVisual_FakeObject_Frame_PetPossVisualHead">
+						<Property Name="UnifiedPosition" Value="{{0.500000,-34.000000},{0.000000,0.000000}}"/>
+						<Property Name="AbsoluteSize" Value="w:68.000000 h:26.000000"/>
+						<Property Name="Image" Value="set:CommonItem image:PetFrame_Head"/>
+						<Property Name="RiseOnClick" Value="False"/>
+					</Window>
+					<Window Type="TLBB_ButtonTurnLeft" Name="PetPossVisual_Model_TurnLeft">
+						<Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,23.760010},{1.000000,-27.807510}}"/>
+						<Event Name="MouseButtonUp" Function="PetPossVisual_Model_TurnLeft(0);"/>
+						<Event Name="MouseButtonDown" Function="PetPossVisual_Model_TurnLeft(1);"/>
+						<Event Name="CaptureLost" Function="PetPossVisual_Model_TurnLeft(0);"/>
+					</Window>
+					<Window Type="TLBB_ButtonTurnRight" Name="PetPossVisual_Model_TurnRight">
+						<Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-47.159988},{1.000000,-27.807510}}"/>
+						<Event Name="MouseButtonUp" Function="PetPossVisual_Model_TurnRight(0);"/>
+						<Event Name="MouseButtonDown" Function="PetPossVisual_Model_TurnRight(1);"/>
+						<Event Name="CaptureLost" Function="PetPossVisual_Model_TurnRight(0);"/>
+					</Window>
+				</Window>
+			</Window>
+			<Window Type="TLBB_ButtonNULL" Name="PetPossVisual_Jian">
+				<Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-49.000000},{0.000000,21.160004}}"/>
+				<Property Name="HoverImage" Value="set:CommonFrame6 image:TuJian_Hover"/>
+				<Property Name="NormalImage" Value="set:CommonFrame6 image:TuJian_Normal"/>
+				<Property Name="PushedImage" Value="set:CommonFrame6 image:TuJian_Pushed"/>
+				<Event Name="MouseLClick" Function="PetPossVisual_Jian_Clicked();"/>
+			</Window>
+			<Window Type="TLBB_ListBoxCommon" Name="PetPossVisual_List">
+				<Property Name="UnifiedSize" Value="{{0.000000,170.000000},{1.000000,-28.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,3.000000}}"/>
+				<Event Name="ItemSelectionChanged" Function="PetPossVisual_List_Selected();"/>
+			</Window>
+			<Window Type="TLBB_Frame_Lace5" Name="PetPossVisual_Blank">
+				<Property Name="UnifiedPosition" Value="{{0.000000,9.000000},{1.000000,-20.000000}}"/>
+				<Property Name="UnifiedSize" Value="{{1.000000,-99.000000},{0.000000,20.000000}}"/>
+			</Window>
+			<Window Type="TLBB_ButtonCommon" Name="PetPossVisual_Accept">
+				<Property Name="UnifiedPosition" Value="{{1.000000,-90.000000},{1.000000,-20.000000}}"/>
+				<Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000"/>
+				<Property Name="Text" Value="#{FTHS_120719_38}"/>
+				<Event Name="Clicked" Function="PetPossVisual_OK_Clicked();"/>
+			</Window>
+			<Window Type="TLBB_ButtonCommon" Name="PetPossVisual_Cancel">
+				<Property Name="UnifiedPosition" Value="{{1.000000,-49.000000},{1.000000,-20.000000}}"/>
+				<Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000"/>
+				<Property Name="Text" Value="#{INTERFACE_XML_542}"/>
+				<Event Name="Clicked" Function="PetPossVisual_Cancel_Clicked();"/>
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

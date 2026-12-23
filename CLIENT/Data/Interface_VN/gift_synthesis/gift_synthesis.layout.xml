@@ -1,0 +1,67 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="Gift_Synthesis_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,460.000000},{0.000000,240.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-130.000000},{0.500000,-120.000000}}"/>
+    <Window Type="TLBB_DragTitle" Name="Gift_Synthesis_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{LWHS_230525_25}" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="Gift_Synthesis_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="Gift_Synthesis_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Event Name="Clicked" Function="Gift_Synthesis_OnClose();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="Gift_Synthesis_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-40.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,30.000000}}"/>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="Gift_Synthesis_InfoBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{0.000000,100.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,5.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_SimpleText" Name="Gift_Synthesis_Info">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Text" Value="#{LWHS_230525_26}" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Gift_Synthesis_Text">
+        <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,130.000000}}"/>
+        <Property Name="Text" Value="#{LWHS_230525_27}"/>
+        <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+      </Window>
+      <Window Type="TLBB_EditBoxNormal" Name="Gift_Synthesis_InsertNumBox">
+        <Property Name="ValidationString" Value="[0-9]*"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-160.000000},{0.000000,130.000000}}"/>
+        <Property Name="MaxTextLength" Value="5"/>
+        <Property Name="DefaultEditBox" Value="True"/>
+        <Event Name="TextChanged" Function="Gift_Synthesis_TextChanged();"/>
+      </Window>
+      <Window Type="TLBB_Frame_Lace5" Name="Gift_Synthesis_Blank">
+        <Property Name="UnifiedSize" Value="{{1.000000,-110.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Gift_Synthesis_OK">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{LWHS_230525_40}"/>
+        <Event Name="Clicked" Function="Gift_Synthesis_ConfirmClick();"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Gift_Synthesis_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{LWHS_230525_41}"/>
+        <Event Name="Clicked" Function="Gift_Synthesis_OnClose();"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

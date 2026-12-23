@@ -1,0 +1,260 @@
+--°µÆ÷ ÊôÐÔµ÷ ûÒ³Ãæ
+local MAX_OBJ_DISTANCE = 3.0;
+local objCared = -1;
+local g_Object = -1;
+local AnqiShuxing_g_CommandType = 1
+local Dark_Button = -1
+local Dark_Bag_Index = -1
+local Dark_Attr_Name = {[1] = "#{equip_attr_str}",[2] = "#{equip_attr_spr}",[3] = "#{equip_attr_con}",[4] = "#{equip_attr_int}",[5] = "#{equip_attr_dex}",}
+
+local g_AnqiShuxing_YuanBaoPay_7 = 1			--????
+local g_AnqiShuxing_YuanBaoPay_8 = 1			--????
+
+function AnqiShuxing_PreLoad()
+	this:RegisterEvent("UI_COMMAND");
+	this:RegisterEvent("UI_UPDATE_DARKITEM");
+	this:RegisterEvent("OBJECT_CARED_EVENT",false);
+	this:RegisterEvent("RESUME_ENCHASE_GEM_EX",false);           --??\ClientLib\Ui_cegui\UISystem.cpp?line:1018
+	--½ðÇ®¸Ä±äµÄ´¦Àí
+	this:RegisterEvent("MONEY_CHANGE_EX",false);
+	this:RegisterEvent("MONEYJZ_CHANGE_EX",false);
+end
+
+function AnqiShuxing_OnLoad()
+	Dark_Button = AnqiShuxing_Special_Button;
+	
+	g_AnqiShuxing_YuanBaoPay_7 = 1;
+	g_AnqiShuxing_YuanBaoPay_8 = 1;
+end
+
+function AnqiShuxing_OnEvent(event)
+	if(event == "UI_COMMAND" and tonumber(arg0) == 800034) then
+		if this : IsVisible() then									-- ???????????
+			AnqiShuxing_Close();
+		end
+
+		objCared = -1;
+		local xx = Get_XParam_INT(1);
+		objCared = DataPool : GetNPCIDByServerID(xx);
+
+		if objCared == -1 then
+				PushDebugMessage("Dæ li®u máy chü có v¤n ð«");
+				return;
+		end
+		AnqiShuxing_BeginCareObject(objCared);
+
+		AnqiShuxing_g_CommandType = Get_XParam_INT(0);
+		AnqiShuxing_InitDlg();
+	elseif (event == "UI_UPDATE_DARKITEM" and this:IsVisible()) then
+		AnqiShuxing_Update(arg0);
+	elseif (event == "OBJECT_CARED_EVENT" and this:IsVisible()) then
+		if(tonumber(arg0) ~= objCared) then
+			return;
+		end
+
+	--Èç¹ûºÍNPCµÄ¾àÀë´óÓÚÒ»¶¨¾àÀë»ò ß±»É¾³ý£¬×Ô¶¯¹Ø± 
+		if(arg1 == "distance" and tonumber(arg2)>MAX_OBJ_DISTANCE or arg1=="destroy") then
+
+			--È¡Ïû¹ØÐÄ
+			AnqiShuxing_Close()
+		end
+	elseif(event == "RESUME_ENCHASE_GEM_EX" and this:IsVisible())then
+		if(tonumber(arg0) == 72) then
+			AnqiShuxing_Resume();
+		end
+	elseif( (event == "MONEY_CHANGE_EX" or event == "MONEYJZ_CHANGE_EX") and this:IsVisible()) then
+		AnqiShuxing_UpdateMoneyDisp();
+	end
+end
+
+function AnqiShuxing_UpdateMoneyDisp()
+		local playerMoney = Player:GetData("MONEY");
+		local playerMoneyJZ = Player:GetData("MONEY_JZ");
+		AnqiShuxing_NeedMoney:SetProperty("MoneyMaxNumber", playerMoney + playerMoneyJZ);
+		--AnqiShuxing_NeedMoney:SetProperty("MoneyNumber", nNeed);
+		AnqiShuxing_SelfJiaozi:SetProperty("MoneyNumber", playerMoneyJZ);
+		AnqiShuxing_SelfMoney:SetProperty("MoneyNumber", playerMoney);
+end
+
+function AnqiShuxing_InitDlg( )
+	if (AnqiShuxing_g_CommandType <=5 and AnqiShuxing_g_CommandType >= 1) then  --??????
+		AnqiShuxing_DragTitle:SetText("#{FBSJ_081209_79}");
+		AnqiShuxing_Info:SetText("#{FBSJ_090106_95}"..Dark_Attr_Name[AnqiShuxing_g_CommandType].."#{FBSJ_090106_96}");
+		AnqiShuxing_Static2:SetText("#{FBSJ_081209_55}");
+		AnqiShuxing_UpdateMoneyDisp();
+		AnqiShuxing_NeedMoney:SetProperty("MoneyNumber", 10000);
+		AnqiShuxing_YuanBaoPay:Hide();
+		AnqiShuxing_YuanBaoPay_TXT:Hide();
+		this:Show();
+		AnqiShuxing_OK:Disable();
+--	elseif (AnqiShuxing_g_CommandType == 6) then   --ÖØÏ´°µÆ÷¼¼ÄÜ
+--		AnqiShuxing_DragTitle:SetText("#{FBSJ_081209_80}");
+--		AnqiShuxing_Info:SetText("#{FBSJ_081209_56}");
+--		AnqiShuxing_Static2:SetText("#{FBSJ_081209_87}");
+--		AnqiShuxing_UpdateMoneyDisp();
+--		AnqiShuxing_NeedMoney:SetProperty("MoneyNumber", 50000);
+--		this:Show();
+--		AnqiShuxing_OK:Disable();
+	elseif ( AnqiShuxing_g_CommandType == 7 ) then   --??????
+		AnqiShuxing_DragTitle:SetText("#{FBSJ_090311_02}");
+		AnqiShuxing_Info:SetText("#{FBSJ_081209_58}");
+		AnqiShuxing_Static2:SetText("#{FBSJ_090311_05}");
+		AnqiShuxing_UpdateMoneyDisp();
+		AnqiShuxing_NeedMoney:SetProperty("MoneyNumber", 10000);
+		AnqiShuxing_YuanBaoPay:Show();
+		AnqiShuxing_YuanBaoPay_TXT:Show();
+		AnqiShuxing_YuanBaoPay:SetToolTip("#{KXYH_170608_28}")
+		AnqiShuxing_YuanBaoPay_TXT:SetToolTip("#{KXYH_170608_28}")
+		if g_AnqiShuxing_YuanBaoPay_7 == 1 or g_AnqiShuxing_YuanBaoPay_7 == 0 then
+			AnqiShuxing_YuanBaoPay:SetCheck(g_AnqiShuxing_YuanBaoPay_7)
+		end
+		this:Show();
+		AnqiShuxing_OK:Disable();
+	elseif (AnqiShuxing_g_CommandType == 8 ) then
+		AnqiShuxing_DragTitle:SetText("#{FBSJ_090311_02}");
+		AnqiShuxing_Info:SetText("#{FBSJ_081209_78}");
+		AnqiShuxing_Static2:SetText("#{FBSJ_090311_05}");
+		AnqiShuxing_UpdateMoneyDisp();
+		AnqiShuxing_NeedMoney:SetProperty("MoneyNumber", 10000);
+		AnqiShuxing_YuanBaoPay:Show();
+		AnqiShuxing_YuanBaoPay_TXT:Show();
+		AnqiShuxing_YuanBaoPay:SetToolTip("#{KXYH_170608_52}")
+		AnqiShuxing_YuanBaoPay_TXT:SetToolTip("#{KXYH_170608_52}")
+		if g_AnqiShuxing_YuanBaoPay_8 == 1 or g_AnqiShuxing_YuanBaoPay_8 == 0 then
+			AnqiShuxing_YuanBaoPay:SetCheck(g_AnqiShuxing_YuanBaoPay_8)
+		end
+		this:Show();
+		AnqiShuxing_OK:Disable();
+	elseif ( AnqiShuxing_g_CommandType == 9) then   --????
+		AnqiShuxing_DragTitle:SetText("#{FBSJ_081209_81}");
+		AnqiShuxing_Info:SetText("#{FBSJ_090311_07}");
+		AnqiShuxing_Static2:SetText("#{FBSJ_081209_59}");
+		AnqiShuxing_UpdateMoneyDisp();
+		AnqiShuxing_NeedMoney:SetProperty("MoneyNumber", 10000);
+		AnqiShuxing_YuanBaoPay:Hide();
+		AnqiShuxing_YuanBaoPay_TXT:Hide();
+		this:Show();
+		AnqiShuxing_OK:Disable();
+	end
+end
+
+function AnqiShuxing_OK_Clicked()
+
+	--Ò»¹²ÈýÏîÐèÒª°²È«¼ì²é: ÖØÏ´°µÆ÷Ô­Ê¼ÊôÐÔ;ÖØÏ´°µÆ÷¼¼ÄÜ;ÖØÖÃ°µÆ÷ÐÞÁ¶µÈ¼¶
+	if ((AnqiShuxing_g_CommandType <=5 and AnqiShuxing_g_CommandType >= 1)	--??????
+	--	or (AnqiShuxing_g_CommandType == 6)																		--ÖØÏ´°µÆ÷¼¼ÄÜ;
+		or (AnqiShuxing_g_CommandType == 9))then  														--????????
+		--ÅÐ¶Ïµç»°ÃÜ±£ºÍ¶þ¼¶ÃÜÂë±£»¤2012.6.12-LIUBO
+	end
+
+	if (Dark_Bag_Index ~= -1) then
+		local EquipPoint = LifeAbility : Get_Equip_Point(Dark_Bag_Index)
+		if (EquipPoint ~= 17) then
+			PushDebugMessage("#{FBSJ_081209_37}")
+		end
+		--¿Í»§¶ËÔ¤ÏÈÅÐ¶Ï½ðÇ®£¬¼õÇá·þÎñÆ÷Ñ¹Á¦
+		local nHave = AnqiShuxing_NeedMoney:GetProperty("MoneyMaxNumber");
+		local nNeed = AnqiShuxing_NeedMoney:GetProperty("MoneyNumber");
+		if (tonumber(nNeed) > tonumber(nHave)) then
+			 PushDebugMessage("#{FBSJ_081209_25}");
+			 return;
+		end
+		--Ï´ÊôÐÔ£¬Ï´¼¼ÄÜ£¬ÖØÖÃ
+		if (AnqiShuxing_g_CommandType >=1 and AnqiShuxing_g_CommandType <= 5) then
+			DataPool:DarkAdjustAttr(Dark_Bag_Index, AnqiShuxing_g_CommandType ,0);
+	--	elseif (AnqiShuxing_g_CommandType == 6) then
+	--		DataPool:DarkAdjustSkill(Dark_Bag_Index ,0);
+		elseif (AnqiShuxing_g_CommandType == 7) then
+			
+			DataPool:DarkResetQuality(Dark_Bag_Index, 1 ,0, tonumber(AnqiShuxing_YuanBaoPay:GetCheck()));     --????
+		elseif (AnqiShuxing_g_CommandType == 8) then
+		
+		
+			DataPool:DarkResetQuality(Dark_Bag_Index, 2 ,0, tonumber(AnqiShuxing_YuanBaoPay:GetCheck()));      --????
+		elseif (AnqiShuxing_g_CommandType == 9) then
+			DataPool:DarkReset(Dark_Bag_Index ,0);
+		end
+
+		--LifeAbility : Lock_Packet_Item(Dark_Bag_Index,0);
+		--Dark_Bag_Index = -1;
+		--Dark_Button:SetActionItem(-1);
+	end
+	--AnqiShuxing_Close();
+end
+
+
+function AnqiShuxing_Cancel_Clicked()
+	AnqiShuxing_Close();
+end
+
+function AnqiShuxing_Clear()
+	if AnqiShuxing_g_CommandType == 7 then
+	 	g_AnqiShuxing_YuanBaoPay_7 = AnqiShuxing_YuanBaoPay:GetCheck();
+	end
+	if AnqiShuxing_g_CommandType == 8 then
+	 	g_AnqiShuxing_YuanBaoPay_8 = AnqiShuxing_YuanBaoPay:GetCheck();
+	end
+	 AnqiShuxing_Resume();
+end
+
+
+function AnqiShuxing_Update(Item_index)
+	local i_index = tonumber(Item_index)
+	local theAction = EnumAction(i_index, "packageitem");
+
+	--ÏÈ°Ñ¶ÔÏó¸øÇåÁË
+	AnqiShuxing_Resume();
+
+
+	if theAction:GetID() ~= 0 then
+		Dark_Button:SetActionItem(theAction:GetID());
+		Dark_Bag_Index = i_index;
+		LifeAbility : Lock_Packet_Item(i_index,1);
+		AnqiShuxing_OK:Enable();
+	end
+end
+
+
+function AnqiShuxing_Resume()
+	Dark_Button:SetActionItem(-1);
+	AnqiShuxing_OK:Disable();
+	if (Dark_Bag_Index ~= -1) then
+		LifeAbility : Lock_Packet_Item(Dark_Bag_Index,0);
+		Dark_Bag_Index = -1;
+	end
+end
+
+function AnqiShuxing_Close()
+	if AnqiShuxing_g_CommandType == 7 then
+	 	g_AnqiShuxing_YuanBaoPay_7 = AnqiShuxing_YuanBaoPay:GetCheck();
+	end
+	if AnqiShuxing_g_CommandType == 8 then
+	 	g_AnqiShuxing_YuanBaoPay_8 = AnqiShuxing_YuanBaoPay:GetCheck();
+	end
+	this:Hide()
+	AnqiShuxing_StopCareObject(objCared)
+end
+
+
+--=========================================================
+--¿ªÊ¼¹ØÐÄNPC£¬
+--ÔÚ¿ªÊ¼¹ØÐÄÖ®Ç°ÐèÒªÏÈÈ·¶¨ â¸ö½çÃæÊÇ²»ÊÇÒÑ¾­ÓÐ¡°¹ØÐÄ¡±µÄNPC£¬
+--Èç¹ûÓÐµÄ»°£¬ÏÈÈ¡ÏûÒÑ¾­ÓÐµÄ¡°¹ØÐÄ¡±
+--=========================================================
+function AnqiShuxing_BeginCareObject(objCaredId)
+
+	g_Object = objCaredId;
+
+	this:CareObject(g_Object, 1, "AnqiShuxing");
+
+end
+
+--=========================================================
+--Í£Ö¹¶ÔÄ³NPCµÄ¹ØÐÄ
+--=========================================================
+function AnqiShuxing_StopCareObject(objCaredId)
+	this:CareObject(objCaredId, 0, "AnqiShuxing");
+	g_Object = -1;
+
+
+end

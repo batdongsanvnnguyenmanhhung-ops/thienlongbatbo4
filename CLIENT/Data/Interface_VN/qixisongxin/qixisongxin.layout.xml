@@ -1,0 +1,571 @@
+<?xml version="1.0"?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="QiXiSongXin_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,980.000000},{0.000000,466.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-490.000000},{0.500000,-233.000000}}"/>
+    <Event Name="Hidden" Function="QiXiSongXin_OnHiden()" />
+    <Window Type="TLBB_ButtonNULL" Name="QiXiSongXin_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,42.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-90.000000},{0.000000,10.000000}}"/>
+      <Property Name="PushedImage" Value="set:QiXiSongXin image:QiXiSongXin_Close_P"/>
+      <Property Name="NormalImage" Value="set:QiXiSongXin image:QiXiSongXin_Close_N"/>
+      <Property Name="HoverImage" Value="set:QiXiSongXin image:QiXiSongXin_Close_H"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="QiXiSongXin_Close();"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="QiXiSongXin_DragTitle">
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="UnifiedSize" Value="{{1.000000,-830.000000},{0.000000,410.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+      <Property Name="Font" Value="YouYuan9.75" />
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="DragTarget" Value="QiXiSongXin_Frame" />
+    </Window>
+    <Window Type="TLBB_MainFrameNULL" Name="QiXiSongXin_BK">
+      <Property Name="UnifiedSize" Value="{{0.000000,973.000000},{0.000000,463.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_BKClient">
+        <Property Name="UnifiedSize" Value="{{0.000000,973.000000},{0.000000,463.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_BK"/>
+        <Window Type="TLBB_SimpleText" Name="QiXiSongXin_Info">
+          <Property Name="UnifiedSize" Value="{{0.000000,600.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-255.000000},{0.000000,10.000000}}"/>
+          <Property Name="Text" Value="#{QXJSX_20220525_08}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="QiXiSongXin_Help">
+          <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,340.000000},{0.000000,55.000000}}"/>
+          <Property Name="PushedImage" Value="set:CommonFrame36 image:ButtonHelpNew_Pushed"/>
+          <Property Name="NormalImage" Value="set:CommonFrame36 image:ButtonHelpNew_Normal"/>
+          <Property Name="HoverImage" Value="set:CommonFrame36 image:ButtonHelpNew_Hover"/>
+          <Property Name="DisabledImage" Value="set:CommonFrame36 image:ButtonHelpNew_Disabled"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="QiXiSongXin_Help()"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_info_text_1">
+          <Property Name="UnifiedSize" Value="{{0.000000,76.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,340.000000},{0.000000,422.000000}}"/>
+          <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_HFJY"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+
+        <Window Type="TLBB_ButtonNULL" Name="QiXiSongXin_info_Btn">
+          <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,26.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-55.000000},{1.000000,-45.000000}}"/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="PushedImage" Value="set:QiXiSongXin image:QiXiSongXin_QianWang_P"/>
+          <Property Name="NormalImage" Value="set:QiXiSongXin image:QiXiSongXin_QianWang_N"/>
+          <Property Name="HoverImage" Value="set:QiXiSongXin image:QiXiSongXin_QianWang_H"/>
+          <Property Name="Tooltip" Value="#{QXJSX_20220525_34}"/>
+          <Event Name="Clicked" Function="QiXiSongXin_GotoHuodong(1)"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_info_Btn_D">
+          <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-55.000000},{0.000000,420.000000}}"/>
+          <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_OK"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_info2">
+          <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,150.000000},{0.000000,422.000000}}"/>
+          <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_DPTMZ"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="QiXiSongXin_info2_Btn">
+          <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,26.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,250.000000},{1.000000,-45.000000}}"/>
+          <Property Name="PushedImage" Value="set:QiXiSongXin image:QiXiSongXin_QianWang_P"/>
+          <Property Name="NormalImage" Value="set:QiXiSongXin image:QiXiSongXin_QianWang_N"/>
+          <Property Name="HoverImage" Value="set:QiXiSongXin image:QiXiSongXin_QianWang_H"/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="#{QXJSX_20220525_35}"/>
+          <Event Name="Clicked" Function="QiXiSongXin_GotoHuodong(2)"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_info2_Btn_D">
+          <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,250.000000},{0.000000,420.000000}}"/>
+          <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_OK"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="QiXiSongXin_Btn">
+          <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,25.000000},{1.000000,-95.000000}}"/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="#{QXJSX_20220525_38}"/>
+          <Property Name="PushedImage" Value="set:QiXiSongXin image:QiXiSongXin_SongXin_P"/>
+          <Property Name="NormalImage" Value="set:QiXiSongXin image:QiXiSongXin_SongXin_N"/>
+          <Property Name="HoverImage" Value="set:QiXiSongXin image:QiXiSongXin_SongXin_H"/>
+          <Event Name="Clicked" Function="QiXiSongXin_GotoSongxin();"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="QiXiSongXin_Btn_2">
+          <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,25.000000},{1.000000,-95.000000}}"/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="#{QXJSX_20220525_38}"/>
+          <Property Name="PushedImage" Value="set:QiXiSongXin image:QiXiSongXin_QuXin_P"/>
+          <Property Name="NormalImage" Value="set:QiXiSongXin image:QiXiSongXin_QuXin_N"/>
+          <Property Name="HoverImage" Value="set:QiXiSongXin image:QiXiSongXin_QuXin_H"/>
+          <Event Name="Clicked" Function="QiXiSongXin_GotoSongxin();"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn_Tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,635.000000},{0.000000,365.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn_Down">
+          <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,365.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_Down"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="QiXiSongXin_Btn_All">
+          <Property Name="UnifiedSize" Value="{{0.000000,726.000000},{0.000000,338.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-282.000000},{0.000000,74.000000}}"/>
+          <Property Name="RiseOnClick" Value="True"/>
+
+          <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn1_N">
+            <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,275.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-365.000000},{1.000000,-336.000000}}"/>
+            <Property Name="Tooltip" Value="#{QXJSX_20220525_18}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_CXJ"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXiSongXin_CXJ">
+            <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,275.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-362.000000},{1.000000,-337.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_TextBK_1">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,114.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{0.000000,0.000000}}"/>
+              <Property Name="Tooltip" Value="#{JFHD_180803_66}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_Load"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_SimpleText" Name="QiXiSongXin_Text1">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-90.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,-2.000000},{0.000000,44.000000}}"/>
+                <Property Name="Text" Value="#{QXJSX_20220525_12}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_TextBK_1_icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-8.000000},{0.000000,70.000000}}"/>
+                <Property Name="Tooltip" Value="#{JFHD_180803_66}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_icon_S"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="QiXiSongXin_Btn1">
+              <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,210.000000}}"/>
+              <Property Name="PushedImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="NormalImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="HoverImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="DisabledImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="Tooltip" Value="#{QXJSX_20220525_18}"/>
+              <Event Name="Clicked" Function="QiXiSongXin_GetReward(1)"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn1_Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn1_Tips">
+              <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,204.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn2_N">
+            <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,275.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-221.000000},{1.000000,-336.000000}}"/>
+            <Property Name="Tooltip" Value="#{QXJSX_20220525_18}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_BWQ"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXiSongXin_BWQ">
+            <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,275.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-218.000000},{1.000000,-337.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_BWQ"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_TextBK_2">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,114.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{0.000000,0.000000}}"/>
+              <Property Name="Tooltip" Value="#{JFHD_180803_66}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_Load"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_SimpleText" Name="QiXiSongXin_Text2">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-90.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,-2.000000},{0.000000,44.000000}}"/>
+                <Property Name="Text" Value="#{QXJSX_20220525_13}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_TextBK_2_icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-8.000000},{0.000000,70.000000}}"/>
+                <Property Name="Tooltip" Value="#{JFHD_180803_66}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_icon_S"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="QiXiSongXin_Btn2">
+              <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,210.000000}}"/>
+              <Property Name="PushedImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="NormalImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="HoverImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="DisabledImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="Tooltip" Value="#{QXJSX_20220525_19}"/>
+              <Event Name="Clicked" Function="QiXiSongXin_GetReward(2)"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn2_Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn2_Tips">
+              <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,204.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn3_N">
+            <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,275.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-78.000000},{1.000000,-336.000000}}"/>
+            <Property Name="Tooltip" Value="#{QXJSX_20220525_18}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_QLYYD"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXiSongXin_QLYYD">
+            <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,275.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-74.000000},{1.000000,-337.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_TextBK_3">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,114.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{0.000000,0.000000}}"/>
+              <Property Name="Tooltip" Value="#{JFHD_180803_66}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_Load"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_SimpleText" Name="QiXiSongXin_Text3">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-90.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,-2.000000},{0.000000,44.000000}}"/>
+                <Property Name="Text" Value="#{QXJSX_20220525_14}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_TextBK_3_icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-8.000000},{0.000000,70.000000}}"/>
+                <Property Name="Tooltip" Value="#{JFHD_180803_66}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_icon_S"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="QiXiSongXin_Btn3">
+              <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,210.000000}}"/>
+              <Property Name="PushedImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="NormalImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="HoverImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="DisabledImage" Value="set:CircularTaskTool138 image:CircularTaskTool138_3"/>
+              <Property Name="Tooltip" Value="#{QXJSX_20220525_20}"/>
+              <Event Name="Clicked" Function="QiXiSongXin_GetReward(3)"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn3_Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn3_Tips">
+              <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,204.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn4_N">
+            <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,275.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,66.000000},{1.000000,-336.000000}}"/>
+            <Property Name="Tooltip" Value="#{QXJSX_20220525_18}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_FTHJ"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXiSongXin_FTHJ">
+            <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,275.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,66.000000},{1.000000,-337.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_TextBK_4">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,114.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{0.000000,0.000000}}"/>
+              <Property Name="Tooltip" Value="#{JFHD_180803_66}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_Load"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_SimpleText" Name="QiXiSongXin_Text4">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-90.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,-2.000000},{0.000000,44.000000}}"/>
+                <Property Name="Text" Value="#{QXJSX_20220525_15}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_TextBK_4_icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-8.000000},{0.000000,70.000000}}"/>
+                <Property Name="Tooltip" Value="#{JFHD_180803_66}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_icon_S"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="QiXiSongXin_Btn4">
+              <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,210.000000}}"/>
+              <Property Name="PushedImage" Value="set:CircularTaskTool134 image:CircularTaskTool134_1"/>
+              <Property Name="NormalImage" Value="set:CircularTaskTool134 image:CircularTaskTool134_1"/>
+              <Property Name="HoverImage" Value="set:CircularTaskTool134 image:CircularTaskTool134_1"/>
+              <Property Name="DisabledImage" Value="set:CircularTaskTool134 image:CircularTaskTool134_1"/>
+              <Property Name="Tooltip" Value="#{QXJSX_20220525_21}"/>
+              <Event Name="Clicked" Function="QiXiSongXin_GetReward(4)"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn4_Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn4_Tips">
+              <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,204.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn5_N">
+            <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,275.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,210.000000},{1.000000,-336.000000}}"/>
+            <Property Name="Tooltip" Value="#{QXJSX_20220525_18}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_ZTG"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXiSongXin_ZTG">
+            <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,275.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,210.000000},{1.000000,-337.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_TextBK_5">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,114.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{0.000000,0.000000}}"/>
+              <Property Name="Tooltip" Value="#{JFHD_180803_66}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_Load"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_SimpleText" Name="QiXiSongXin_Text5">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-90.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,-2.000000},{0.000000,44.000000}}"/>
+                <Property Name="Text" Value="#{QXJSX_20220525_16}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_TextBK_5_icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-8.000000},{0.000000,70.000000}}"/>
+                <Property Name="Tooltip" Value="#{JFHD_180803_66}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_icon_S"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="QiXiSongXin_Btn5">
+              <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,210.000000}}"/>
+              <Property Name="PushedImage" Value="set:TopDecorate1 image:TopDecorate1_4"/>
+              <Property Name="NormalImage" Value="set:TopDecorate1 image:TopDecorate1_4"/>
+              <Property Name="HoverImage" Value="set:TopDecorate1 image:TopDecorate1_4"/>
+              <Property Name="DisabledImage" Value="set:TopDecorate1 image:TopDecorate1_4"/>
+              <Property Name="Tooltip" Value="#{QXJSX_20220525_22}"/>
+              <Event Name="Clicked" Function="QiXiSongXin_GetReward(5)"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn5_Mask">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_Btn5_Tips">
+              <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,204.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+
+        </Window>
+
+
+
+
+        <Window Type="TLBB_SimpleText" Name="QiXiSongXin_info_text">
+          <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,785.000000},{0.000000,380.000000}}"/>
+          <Property Name="Text" Value="#{QXJSX_20220525_10}"/>
+          <Property Name="Tooltip" Value="#{QXJSX_20220525_11}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="QiXiSongXin_info_text_icon">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-58.000000},{0.000000,373.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:QiXiSongXin image:QiXiSongXin_icon_B"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+
+
+
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,247 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Panda_Guide_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,1024.000000},{0.000000,572.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-512.000000},{0.500000,-286.000000}}"/>
+    <Event Name="Hidden" Function="Panda_Guide_OnHiden();" />
+    <Window Type="TLBB_DragTitle" Name="Panda_Guide_DragTitle">
+      <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,350.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,10.000000}}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="DragTarget" Value="Panda_Guide_Frame"/>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_DragTitleNULL">
+      <Property Name="UnifiedSize" Value="{{0.000000,1024.000000},{0.000000,606.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_BK"/>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="Panda_Guide_Frame_Close_Button">
+      <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,56.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-100.000000},{0.000000,20.000000}}"/>
+      <Property Name="PushedImage" Value="set:Panda_Guide image:Panda_Guide_Close_P"/>
+      <Property Name="NormalImage" Value="set:Panda_Guide image:Panda_Guide_Close_N"/>
+      <Property Name="HoverImage" Value="set:Panda_Guide image:Panda_Guide_Close_H"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="Panda_Guide_Close();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="Panda_Guide_BKClient">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_FrameNULL">
+        <Property Name="UnifiedSize" Value="{{0.000000,1024.000000},{0.000000,606.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_BK"/>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="Panda_Guide_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+
+      <Window Type="TLBB_SimpleText" Name="Panda_Guide_Text">
+        <Property Name="UnifiedSize" Value="{{0.000000,548.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,230.000000},{0.000000,58.000000}}"/>
+        <Property Name="Text" Value="#{XMZH_20220120_10}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Panda_Guide_Help">
+        <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-280.000000},{0.000000,90.000000}}"/>
+        <Property Name="PushedImage" Value="set:Panda_Guide image:Panda_Guide_Help_P"/>
+        <Property Name="NormalImage" Value="set:Panda_Guide image:Panda_Guide_Help_N"/>
+        <Property Name="HoverImage" Value="set:Panda_Guide image:Panda_Guide_Help_H"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="Tooltip" Value="#{XMZH_20220120_08}"/>
+        <Event Name="Clicked" Function="Panda_Guide_HelpClick();"/>
+      </Window>
+
+      <Window Type="TLBB_ActionButton" Name="Panda_Guide_Icons_Btn">
+        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-130.000000},{0.000000,475.000000}}"/>
+      </Window>
+
+      <Window Type="TLBB_ButtonNULL" Name="Panda_Guide_InsButton01">
+        <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,34.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,875.000000},{0.000000,540.000000}}"/>
+        <Property Name="PushedImage" Value="set:Panda_Guide image:Panda_Guide_ShiLi_P"/>
+        <Property Name="NormalImage" Value="set:Panda_Guide image:Panda_Guide_ShiLi_N"/>
+        <Property Name="HoverImage" Value="set:Panda_Guide image:Panda_Guide_ShiLi_H"/>
+        <Property Name="DisabledImage" Value="set:Panda_Guide image:Panda_Guide_ShiLi_D"/>
+        <Property Name="Tooltip" Value="#{XMZH_20220120_19}"/>
+        <Event Name="Clicked" Function="Panda_Guide_BtnClick();" />
+        <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_InsButton01_Tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,-3.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <!-- <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Libao_N">
+        <Property Name="UnifiedSize" Value="{{0.000000,155.000000},{0.000000,215.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,779.000000},{0.000000,219.000000}}"/>
+        <Property Name="Image" Value="set:JinFeng6 image:JinFengJi_07_Pushed"/>
+      </Window> -->
+      <!-- <Window Type="TLBB_Animate" Name="Panda_Guide_Libao_Animate">
+        <Property Name="UnifiedSize" Value="{{0.000000,155.000000},{0.000000,215.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,779.000000},{0.000000,219.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Animate" Value="FashionFlash"/>
+      </Window> -->
+      <!-- <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Libao_H">
+        <Property Name="UnifiedSize" Value="{{0.000000,155.000000},{0.000000,215.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,779.000000},{0.000000,219.000000}}"/>
+        <Property Name="Image" Value="set:JinFeng6 image:JinFengJi_07_Hover"/>
+      </Window> -->
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Shizhuang_RanSe_N">
+        <Property Name="UnifiedSize" Value="{{0.000000,149.000000},{0.000000,306.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,518.000000},{0.000000,190.000000}}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_W_D"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Shizhuang_RanSe_H">
+        <Property Name="UnifiedSize" Value="{{0.000000,149.000000},{0.000000,306.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,518.000000},{0.000000,190.000000}}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_W_N"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Prompt2">
+        <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,166.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,660.000000},{0.000000,215.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Tooltip" Value="#{XMZH_20220120_35}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_MRHZCX"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Panda_Guide_Prompt2_ItemPreview">
+        <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,44.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,695.000000},{0.000000,325.000000}}"/>
+        <Property Name="PushedImage" Value="set:Panda_Guide image:Panda_Guide_YuLan_P"/>
+        <Property Name="NormalImage" Value="set:Panda_Guide image:Panda_Guide_YuLan_N"/>
+        <Property Name="HoverImage" Value="set:Panda_Guide image:Panda_Guide_YuLan_H"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="Panda_Guide_OnPreview(2);" />
+      </Window>
+
+
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Wuqi_N">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,240.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,707.000000},{0.000000,216.000000}}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_WuQi_P"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Wuqi_H">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,240.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,707.000000},{0.000000,216.000000}}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_WuQi_N"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Prompt3">
+        <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,120.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,810.000000},{0.000000,215.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Tooltip" Value="#{XMZH_20220120_68}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_DMLB"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Shizhuang_N">
+        <Property Name="UnifiedSize" Value="{{0.000000,178.000000},{0.000000,356.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,317.000000},{0.000000,146.000000}}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_M_D"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Shizhuang_Tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,337.000000},{0.000000,199.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Shizhuang_H">
+        <Property Name="UnifiedSize" Value="{{0.000000,178.000000},{0.000000,356.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,317.000000},{0.000000,146.000000}}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_M_N"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Prompt4">
+        <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,120.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,290.000000},{0.000000,140.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Tooltip" Value="#{XMZH_20220120_34}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_MRHZ"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Panda_Guide_Prompt4_ItemPreview">
+        <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,44.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,325.000000},{0.000000,205.000000}}"/>
+        <Property Name="PushedImage" Value="set:Panda_Guide image:Panda_Guide_ShouJi_P"/>
+        <Property Name="NormalImage" Value="set:Panda_Guide image:Panda_Guide_ShouJi_N"/>
+        <Property Name="HoverImage" Value="set:Panda_Guide image:Panda_Guide_ShouJi_H"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="Panda_Guide_OnPreview(1);" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_BeiShi_N">
+        <Property Name="UnifiedSize" Value="{{0.000000,132.000000},{0.000000,196.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,259.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_B_N"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_BeiShi_H">
+        <Property Name="UnifiedSize" Value="{{0.000000,132.000000},{0.000000,196.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,259.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_B_D"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Prompt5">
+        <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,120.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,240.000000},{0.000000,230.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Tooltip" Value="#{XMZH_20220120_66}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_MYQC"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_TouShi_N">
+        <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,32.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,578.000000},{0.000000,166.000000}}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_T_P"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_TouShi_H">
+        <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,32.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,578.000000},{0.000000,166.000000}}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_T_D"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Panda_Guide_Prompt6">
+        <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,120.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,530.000000},{0.000000,140.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Tooltip" Value="#{XMZH_20220120_64}"/>
+        <Property Name="Image" Value="set:Panda_Guide image:Panda_Guide_PZEG"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

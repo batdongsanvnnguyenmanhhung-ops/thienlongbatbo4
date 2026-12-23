@@ -1,0 +1,420 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="EquipEducation_Upstage_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,500.000000},{0.000000,588.000000}}" />
+        <Property Name="UnifiedPosition" Value="{{0.500000,-250.000000},{0.500000,-289.000000}}" />
+        <Event Name="Hidden" Function="EquipEducation_Upstage_OnHidden();" />
+        <Window Type="TLBB_DragTitle" Name="EquipEducation_Upstage_DragTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,26.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}" />
+            <Property Name="DragTarget" Value="EquipEducation_Upstage_Frame" />
+            <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_Title">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                <Property Name="Font" Value="YouYuan9.75" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="#{SZJJ_250801_16}" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="EquipEducation_Upstage_Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}" />
+            <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*EquipEnchange&quot;);" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="EquipEducation_Upstage_Close">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}" />
+            <Event Name="Clicked" Function="EquipEducation_Upstage_CloseClicked();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="EquipEducation_Upstage_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipEducation_Upstage_Info">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,98.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Text" Value="#{SZJJ_250801_17}" />
+            </Window>
+            <Window Type="DefaultWindow" Name="EquipEducation_Upstage_ItemFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-120.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,100.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="DefaultWindow" Name="EquipEducation_Upstage_BeforeEquip">
+                    <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}" />
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_BeforeEquipItemText">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                        <Property Name="Text" Value="#{SZJJ_250801_20}" />
+                        <Property Name="HorzFormatting" Value="HorzCentred" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="EquipEducation_Upstage_BeforeEquipItem">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-18.000000},{1.000000,-36.000000}}" />
+                        <Property Name="DragAcceptName" Value="W51" />
+                        <Event Name="RBClicked" Function="EquipEducation_Upstage_UpstageEquip_OnRBClicked()" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="EquipEducation_Upstage_Arrow">
+                    <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-50.000000},{0.000000,37.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Image" Value="set:MijiUI image:MijiUIarrow_hov" />
+                </Window>
+                <Window Type="DefaultWindow" Name="EquipEducation_Upstage_AfterEquip">
+                    <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-155.000000},{0.000000,5.000000}}" />
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipItemText">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                        <Property Name="Text" Value="#{SZJJ_250801_22}" />
+                        <Property Name="HorzFormatting" Value="HorzCentred" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="EquipEducation_Upstage_AfterEquipItem">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-18.000000},{1.000000,-36.000000}}" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace3" Name="EquipEducation_Upstage_BeforeEquipAttr">
+                    <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,220.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,106.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_BeforeEquipAttr1">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_BeforeEquipAttr2">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,26.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_BeforeEquipAttr3">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,47.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_BeforeEquipAttr4">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,68.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_BeforeEquipAttr5">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,89.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_BeforeEquipAttr6">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,110.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_BeforeEquipAttr7">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,131.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_BeforeEquipAttr8">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,152.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_BeforeEquipAttr9">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,173.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_BeforeEquipAttr10">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,194.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace3" Name="EquipEducation_Upstage_AfterEquipAttr">
+                    <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,220.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-205.000000},{0.000000,106.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr1">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                        <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr1_Status">
+                            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{1.000000,-12.000000},{0.000000,0.000000}}" />
+                            <Property Name="Text" Value="#{SZJJ_250801_137}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr2">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,26.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                        <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr2_Status">
+                            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{1.000000,-12.000000},{0.000000,0.000000}}" />
+                            <Property Name="Text" Value="#{SZJJ_250801_137}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr3">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,47.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                        <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr3_Status">
+                            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{1.000000,-12.000000},{0.000000,0.000000}}" />
+                            <Property Name="Text" Value="#{SZJJ_250801_137}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr4">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,68.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                        <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr4_Status">
+                            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{1.000000,-12.000000},{0.000000,0.000000}}" />
+                            <Property Name="Text" Value="#{SZJJ_250801_137}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr5">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,89.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                        <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr5_Status">
+                            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{1.000000,-12.000000},{0.000000,0.000000}}" />
+                            <Property Name="Text" Value="#{SZJJ_250801_137}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr6">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,110.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                        <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr6_Status">
+                            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{1.000000,-12.000000},{0.000000,0.000000}}" />
+                            <Property Name="Text" Value="#{SZJJ_250801_137}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr7">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,131.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                        <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr7_Status">
+                            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{1.000000,-12.000000},{0.000000,0.000000}}" />
+                            <Property Name="Text" Value="#{SZJJ_250801_137}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr8">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,152.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                        <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr8_Status">
+                            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{1.000000,-12.000000},{0.000000,0.000000}}" />
+                            <Property Name="Text" Value="#{SZJJ_250801_137}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr9">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,173.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                        <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr9_Status">
+                            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{1.000000,-12.000000},{0.000000,0.000000}}" />
+                            <Property Name="Text" Value="#{SZJJ_250801_137}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr10">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,194.000000}}" />
+                        <Property Name="Text" Value="%s0" />
+                        <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_AfterEquipAttr10_Status">
+                            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{1.000000,-12.000000},{0.000000,0.000000}}" />
+                            <Property Name="Text" Value="#{SZJJ_250801_137}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_Animate" Name="EquipEducation_Upstage_AfterEquipAttr_Amin1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,198.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,-3.000000}}" />
+                        <Property Name="MouseRButtonHollow" Value="True" />
+                        <Property Name="MouseMoveHollow" Value="True" />
+                        <Property Name="MouseLButtonHollow" Value="True" />
+                        <Property Name="MouseHollow" Value="True" />
+                        <Property Name="Animate" Value="EquipUpstage_Light" />
+                    </Window>
+                    <Window Type="TLBB_Animate" Name="EquipEducation_Upstage_AfterEquipAttr_Amin2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,198.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,18.000000}}" />
+                        <Property Name="MouseRButtonHollow" Value="True" />
+                        <Property Name="MouseMoveHollow" Value="True" />
+                        <Property Name="MouseLButtonHollow" Value="True" />
+                        <Property Name="MouseHollow" Value="True" />
+                        <Property Name="Animate" Value="EquipUpstage_Light" />
+                    </Window>
+                    <Window Type="TLBB_Animate" Name="EquipEducation_Upstage_AfterEquipAttr_Amin3">
+                        <Property Name="UnifiedSize" Value="{{0.000000,198.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,39.000000}}" />
+                        <Property Name="MouseRButtonHollow" Value="True" />
+                        <Property Name="MouseMoveHollow" Value="True" />
+                        <Property Name="MouseLButtonHollow" Value="True" />
+                        <Property Name="MouseHollow" Value="True" />
+                        <Property Name="Animate" Value="EquipUpstage_Light" />
+                    </Window>
+                    <Window Type="TLBB_Animate" Name="EquipEducation_Upstage_AfterEquipAttr_Amin4">
+                        <Property Name="UnifiedSize" Value="{{0.000000,198.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,60.000000}}" />
+                        <Property Name="MouseRButtonHollow" Value="True" />
+                        <Property Name="MouseMoveHollow" Value="True" />
+                        <Property Name="MouseLButtonHollow" Value="True" />
+                        <Property Name="MouseHollow" Value="True" />
+                        <Property Name="Animate" Value="EquipUpstage_Light" />
+                    </Window>
+                    <Window Type="TLBB_Animate" Name="EquipEducation_Upstage_AfterEquipAttr_Amin5">
+                        <Property Name="UnifiedSize" Value="{{0.000000,198.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,81.000000}}" />
+                        <Property Name="MouseRButtonHollow" Value="True" />
+                        <Property Name="MouseMoveHollow" Value="True" />
+                        <Property Name="MouseLButtonHollow" Value="True" />
+                        <Property Name="MouseHollow" Value="True" />
+                        <Property Name="Animate" Value="EquipUpstage_Light" />
+                    </Window>
+                    <Window Type="TLBB_Animate" Name="EquipEducation_Upstage_AfterEquipAttr_Amin6">
+                        <Property Name="UnifiedSize" Value="{{0.000000,198.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,102.000000}}" />
+                        <Property Name="MouseRButtonHollow" Value="True" />
+                        <Property Name="MouseMoveHollow" Value="True" />
+                        <Property Name="MouseLButtonHollow" Value="True" />
+                        <Property Name="MouseHollow" Value="True" />
+                        <Property Name="Animate" Value="EquipUpstage_Light" />
+                    </Window>
+                    <Window Type="TLBB_Animate" Name="EquipEducation_Upstage_AfterEquipAttr_Amin7">
+                        <Property Name="UnifiedSize" Value="{{0.000000,198.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,123.000000}}" />
+                        <Property Name="MouseRButtonHollow" Value="True" />
+                        <Property Name="MouseMoveHollow" Value="True" />
+                        <Property Name="MouseLButtonHollow" Value="True" />
+                        <Property Name="MouseHollow" Value="True" />
+                        <Property Name="Animate" Value="EquipUpstage_Light" />
+                    </Window>
+                    <Window Type="TLBB_Animate" Name="EquipEducation_Upstage_AfterEquipAttr_Amin8">
+                        <Property Name="UnifiedSize" Value="{{0.000000,198.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,144.000000}}" />
+                        <Property Name="MouseRButtonHollow" Value="True" />
+                        <Property Name="MouseMoveHollow" Value="True" />
+                        <Property Name="MouseLButtonHollow" Value="True" />
+                        <Property Name="MouseHollow" Value="True" />
+                        <Property Name="Animate" Value="EquipUpstage_Light" />
+                    </Window>
+                    <Window Type="TLBB_Animate" Name="EquipEducation_Upstage_AfterEquipAttr_Amin9">
+                        <Property Name="UnifiedSize" Value="{{0.000000,198.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,165.000000}}" />
+                        <Property Name="MouseRButtonHollow" Value="True" />
+                        <Property Name="MouseMoveHollow" Value="True" />
+                        <Property Name="MouseLButtonHollow" Value="True" />
+                        <Property Name="MouseHollow" Value="True" />
+                        <Property Name="Animate" Value="EquipUpstage_Light" />
+                    </Window>
+                    <Window Type="TLBB_Animate" Name="EquipEducation_Upstage_AfterEquipAttr_Amin10">
+                        <Property Name="UnifiedSize" Value="{{0.000000,198.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-99.000000},{0.000000,186.000000}}" />
+                        <Property Name="MouseRButtonHollow" Value="True" />
+                        <Property Name="MouseMoveHollow" Value="True" />
+                        <Property Name="MouseLButtonHollow" Value="True" />
+                        <Property Name="MouseHollow" Value="True" />
+                        <Property Name="Animate" Value="EquipUpstage_Light" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="EquipEducation_Upstage_AttrChanged">
+                    <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-165.000000},{0.000000,328.000000}}" />
+                    <Property Name="Text" Value="#{SZJJ_250801_103}" />
+                    <Event Name="Clicked" Function="EquipEducation_Upstage_AttrChangedClicked();" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_Info2">
+                <Property Name="UnifiedSize" Value="{{0.000000,214.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.500000,-107.000000},{0.000000,94.000000}}" />
+                <Property Name="Text" Value="#{SZJJ_250801_126}" />
+                <Property Name="Tooltip" Value="#{SZJJ_250801_128}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipEducation_Upstage_Info3BK">
+                <Property Name="UnifiedSize" Value="{{0.000000,260.000000},{0.000000,40.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.500000,-130.000000},{0.000000,166.000000}}" />
+                <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_Info3">
+                    <Property Name="UnifiedSize" Value="{{0.000000,260.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-130.000000},{0.000000,0.000000}}" />
+                    <Property Name="Text" Value="#{SZJJ_250801_130}" />
+                    <Property Name="Tooltip" Value="#{SZJJ_250801_131}" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_Info4">
+                    <Property Name="UnifiedSize" Value="{{0.000000,260.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-130.000000},{0.000000,20.000000}}" />
+                    <Property Name="Text" Value="#{SZJJ_250801_135}" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_Info4_Text">
+                        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-82.000000},{0.000000,0.000000}}" />
+                        <Property Name="Text" Value="#{SZJJ_250801_136}" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_Info5">
+                <Property Name="UnifiedSize" Value="{{0.000000,400.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.500000,-200.000000},{0.000000,504.000000}}" />
+                <Property Name="Text" Value="#{SZJJ_250801_140}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+            </Window>
+            <Window Type="DefaultWindow" Name="EquipEducation_Upstage_Material">
+                <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,36.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.000000,460.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_MaterialTitle">
+                    <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-10.000000}}" />
+                    <Property Name="Text" Value="#{SZJJ_250801_21}" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="EquipEducation_Upstage_MaterialItem">
+                    <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-36.000000},{0.500000,-18.000000}}" />
+                    <Property Name="DragAcceptName" Value="W52" />
+                    <Event Name="RBClicked" Function="EquipEducation_Upstage_UpstageMaterial_OnRBClicked();" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="EquipEducation_Upstage_Blank">
+                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-104.000000},{0.000000,20.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="EquipEducation_Upstage_SelectText">
+                <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{1.000000,-20.000000}}" />
+                <Property Name="Text" Value="#{SZJJ_250801_142}" />
+            </Window>
+            <Window Type="TLBB_ComboList" Name="EquipEducation_Upstage_Select">
+                <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,124.000000},{1.000000,-20.000000}}" />
+                <Event Name="ListSelectionAccepted" Function="EquipEducation_Upstage_SelectChanged();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="EquipEducation_Upstage_OK">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-102.000000},{1.000000,-20.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="#{SZJJ_250801_24}" />
+                <Event Name="Clicked" Function="EquipEducation_Upstage_OKClicked();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="EquipEducation_Upstage_Cancel">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{1.000000,-20.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="#{SZJJ_250801_109}" />
+                <Event Name="Clicked" Function="EquipEducation_Upstage_CloseClicked();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

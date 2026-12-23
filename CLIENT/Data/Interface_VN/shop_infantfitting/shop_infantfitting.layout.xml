@@ -1,0 +1,228 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="Shop_InfantFitting_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,425.000000},{0.000000,385.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-375.000000},{0.120000,0.000000}}"/>
+    <Property Name="AlwaysOnTop" Value="true" />
+    <Event Name="Hidden" Function="Shop_InfantFitting_OnHide_Internal();" />
+    <Window Type="TLBB_ButtonHelp" Name="Shop_InfantFitting_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="Helper:GotoHelper('*Shop');"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="Shop_InfantFitting_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="Text" Value="#{FFSDGZ_120615_10}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="Shop_InfantFitting_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="Shop_InfantFitting_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="Shop_InfantFitting_Close_Clicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="Shop_InfantFitting_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-36.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,29.000000}}"/>
+      <Window Type="DefaultWindow" Name="Shop_InfantFitting_Top_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,6.000000}}"/>
+        <Window Type="TLBB_ButtonFenYe2" Name="Shop_InfantFitting_PlayerButton">
+          <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,24.000000}}"/>
+          <Property Name="Text" Value="#{ZNSZ_140718_113}"/>
+          <Event Name="MouseButtonUp" Function="Shop_InfantFitting_Type_Switch(0)" />
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="Shop_InfantFitting_InfantButton">
+          <Property Name="UnifiedSize" Value="{{0.000000,45.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{ZNSZ_140718_114}"/>
+          <Event Name="MouseButtonUp" Function="Shop_InfantFitting_Type_Switch(1)" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_FramePlayerOther" Name="Shop_InfantFitting_FakeObject_Frame">
+        <Property Name="UnifiedSize" Value="{{0.600000,-12.000000},{1.000000,-29.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,25.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_MeshWindow" Name="Shop_InfantFitting_FakeObject">
+          <Property Name="UnifiedSize" Value="{{0.800000,0.000000},{0.800000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.100000,0.000000},{0.030000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="Shop_InfantFitting_TurnLeft">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.100000,1.000000},{0.830000,-26.000000}}"/>
+          <Event Name="MouseButtonDown" Function="Shop_InfantFitting_OnModel_Left(1);" />
+          <Event Name="MouseButtonUp" Function="Shop_InfantFitting_OnModel_Left(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="Shop_InfantFitting_TurnRight">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.900000,-26.000000},{0.830000,-26.000000}}"/>
+          <Event Name="MouseButtonDown" Function="Shop_InfantFitting_OnModel_Right(1);" />
+          <Event Name="MouseButtonUp" Function="Shop_InfantFitting_OnModel_Right(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="Shop_InfantFitting_Model_ZoomIn">
+          <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,-35.000000}}"/>
+          <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Add_P"/>
+          <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Add_N"/>
+          <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Add_H"/>
+          <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Add_D"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="Shop_InfantFitting_ZoomIn();"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="Shop_InfantFitting_Model_ZoomOut">
+          <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,6.000000}}"/>
+          <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Sub_P"/>
+          <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Sub_N"/>
+          <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Sub_H"/>
+          <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Sub_D"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="Shop_InfantFitting_ZoomOut();"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_Model_ZoomIn_Tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,-35.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_Model_ZoomOut_Tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,6.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_DressPrint">
+		       <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+	       	 <Property Name="UnifiedPosition" Value="{{0.500000,-60.000000},{1.000000,-49.000000}}"/>
+	       	 <Property Name="HorzFormatting" Value="HorzCentred"/>
+          <Property Name="Text" Value="#{BSQKY_20110506_05}"/>
+       	</Window>
+        <Window Type="TLBB_ComboList" Name="Shop_InfantFitting_ALLChoice">
+      		<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+	      	<Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{1.000000,-29.000000}}"/>
+          <Property Name="Text" Value="#{YJRS_140613_03}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="ListSelectionAccepted" Function="Shop_InfantFitting_ComboList_Changed()" />
+          <Window Type="TLBB_StaticImageNULL" Name="Shop_InfantFitting_ALLChoice_Pic">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-20.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Button3 image:ComboListButton_Pushed"/>
+          </Window>
+       </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Shop_InfantFitting_View_Frame">
+        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.600000,0.000000},{0.000000,25.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_DressText">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{FFSDGZ_120615_19}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_DressIcon">
+          <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,61.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="V"/>
+          <Property Name="TextColor" Value="FF00FF00"/>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="Shop_InfantFitting_Dress">
+          <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,58.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,18.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Shop_InfantFitting_DressItem">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+            <Event Name="Clicked" Function="Shop_InfantFitting_OnDressBuy();"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Shop_InfantFitting_DressItemIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="Shop_InfantFitting_DressInfo">
+            <Property Name="UnifiedSize" Value="{{1.000000,-39.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_DressInfo_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_DressInfo_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Shop_InfantFitting_DressTry">
+            <Property Name="UnifiedSize" Value="{{0.000000,93.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{1.000000,-21.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_02}"/>
+            <Event Name="Clicked" Function="Shop_InfantFitting_OnDressView();"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Shop_InfantFitting_DressBuy">
+            <Property Name="UnifiedSize" Value="{{0.000000,45.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-46.000000},{1.000000,-21.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+            <Event Name="Clicked" Function="Shop_InfantFitting_OnDressBuy();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_HairText">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,81.000000}}"/>
+          <Property Name="Text" Value="#{FFSDGZ_120615_17}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_HairIcon">
+          <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,61.000000},{0.000000,81.000000}}"/>
+          <Property Name="Text" Value="V"/>
+          <Property Name="TextColor" Value="FF00FF00"/>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="Shop_InfantFitting_Hair">
+          <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,58.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,99.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Shop_InfantFitting_HairItem">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+            <Event Name="Clicked" Function="Shop_InfantFitting_OnHairBuy();"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Shop_InfantFitting_HairItemIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="Shop_InfantFitting_HairInfo">
+            <Property Name="UnifiedSize" Value="{{1.000000,-39.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_HairInfo_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_HairInfo_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Shop_InfantFitting_HairTry">
+            <Property Name="UnifiedSize" Value="{{0.000000,92.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{1.000000,-21.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_02}"/>
+            <Event Name="Clicked" Function="Shop_InfantFitting_OnHairView();"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Shop_InfantFitting_HairBuy">
+            <Property Name="UnifiedSize" Value="{{0.000000,45.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-46.000000},{1.000000,-21.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+            <Event Name="Clicked" Function="Shop_InfantFitting_OnHairBuy();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Shop_InfantFitting_HairListText">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,162.000000}}"/>
+          <Property Name="Text" Value="#{ZNSZ_140718_118}"/>
+        </Window>
+        <Window Type="TLBB_ListBoxCommon" Name="Shop_InfantFitting_HairList">
+          <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{1.000000,-180.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,180.000000}}"/>
+          <Event Name="MouseLClick" Function="Shop_InfantFitting_OnSelectHair();"/>
+          <Event Name="MouseDoubleClick" Function="Shop_InfantFitting_OnSelectHair();"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

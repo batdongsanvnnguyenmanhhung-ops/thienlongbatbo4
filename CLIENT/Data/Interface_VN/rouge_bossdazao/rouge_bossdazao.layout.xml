@@ -1,0 +1,662 @@
+<?xml version="1.0"?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame_FB" Name="RouGe_BossDaZao_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,746.000000},{0.000000,556.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-333.000000},{0.500000,-278.000000}}"/> 
+    <Window Type="TLBB_DragTitle" Name="RouGe_BossDaZao_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-120.000000},{0.000000,30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+      <Property Name="Text" Value="#{RGPT_231130_181}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="AlwaysOnTop" Value="True" />
+      <Property Name="DragTarget" Value="RouGe_BossDaZao_Frame"/>
+    </Window> 
+      <Window Type="TLBB_ButtonNULL" Name="RouGe_BossDaZao_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,29.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,2.000000}}"/>
+        <Property Name="PushedImage" Value="set:CommonFrame38 image:WorldBoss_Close_Pushed"/>
+        <Property Name="NormalImage" Value="set:CommonFrame38 image:WorldBoss_Close_Normal"/>
+        <Property Name="HoverImage" Value="set:CommonFrame38 image:WorldBoss_Close_Hover"/>
+        <Property Name="DisabledImage" Value="set:CommonFrame38 image:WorldBoss_Close_Disable"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="RouGe_BossDaZao_OnClose()"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+        <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item1">
+          <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="RouGe_BossDaZao_Item1_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:RouGe1 image:TitleBK"/>
+          </Window>       
+          <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item1_Title">
+            <Property Name="UnifiedSize" Value="{{1.000000,-530.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,-2.000000}}"/>
+            <Property Name="Text" Value="#{RGPT_231130_182}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Font" Value="YouYuan13"/>
+          </Window>   
+          <Window Type="TLBB_FB_Other" Name="RouGe_BossDaZao_Item1BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,78.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,22.000000}}"/>
+            <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item1_TitleBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,168.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.500000,-24.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="RouGe_BossDaZao_Item1_Add1Image">
+              <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Image" Value="set:FBSkill_2 image:FBSkill_2_1"/>           
+            </Window>    
+            <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item1_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-593.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,63.000000},{0.500000,-18.000000}}"/>
+              <Property Name="Text" Value="#{RGPT_231130_610}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>   
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item1_Btn0">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,201.000000},{0.500000,-9.000000}}"/>
+              <Property Name="Text" Value="写多少个字"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select1(1);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item1_Btn0_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item1_Btn1">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,301.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select1(2);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item1_Btn1_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item1_Btn2">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,401.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select1(3);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item1_Btn2_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item1_Btn3">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,501.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select1(4);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item1_Btn3_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item1_Btn4">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,301.000000},{0.500000,6.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select1(5);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item1_Btn4_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item1_Btn5">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,401.000000},{0.500000,6.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select1(6);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item1_Btn5_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item1_Btn6">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,501.000000},{0.500000,6.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select1(7);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item1_Btn6_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item1_JiFenBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{0.500000,-18.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item1_JiFen">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{RGPT_231130_187}"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>           
+            </Window>                    
+          </Window> 
+        </Window>
+        <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,115.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="RouGe_BossDaZao_Item2_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,22.000000}}"/>
+            <Property Name="Image" Value="set:RouGe1 image:TitleBK"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item2_Title">
+            <Property Name="UnifiedSize" Value="{{1.000000,-530.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,-2.000000}}"/>
+            <Property Name="Text" Value="#{RGPT_231130_182}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Font" Value="YouYuan13"/>
+          </Window>     
+          <Window Type="TLBB_FB_Other" Name="RouGe_BossDaZao_Item2BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,78.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,22.000000}}"/>
+            <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item2_TitleBK">
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,168.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.500000,-24.000000}}"/>   
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="RouGe_BossDaZao_Item2_Add1Image">
+              <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Image" Value="set:FBSkill_2 image:FBSkill_2_1"/>          
+            </Window>  
+            <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item2_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-593.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,63.000000},{0.500000,-18.000000}}"/>
+              <Property Name="Text" Value="#{RGPT_231130_610}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>  
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item2_Btn0">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,201.000000},{0.500000,-9.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select2(1);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item2_Btn0_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item2_Btn1">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,301.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select2(2);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item2_Btn1_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item2_Btn2">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,401.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select2(3);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item2_Btn2_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item2_Btn3">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,501.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select2(4);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item2_Btn3_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item2_Btn4">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,301.000000},{0.500000,6.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select2(5);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item2_Btn4_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item2_Btn5">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,401.000000},{0.500000,6.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select2(6);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item2_Btn5_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item2_Btn6">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,501.000000},{0.500000,6.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select2(7);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item2_Btn6_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item2_JiFenBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{0.500000,-18.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item2_JiFen">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{RGPT_231130_187}"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>           
+            </Window>                    
+          </Window>  
+        </Window>
+        <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item3">
+          <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,220.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="RouGe_BossDaZao_Item3_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,22.000000}}"/>
+            <Property Name="Image" Value="set:RouGe1 image:TitleBK"/>
+          </Window>          
+          <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item3_Title">
+            <Property Name="UnifiedSize" Value="{{1.000000,-530.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,-2.000000}}"/>
+            <Property Name="Text" Value="#{RGPT_231130_182}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Font" Value="YouYuan13"/>
+          </Window>  
+          <Window Type="TLBB_FB_Other" Name="RouGe_BossDaZao_Item3BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,78.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,22.000000}}"/>
+            <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item3_TitleBK">
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,168.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.500000,-24.000000}}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="RouGe_BossDaZao_Item3_Add1Image">
+              <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Image" Value="set:FBSkill_2 image:FBSkill_2_1"/>            
+            </Window>               
+            <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item3_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-593.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,63.000000},{0.500000,-18.000000}}"/>
+              <Property Name="Text" Value="#{RGPT_231130_610}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>   
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item3_Btn0">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,201.000000},{0.500000,-9.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select3(1);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item3_Btn0_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item3_Btn1">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,301.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select3(2);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item3_Btn1_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item3_Btn2">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,401.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select3(3);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item3_Btn2_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item3_Btn3">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,501.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select3(4);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item3_Btn3_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item3_Btn4">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,301.000000},{0.500000,6.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select3(5);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item3_Btn4_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item3_Btn5">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,401.000000},{0.500000,6.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select3(6);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item3_Btn5_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item3_Btn6">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,501.000000},{0.500000,6.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select3(7);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item3_Btn6_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>            
+            </Window>
+            <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item3_JiFenBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{0.500000,-18.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item3_JiFen">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{RGPT_231130_187}"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>           
+            </Window>                    
+          </Window>   
+        </Window>        
+        <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item4">
+          <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,325.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="RouGe_BossDaZao_Item4_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,22.000000}}"/>
+            <Property Name="Image" Value="set:RouGe1 image:TitleBK"/>
+          </Window>   
+          <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item4_Title">
+            <Property Name="UnifiedSize" Value="{{1.000000,-530.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,-2.000000}}"/>
+            <Property Name="Text" Value="#{RGPT_231130_182}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Font" Value="YouYuan13"/>
+          </Window>   
+          <Window Type="TLBB_FB_Other" Name="RouGe_BossDaZao_Item4BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,78.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,22.000000}}"/>
+            <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item4_TitleBK">
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,168.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.500000,-24.000000}}"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="RouGe_BossDaZao_Item4_Add1Image">
+              <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.500000,-24.000000}}"/>
+              <Property Name="Image" Value="set:FBSkill_2 image:FBSkill_2_1"/>               
+            </Window>           
+            <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item4_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-593.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,63.000000},{0.500000,-18.000000}}"/>
+              <Property Name="Text" Value="#{RGPT_231130_610}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>   
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item4_Btn0">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,201.000000},{0.500000,-22.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select4(1);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item4_Btn0_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>              
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item4_Btn1">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,201.000000},{0.500000,4.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select4(2);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item4_Btn1_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>              
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item4_Btn2">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,401.000000},{0.500000,-22.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select4(3);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item4_Btn2_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>              
+            </Window>
+            <Window Type="TLBB_FBCheckButton" Name="RouGe_BossDaZao_Item4_Btn3">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,401.000000},{0.500000,4.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Event Name="Clicked" Function="RouGe_BossDaZao_Select4(4);"/>
+              <Window Type="TLBB_Animate" Name="RouGe_BossDaZao_Item4_Btn3_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="FB_CheckButtonAni"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>              
+            </Window>
+            <Window Type="DefaultWindow" Name="RouGe_BossDaZao_Item4_JiFenBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{0.500000,-18.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_Item4_JiFen">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{RGPT_231130_187}"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>           
+            </Window>                    
+          </Window>    
+        </Window>   
+        <Window Type="TLBB_FB_TimeBK" Name="RouGe_BossDaZao_ZongJiFenBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{0.000000,40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{1.000000,-92.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_ZongJiFen">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{RGPT_231130_193}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+          </Window>   
+        </Window>      
+        <Window Type="TLBB_ButtonNULL" Name="RouGe_BossDaZao_Ok">
+          <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,31.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-54.500000},{1.000000,-42.000000}}"/>
+          <Property Name="PushedImage" Value="set:RouGe1 image:RouGe_BossDaZao_BtnksPush"/>
+          <Property Name="NormalImage" Value="set:RouGe1 image:RouGe_BossDaZao_BtnksNor"/>
+          <Property Name="HoverImage" Value="set:RouGe1 image:RouGe_BossDaZao_BtnksHover"/>
+          <Property Name="DisabledImage" Value="set:RouGe1 image:RouGe_BossDaZao_BtnksDis"/>
+          <Event Name="Clicked" Function="RouGe_BossDaZao_Confirm()"/>
+        </Window>    
+        <Window Type="TLBB_SimpleText" Name="RouGe_BossDaZao_DuiYuanText">
+          <Property Name="UnifiedSize" Value="{{1.000000,-200.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,100.000000},{1.000000,-42.000000}}"/>
+          <Property Name="Text" Value="#{RGPT_231130_192}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Font" Value="YouYuan13"/>
+        </Window>                  
+      </Window>
+  </Window>
+</GUILayout>

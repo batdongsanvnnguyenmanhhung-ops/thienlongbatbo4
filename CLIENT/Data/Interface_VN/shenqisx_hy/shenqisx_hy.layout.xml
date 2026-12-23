@@ -1,0 +1,61 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="ShenqiSX_HY_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,400.000000},{0.000000,210.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-200.000000},{0.500000,-120.000000}}"/>
+    <Event Name="Hidden" Function="ShenqiSX_HY_OnHiden();"/>
+    <Window Type="TLBB_DragTitle" Name="ShenqiSX_HY_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,2.000000}}"/>
+      <Property Name="Text" Value="#{JXSQ_210819_10}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="ShenqiSX_HY_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="ShenqiSX_HY_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-36.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="ShenqiSX_HY_Close();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="ShenqiSX_HY_Frame_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{1.000000,-40.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}"/>
+      <Property Name="RiseOnClick" Value="True"/>
+
+      <Window Type="TLBB_SimpleText" Name="ShenqiSX_HY_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.6000000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,2.000000}}"/>
+        <Property Name="Text" Value="#{JXSQ_210819_01}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+
+      <Window Type="TLBB_SimpleText" Name="ShenqiSX_HY_Input">
+        <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{1.000000,-60.000000}}"/>
+        <Property Name="Text" Value="#{JXSQ_210819_03}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_EditBoxNormal" Name="ShenqiSX_HY_InputValue">
+        <Property Name="ValidationString" Value="[0-9]*"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{1.000000,-60.000000}}"/>
+        <Property Name="MaxTextLength" Value="5"/>
+        <Property Name="DefaultEditBox" Value="True"/>
+        <Event Name="TextChanged" Function="ShenqiSX_HY_NumChange();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="ShenqiSX_HY_OK">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{JXSQ_210819_04}"/>
+        <Event Name="Clicked" Function="ShenqiSX_HY_OK_Clicked();"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="ShenqiSX_HY_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,70.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{JXSQ_210819_05}"/>
+        <Event Name="Clicked" Function="ShenqiSX_HY_Cancel_Clicked();"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

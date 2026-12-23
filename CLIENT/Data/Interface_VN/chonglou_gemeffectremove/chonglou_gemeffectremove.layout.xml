@@ -1,0 +1,104 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="ChongLou_GemEffectRemove_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,272.000000},{0.000000,290.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-136.000000},{0.500000,-197.000000}}"/>
+    <Event Name="Hidden" Function="ChongLou_GemEffectRemove_OnHidden();"/>
+    <Window Type="TLBB_ButtonHelp" Name="ChongLou_GemEffectRemove_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="Helper:GotoHelper('*ChongLou_GemEffectRemove');"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="ChongLou_GemEffectRemove_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,2.000000}}"/>
+      <Property Name="DragTarget" Value="ChongLou_GemEffectRemove_Frame"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="Text" Value="#{CLTX_240904_21}"/>
+      <Property Name="VertFormatting" Value="VertCentred"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="ChongLou_GemEffectRemove_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="ChongLou_GemEffectRemove_CloseClicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="ChongLou_GemEffectRemove_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="DefaultWindow" Name="ChongLou_GemEffectRemove_InfoFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace3" Name="ChongLou_GemEffectRemove_InfoBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,78.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="ChongLou_GemEffectRemove_InfoText">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+            <Property Name="Text" Value="#{CLTX_240904_22}"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="ChongLou_GemEffectRemove_GemEffectItem">
+        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-18.000000},{0.500000,-20.000000}}"/>
+        <Property Name="DragAcceptName" Value="W50"/>
+        <Event Name="RBClicked" Function="ChongLou_GemEffectRemove_Equip_OnRBClicked()"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="ChongLou_GemEffectRemove_ViewSetFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,40.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,180.000000}}"/>
+        <Window Type="TLBB_ButtonCheck" Name="ChongLou_GemEffectRemove_ViewSet_Check1">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,3.000000}}"/>
+          <Event Name="Clicked" Function="ChongLou_GemEffectRemove_ViewSet_Clicked(0)"/>
+          <Event Name="MouseButtonUp" Function="ChongLou_GemEffectRemove_ViewSet_Update();"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ChongLou_GemEffectRemove_ViewSet_Check1Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,220.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,26.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{CLTX_240904_25}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheck" Name="ChongLou_GemEffectRemove_ViewSet_Check2">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,23.000000}}"/>
+          <Event Name="Clicked" Function="ChongLou_GemEffectRemove_ViewSet_Clicked(1)"/>
+          <Event Name="MouseButtonUp" Function="ChongLou_GemEffectRemove_ViewSet_Update();"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ChongLou_GemEffectRemove_ViewSet_Check2Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,220.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,26.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{CLTX_240904_26}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ChongLou_GemEffectRemove_ButtonFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace5" Name="ChongLou_GemEffectRemove_Blank">
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ChongLou_GemEffectRemove_OK">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{CLTX_240904_10}"/>
+          <Event Name="Clicked" Function="ChongLou_GemEffectRemove_OK_Clicked();"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ChongLou_GemEffectRemove_Cancel">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_49}"/>
+          <Event Name="Clicked" Function="ChongLou_GemEffectRemove_CloseClicked();"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

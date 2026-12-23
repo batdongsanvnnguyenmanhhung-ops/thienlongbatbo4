@@ -1,0 +1,188 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="ArmorGem_Downstage_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,400.000000},{0.000000,420.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{0.500000,-210.000000}}"/>
+    <Event Name="Hidden" Function="ArmorGem_Downstage_OnHidden();"/>
+    <Window Type="TLBB_ButtonHelp" Name="ArmorGem_Downstage_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="Helper:GotoHelper('*ArmorGem_Downstage');"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="ArmorGem_Downstage_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+      <Property Name="DragTarget" Value="ArmorGem_Downstage_Frame"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="Text" Value="#{NJBZ_220816_259}"/>
+      <Property Name="VertFormatting" Value="VertCentred"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="ArmorGem_Downstage_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="ArmorGem_Downstage_CloseClicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="ArmorGem_Downstage_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_Frame_Lace3" Name="ArmorGem_Downstage_InfoFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,78.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_SimpleText" Name="ArmorGem_Downstage_Info">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+          <Property Name="Text" Value="#{NJBZ_220816_260}"/>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="ArmorGem_Downstage_Help2">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-20.000000},{1.000000,-20.000000}" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="ArmorGem_Downstage_Help2Clicked();" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ArmorGem_Downstage_GemFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-100.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,80.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="DefaultWindow" Name="ArmorGem_Downstage_BeforeGem">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,56.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,16.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ArmorGem_Downstage_BeforeGemItemText">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,10.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_261}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ArmorGem_Downstage_BeforeGemItem">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-140.000000},{0.000000,0.000000}}"/>
+            <Property Name="DragAcceptName" Value="W42"/>
+            <Event Name="RBClicked" Function="ArmorGem_Downstage_JewelItem_OnRBClicked();"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ArmorGem_Downstage_BeforeGemItemName">
+            <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,136.000000},{0.000000,36.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_262}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ArmorGem_Downstage_AfterGem">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,128.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,80.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ArmorGem_Downstage_AfterGemItemText">
+            <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_318}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="ArmorGem_Downstage_AfterMaterialBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{1.000000,-10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-242.000000},{0.000000,5.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ArmorGem_Downstage_AfterMaterial1">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_319}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ArmorGem_Downstage_AfterMaterial2">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,27.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_319}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ArmorGem_Downstage_AfterMaterial3">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,49.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_319}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ArmorGem_Downstage_AfterMaterial4">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,71.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_319}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ArmorGem_Downstage_AfterMaterial5">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,93.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_319}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ArmorGem_Downstage_Money">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,60.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-65.000000}}"/>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ArmorGem_Downstage_Currency1">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_42}"/>
+            <Window Type="TLBB_Money" Name="ArmorGem_Downstage_Currency1Num">
+              <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+              <Property Name="MoneyNumber" Value="0"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="AlignFix" Value="True"/>
+              <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin"/>
+              <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin"/>
+              <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ArmorGem_Downstage_Currency2">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_44}"/>
+            <Window Type="TLBB_Money" Name="ArmorGem_Downstage_Currency2Num">
+              <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+              <Property Name="MoneyNumber" Value="0"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="AlignFix" Value="True"/>
+              <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin"/>
+              <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin"/>
+              <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ArmorGem_Downstage_Currency3">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,40.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_46}"/>
+            <Window Type="TLBB_Money" Name="ArmorGem_Downstage_Currency3Num">
+              <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="MoneyNumber" Value="0"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ArmorGem_Downstage_ButtonFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace5" Name="ArmorGem_Downstage_Blank">
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ArmorGem_Downstage_OK">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_48}"/>
+          <Event Name="Clicked" Function="ArmorGem_Downstage_OKClicked();"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ArmorGem_Downstage_Cancel">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_49}"/>
+          <Event Name="Clicked" Function="ArmorGem_Downstage_CloseClicked();"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

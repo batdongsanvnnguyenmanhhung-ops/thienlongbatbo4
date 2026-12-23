@@ -1,0 +1,94 @@
+<?xml version="1.0"?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Anniversary_HolidayGift_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,368.000000},{0.000000,467.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-184.000000},{0.500000,-234.000000}}"/>
+	 <Event Name="Hidden" Function="Anniversary_HolidayGift_Close();" />
+    <Window Type="TLBB_DragTitle" Name="Anniversary_HolidayGift_DragTitle">
+      <Property Name="UnifiedSize" Value="{{0.000000,262.000000},{0.000000,50.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-154.000000},{0.000000,15.000000}}"/>
+      <Property Name="DragTarget" Value="Anniversary_HolidayGift_Frame" />
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="Text" Value="" />
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="Anniversary_HolidayGift_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-74.000000},{0.000000,18.000000}}"/>
+      <Property Name="PushedImage" Value="set:HolidayGift image:HolidayGift_CloseBtn_Pushed"/>
+      <Property Name="NormalImage" Value="set:HolidayGift image:HolidayGift_CloseBtn_Normal"/>
+      <Property Name="HoverImage" Value="set:HolidayGift image:HolidayGift_CloseBtn_Hover"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="Anniversary_HolidayGift_Close();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="Anniversary_HolidayGift_FrameBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="AttachEnabled" Value="True"/>
+      <Window Type="TLBB_StaticImageNULL" Name="Anniversary_HolidayGift_LetterBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,368.000000},{0.000000,467.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Image" Value="set:HolidayGift image:HolidayGift_LetterBK"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Anniversary_HolidayGift_LetterShanding">
+          <Property Name="UnifiedSize" Value="{{0.000000,295.000000},{0.000000,212.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,27.000000},{0.000000,218.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Anniversary_Guide15 image:Anniversary_2024_LetterBK"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Anniversary_HolidayGift_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,24.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Anniversary_HolidayGift_LetterNameBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,186.000000},{0.000000,32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,38.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:HolidayGift image:HolidayGift_TextBK"/>
+          <Window Type="TLBB_SimpleText" Name="Anniversary_HolidayGift_LetterName">
+            <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{SSZN_210315_44}"/>
+            <Property Name="Font" Value="YouYuan13"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Anniversary_HolidayGift_LetterText">
+          <Property Name="UnifiedSize" Value="{{0.000000,238.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,54.000000},{0.000000,86.000000}}"/>
+          <Property Name="Text" Value="#{SSZN_210315_45}"/>
+          <Property Name="Font" Value="YouYuan13"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="VertFormatting" Value="TopAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Anniversary_HolidayGift_LetterNpc">
+          <Property Name="UnifiedSize" Value="{{0.000000,186.000000},{0.000000,48.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,114.000000},{0.500000,70.000000}}"/>
+          <Property Name="Text" Value="#{SSZN_210315_46}"/>
+          <Property Name="Font" Value="YouYuan13"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Anniversary_HolidayGift_GiftItem">
+          <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,52.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-28.000000},{0.000000,194.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="Anniversary_HolidayGift_GetClick();"/>
+        <Window Type="TLBB_Animate" Name="Anniversary_HolidayGift_GiftItem_Animate">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Animate" Value="JFMZ_Light1"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+  </Window>
+</GUILayout>

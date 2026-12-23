@@ -1,0 +1,779 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Xichunchi_Guide_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,1024.000000},{0.000000,613.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-512.000000},{0.500000,-306.000000}}"/>
+
+    <Window Type="TLBB_DragTitle" Name="Xichunchi_Guide_DragTitle">
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,546.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,34.000000}}"/>
+      <Property Name="Font" Value="YouYuan9.75" />
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="DragTarget" Value="Xichunchi_Guide_Frame" />
+    </Window>
+
+
+    <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Frame_Close_Button">
+      <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,30.000000}}"/>
+      <Property Name="PushedImage" Value="set:Xuanshang3 image:Close_Pushed"/>
+      <Property Name="NormalImage" Value="set:Xuanshang3 image:Close_Normal"/>
+      <Property Name="HoverImage" Value="set:Xuanshang3 image:Close_Hover"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="Xichunchi_Guide_Close();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="Xichunchi_Guide_BKClient">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+
+      <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_BK">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Xuanshang3 image:BK"/>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="Xichunchi_Guide_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+
+      <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Btn1">
+        <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,218.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,185.000000}}"/>
+        <Property Name="PushedImage" Value="set:Xuanshang2 image:Jinbi_Pushed"/>
+        <Property Name="NormalImage" Value="set:Xuanshang2 image:Jinbi_Normal"/>
+        <Property Name="HoverImage" Value="set:Xuanshang3 image:Jinbi_Hover"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="Tooltip" Value="#{ZJWF_201231_04}"/>
+        <Event Name="Clicked" Function="Xichunchi_Guide_Clicked(1)"/>
+
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Btn2_Tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,43.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+
+
+      <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Btn2">
+        <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,218.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,434.000000},{0.000000,80.000000}}"/>
+        <Property Name="PushedImage" Value="set:Xuanshang3 image:Huangbang_Pushed"/>
+        <Property Name="NormalImage" Value="set:Xuanshang3 image:Huangbang_Normal"/>
+        <Property Name="HoverImage" Value="set:Xuanshang3 image:Huangbang_Hover"/>
+        <Property Name="Tooltip" Value="#{XFXS_201231_05}"/>
+        <Event Name="Clicked" Function="Xichunchi_Guide_Clicked(2)"/>
+
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Btn5_Tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-227.000000},{0.000000,44.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Btn3">
+        <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,218.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,680.000000},{0.000000,185.000000}}"/>
+        <Property Name="PushedImage" Value="set:Xuanshang2 image:Lihe_Pushed"/>
+        <Property Name="NormalImage" Value="set:Xuanshang2 image:Lihe_Normal"/>
+        <Property Name="HoverImage" Value="set:Xuanshang2 image:Lihe_Hover"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="Tooltip" Value="#{SXZ_210106_19}"/>
+        <Event Name="Clicked" Function="Xichunchi_Guide_Clicked(3)"/>
+
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Btn3_Tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-227.000000},{0.000000,46.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward_Page1">
+        <Property Name="UnifiedSize" Value="{{0.000000,522.000000},{0.000000,100.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,340.000000},{0.000000,462.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_RewardBK1">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,67.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Xuanshang3 image:Narrow"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_RewardBK2">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,67.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,85.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Xuanshang3 image:Wide"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_RewardBK3">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,67.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,207.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Xuanshang3 image:Wide"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_RewardBK4">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,67.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,327.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Xuanshang3 image:Wide"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_RewardBK5">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,67.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,449.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Xuanshang3 image:Narrow"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward1">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward1_BasicItem1">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward1_BasicItem2">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward1_Btn1">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="PushedImage" Value="set:Xuanshang3 image:Get_Pushed"/>
+            <Property Name="NormalImage" Value="set:Xuanshang3 image:Get_Normal"/>
+            <Property Name="HoverImage" Value="set:Xuanshang3 image:Get_Hover"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Xichunchi_Guide_Reward_Clicked(1);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward1_RedDot">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward1_Pic1">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:Receved"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward1_Pic2">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,53.000000}}"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward2">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,85.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward2_BasicItem1">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward2_BasicItem2">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-15.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward2_BasicItem3">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+
+          <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward2_Btn1">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="PushedImage" Value="set:Xuanshang3 image:Get_Pushed"/>
+            <Property Name="NormalImage" Value="set:Xuanshang3 image:Get_Normal"/>
+            <Property Name="HoverImage" Value="set:Xuanshang3 image:Get_Hover"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Xichunchi_Guide_Reward_Clicked(2);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward2_RedDot">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward2_Pic1">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:Receved"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward2_Pic2">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,53.000000}}"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:5"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward3">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,207.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward3_BasicItem1">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward3_BasicItem2">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-15.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward3_BasicItem3">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward3_Btn1">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="PushedImage" Value="set:Xuanshang3 image:Get_Pushed"/>
+            <Property Name="NormalImage" Value="set:Xuanshang3 image:Get_Normal"/>
+            <Property Name="HoverImage" Value="set:Xuanshang3 image:Get_Hover"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Xichunchi_Guide_Reward_Clicked(3);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward3_RedDot">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward3_Pic1">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:Receved"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward3_Pic2">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,53.000000}}"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:10"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward4">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,327.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward4_BasicItem1">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward4_BasicItem2">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-15.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward4_BasicItem3">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward4_Btn1">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="PushedImage" Value="set:Xuanshang3 image:Get_Pushed"/>
+            <Property Name="NormalImage" Value="set:Xuanshang3 image:Get_Normal"/>
+            <Property Name="HoverImage" Value="set:Xuanshang3 image:Get_Hover"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Xichunchi_Guide_Reward_Clicked(4);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward4_RedDot">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward4_Pic1">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:Receved"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward4_Pic2">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,53.000000}}"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:17"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward5">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,449.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward5_BasicItem1">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward5_BasicItem2">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward5_Btn1">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="PushedImage" Value="set:Xuanshang3 image:Get_Pushed"/>
+            <Property Name="NormalImage" Value="set:Xuanshang3 image:Get_Normal"/>
+            <Property Name="HoverImage" Value="set:Xuanshang3 image:Get_Hover"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Xichunchi_Guide_Reward_Clicked(5);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward5_RedDot">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward5_Pic1">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:Receved"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward5_Pic2">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,53.000000}}"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:24"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward_Page2">
+        <Property Name="UnifiedSize" Value="{{0.000000,522.000000},{0.000000,100.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,340.000000},{0.000000,462.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_RewardBK6">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,67.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Xuanshang3 image:Wide"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_RewardBK7">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,67.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,127.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Xuanshang3 image:Narrow"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_RewardBK8">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,67.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,219.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Xuanshang3 image:Narrow"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_RewardBK9">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,67.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,348.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Xuanshang3 image:Wide"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_RewardBK10">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,67.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,440.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Xuanshang3 image:Narrow"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward6">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward6_BasicItem1">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward6_BasicItem2">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-15.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward6_BasicItem3">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward6_Btn1">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="PushedImage" Value="set:Xuanshang3 image:Get_Pushed"/>
+            <Property Name="NormalImage" Value="set:Xuanshang3 image:Get_Normal"/>
+            <Property Name="HoverImage" Value="set:Xuanshang3 image:Get_Hover"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Xichunchi_Guide_Reward_Clicked(6);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward6_RedDot">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward6_Pic1">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:Receved"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward6_Pic2">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,53.000000}}"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:32"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward7">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,127.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward7_BasicItem1">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward7_BasicItem2">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+
+          <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward7_Btn1">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="PushedImage" Value="set:Xuanshang3 image:Get_Pushed"/>
+            <Property Name="NormalImage" Value="set:Xuanshang3 image:Get_Normal"/>
+            <Property Name="HoverImage" Value="set:Xuanshang3 image:Get_Hover"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Xichunchi_Guide_Reward_Clicked(7);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward7_RedDot">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward7_Pic1">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:Receved"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward7_Pic2">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,53.000000}}"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:40"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward8">
+          <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,219.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward8_BasicItem1">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward8_BasicItem2">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-15.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward8_BasicItem3">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward8_Btn1">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="PushedImage" Value="set:Xuanshang3 image:Get_Pushed"/>
+            <Property Name="NormalImage" Value="set:Xuanshang3 image:Get_Normal"/>
+            <Property Name="HoverImage" Value="set:Xuanshang3 image:Get_Hover"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Xichunchi_Guide_Reward_Clicked(8);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward8_RedDot">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward8_Pic1">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:Receved"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward8_Pic2">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,53.000000}}"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:50"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward9">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,348.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward9_BasicItem1">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward9_BasicItem2">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward9_Btn1">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="PushedImage" Value="set:Xuanshang3 image:Get_Pushed"/>
+            <Property Name="NormalImage" Value="set:Xuanshang3 image:Get_Normal"/>
+            <Property Name="HoverImage" Value="set:Xuanshang3 image:Get_Hover"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Xichunchi_Guide_Reward_Clicked(9);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward9_RedDot">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward9_Pic1">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:Receved"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward9_Pic2">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,53.000000}}"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:60"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Xichunchi_Guide_Reward10">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,440.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward10_BasicItem1">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="Xichunchi_Guide_Reward10_BasicItem2">
+            <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward10_Btn1">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="PushedImage" Value="set:Xuanshang3 image:Get_Pushed"/>
+            <Property Name="NormalImage" Value="set:Xuanshang3 image:Get_Normal"/>
+            <Property Name="HoverImage" Value="set:Xuanshang3 image:Get_Hover"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Xichunchi_Guide_Reward_Clicked(10);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward10_RedDot">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward10_Pic1">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.500000},{0.000000,50.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:Receved"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Xichunchi_Guide_Reward10_Pic2">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,53.000000}}"/>
+            <Property Name="Image" Value="set:Xuanshang3 image:70"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Xichunchi_Guide_ServerProgress_Text2">
+        <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,27.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-298.000000},{0.000000,474.000000}}"/>
+        <Property Name="Tooltip" Value="#{FWQJD_210114_24}"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        <Property Name="Text" Value="#{FWQJD_210114_23}"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Xichunchi_Guide_ServerProgress_Text">
+        <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{0.000000,27.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-288.000000},{0.000000,497.000000}}"/>
+        <Property Name="Tooltip" Value="#{FWQJD_210114_24}"/>
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        <Property Name="Text" Value="9999999"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward_BtnNext">
+        <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-198.000000},{0.000000,483.000000}}"/>
+        <Property Name="PushedImage" Value="set:Xuanshang3  image:ArrowL_Pushed"/>
+        <Property Name="NormalImage" Value="set:Xuanshang3  image:ArrowL_Normal"/>
+        <Property Name="HoverImage" Value="set:Xuanshang3  image:ArrowL_Hover"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="Xichunchi_Guide_PageClick(1);"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward_BtnPre">
+        <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,354.000000},{0.000000,483.000000}}"/>
+        <Property Name="PushedImage" Value="set:Xuanshang3  image:ArrowR_Pushed"/>
+        <Property Name="NormalImage" Value="set:Xuanshang3  image:ArrowR_Normal"/>
+        <Property Name="HoverImage" Value="set:Xuanshang3  image:ArrowR_Hover"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="Xichunchi_Guide_PageClick(2);"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Xichunchi_Guide_Reward_Btn_Help">
+        <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-139.000000},{1.000000,-137.000000}}"/>
+        <Property Name="PushedImage" Value="set:CommonFrame36 image:ButtonHelpNew_Pushed"/>
+        <Property Name="NormalImage" Value="set:CommonFrame36 image:ButtonHelpNew_Normal"/>
+        <Property Name="HoverImage" Value="set:CommonFrame36 image:ButtonHelpNew_Hover"/>
+        <Property Name="DisabledImage" Value="set:CommonFrame36 image:ButtonHelpNew_Disabled"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="Xichunchi_Guide_Description_Clicked()"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

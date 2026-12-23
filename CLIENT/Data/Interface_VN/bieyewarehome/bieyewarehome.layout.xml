@@ -1,0 +1,207 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame5" Name="BieYeWarehomeFrame">
+		<Property Name="UnifiedSize" Value="{{0.000000,761.000000},{0.000000,544.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-417.000000},{0.500000,-301.000000}}"/>
+    <Event Name="Hidden" Function="BieYeWarehome_OnHiden()"/>
+    <Window Type="TLBB_DragTitle" Name="BieYeWarehome_Title">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="DragTarget" Value="BieYeWarehomeFrame" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="Text" Value="#{JJHC_160620_67}"/>
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="VertFormatting" Value="VertCentred"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="BieYeWarehome_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="BieYeWarehome_Close();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="BieYeWarehome_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-38.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,31.000000}}"/>
+      <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeWarehome_Button01">
+				<Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Property Name="Text" Value="#{JJHC_160620_115}"/>
+        <Event Name="Clicked" Function="BieYeWarehome_OnChoice(0);" />
+      </Window>
+      <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeWarehome_Button02">
+				<Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,126.000000},{0.000000,5.000000}}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Property Name="Text" Value="#{JJHC_160620_116}"/>
+        <Event Name="Clicked" Function="BieYeWarehome_OnChoice(1);" />
+      </Window>
+      <Window Type="TLBB_HLine" Name="BieYeWarehome_Line">
+        <Property Name="UnifiedSize" Value="{{1.000000,1.000000},{0.000000,4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,29.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeWarehome_Explain">
+				<Property Name="UnifiedSize" Value="{{1.000000,-237.000000},{1.000000,-290.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,234.000000},{0.000000,35.000000}}"/>
+        <Property Name="Text" Value="#{JJHC_160620_113}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="BieYeWarehome_ListContent_Lace">
+				<Property Name="UnifiedSize" Value="{{0.000000,231.000000},{0.000000,408.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,33.000000}}"/>
+        <Window Type="TLBB_Frame_Lace1" Name="BieYeWarehome_ListContent_title_Lace">
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,1.000000},{0.000000,30.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="BieYeWarehome_ListContent_title">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+            <Property Name="Text" Value="#{JJHC_160620_117}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_AchievementWindow" Name="BieYeWarehome_ListContent">
+					<Property Name="UnifiedSize" Value="{{0.000000,228.000000},{0.000000,380.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-381.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="ElementLClick" Function="BieYeWarehome_ListContentItemClick();"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="BieYeWarehome1">
+				<Property Name="UnifiedSize" Value="{{1.000000,-236.000000},{0.000000,230.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{0.000000,250.000000}}"/>
+        <Window Type="DefaultWindow" Name="BieYeWarehome1_Lace">
+          <Property Name="UnifiedSize" Value="{{1.000000,-1.000000},{0.000000,120.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,25.000000}}"/>
+          <Window Type="DefaultWindow" Name="BieYeWarehome_Item_Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,260.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-140.000000},{0.000000,4.000000}}"/>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeWarehome_Item_Name_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-36.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{JJHC_160620_112}" />
+              <Property Name="HorzFormatting" Value="LeftAligned" />
+              <Property Name="VertFormatting" Value="VertCentred" />
+              <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeWarehome_Item">
+              <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-36.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="BieYeWarehome_Item_Frame_Button">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,382.000000},{0.000000,8.000000}}"/>
+            <Property Name="PushedImage" Value="set:Button7 image:Jian_Pushed"/>
+            <Property Name="NormalImage" Value="set:Button7 image:Jian_Normal"/>
+            <Property Name="HoverImage" Value="set:Button7 image:Jian_Hover"/>
+            <Property Name="Tooltip" Value="#{JJHC_160620_188}"/>
+            <Event Name="Clicked" Function="BieYeWarehome_Show();" />     
+          </Window>
+          <Window Type="DefaultWindow" Name="BieYeWarehome1_Item_Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,260.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-140.000000},{0.000000,70.000000}}"/>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeWarehome1_Item_Name_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-36.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{JJHC_160620_23}" />
+              <Property Name="HorzFormatting" Value="LeftAligned" />
+              <Property Name="VertFormatting" Value="VertCentred" />
+              <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeWarehome1_Item">
+              <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-36.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="BieYeWarehome1_Amount">
+              <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,15.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-33.000000},{0.000000,20.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned" />
+              <Property Name="VertFormatting" Value="VertCentred" />
+              <Property Name="RiseOnClick" Value="False" />
+              <Property Name="Text" Value="1/99" />
+              <Property Name="MouseMoveHollow" Value="True" />
+              <Property Name="MouseHollow" Value="True" />
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeWarehome_DemandMoney_Text">
+					<Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.000000,22.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{1.000000,-69.000000}}"/>
+          <Property Name="Text" Value="#{JJHC_160620_25}" />
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_Money" Name="BieYeWarehome_DemandMoney">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+            <Property Name="MoneyNumber" Value="0" />
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="AlignFix" Value="True" />
+            <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+            <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+            <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeWarehome_CurrentlyJiaozi_Text">
+          <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{1.000000,-47.000000}}"/>
+          <Property Name="Text" Value="#{JJHC_160620_26}" />
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_Money" Name="BieYeWarehome_CurrentlyJiaozi">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+            <Property Name="MoneyNumber" Value="0" />
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="AlignFix" Value="True" />
+            <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+            <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+            <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeWarehome_CurrentlyMoney_Text">
+					<Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.000000,22.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{1.000000,-25.000000}}"/>
+          <Property Name="Text" Value="#{JJHC_160620_27}" />
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_Money" Name="BieYeWarehome_CurrentlyMoney">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+            <Property Name="MoneyNumber" Value="0" />
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="AlignFix" Value="True" />
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="BieYeWarehome_Lace">
+        <Property Name="UnifiedSize" Value="{{0.000000,361.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-361.000000},{1.000000,-25.000000}}"/>
+        <Window Type="TLBB_ButtonCommon" Name="BieYeWarehome_OK">
+					<Property Name="UnifiedSize" Value="{{0.000000,67.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{1.000000,-130.000000},{1.000000,-22.000000}}"/>
+          <Property Name="Text" Value="#{JJHC_160620_30}" />
+          <Event Name="Clicked" Function="BieYeWarehome_HeCheng();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="BieYeWarehome_Cancel">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{1.000000,-22.000000}}"/>
+          <Property Name="Text" Value="#{JJHC_160620_31}" />
+          <Event Name="Clicked" Function="BieYeWarehome_Close();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="BieYeWarehome_OneKey">
+					<Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{1.000000,-235.000000},{1.000000,-22.000000}}"/>
+          <Property Name="Text" Value="#{JJHC_160620_199}" />
+          <Property Name="Tooltip" Value="#{JJHC_160620_207}"/>
+          <Event Name="Clicked" Function="BieYeWarehome_OneKey_HeCheng();" />
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

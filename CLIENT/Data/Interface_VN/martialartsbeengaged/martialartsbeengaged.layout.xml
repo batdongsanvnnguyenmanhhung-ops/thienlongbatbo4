@@ -1,0 +1,62 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame7" Name="MartialArtsBeEngaged_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,525.000000},{0.000000,303.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-243.000000},{0.500000,-173.000000}}"/>
+    <Property Name="AlwaysOnTop" Value="True" />
+    <Window Type="TLBB_ButtonNULL" Name="MartialArtsBeEngaged_Frame_Mini">
+      <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,18.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-61.000000},{0.000000,16.000000}}"/>
+      <Property Name="PushedImage" Value="set:Button8 image:Changebtn_Pushed"/>
+      <Property Name="NormalImage" Value="set:Button8 image:Changebtn_Normal"/>
+      <Property Name="HoverImage" Value="set:Button8 image:Changebtn_Hover"/>
+      <Property Name="DisabledImage" Value="set:Button8 image:Changebtn_Disabled"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+	   <Event Name="Clicked" Function="MartialArtsBeEngaged_OnShowMiniUI()"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="MartialArtsBeEngaged_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-10.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,2.000000}}"/>
+      <Window Type="TLBB_DragTitle" Name="MartialArtsBeEngaged_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-110.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,55.000000},{0.000000,9.000000}}"/>
+        <Property Name="DragTarget" Value="MartialArtsBeEngaged_Frame"/>
+        <Property Name="Text" Value="#{BWZQ_160623_179}"/>
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+        <Property Name="Font" Value="YouYuan9.75"/>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="MartialArtsBeEngaged_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,-64.000000},{0.000000,217.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,32.000000},{0.000000,47.000000}}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        <Property Name="Text" Value="#{BWZQ_160623_180}"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="MartialArtsBeEngaged_StopWatchText">
+        <Property Name="UnifiedSize" Value="{{1.000000,-302.000000},{0.000000,21.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{1.000000,-22.000000}}"/>
+        <Window Type="TLBB_StopWatch" Name="MartialArtsBeEngaged_StopWatch">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="MouseHollow" Value="true" />
+          <Property Name="TextColor" Value="FF00FFFF"/>
+          <Property Name="Text" Value="00:00"/>
+          <Event Name="ReachedZero" Function="MartialArtsBeEngaged_ReachZero();" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon7" Name="MartialArtsBeEngaged_OK">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-152.000000},{1.000000,-23.000000}}"/>
+        <Property Name="Text" Value="#{BWZQ_160623_181}"/>
+        <Event Name="Clicked" Function="MartialArtsBeEngaged_EngageOK(1);"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon7" Name="MartialArtsBeEngaged_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-92.000000},{1.000000,-23.000000}}"/>
+        <Property Name="Text" Value="#{BWZQ_160623_182}"/>
+        <Event Name="Clicked" Function="MartialArtsBeEngaged_EngageOK(0);"/>
+      </Window>
+    </Window>
+   </Window>
+</GUILayout>

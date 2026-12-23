@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="NewExterior_PlanSetting_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,350.000000},{0.000000,100.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-140.000000},{0.500000,-50.000000}}"/>
+    <Event Name="Hidden" Function="NewExterior_PlanSetting_OnHidden()"/>
+    <Window Type="TLBB_DragTitle" Name="NewExterior_PlanSetting_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,-3.000000}}"/>      
+      <Property Name="DragTarget" Value="NewExterior_PlanSetting_Frame" />
+      <Property Name="Text" Value="#{方案名称设置}" />
+      <Property Name="Font" Value="YouYuan9.75" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="NewExterior_PlanSetting_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-24.000000},{0.000000,4.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="NewExterior_PlanSetting_CloseClick()" />
+    </Window>
+    <Window Type="TLBB_MainFrame18" Name="NewExterior_PlanSetting_ClientBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="TLBB_Frame_Lace62" Name="NewExterior_PlanSetting_BK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{1.000000,-26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,19.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="NewExterior_PlanSetting_BKImg">
+          <Property Name="UnifiedSize" Value="{{0.000000,540.000000},{0.000000,290.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,-199.000000},{1.000000,-283.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:GuanShanHai01 image:Q1_BK1"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace64" Name="NewExterior_PlanSetting_ClientHline">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,16.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="NewExterior_PlanSetting_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+        <Window Type="TLBB_SimpleTextFrame" Name="NewExterior_PlanSetting_Name">
+          <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,8.000000}}"/>
+          <Property Name="Text" Value="#{SZDP_230509_08}"/>
+          <Window Type="TLBB_SimpleText" Name="NewExterior_PlanSetting_Price_NameText">
+            <Property Name="UnifiedSize" Value="{{1.000000,-186.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,186.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+            <Property Name="Text" Value="#{SZDP_230509_09}"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="NewExterior_PlanSetting_NewName">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,36.000000}}"/>
+          <Property Name="Text" Value="#{SZDP_230509_10}"/>
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="NewExterior_PlanSetting_InputName">
+          <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,160.000000},{0.000000,34.000000}}"/>
+          <Property Name="Text" Value="请输入新方案名"/>
+          <Property Name="MaxTextLength" Value="14"/>
+          <Event Name="TextChanged" Function=""/>
+		  <Event Name="MouseClick" Function="NewExterior_PlanSetting_OnMouseClick()"/>
+        </Window>
+        <Window Type="TLBB_GuiShiButton02" Name="NewExterior_PlanSetting_OK">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-56.000000},{0.000000,34.000000}}"/>
+          <Property Name="Text" Value="#{SZDP_230509_11}"/>
+          <Event Name="Clicked" Function="NewExterior_PlanSetting_ClickOK()"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

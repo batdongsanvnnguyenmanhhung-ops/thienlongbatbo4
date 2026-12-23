@@ -1,0 +1,96 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="Blockade_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,300.000000},{0.000000,180.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.000000,279.000000},{0.000000,164.000000}}"/>
+    <Property Name="AttachEnabled" Value="False"/>
+    <Event Name="Hidden" Function="Blockade_Close();"/>
+    <Window Type="TLBB_DragTitle" Name="Blockade_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="DragTarget" Value="Blockade_Frame"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="Blockade_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="Blockade_Close();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="Blockade_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-63.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Window Type="TLBB_SimpleText" Name="Blockade_info1">
+		<Property Name="UnifiedSize" Value="{{1.000000,-178.000000},{0.000000,35.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,66.000000}}"/>
+        <Property Name="Text" Value=""/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Blockade_Bk4">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,30.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_ButtonCheck" Name="Blockade_FengTingA">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-6.000000}}"/>
+          <Property Name="CheckMode" Value="0"/>
+          <Property Name="Tooltip" Value="#{}"/>
+          <Event Name="MouseButtonUp" Function="Blockade_CheckClicked(0)" /> 
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Blockade_querengoumaiBind_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,19.000000},{0.000000,7.000000}}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned"/>
+          <Property Name="Text" Value="#{RRFT_160805_1}"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheck" Name="Blockade_FengTingC">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{0.500000,-6.000000}}"/>
+          <Property Name="CheckMode" Value="0"/>
+          <Property Name="Tooltip" Value="#{}"/>
+          <Event Name="MouseButtonUp" Function="Blockade_CheckClicked(1)" /> 
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Blockade_querenzhifuBind_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,149.000000},{0.000000,7.000000}}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned"/>
+          <Property Name="Text" Value="#{RRFT_160805_2}"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Blockade_info">
+		<Property Name="UnifiedSize" Value="{{1.000000,-178.000000},{0.000000,35.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,66.000000}}"/>
+        <Property Name="Text" Value="#{FTXX_150702_1}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_ComboList" Name="Blockade_List">
+        <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-24.000000},{0.000000,66.000000}}"/>
+        <Event Name="ListSelectionAccepted" Function="Blockade_LineChanged();" />
+      </Window>
+      <Window Type="TLBB_EditBoxNormal" Name="Blockade_Input">
+        <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,119.000000},{0.000000,93.000000}}"/>
+        <Property Name="MaxTextLength" Value="20" />
+        <Property Name="Text" value="01234567890123456789" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_Frame_Lace5" Name="Blockade_Blank">
+      <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,151.000000}}"/>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="Blockade_OK">
+      <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-107.000000},{0.000000,151.000000}}"/>
+      <Property Name="Text" Value="#{INTERFACE_XML_557}"/>
+      <Event Name="Clicked" Function="Blockade_OK();" />
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="Blockade_Cancel">
+      <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-58.000000},{0.000000,151.000000}}"/>
+      <Property Name="Text" Value="#{INTERFACE_XML_542}"/>
+      <Event Name="Clicked" Function="Blockade_Close();" />
+    </Window>
+  </Window>
+</GUILayout>

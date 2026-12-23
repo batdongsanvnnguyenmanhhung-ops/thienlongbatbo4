@@ -1,0 +1,428 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="DefaultWindow" Name="Chat_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,320.000000},{0.000000,310.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-380.000000}}"/>
+		<Property Name="MouseRButtonHollow" Value="True"/>
+		<Property Name="MouseLButtonHollow" Value="True"/>
+		<Property Name="MouseHollow" Value="True"/>
+		<Window Type="DefaultWindow" Name="Chat_Frame_Hover">
+			<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-112.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,112.000000}}"/>
+			<Property Name="MouseRButtonHollow" Value="True"/>
+			<Property Name="MouseLButtonHollow" Value="True"/>
+			<Property Name="MouseHollow" Value="True"/>
+			<Property Name="AlwaysOnTop" Value="True"/>
+			<Event Name="MouseLeave" Function="ChatFrame_MouseLeave()"/>
+			<Event Name="MouseEnter" Function="ChatFrame_MouseEnter()"/>
+		</Window>
+		<Window Type="DefaultWindow" Name="Chat_CheckBox_Frame">
+			<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,112.000000}}"/>
+			<Property Name="MouseRButtonHollow" Value="True"/>
+			<Property Name="MouseLButtonHollow" Value="True"/>
+			<Window Type="TLBB_ButtonCheckForChatPage" Name="Chat_SystemChk">
+				<Property Name="UnifiedSize" Value="{{0.000000,40.000000},{1.000000,0.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{INTERFACE_XML_893}"/>
+				<Property Name="Selected" Value="True"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="Clicked" Function="Chat_ChangeTabIndex(0);"/>
+				<Event Name="CaptureLost" Function="Chat_OnTabCaptureLost(0)"/>
+			</Window>
+			<Window Type="TLBB_ButtonCheckForChatPage" Name="Chat_CommonChk">
+				<Property Name="UnifiedSize" Value="{{0.000000,40.000000},{1.000000,0.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{INTERFACE_XML_734}"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="Clicked" Function="Chat_ChangeTabIndex(1);"/>
+				<Event Name="CaptureLost" Function="Chat_OnTabCaptureLost(1)"/>
+			</Window>
+			<Window Type="TLBB_ButtonCheckForChatPage" Name="Chat_SelfChk">
+				<Property Name="UnifiedSize" Value="{{0.000000,40.000000},{1.000000,0.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{INTERFACE_XML_280}"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="Clicked" Function="Chat_ChangeTabIndex(2);"/>
+				<Event Name="CaptureLost" Function="Chat_OnTabCaptureLost(2)"/>
+			</Window>
+			<Window Type="TLBB_ButtonCheckForChatPage" Name="Chat_City">
+				<Property Name="UnifiedSize" Value="{{0.000000,40.000000},{1.000000,0.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{INTERFACE_XML_280}"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="Clicked" Function="Chat_ChangeTabIndex(3);"/>
+				<Event Name="CaptureLost" Function="Chat_OnTabCaptureLost(3)"/>
+				<Window Type="TLBB_Animate" Name="Chat_City_Flash">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Animate" Value=""/>
+					<Property Name="AlwaysOnTop" Value="True"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_ButtonCheckForChatPage" Name="Chat_CreateChk1">
+				<Property Name="Visible" Value="True"/>
+				<Property Name="UnifiedSize" Value="{{0.000000,40.000000},{1.000000,0.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,160.000000},{0.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{ZZDY_130131_85}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="MouseRClick" Function="Chat_DestoryTabIndex(4);"/>
+				<Event Name="Clicked" Function="Chat_ChangeTabIndex(4);"/>
+				<Event Name="CaptureLost" Function="Chat_OnTabCaptureLost(4)"/>
+			</Window>
+      <Window Type="TLBB_ButtonCheckForChatPage" Name="Chat_JiangHu">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{XZLT_240829_1}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="MouseRClick" Function="Chat_DestoryTabIndex(5);"/>
+        <Event Name="Clicked" Function="Chat_ChangeTabIndex(5);"/>
+        <Event Name="CaptureLost" Function="Chat_OnTabCaptureLost(5)"/>
+      </Window>
+			<Window Type="TLBB_ButtonCheckForChatPage" Name="Chat_CreateChk2">
+				<Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,240.000000},{0.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{INTERFACE_XML_889}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="MouseRClick" Function="Chat_DestoryTabIndex(6);"/>
+				<Event Name="Clicked" Function="Chat_ChangeTabIndex(6);"/>
+				<Event Name="CaptureLost" Function="Chat_OnTabCaptureLost(6)"/>
+			</Window>
+			<Window Type="TLBB_ButtonCheckForChatPage" Name="Chat_CreateChk3">
+				<Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{INTERFACE_XML_890}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="MouseRClick" Function="Chat_DestoryTabIndex(7);"/>
+				<Event Name="Clicked" Function="Chat_ChangeTabIndex(7);"/>
+				<Event Name="CaptureLost" Function="Chat_OnTabCaptureLost(7)"/>
+			</Window>
+		</Window>
+		<Window Type="TLBB_ChatFrame" Name="Chat_Frame_HistoryFrame">
+			<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-174.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,132.000000}}"/>
+			<Property Name="RiseOnClick" Value="False"/>
+			<Window Type="TLBB_ChatHistory" Name="Chat_Frame_History">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="ChatBoardNumber" Value="60"/>
+				<Property Name="BoardKillTimer" Value="5"/>
+			</Window>
+			<Window Type="TLBB_ButtonCorner" Name="Chat_Chat_ScaleBtn">
+				<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-12.000000},{0.000000,0.000000}}"/>
+				<Property Name="Visible" Value="True"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Property Name="DragTarget" Value="Chat_Frame" />
+				<Property Name="DragMode" Value="1" />
+				<Property Name="TargetSizeLimited" Value="True" />
+				<Property Name="PushedImage" Value="set:Button12 image:ChatFramBtn_Pushed"/>
+				<Property Name="NormalImage" Value="set:Button12 image:ChatFramBtn_Normal"/>
+				<Property Name="HoverImage" Value="set:Button12 image:ChatFramBtn_Hover"/>
+				<Property Name="DisabledImage" Value="set:Button12 image:ChatFramBtn_Normal"/>
+			</Window>
+		</Window>
+		<Window Type="TLBB_ChatFrame" Name="Chat_Frame_FenpingFrame">
+			<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,108.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-127.000000}}"/>
+			<Property Name="RiseOnClick" Value="False"/>
+			<Window Type="TLBB_ChatFenping" Name="Chat_Frame_Fenping">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="ChatBoardNumber" Value="60"/>
+				<Property Name="BoardKillTimer" Value="5"/>
+				<Event Name="FenpingHeightUp" Function="ChatFrame_MoveCtl_Fenping(1);"/>
+			</Window>
+		</Window>
+		<Window Type="DefaultWindow" Name="Chat_Button_ChatFrame">
+			<Property Name="UnifiedSize" Value="{{0.000000,238.000000},{0.000000,19.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-40.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="true"/>
+			<Window Type="DefaultWindow" Name="Chat_Button_Chat">
+				<Property Name="UnifiedSize" Value="{{0.000000,234.000000},{0.000000,17.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,1.000000}}"/>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_IME">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_656}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnE_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnE_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnE_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnE_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_extendRegionTest();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_LetterColor">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_714}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnA_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnA_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnA_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnA_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_SelectTextColor();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_Face">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,36.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_144}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnFace_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnFace_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnFace_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnFace_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_SelectFaceMotion();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_Action">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,54.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_254}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnRun_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnRun_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnRun_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnRun_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_ChatMood();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="ChatFrame_Save_Reduce">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_140}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnSave_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnSave_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnSave_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnSave_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_SaveTabTalkHistory();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_Screen">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{ZDJB_161013_04}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnClose_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnClose_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnClose_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnClose_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_PingBi();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_User">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,108.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_884}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnEdit_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnEdit_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnEdit_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnEdit_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_CreateTab();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_Config">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,144.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_488}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnRepair_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnRepair_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnRepair_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnRepair_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_ConfigTab();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_Extend">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,162.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_416}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnAdd_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnAdd_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnAdd_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnAdd_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_AskFrameSizeUP();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_Reduce">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_670}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnSub_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnSub_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnSub_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnSub_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_AskFrameSizeDown();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_AddWidth">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,198.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_1051}"/>
+					<Property Name="PushedImage" Value="set:Button7 image:BtnAddWidth_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button7 image:BtnAddWidth_Normal"/>
+					<Property Name="HoverImage" Value="set:Button7 image:BtnAddWidth_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button7 image:BtnAddWidth_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_AskFrameWidthUP();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_SubWidth">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,216.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_1052}"/>
+					<Property Name="PushedImage" Value="set:Button7 image:BtnSubWidth_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button7 image:BtnSubWidth_Normal"/>
+					<Property Name="HoverImage" Value="set:Button7 image:BtnSubWidth_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button7 image:BtnSubWidth_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_AskFrameWidthDown();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_Fenping">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,126.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{LTFP_091016_1}"/>
+					<Property Name="PushedImage" Value="set:MessageBall image:FenpingSet_Pushed"/>
+					<Property Name="NormalImage" Value="set:MessageBall image:FenpingSet_Normal"/>
+					<Property Name="HoverImage" Value="set:MessageBall image:FenpingSet_Hover"/>
+					<Property Name="DisabledImage" Value="set:MessageBall image:FenpingSet_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_Open_Fenping_Config();"/>
+				</Window>
+			</Window>
+		</Window>
+		<Window Type="TLBB_Frame_Lace10" Name="Chat_ToolBar">
+			<Property Name="UnifiedSize" Value="{{1.000000,-21.000000},{0.000000,22.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-22.000000}}"/>
+			<Window Type="TLBB_EditBoxInput" Name="Chat_EditBox">
+				<Property Name="UnifiedSize" Value="{{1.000000,-38.000000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,21.000000},{0.000000,0.000000}}"/>
+				<Property Name="MaxTextLength" Value="255"/>
+				<Event Name="TextAccepted" Function="ChatFrame_TextAccepted();"/>
+				<Event Name="ItemelementJoinFailure" Function="ChatFrame_JoinItemElementFailure();"/>
+				<Event Name="ItemElementFull" Function="ChatFrame_ItemElementFull();"/>
+			</Window>
+			<Window Type="DefaultWindow" Name="Chat_Button_LeftFrame">
+				<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,2.000000}}"/>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_ChannelSelecter">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_491}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnNearBy_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnNearBy_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnNearBy_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnNearBy_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_ChannelSelect();"/>
+				</Window>
+			</Window>
+			<Window Type="DefaultWindow" Name="Chat_Button_RightFrame">
+				<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-17.000000},{0.000000,1.000000}}"/>
+				<Window Type="TLBB_ButtonNULL" Name="Chat_EditEnter">
+					<Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+					<Property Name="PushedImage" Value="set:Button2 image:BtnBack_Pushed"/>
+					<Property Name="NormalImage" Value="set:Button2 image:BtnBack_Normal"/>
+					<Property Name="HoverImage" Value="set:Button2 image:BtnBack_Hover"/>
+					<Property Name="DisabledImage" Value="set:Button2 image:BtnBack_Disable"/>
+					<Event Name="Clicked" Function="ChatFrame_TextAccepted();"/>
+				</Window>
+			</Window>
+		</Window>
+		<Window Type="TLBB_ButtonNULL" Name="Chat_Chat_SpeakerBtn">
+				<Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-22.000000},{1.000000,-22.000000}}"/>
+				<Property Name="Tooltip" Value="#{INTERFACE_XML_1038}"/>
+				<Property Name="PushedImage" Value="set:CommonFrame6 image:Xiaolaba_Pushed"/>
+				<Property Name="NormalImage" Value="set:CommonFrame6 image:Xiaolaba_Normal"/>
+				<Property Name="HoverImage" Value="set:CommonFrame6 image:Xiaolaba_Hover"/>
+				<Property Name="DisabledImage" Value="set:CommonFrame6 image:Xiaolaba_Normal"/>
+				<Event Name="Clicked" Function="ChatFrame_OpenSpeakerBox();"/>
+			</Window>
+		<Window Type="DefaultWindow" Name="Chat_Frame_ChannelFrame">
+			<Property Name="Visible" Value="False"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+			<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+			<Event Name="MouseButtonDown" Function="Chat_Frame_ChannelFrame:Hide();"/>
+			<Window Type="TLBB_ChatChannel" Name="Chat_Frame_Channel">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+				<Property Name="ItemSize" Value="w:186.000000 h:22.000000"/>
+        <Property Name="DelButtonSize" Value="w:14.000000 h:14.000000"/>
+				<Property Name="HoverColor" Value="00B32771"/>
+				<Property Name="AutoResizeEnabled" Value="True" />
+				<Property Name="HoverChannelBkg" Value="set:CommonFrame image:CommonEditBoxBK"/>
+				<Property Name="ChannelBkg" Value="dir:CommonFrame set:Chat image:CommonEditBoxBK"/>
+				<Event Name="MouseClick" Function="ChatFrame_ChannelListSelect();"/>
+				<Event Name="DelButtonClick" Function="ChatFrame_ChannelListDel();"/>
+			</Window>
+		</Window>
+		<Window Type="DefaultWindow" Name="Chat_ChatSpeaker">
+			<Property Name="UnifiedSize" Value="{{0.000000,320.000000},{0.000000,112.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+			<Property Name="MouseRButtonHollow" Value="True"/>
+			<Property Name="MouseMoveHollow" Value="True"/>
+			<Property Name="MouseLButtonHollow" Value="True"/>
+			<Property Name="MouseHollow" Value="True"/>
+			<Property Name="AlwaysOnTop" Value="True"/>
+			<Window Type="TLBB_StarWindow" Name="Chat_ChatSpeaker_StarWindow2">
+				<Property Name="VertFormatting" Value="BottomAligned"/>
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+				<Property Name="MouseHollow" Value="True" />
+				<Property Name="MouseMoveHollow" Value="True" />
+				<Property Name="MouseLButtonHollow" Value="True" />
+				<Property Name="MouseRButtonHollow" Value="True" />
+				<Property Name="VertFormatting" Value="BottomAligned" />
+				<Property Name="Life" Value="30000" />
+				
+				<Property Name="StarElement" Value="key:SizeScale value:min:1,max:1" />
+				<Property Name="StarElement" Value="key:SpeedXScale value:min:0,max:0" />
+				<Property Name="StarElement" Value="key:SpeedYScale value:min:100,max:100" />
+				<Property Name="StarElement" Value="key:AccelerateXScale value:min:0,max:0" />
+				<Property Name="StarElement" Value="key:AccelerateYScale value:min:0,max:0" />
+
+				<Property Name="StarElement" Value="key:Size value:min:20,max:30" />
+				<Property Name="StarElement" Value="key:SizeSpeed value:min:0,max:0" />
+				<Property Name="StarElement" Value="key:MaxLife value:min:500,max:500" />
+				<Property Name="StarElement" Value="key:Animate value:LittleStar2" />
+
+				<Property Name="StarBuilder" Value="key:MetricsMode value:Absolute" />
+				<Property Name="StarBuilder" Value="key:EndPos value:x:600,y:65" />
+				<Property Name="StarBuilder" Value="key:StartPos value:x:0,y:65" />
+				<Property Name="StarBuilder" Value="key:BuilderSize value:w:65,h:250" />
+				<Property Name="StarBuilder" Value="key:Life value:3000" />
+				<Property Name="StarBuilder" Value="key:TailNumber value:100" />
+				<Property Name="StarBuilder" Value="key:ClipperOpen value:false" />
+				<Property Name="StarBuilder" Value="key:TailOpen value:true" />
+			</Window>
+			<Window Type="TLBB_StarWindow" Name="Chat_ChatSpeaker_StarWindow">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+				<Property Name="MouseHollow" Value="True" />
+				<Property Name="MouseMoveHollow" Value="True" />
+				<Property Name="MouseLButtonHollow" Value="True" />
+				<Property Name="MouseRButtonHollow" Value="True" />
+				<Property Name="VertFormatting" Value="TopAligned" />
+				<Property Name="BackgroundLeft" Value="set:stall01 image:tusu.gif_00" />
+				<Property Name="Background" Value="set:stall01 image:tusu.gif_02" />
+				<Property Name="BackgroundRight" Value="set:stall01 image:tusu.gif_01" />
+				<Property Name="StarElement" Value="key:SizeScale value:min:1,max:1" />
+				<Property Name="StarElement" Value="key:SpeedXScale value:min:100,max:200" />
+				<Property Name="StarElement" Value="key:SpeedYScale value:min:0,max:0" />
+				<Property Name="StarElement" Value="key:AccelerateXScale value:min:0,max:0" />
+				<Property Name="StarElement" Value="key:AccelerateYScale value:min:0,max:0" />
+				<Property Name="StarElement" Value="key:Size value:min:10,max:20" />
+				<Property Name="StarElement" Value="key:SizeSpeed value:min:0,max:0" />
+				<Property Name="StarElement" Value="key:MaxLife value:min:500,max:500" />
+				<Property Name="StarElement" Value="key:Animate value:LittleStar" />
+				<Property Name="StarBuilder" Value="key:MetricsMode value:Absolute" />
+				<Property Name="StarBuilder" Value="key:EndPos value:x:600,y:20" />
+				<Property Name="StarBuilder" Value="key:StartPos value:x:0,y:20" />
+				<Property Name="StarBuilder" Value="key:BuilderSize value:w:20,h:58" />
+				<Property Name="StarBuilder" Value="key:AnimateSize value:w:182,h:58" />
+				<Property Name="StarBuilder" Value="key:Life value:3000" />
+				<Property Name="StarBuilder" Value="key:Number value:100" />
+				<Property Name="StarBuilder" Value="key:TailNumber value:50" />
+				<Property Name="StarBuilder" Value="key:ClipperOpen value:true" />
+				<Property Name="StarBuilder" Value="key:TailOpen value:false" />
+				<Property Name="Life" Value="30000" />
+				<Property Name="AlwaysOnTop" Value="true" />
+				<Event Name="NameLClick" Function="Chat_ChatSpeaker_NameLClick()" />
+				<Event Name="NameRClick" Function="Chat_ChatSpeaker_NameRClick()" />
+				<Event Name="Hidden" Function="Talk:HideContexMenu4Speaker();" />
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

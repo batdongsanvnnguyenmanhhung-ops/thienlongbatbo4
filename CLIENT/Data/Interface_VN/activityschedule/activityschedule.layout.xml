@@ -1,0 +1,431 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame2" Name="ActivitySchedule_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,760.000000},{0.0000000,480.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-380.000000},{0.500000,-240.000000}}"/>
+        <Window Type="TLBB_DragTitle" Name="ActivitySchedule_DragTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,4.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="Text" Value="#{活动日程}" />
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="DragTarget" Value="ActivitySchedule_Frame" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="ActivitySchedule_Close">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+            <Event Name="Clicked" Function="ActivitySchedule_OnHiden();"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="ActivitySchedule_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,30.000000}}"/>
+            <Window Type="DefaultWindow" Name="ActivitySchedule_PageButtonClient">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,26.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_ButtonFenYe2" Name="ActivitySchedule_PageButton1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-20.000000}}"/>
+                    <Property Name="Text" Value="#{江湖}"/>
+                    <Property Name="CheckMode" Value="1"/>
+                    <Property Name="Selected" Value="True"/>
+                </Window>
+                <Window Type="TLBB_ButtonFenYe2" Name="ActivitySchedule_PageButton2">
+                    <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{1.000000,-20.000000}}"/>
+                    <Property Name="Text" Value="#{副本}"/>
+                    <Property Name="CheckMode" Value="1"/>
+                </Window>
+                <Window Type="TLBB_ButtonFenYe2" Name="ActivitySchedule_PageButton3">
+                    <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,192.000000},{1.000000,-20.000000}}"/>
+                    <Property Name="Text" Value="#{帮派}"/>
+                    <Property Name="CheckMode" Value="1"/>
+                </Window>
+                <Window Type="TLBB_ButtonFenYe2" Name="ActivitySchedule_PageButton4">
+                    <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{1.000000,-20.000000}}"/>
+                    <Property Name="Text" Value="#{纷争}"/>
+                    <Property Name="CheckMode" Value="1"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_Frame_Lace2" Name="ActivitySchedule_PageClient">
+                <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-100.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,26.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_Frame_Lace2" Name="ActivitySchedule_ItemClient">
+                    <Property Name="UnifiedSize" Value="{{0.000000,490.000000},{1.000000,-4.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="TLBB_NotSuperList" Name="ActivitySchedule_ItemList">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,4.000000}}"/>
+                        <Window Type="TLBB_NotSuperListItemCommon3" Name="ActivitySchedule_ItemFrame">
+                            <Property Name="UnifiedSize" Value="{{0.000000,234.000000},{0.000000,76.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,4.000000}}"/>
+                            <Window Type="TLBB_Frame_Lace2" Name="ActivitySchedule_ItemBK">
+                                <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,72.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                                <Window Type="TLBB_Frame_Lace49" Name="ActivitySchedule_ItemTitleBK">
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-1.000000},{0.000000,22.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_Item_Title">
+                                        <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{1.000000,0.000000}}"/>
+                                        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+                                        <Property Name="Text" Value="天元棋局"/>
+                                        <Property Name="RiseOnClick" Value="False"/>
+                                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                                    </Window>
+                                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_Item_Condition">
+                                        <Property Name="UnifiedSize" Value="{{0.000000,86.000000},{1.000000,0.000000}}"/>
+                                        <Property Name="UnifiedPosition" Value="{{1.000000,-86.000000},{0.000000,0.000000}}"/>
+                                        <Property Name="Text" Value="21:00-22:00"/>
+                                        <Property Name="RiseOnClick" Value="False"/>
+                                        <Property Name="HorzFormatting" Value="HorzCentred"/>
+                                    </Window>
+                                </Window>
+                                <Window Type="TLBB_ActionButton" Name="ActivitySchedule_Item">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,44.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.500000,-12.000000}}"/>
+                                    <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_Item_Mask">
+                                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                                        <Property Name="MouseRButtonHollow" Value="True"/>
+                                        <Property Name="MouseMoveHollow" Value="True"/>
+                                        <Property Name="MouseLButtonHollow" Value="True"/>
+                                        <Property Name="MouseHollow" Value="True"/>
+                                        <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                                    </Window>
+                                </Window>
+                                <Window Type="TLBB_SimpleText" Name="ActivitySchedule_Item_Team">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,56.000000},{0.000000,28.000000}}"/>
+                                    <Property Name="Text" Value="单人/组队"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                    <Property Name="HorzFormatting" Value="LeftAligned"/>
+                                </Window>
+                                <Window Type="TLBB_SimpleText" Name="ActivitySchedule_Item_Count">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,18.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,56.000000},{0.000000,46.000000}}"/>
+                                    <Property Name="Text" Value="次数10/10"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                    <Property Name="HorzFormatting" Value="LeftAligned"/>
+                                </Window>
+                                <Window Type="TLBB_SimpleText" Name="ActivitySchedule_Item_Huoyue">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,18.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+                                    <Property Name="Text" Value="活跃10/10"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                    <Property Name="HorzFormatting" Value="LeftAligned"/>
+                                </Window>
+                                <Window Type="TLBB_ButtonCommon" Name="ActivitySchedule_Item_ZhengzhaoButton">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,20.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,24.000000}}"/>
+                                    <Property Name="Text" Value="征召"/>
+                                    <Event Name="Clicked" Function="ActivitySchedule_ZhengzhaoClick();"/>
+                                </Window>
+                                <Window Type="TLBB_ButtonCommon" Name="ActivitySchedule_Item_SubmitButton">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,20.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,48.000000}}"/>
+                                    <Property Name="Text" Value="前往"/>
+                                    <Event Name="Clicked" Function="ActivitySchedule_GotoClick();"/>
+                                </Window>
+                                <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_Item_Finished">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,49.000000},{0.000000,50.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{1.000000,-49.000000},{1.000000,-50.000000}}"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                    <Property Name="Image" Value="set:Spring31 image:MiQingYin_Finish"/>
+                                </Window>
+                            </Window>
+                        </Window>
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace2" Name="ActivitySchedule_InfoClient">
+                    <Property Name="UnifiedSize" Value="{{0.000000,250.000000},{1.000000,-4.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-252.000000},{0.000000,2.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="ActivitySchedule_InfoTitle1BK">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,30.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,6.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_SimpleText" Name="ActivitySchedule_InfoTitle1">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                            <Property Name="Text" Value="#{活动简介}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            <Property Name="Font" Value="YouYuan13"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_InfoText1">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,40.000000}}"/>
+                        <Property Name="Text" Value="活动时间：每天21:30-22:00"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_InfoText2">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,60.000000}}"/>
+                        <Property Name="Text" Value="参与等级：22级（含）以上"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_InfoText3">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,80.000000}}"/>
+                        <Property Name="Text" Value="参与人数：单人/组队"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_InfoText4">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,100.000000}}"/>
+                        <Property Name="Text" Value="活动介绍："/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_InfoText5">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,100.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,120.000000}}"/>
+                        <Property Name="Text" Value="　　这里是活动介绍，可能还有寻路的超链接，需要字典写两格缩进..."/>
+                        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                        <Property Name="VertFormatting" Value="TopAligned"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="ActivitySchedule_InfoTitle2BK">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,30.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,212.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_SimpleText" Name="ActivitySchedule_InfoTitle2">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                            <Property Name="Text" Value="#{活动奖励}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            <Property Name="Font" Value="YouYuan13"/>
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="ActivitySchedule_InfoItemClient">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{0.000000,90.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,245.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_ActionButton" Name="ActivitySchedule_InfoItem1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="ActivitySchedule_InfoItem2">
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,46.000000},{0.000000,0.000000}}"/>
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="ActivitySchedule_InfoItem3">
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,92.000000},{0.000000,0.000000}}"/>
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="ActivitySchedule_InfoItem4">
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,138.000000},{0.000000,0.000000}}"/>
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="ActivitySchedule_InfoItem5">
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,184.000000},{0.000000,0.000000}}"/>
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="ActivitySchedule_InfoItem6">
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,46.000000}}"/>
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="ActivitySchedule_InfoItem7">
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="ActivitySchedule_InfoItem8">
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,92.000000},{0.000000,46.000000}}"/>
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="ActivitySchedule_InfoItem9">
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,138.000000},{0.000000,46.000000}}"/>
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="ActivitySchedule_InfoItem10">
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,184.000000},{0.000000,46.000000}}"/>
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="TLBB_Frame_Lace2" Name="ActivitySchedule_BottomClient">
+                <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,74.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-74.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="DefaultWindow" Name="ActivitySchedule_HuoyueBK">
+                    <Property Name="UnifiedSize" Value="{{0.000000,554.000000},{0.000000,74.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="TLBB_Frame_LaceSnsGame2" Name="ActivitySchedule_HuoyueProgressBK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,472.000000},{0.000000,16.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-500.000000},{0.500000,-8.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_ProgressPropertyGreen" Name="ActivitySchedule_HuoyueProgress">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{1.000000,-10.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,5.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="CurrentProgress" Value="1.0" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_RewardTips">
+                        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,6.000000}}"/>
+                        <Property Name="Text" Value="每日0点刷新"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_ButtonNULL" Name="ActivitySchedule_RewardHelp">
+                        <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,78.000000},{0.000000,6.000000}}"/>
+                        <Property Name="PushedImage" Value="set:CommonFrame36 image:ButtonHelpNew_Pushed"/>
+                        <Property Name="NormalImage" Value="set:CommonFrame36 image:ButtonHelpNew_Normal"/>
+                        <Property Name="HoverImage" Value="set:CommonFrame36 image:ButtonHelpNew_Hover"/>
+                        <Property Name="DisabledImage" Value="set:CommonFrame36 image:ButtonHelpNew_Disabled"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Event Name="Clicked" Function="ActivitySchedule_RewardHelpClick();"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_RewardNum0">
+                        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{1.000000,-18.000000}}"/>
+                        <Property Name="Text" Value="今日活跃值：999"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_RewardNum1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,108.000000},{1.000000,-18.000000}}"/>
+                        <Property Name="Text" Value="100"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_RewardNum2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,208.000000},{1.000000,-18.000000}}"/>
+                        <Property Name="Text" Value="200"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_RewardNum3">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,308.000000},{1.000000,-18.000000}}"/>
+                        <Property Name="Text" Value="300"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_RewardNum4">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,408.000000},{1.000000,-18.000000}}"/>
+                        <Property Name="Text" Value="400"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_RewardNum5">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,508.000000},{1.000000,-18.000000}}"/>
+                        <Property Name="Text" Value="500"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="ActivitySchedule_RewardItem1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,112.000000},{0.500000,-21.000000}}"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_RewardItem1_Mask">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="ActivitySchedule_RewardItem2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,212.000000},{0.500000,-21.000000}}"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_RewardItem2_Mask">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="ActivitySchedule_RewardItem3">
+                        <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,312.000000},{0.500000,-21.000000}}"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_RewardItem3_Mask">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="ActivitySchedule_RewardItem4">
+                        <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,412.000000},{0.500000,-21.000000}}"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_RewardItem4_Mask">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="ActivitySchedule_RewardItem5">
+                        <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,512.000000},{0.500000,-21.000000}}"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_RewardItem5_Mask">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+                        </Window>
+                    </Window>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="ActivitySchedule_CurrencyText1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-182.000000},{0.000000,10.000000}}"/>
+                    <Property Name="Text" Value="#cfff263本周胜负令：9999/9999"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="ActivitySchedule_CurrencyText2">
+                    <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-182.000000},{0.000000,30.000000}}"/>
+                    <Property Name="Text" Value="#cfff263本周活跃币：9999/9999"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="ActivitySchedule_CurrencyText3">
+                    <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-182.000000},{0.000000,50.000000}}"/>
+                    <Property Name="Text" Value="#cfff263本周活跃值：9999/9999"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="ActivitySchedule_ShopButton">
+                    <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,30.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-48.000000},{0.000000,6.000000}}"/>
+                    <Property Name="Text" Value="商店"/>
+                    <Event Name="Clicked" Function="ActivitySchedule_GotoShopClick();"/>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="ActivitySchedule_GiftButton">
+                    <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,30.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-48.000000},{0.000000,40.000000}}"/>
+                    <Property Name="Text" Value="宝箱"/>
+                    <Event Name="Clicked" Function="ActivitySchedule_GiftClick();"/>
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

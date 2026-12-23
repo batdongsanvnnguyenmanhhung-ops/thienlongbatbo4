@@ -1,0 +1,436 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Rune_Stars_Skill_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,1009.000000},{0.000000,572.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-504.000000},{0.500000,-286.000000}}"/>
+    <Event Name="Hidden" Function="Rune_Stars_Skill_OnHidden();" />
+    <Window Type="DefaultWindow" Name="Rune_Stars_Skill_BKClient">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_BK1">
+        <Property Name="UnifiedSize" Value="{{0.000000,512.000000},{0.000000,512.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Rune_Star04 image:RuneBK1"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_BK2">
+        <Property Name="UnifiedSize" Value="{{0.000000,497.000000},{0.000000,512.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,512.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Rune_Star05 image:RuneBK2"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_BK3">
+        <Property Name="UnifiedSize" Value="{{0.000000,512.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,512.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Rune_Star02 image:RuneBK3"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_BK4">
+        <Property Name="UnifiedSize" Value="{{0.000000,497.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,512.000000},{0.000000,512.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Rune_Star02 image:RuneBK4"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="Rune_Stars_Skill_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-36.000000},{0.000000,8.000000}}"/>
+      <Property Name="PushedImage" Value="set:Rune_Star01 image:Rune_ClosePush"/>
+      <Property Name="NormalImage" Value="set:Rune_Star01 image:Rune_CloseNomal"/>
+      <Property Name="HoverImage" Value="set:Rune_Star01 image:Rune_CloseHover"/>
+      <Event Name="Clicked" Function="Rune_Stars_Skill_OnCloseClicked();" />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="Rune_Stars_Skill_DragTitle">
+      <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="DragTarget" Value="Rune_Stars_Skill_Frame" />
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="Rune_Stars_Skill_DragTitle2">
+      <Property Name="UnifiedSize" Value="{{1.000000,-120.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.000000,0.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="DragTarget" Value="Rune_Stars_Skill_Frame" />
+    </Window>
+    <Window Type="DefaultWindow" Name="Rune_Stars_Skill_ButtonLeft">
+      <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,360.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,84.000000},{1.000000,-370.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Window Type="TLBB_ButtonCheckNULL" Name="Rune_Stars_Skill_FenYe1">
+        <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,90.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="PushedImage" Value="set:Rune_Star02 image:RunePush"/>
+        <Property Name="NormalImage" Value="set:Rune_Star02 image:RuneNomal"/>
+        <Property Name="HoverImage" Value="set:Rune_Star02 image:RuneHover"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="MouseLButtonDown" Function="Rune_Stars_Skill_FenYe_Switch(1)"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_FenYe1_Buttontips">
+        <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_ButtonCheckNULL" Name="Rune_Stars_Skill_FenYe2">
+        <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,90.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,90.000000}}"/>
+        <Property Name="PushedImage" Value="set:Rune_Star02 image:Reel_Push"/>
+        <Property Name="NormalImage" Value="set:Rune_Star02 image:Reel_Nomal"/>
+        <Property Name="HoverImage" Value="set:Rune_Star02 image:Reel_Hover"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="MouseLButtonDown" Function="Rune_Stars_Skill_FenYe_Switch(2)"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_FenYe2_Buttontips">
+        <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,90.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_ButtonCheckNULL" Name="Rune_Stars_Skill_FenYe3">
+        <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,90.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,180.000000}}"/>
+        <Property Name="PushedImage" Value="set:Rune_Star02 image:Rune_SkillPush"/>
+        <Property Name="NormalImage" Value="set:Rune_Star02 image:Rune_SkillNover"/>
+        <Property Name="HoverImage" Value="set:Rune_Star02 image:Rune_SkillHover"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Property Name="Selected" Value="True"/>
+        <Event Name="MouseLButtonDown" Function=""/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_FenYe3_Buttontips">
+        <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,180.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_ButtonCheckNULL" Name="Rune_Stars_Skill_FenYe4">
+        <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,90.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,270.000000}}"/>
+        <Property Name="PushedImage" Value="set:Rune_Star02 image:Heros_Push"/>
+        <Property Name="NormalImage" Value="set:Rune_Star02 image:Heros_Nomal"/>
+        <Property Name="HoverImage" Value="set:Rune_Star02 image:Heros_Hover"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="MouseLButtonDown" Function="Rune_Stars_Skill_FenYe_Switch(4)"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_FenYe4_Buttontips">
+        <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,270.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="Rune_Stars_Skill_Frame_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-180.000000},{1.000000,-40.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,138.000000},{0.000000,20.000000}}"/>
+      <Window Type="TLBB_Frame_Lace65" Name="Rune_Stars_Skill_List1">
+        <Property Name="UnifiedSize" Value="{{0.000000,468.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_ChoiceText">
+          <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-125.000000},{0.000000,6.000000}}"/>
+          <Property Name="Text" Value="#{XZJC_200309_58}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_SkillupBtn_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,229.000000},{0.000000,140.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-115.000000},{0.000000,0.000000}}"/>
+          <Property Name="Image" Value="set:Rune_Star06 image:XinJueBK2"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_SkillupBtn_BK2">
+            <Property Name="UnifiedSize" Value="{{0.000000,92.000000},{0.000000,92.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.50000,-46.000000},{0.000000,22.000000}}"/>
+            <Property Name="Image" Value="set:Rune_Star02 image:SkillBK"/>
+            <Window Type="TLBB_ActionButton" Name="Rune_Stars_Skill_SkillBtn1">
+              <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,56.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-28.000000},{0.50000,-28.000000}}"/>
+              <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_SkillBtn1StepsBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Rune_Star01 image:RuneJiaoBiao"/>
+                <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_SkillBtn1Steps">
+                  <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,16.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Text" Value="1"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_SkillBtn1Fight">
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,28.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-16.000000},{0.000000,0.000000}}"/>
+                <Property Name="Image" Value="set:Rune_Star01 image:Rune_Fight"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_SkillNameBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-90.000000},{1.000000,-34.000000}}"/>
+            <Property Name="Image" Value="set:Rune_Star06 image:Rune_TextBK4"/>
+            <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_SkillName">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,26.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="00000"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Rune_Stars_SkillInfo1">
+          <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{0.000000,260.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,130.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_SkillInfo1BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,472.000000},{0.000000,240.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,22.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:Rune_Star01 image:Rune_TextBK"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Rune_Stars_SkillTitle1">
+            <Property Name="UnifiedSize" Value="{{0.300000,30.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.100000,-36.000000},{0.00000,0.000000}}"/>
+            <Property Name="Text" Value="#{XZJC_200309_143}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Rune_Stars_SkillTitle2">
+            <Property Name="UnifiedSize" Value="{{0.300000,60.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.600000,-50.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{XZJC_200309_145}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_Text1">
+            <Property Name="UnifiedSize" Value="{{0.500000,-30.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,22.000000}}"/>
+            <Property Name="Text" Value="#{XZJC_200309_36}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_Text2">
+            <Property Name="UnifiedSize" Value="{{0.500000,-30.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,30.000000},{0.000000,22.000000}}"/>
+            <Property Name="Text" Value="#{XZJC_200309_37}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_SkillJianTou">
+            <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-26.000000},{0.500000,-16.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Image" Value="set:Rune_Star02 image:GreenArrow1"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="Rune_Stars_Skill_Look">
+            <Property Name="UnifiedSize" Value="{{0.000000,23.000000},{0.000000,23.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{0.000000,0.000000}}"/>
+            <Property Name="PushedImage" Value="set:Rune_Star01 image:Cha_Push"/>
+            <Property Name="NormalImage" Value="set:Rune_Star01 image:Cha_Normal"/>
+            <Property Name="HoverImage" Value="set:Rune_Star01 image:Cha_Hover"/>
+            <Property Name="DisabledImage" Value="set:Rune_Star01 image:Cha_Dis"/>
+            <Event Name="Clicked" Function="Rune_Stars_Skill_ShowDetail()"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Rune_Stars_SkillInfo2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,140.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{1.000000,-140.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_SkillUpText">
+            <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,16.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-125.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{XZJC_200309_62}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_SkillUpText2">
+            <Property Name="UnifiedSize" Value="{{0.000000,325.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-165.000000},{0.500000,-40.000000}}"/>
+            <Property Name="Text" Value="#{XZJC_202106_361}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_SkillUpText3">
+            <Property Name="UnifiedSize" Value="{{0.000000,325.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-165.000000},{0.500000,0.000000}}"/>
+            <Property Name="Text" Value="#{XZJC_202106_362}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_SkillUpText4">
+            <Property Name="UnifiedSize" Value="{{0.000000,325.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-165.000000},{0.500000,-20.000000}}"/>
+            <Property Name="Text" Value="#{XZJC_202106_362}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_SkillBtn2BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,92.000000},{0.000000,92.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-46.000000},{0.000000,18.000000}}"/>
+            <Property Name="Image" Value="set:Rune_Star02 image:SkillBK"/>
+            <Window Type="TLBB_ActionButton" Name="Rune_Stars_Skill_SkillBtn2">
+              <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,56.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-28.000000},{0.500000,-28.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_SkillBtn2Text">
+                <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-64.000000},{1.000000,-20.000000}}"/>
+                <Property Name="Text" Value="#{XZJC_200309_56}"/>
+                <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_SkillBtn2Text2">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-52.000000}}"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon22" Name="Rune_Stars_Skill_OK">
+            <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-50.000000},{1.000000,-42.000000}}"/>
+            <Property Name="Text" Value="#{XZJC_200309_44}"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Event Name="Clicked" Function="Rune_Stars_Skill_DoOk()"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace65" Name="Rune_Stars_Skill_List2">
+        <Property Name="UnifiedSize" Value="{{0.000000,355.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-355.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_ComboList3" Name="Rune_Stars_Skill_Bind">
+          <Property Name="UnifiedSize" Value="{{1.000000,-30.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,6.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="ListSelectionAccepted" Function="Rune_Stars_Skill_OnSelectFilter()"/>
+        </Window>
+        <Window Type="TLBB_NotSuperList4" Name="Rune_Stars_Skill_Lace">
+          <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,34.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="MultiColumn" Value="1" />
+          <Window Type="TLBB_NotSuperListItemCommon3" Name="Rune_Stars_Skill_CoinAItem">
+            <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,110.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_ActionButton" Name="Rune_Stars_Skill_CoinAItemOption">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.000000,4.000000}}"/>
+              <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_CoinAItemStepsBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Rune_Star01 image:RuneJiaoBiao"/>
+                <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_CoinAItemSteps">
+                  <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,16.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Text" Value="1"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_CoinAItemFight">
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,28.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-16.000000},{0.000000,0.000000}}"/>
+                <Property Name="Image" Value="set:Rune_Star01 image:Rune_Fight"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_CoinAItemLock">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Image" Value="set:Rune_Star01 image:Rune_Lock"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="Rune_Stars_Skill_SkillUp">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,26.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-22.000000},{1.000000,-26.000000}}"/>
+                <Property Name="Image" Value="set:Rune_Star01 image:GreenArrow"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Rune_Stars_Skill_CoinAItemOptionName">
+              <Property Name="UnifiedSize" Value="{{0.000000,95.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-42.000000}}"/>
+              <Property Name="Text" Value="88888888"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

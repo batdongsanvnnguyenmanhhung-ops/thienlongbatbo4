@@ -1,0 +1,105 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="FreshMan_GamePass_GradeBuy_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,395.000000},{0.000000,244.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-187.000000},{0.500000,-122.000000}}"/>
+    <Property Name="AlwaysOnTop" Value="True"/>
+    <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_GradeBuy_BK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="Image" Value="set:Freshman_GamePass02 image:LevelBuy_BK"/>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="FreshMan_GamePass_GradeBuy_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+      <Property Name="PushedImage" Value="set:Freshman_GamePass02 image:Close_Pushed"/>
+      <Property Name="NormalImage" Value="set:Freshman_GamePass02 image:Close_Normal"/>
+      <Property Name="HoverImage" Value="set:Freshman_GamePass02 image:Close_Hover"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="this:Hide();" />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="FreshMan_GamePass_GradeBuy_DragTitle">
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,35.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,5.000000}}"/>
+      <Property Name="DragTarget" Value="FreshMan_GamePass_GradeBuy_Frame" />
+    </Window>
+    <Window Type="DefaultWindow" Name="FreshMan_GamePass_GradeBuy_Function_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-30.000000},{1.000000,-7.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,7.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="DefaultWindow" Name="FreshMan_GamePass_GradeBuy_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-44.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,36.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_GradeBuy_Info">
+            <Property Name="UnifiedSize" Value="{{1.000000,-50.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,8.000000}}"/>
+          <Property Name="Text" Value="#{XSZL_220511_15}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_GradeBuy_IndicateText">
+          <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-330.000000},{0.000000,72.000000}}"/>
+          <Property Name="Text" Value="#{XSZL_220511_17}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_GradeBuy_ItemNumBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,179.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-85.000000},{0.000000,72.000000}}"/>
+          <Property Name="Image" Value="set:Freshman_GamePass02 image:LevelBuy_NumBK"/>
+          <Window Type="TLBB_EditBoxNull" Name="FreshMan_GamePass_GradeBuy_ItemNumText">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MaxTextLength" Value="4" />
+            <Property Name="ValidationString" Value="[0-9]*" />
+            <Property Name="Text" Value="1" />
+            <Event Name="TextChanged" Function="FreshMan_GamePass_GradeBuy_Changed()"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="FreshMan_GamePass_GradeBuy_ItemNumMax">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-74.000000},{0.000000,70.000000}}"/>
+          <Property Name="PushedImage" Value="set:Freshman_GamePass02 image:LevelBuy_Max_Pushed"/>
+          <Property Name="NormalImage" Value="set:Freshman_GamePass02 image:LevelBuy_Max_Normal"/>
+          <Property Name="HoverImage" Value="set:Freshman_GamePass02 image:LevelBuy_Max_Hover"/>
+          <Property Name="DisabledImage" Value="set:Freshman_GamePass02 image:LevelBuy_Max_Disabled"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="FreshMan_GamePass_GradeBuy_Max_Clicked()" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_GradeBuy_PriceText">
+          <Property Name="UnifiedSize" Value="{{0.000000,294.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-330.000000},{0.000000,100.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="Text" Value="#{XSZL_220511_18}"/>
+          <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_GradeBuy_PriceNum">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+            <Property Name="Text" Value="#{XSZL_220511_19}"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_GradeBuy_HaveText">
+          <Property Name="UnifiedSize" Value="{{0.000000,294.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-330.000000},{0.000000,125.000000}}"/>
+          <Property Name="Text" Value="#{XSZL_220511_20}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_GradeBuy_HaveNum">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+            <Property Name="Text" Value="#{XSZL_220511_21}"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="FreshMan_GamePass_GradeBuy_Btn">
+          <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,23.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-33.000000},{1.000000,-38.000000}}"/>
+          <Property Name="PushedImage" Value="set:Freshman_GamePass02 image:LevelBuy_Pushed"/>
+          <Property Name="NormalImage" Value="set:Freshman_GamePass02 image:LevelBuy_Normal"/>
+          <Property Name="HoverImage" Value="set:Freshman_GamePass02 image:LevelBuy_Hover"/>
+          <Property Name="DisabledImage" Value="set:Freshman_GamePass02 image:LevelBuy_Disabled"/>
+          <Event Name="Clicked" Function="FreshMan_GamePass_GradeBuy_Buy_Click()" />
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

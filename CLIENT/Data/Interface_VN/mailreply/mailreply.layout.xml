@@ -1,0 +1,361 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="MailReply_Frame">
+      <Property Name="UnifiedPosition" Value="{{0.000000,265.000000},{0.100000,0.199997}}" />
+      <Property Name="AbsoluteSize" Value="w:313 h:497" />
+      <Event Name="Hidden" Function="MailReply_OnHide();" />
+        <Window Type="TLBB_DragTitle" Name="MailReply_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+            <Property Name="DragTarget" Value="MailReply_Frame" />
+            <Window Type="TLBB_SimpleText" Name="MailReply_PageHeader">
+                <Property Name="Position" Value="x:0.0 y:0.0" />
+                <Property Name="Size" Value="w:1.0 h:1.0" />
+                <Property Name="Font" Value="YouYuan9.75"/>
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Text" Value="#{FJYX_110426_33}" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="MailReply_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="MailReply_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="MailReply_Close();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="MailReply_Layer1">
+            <Property Name="AbsolutePosition" Value="x:6.000000 y:32.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-41.000000}" />
+            <Window Type="TLBB_SimpleText" Name="MailReply_Target_Text">
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.0,69.000000},{0.000000,20.000000}" />
+                <Property Name="HorzFormatting" Value="LeftAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{FJYX_110426_23}" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="MailReply_Target">
+                <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{0.000000,4.800003}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-76.000000},{0.000000,20.000000}" />
+                <Property Name="HorzFormatting" Value="LeftAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="MailReply_Title_Text">
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,30.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.0,50.000000},{0.000000,20.000000}" />
+                <Property Name="HorzFormatting" Value="LeftAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{FJYX_110426_24}" />
+            </Window>
+            <Window Type="TLBB_EditBoxNormal" Name="MailReply_Title">
+                <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{0.000000,29.80000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-76.000000},{0.000000,20.000000}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="SelectedTextColour" Value="FFFFFFFF" />
+                <Property Name="DisableCopyPaste" Value="False" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="MailReply_EditInfo_Text">
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,55.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.0,80.000000},{0.000000,20.000000}" />
+                <Property Name="HorzFormatting" Value="LeftAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{FJYX_110426_25}" />
+            </Window>
+            <Window Type="TLBB_MultiIMEEditBox" Name="MailReply_EditInfo">
+                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,80.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.0,-5.000000},{0.0,160.000000}" />
+                <Property Name="MaxTextLength" Value="253" />
+                <Property Name="SelectedTextColour" Value="FFFFFFFF" />
+                <Property Name="DisableCopyPaste" Value="False" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace1" Name="MailReply_ChatButton_Frame">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,55.000000}" />
+                <Property Name="AbsoluteSize" Value="w:38.000000 h:21.000000" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="TLBB_ButtonNULL" Name="MailReply_LetterColor">
+                    <Property Name="AbsolutePosition" Value="x:3.000000 y:2.000000" />
+                    <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                    <Property Name="NormalImage" Value="set:Button2 image:BtnA_Normal" />
+                    <Property Name="HoverImage" Value="set:Button2 image:BtnA_Hover" />
+                    <Property Name="PushedImage" Value="set:Button2 image:BtnA_Pushed" />
+                    <Property Name="DisabledImage" Value="set:Button2 image:BtnA_Disable" />
+                    <Property Name="Tooltip" Value="#{INTERFACE_XML_714}" />
+                    <Event Name="Clicked" Function="MailReply_SelectTextColor();" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="MailReply_Face">
+                    <Property Name="AbsolutePosition" Value="x:20.000000 y:2.000000" />
+                    <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                    <Property Name="NormalImage" Value="set:Button2 image:BtnFace_Normal" />
+                    <Property Name="HoverImage" Value="set:Button2 image:BtnFace_Hover" />
+                    <Property Name="PushedImage" Value="set:Button2 image:BtnFace_Pushed" />
+                    <Property Name="DisabledImage" Value="set:Button2 image:BtnFace_Disable" />
+                    <Property Name="Tooltip" Value="#{INTERFACE_XML_644}" />
+                    <Event Name="Clicked" Function="MailReply_SelectFaceMotion();" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="MailReply_Info_Text">
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,245.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.0,75.000000},{0.000000,20.000000}" />
+                <Property Name="HorzFormatting" Value="LeftAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{FJYX_110426_26}" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="MailReply_Delete">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-114.000000},{0.000000,245.000000}" />
+                <Property Name="AbsoluteSize" Value="w:110.000000 h:20.000000" />
+                <Property Name="Text" Value="#{FJYX_110426_68}" />
+                <Event Name="Clicked" Function="MailReply_ClickClear();" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="MailReply_Bind1">
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,274.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                <Property Name="Tooltip" Value="#{FJYX_110426_73}" />
+                <Event Name="Clicked" Function="MailReply_Bind_Clicked(1);" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="MailReply_Bind1_Text">
+                <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,270.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,20.000000}}" />
+                <Property Name="Text" Value="#{FJYX_110426_27}" />
+                <Property Name="Tooltip" Value="#{FJYX_110426_73}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="MailReply_Bind2">
+                <Property Name="UnifiedPosition" Value="{{0.000000,83.000000},{0.000000,274.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                <Property Name="Tooltip" Value="#{FJYX_110426_75}" />
+                <Event Name="Clicked" Function="MailReply_Bind_Clicked(2);" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="MailReply_Bind2_Text">
+                <Property Name="UnifiedPosition" Value="{{0.000000,98.000000},{0.000000,270.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,20.000000}}" />
+                <Property Name="Text" Value="#{FJYX_110426_28}" />
+                <Property Name="Tooltip" Value="#{FJYX_110426_75}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="MailReply_Bind3">
+                <Property Name="UnifiedPosition" Value="{{0.000000,166.000000},{0.000000,274.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                <Property Name="Tooltip" Value="#{FJYX_110426_77}" />
+                <Event Name="Clicked" Function="MailReply_Bind_Clicked(3);" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="MailReply_Bind3_Text">
+                <Property Name="UnifiedPosition" Value="{{0.000000,183.000000},{0.000000,270.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,20.000000}}" />
+                <Property Name="Text" Value="#{FJYX_110426_29}" />
+                <Property Name="Tooltip" Value="#{FJYX_110426_77}" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace2" Name="MailReply_Info_Frame">
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,295.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-347.000000}}" />
+                <Window Type="DefaultWindow" Name="MailReply_Bind1_Info">
+                    <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,5.000000}" />
+                    <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+                    <Window Type="TLBB_SimpleText" Name="MailReply_Money_Text">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{0.0,45.000000},{0.000000,20.000000}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{FJYX_110426_70}" />
+                        <Property Name="Tooltip" Value="#{FJYX_110426_74}" />
+                    </Window>
+                    <Window Type="DefaultWindow" Name="MailReply_InputMoney_Frame1">
+                        <Property Name="UnifiedPosition" Value="{{0.0,60.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{0.0,190.000000},{0.000000,20.000000}" />
+                        <Window Type="TLBB_EditBoxNormal" Name="MailReply_InputMoney_Gold1">
+                            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+                            <Property Name="AbsoluteSize" Value="w:60.000000 h:20.000000" />
+                            <Property Name="MaxTextLength" Value="5" />
+                            <Property Name="ValidationString" Value="[0-9]*" />
+                            <Property Name="Text" Value="1234567890" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="MailReply_InputMoney_Gold1_Icon">
+                            <Property Name="UnifiedPosition" Value="{{0.0,62.000000},{0.0,2.000000}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:Button2 image:Icon_GoldCoin" />
+                        </Window>
+                        <Window Type="TLBB_EditBoxNormal" Name="MailReply_InputMoney_Silver1">
+                            <Property Name="UnifiedPosition" Value="{{0.0,82.000000},{0.000000,0.000000}" />
+                            <Property Name="AbsoluteSize" Value="w:30.000000 h:20.000000" />
+                            <Property Name="MaxTextLength" Value="2" />
+                            <Property Name="ValidationString" Value="[0-9]*" />
+                            <Property Name="Text" Value="99" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="MailReply_InputMoney_Silver1_Icon">
+                            <Property Name="UnifiedPosition" Value="{{0.0,114.000000},{0.0,2.000000}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:Button2 image:Icon_SilverCoin" />
+                        </Window>
+                        <Window Type="TLBB_EditBoxNormal" Name="MailReply_InputMoney_CopperCoin1">
+                            <Property Name="UnifiedPosition" Value="{{0.0,134.000000},{0.000000,0.000000}" />
+                            <Property Name="AbsoluteSize" Value="w:30.000000 h:20.000000" />
+                            <Property Name="MaxTextLength" Value="2" />
+                            <Property Name="ValidationString" Value="[0-9]*" />
+                            <Property Name="Text" Value="99" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="MailReply_InputMoney_CopperCoin1_Icon">
+                            <Property Name="UnifiedPosition" Value="{{0.0,166.000000},{0.0,2.000000}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:Button2 image:Icon_CopperCoin" />
+                        </Window>
+                    </Window>
+              </Window>
+                <Window Type="DefaultWindow" Name="MailReply_Bind2_Info">
+                    <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,30.000000}" />
+                    <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+                    <Window Type="TLBB_SimpleText" Name="MailReply_Pet_Text">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{0.0,54.000000},{0.000000,20.000000}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{FJYX_110426_71}" />
+                        <Property Name="Tooltip" Value="#{FJYX_110426_76}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="MailReply_Pet">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{0.0,140.000000},{0.000000,20.000000}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="MailReply_Select">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{0.0,40.000000},{0.000000,20.000000}" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_797}" />
+                        <Event Name="Clicked" Function="MailReply_Select_PetList();"/>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="MailReply_Bind3_Info">
+                    <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,55.000000}" />
+                    <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,35.000000}" />
+                    <Window Type="TLBB_SimpleText" Name="MailReply_Item_Text">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{0.0,45.000000},{0.000000,20.000000}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{FJYX_110426_72}" />
+                        <Property Name="Tooltip" Value="#{FJYX_110426_78}" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="MailReply_Item1">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.000000,0.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}" />
+                        <Property Name="DragAcceptName" Value="n0"/>
+                        <Event Name="Clicked" Function="MailReply_Item1:DoAction();"/>
+                        <Event Name="RBClicked" Function="MailReply_Item1:DoAction();" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="MailReply_Item2">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,107.000000},{0.000000,0.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}" />
+                        <Property Name="DragAcceptName" Value="n1"/>
+                        <Event Name="Clicked" Function="MailReply_Item2:DoAction();"/>
+                        <Event Name="RBClicked" Function="MailReply_Item2:DoAction();" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="MailReply_Item3">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,142.000000},{0.000000,0.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}" />
+                        <Property Name="DragAcceptName" Value="n2"/>
+                        <Event Name="Clicked" Function="MailReply_Item3:DoAction();"/>
+                        <Event Name="RBClicked" Function="MailReply_Item3:DoAction();" />
+                   </Window>
+                    <Window Type="TLBB_ActionButton" Name="MailReply_Item4">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,177.000000},{0.000000,0.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}" />
+                        <Property Name="DragAcceptName" Value="n3"/>
+                        <Event Name="Clicked" Function="MailReply_Item4:DoAction();"/>
+                        <Event Name="RBClicked" Function="MailReply_Item4:DoAction();" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="MailReply_Item5">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,212.000000},{0.000000,0.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}" />
+                        <Property Name="DragAcceptName" Value="n4"/>
+                        <Event Name="Clicked" Function="MailReply_Item5:DoAction();"/>
+                        <Event Name="RBClicked" Function="MailReply_Item5:DoAction();" />
+                    </Window>
+                </Window>            
+            </Window>
+            <Window Type="DefaultWindow" Name="MailReply_Bind4_Info">
+                <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{1.000000,-47.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />          
+                <Window Type="TLBB_ButtonCheck" Name="MailReply_Bind4">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                    <Property Name="Tooltip" Value="#{FJYX_110426_84}" />
+                    <Event Name="Clicked" Function="MailReply_ClickBind4();" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="MailReply_Bind4_Text">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,0.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,20.000000}}" />
+                    <Property Name="Text" Value="#{FJYX_110426_69}" />
+                    <Property Name="Tooltip" Value="#{FJYX_110426_84}" />
+                </Window>  
+                <Window Type="DefaultWindow" Name="MailReply_InputMoney_Frame2">
+                    <Property Name="UnifiedPosition" Value="{{0.0,72.000000},{0.000000,0.000000}" />
+                    <Property Name="UnifiedSize" Value="{{0.0,190.000000},{0.000000,20.000000}" />
+                    <Window Type="TLBB_EditBoxNormal" Name="MailReply_InputMoney_Gold2">
+                        <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+                        <Property Name="AbsoluteSize" Value="w:60.000000 h:20.000000" />
+                        <Property Name="MaxTextLength" Value="5" />
+                        <Property Name="ValidationString" Value="[0-9]*" />
+                        <Property Name="Text" Value="1234567890" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="MailReply_InputMoney_Gold2_Icon">
+                        <Property Name="UnifiedPosition" Value="{{0.0,62.000000},{0.0,2.000000}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:Button2 image:Icon_GoldCoin" />
+                    </Window>
+                    <Window Type="TLBB_EditBoxNormal" Name="MailReply_InputMoney_Silver2">
+                        <Property Name="UnifiedPosition" Value="{{0.0,82.000000},{0.000000,0.000000}" />
+                        <Property Name="AbsoluteSize" Value="w:30.000000 h:20.000000" />
+                        <Property Name="MaxTextLength" Value="2" />
+                        <Property Name="ValidationString" Value="[0-9]*" />
+                        <Property Name="Text" Value="99" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="MailReply_InputMoney_Silver2_Icon">
+                        <Property Name="UnifiedPosition" Value="{{0.0,114.000000},{0.0,2.000000}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:Button2 image:Icon_SilverCoin" />
+                    </Window>
+                    <Window Type="TLBB_EditBoxNormal" Name="MailReply_InputMoney_CopperCoin2">
+                        <Property Name="UnifiedPosition" Value="{{0.0,134.000000},{0.000000,0.000000}" />
+                        <Property Name="AbsoluteSize" Value="w:30.000000 h:20.000000" />
+                        <Property Name="MaxTextLength" Value="2" />
+                        <Property Name="ValidationString" Value="[0-9]*" />
+                        <Property Name="Text" Value="99" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="MailReply_InputMoney_CopperCoin2_Icon">
+                        <Property Name="UnifiedPosition" Value="{{0.0,166.000000},{0.0,2.000000}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:Button2 image:Icon_CopperCoin" />
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="MailReply_MailBox">
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{1.000000,-20.000000}" />
+                <Property Name="AbsoluteSize" Value="w:83.000000 h:20.000000" />
+                <Property Name="Text" Value="#{FJYX_110426_30}" />
+                <Event Name="Clicked" Function="MailReply_SendMailBox();" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="MailReply_Blank">
+                <Property Name="UnifiedPosition" Value="{{0.000000,87.000000},{1.000000,-20.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-150.000000},{0.000000,20.000000}" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="MailReply_Send">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{1.000000,-20.000000}" />
+                <Property Name="AbsoluteSize" Value="w:60.000000 h:20.000000" />
+                <Property Name="Text" Value="#{INTERFACE_XML_263}" />
+                <Event Name="Clicked" Function="MailReply_Send();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

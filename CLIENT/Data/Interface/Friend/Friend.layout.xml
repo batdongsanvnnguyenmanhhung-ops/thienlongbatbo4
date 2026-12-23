@@ -1,0 +1,330 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="Friend_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,280.000000},{0.000000,544.000000}}" />
+        <Property Name="UnifiedPosition" Value="{{1.000000,-418.000000},{1.000000,-669.000000}}" />
+        <Window Type="TLBB_StaticImageNULL" Name="Friend_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+            <Property Name="Image" Value="set:MainFrame3 image:MainFrame3_8" />
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="AlwaysOnTop" Value="True" />
+        </Window>
+        <Window Type="TLBB_MainMenuFrame" Name="Friend_Client">
+            <Property Name="UnifiedSize" Value="{{0.000000,274.000000},{0.000000,534.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,10.000000}}" />
+            <Window Type="TLBB_DragTitle" Name="Friend_DragTitle">
+                <Property Name="UnifiedSize" Value="{{1.000000,-151.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,98.000000},{0.000000,27.000000}}" />
+                <Property Name="DragTarget" Value="Friend_Frame" />
+                <Property Name="Font" Value="YouYuan11.25" />
+                <Property Name="Text" Value="#{LTQH_XML_88}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+            </Window>
+            <Window Type="TLBB_ButtonHelp" Name="Friend_Help">
+                <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,29.000000}}" />
+                <Event Name="Clicked" Function="Friend_OnHelp();" />
+            </Window>
+            <Window Type="TLBB_ButtonClose" Name="Friend_Close">
+                <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{1.000000,-46.000000},{0.000000,29.000000}}" />
+                <Event Name="Clicked" Function="Friend_Hide();" />
+            </Window>
+            <Window Type="DefaultWindow" Name="Friend_Frame_Client">
+                <Property Name="UnifiedSize" Value="{{0.000000,255.000000},{0.000000,476.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,16.000000},{0.000000,54.000000}}" />
+                <Window Type="TLBB_ButtonCommon" Name="Friend_Agname">
+                    <Property Name="UnifiedSize" Value="{{0.000000,94.000000},{0.000000,19.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,59.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_173}" />
+                    <Event Name="Clicked" Function="OpenTitleList();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Friend_ChatSign">
+                    <Property Name="UnifiedSize" Value="{{0.000000,94.000000},{0.000000,19.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,100.000000},{0.000000,59.000000}}" />
+                    <Property Name="Text" Value="#{LTBS_230508_01}" />
+                    <Event Name="Clicked" Function="Friend_ChatSignClicked();" />
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="Friend_ChatSign_Tips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,183.000000},{0.000000,57.000000}}" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:CommonFrame14 image:Tips" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Friend_Edit">
+                    <Property Name="UnifiedSize" Value="{{0.000000,94.000000},{0.000000,19.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,79.000000}}" />
+                    <Property Name="Tooltip" Value="#{INTERFACE_XML_782}" />
+                    <Property Name="Text" Value="#{SNS_XML_100805_12}" />
+                    <Event Name="Clicked" Function="Friend_EditMood();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Friend_SearchBtn01">
+                    <Property Name="UnifiedSize" Value="{{0.000000,123.000000},{0.000000,19.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-154.000000},{0.000000,79.000000}}" />
+                    <Property Name="Text" Value="#{XST_110831_20}" />
+                    <Event Name="Clicked" Function="Friend_JianghuRelation();" />
+                </Window>
+                <Window Type="TLBB_Frame_Lace1" Name="Friend_ListBK">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-148.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,121.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_IMListBoxCommon" Name="Friend_List">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,124.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{1.000000,-125.000000}}" />
+                        <Event Name="ItemSelectionByRButton" Function="Friend_OpenMenu();" />
+                        <Event Name="MouseDoubleClick" Function="Friend_FriendSelect();" />
+                        <Event Name="ItemSelectionChanged" Function="Friend_List_SelectChanged();" />
+                        <Event Name="ButtonClickedForSns" Function="Friend_ButtonClickedForSns();" />
+                        <Event Name="ButtonClickedForSjsl" Function="Friend_ButtonClickedForSjsl();" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="Friend_List_Page1">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,4.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="#{LTQH_XML_11}" />
+                        <Event Name="Clicked" Function="Friend_SwitchPage(1);" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="Friend_List_Page5">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,24.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="#{KVKGZ_110620_76}" />
+                        <Event Name="Clicked" Function="Friend_SwitchPage(2);" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="Friend_List_Page2">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,44.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="#{LTQH_XML_12}" />
+                        <Event Name="Clicked" Function="Friend_SwitchPage(3);" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="Friend_List_Page3">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,64.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="#{LTQH_XML_13}" />
+                        <Event Name="Clicked" Function="Friend_SwitchPage(4);" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="Friend_List_Page4">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,84.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="#{LTQH_XML_14}" />
+                        <Event Name="Clicked" Function="Friend_SwitchPage(5);" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="Friend_List_Page6">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,104.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="#{GS_130923_07}" />
+                        <Property Name="Visible" Value="False" />
+                        <Event Name="Clicked" Function="Friend_SwitchPage(6);" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Friend_SystemInfo">
+                    <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,46.000000},{1.000000,-21.000000}}" />
+                    <Property Name="DisabledImage" Value="set:Button7 image:Friend_SystemInfo_Disable" />
+                    <Property Name="HoverImage" Value="set:Button7 image:Friend_SystemInfo_Hover" />
+                    <Property Name="NormalImage" Value="set:Button7 image:Friend_SystemInfo_Normal" />
+                    <Property Name="PushedImage" Value="set:Button7 image:Friend_SystemInfo_Pushed" />
+                    <Property Name="Tooltip" Value="#{INTERFACE_XML_737}" />
+                    <Event Name="Clicked" Function="Friend_SystemInfo();" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Friend_SystemInfo2">
+                    <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,46.000000},{1.000000,-21.000000}}" />
+                    <Property Name="DisabledImage" Value="set:Button7 image:Friend_SystemInfo_Disable" />
+                    <Property Name="HoverImage" Value="set:Button7 image:Friend_SystemInfo_Hover" />
+                    <Property Name="NormalImage" Value="set:Button7 image:Friend_SystemInfo_Normal" />
+                    <Property Name="PushedImage" Value="set:Button7 image:Friend_SystemInfo_Pushed" />
+                    <Property Name="Tooltip" Value="#{INTERFACE_XML_737}" />
+                    <Event Name="Clicked" Function="Friend_SystemInfo();" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Friend_NewMsgBallHistory">
+                    <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,83.000000},{1.000000,-21.000000}}" />
+                    <Property Name="DisabledImage" Value="set:MessageBall image:MsgBall_History_Disable" />
+                    <Property Name="HoverImage" Value="set:MessageBall image:MsgBall_History_Hover" />
+                    <Property Name="NormalImage" Value="set:MessageBall image:MsgBall_History_Normal" />
+                    <Property Name="PushedImage" Value="set:MessageBall image:MsgBall_History_Pushed" />
+                    <Property Name="Tooltip" Value="#{CKWJ_Tips_09514_3}" />
+                    <Event Name="Clicked" Function="Friend_NewMsgBallHistory_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Friend_Lookup">
+                    <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,455.000000}}" />
+                    <Property Name="DisabledImage" Value="set:Button7 image:Friend_Serach_Disable" />
+                    <Property Name="HoverImage" Value="set:Button7 image:Friend_Serach_Hover" />
+                    <Property Name="NormalImage" Value="set:Button7 image:Friend_Serach_Normal" />
+                    <Property Name="PushedImage" Value="set:Button7 image:Friend_Serach_Pushed" />
+                    <Property Name="Tooltip" Value="#{LTQH_20100810_02}" />
+                    <Event Name="Clicked" Function="Friend_Search();" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Friend_TrustFriendList_Agname">
+                    <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{1.000000,-21.000000}}" />
+                    <Property Name="DisabledImage" Value="set:Button7 image:TrustFriendList_Disable" />
+                    <Property Name="HoverImage" Value="set:Button7 image:TrustFriendList_Hover" />
+                    <Property Name="NormalImage" Value="set:Button7 image:TrustFriendList_Normal" />
+                    <Property Name="PushedImage" Value="set:Button7 image:TrustFriendList_Pushed" />
+                    <Property Name="Tooltip" Value="#{XRHB_09515_02}" />
+                    <Event Name="Clicked" Function="Friend_TrustFriendBtn_OnClicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Friend_ViewHistoryMsg">
+                    <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,28.000000},{1.000000,-21.000000}}" />
+                    <Property Name="DisabledImage" Value="set:Button7 image:IM_MsgManager_Dis" />
+                    <Property Name="HoverImage" Value="set:Button7 image:IM_MsgManager_Hov" />
+                    <Property Name="NormalImage" Value="set:Button7 image:IM_MsgManager_Nor" />
+                    <Property Name="PushedImage" Value="set:Button7 image:IM_MsgManager_Pus" />
+                    <Property Name="Tooltip" Value="#{LTQH_XML_6}" />
+                    <Event Name="Clicked" Function="Friend_ViewHistory();" />
+                </Window>
+                <Window Type="TLBB_StaticImageFrame" Name="Friend_SelfHead">
+                    <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,6.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Image" Value="set:ManProtagonist image:ManProtagonist_1" />
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="Friend_SelfHeadFrame">
+                    <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,0.000000}}" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                </Window>
+                <Window Type="TLBB_Animate" Name="Friend_SelfHeadFrame_Animate">
+                    <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,0.000000}}" />
+                    <Property Name="Animate" Value="" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Friend_SelfName">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-136.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,65.000000},{0.000000,10.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="LeftLigned" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="Text" Value="" />
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="Friend_VIP">
+                    <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,10.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="Tooltip" Value="#{VIPTQ_110908_16}" />
+                    <Property Name="Image" Value="set:CommonFrame19 image:VIPLevel_20" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Friend_XuanBtn">
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-27.000000},{0.000000,0.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="Tooltip" Value="#{IMXZ_20100813_47}" />
+                    <Property Name="NormalImage" Value="set:CommonFrame11 image:Xuan_Nor" />
+                    <Property Name="HoverImage" Value="set:CommonFrame11 image:Xuan_Hov" />
+                    <Property Name="PushedImage" Value="set:CommonFrame11 image:Xuan_Push" />
+                    <Property Name="DisabledImage" Value="set:CommonFrame11 image:Xuan_Dis" />
+                    <Event Name="Clicked" Function="Friend_OpenIMDressChest();" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Friend_veriface">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-27.000000},{0.000000,32.000000}}" />
+                    <Property Name="Tooltip" Value="#{}" />
+                    <Property Name="PushedImage" Value="set:Face_Authentication image:Face_Authentication_Ren_Pushed" />
+                    <Property Name="NormalImage" Value="set:Face_Authentication image:Face_Authentication_Ren_Normal" />
+                    <Property Name="HoverImage" Value="set:Face_Authentication image:Face_Authentication_Ren_Hover" />
+                    <Property Name="DisabledImage" Value="set:Face_Authentication image:Face_Authentication_Ren_Disabled" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Event Name="Clicked" Function="Friend_veriface_Clicked();" />
+                </Window>
+                <Window Type="DefaultWindow" Name="Friend_LevelIcons">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,65.000000},{0.000000,30.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Tooltip" Value="#{LTQH_XML_94}" />
+                    <Window Type="TLBB_StaticImageNULL" Name="Friend_LevelIcons_1">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Property Name="Tooltip" Value="#{LTQH_XML_94}" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Friend_LevelIcons_2">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.000000,2.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Property Name="Tooltip" Value="#{LTQH_XML_94}" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Friend_LevelIcons_3">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,34.000000},{0.000000,2.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Property Name="Tooltip" Value="#{LTQH_XML_94}" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Friend_LevelIcons_4">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,2.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Property Name="Tooltip" Value="#{LTQH_XML_94}" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Friend_LevelIcons_5">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,68.000000},{0.000000,2.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Property Name="Tooltip" Value="#{LTQH_XML_94}" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Friend_LevelIcons_6">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,85.000000},{0.000000,2.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Property Name="Tooltip" Value="#{LTQH_XML_94}" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Friend_LevelIcons_7">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,102.000000},{0.000000,2.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Property Name="Tooltip" Value="#{LTQH_XML_94}" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="Friend_ChangYou">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-52.000000},{0.000000,24.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Image" Value="set:BHJS_02 image:Changyoujia" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Friend_CreateGroup">
+                    <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-150.000000},{1.000000,-25.000000}}" />
+                    <Property Name="Text" Value="#{LTQH_XML_15}" />
+                    <Event Name="Clicked" Function="Friend_CreateGroup_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Friend_IMSet">
+                    <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-71.000000},{1.000000,-25.000000}}" />
+                    <Property Name="Text" Value="#{LTQH_XML_16}" />
+                    <Event Name="Clicked" Function="Friend_IMSet_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ComboList" Name="Friend_SelfState">
+                    <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,19.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,100.000000}}" />
+                    <Event Name="ListSelectionAccepted" Function="Friend_SelfState_Changed();" />
+                </Window>
+                <Window Type="TLBB_EditBoxNormal" Name="Friend_SearchEdit">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-137.000000},{0.000000,21.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,67.000000},{0.000000,99.000000}}" />
+                    <Property Name="MaxTextLength" Value="12" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Friend_SearchBtn">
+                    <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-69.000000},{0.000000,99.000000}}" />
+                    <Property Name="Text" Value="#{DLJM_XML_41}" />
+                    <Property Name="Tooltip" Value="#{LTQH_20100810_01}" />
+                    <Event Name="Clicked" Function="Friend_Search_Friends();" />
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

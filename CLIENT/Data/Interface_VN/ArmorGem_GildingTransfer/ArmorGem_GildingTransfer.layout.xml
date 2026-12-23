@@ -1,0 +1,154 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="ArmorGem_GildingTransfer_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,360.000000},{0.000000,394.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{0.500000,-197.000000}}"/>
+    <Event Name="Hidden" Function="ArmorGem_GildingTransfer_OnHidden();"/>
+    <Window Type="TLBB_ButtonHelp" Name="ArmorGem_GildingTransfer_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="Helper:GotoHelper('*ArmorGem_GildingTransfer');"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="ArmorGem_GildingTransfer_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+      <Property Name="DragTarget" Value="ArmorGem_GildingTransfer_Frame"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="Text" Value="#{NJBZ_220816_273}"/>
+      <Property Name="VertFormatting" Value="VertCentred"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="ArmorGem_GildingTransfer_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="ArmorGem_GildingTransfer_CloseClicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="ArmorGem_GildingTransfer_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_Frame_Lace3" Name="ArmorGem_GildingTransfer_InfoFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,78.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_SimpleText" Name="ArmorGem_GildingTransfer_Info">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+          <Property Name="Text" Value="#{NJBZ_220816_274}"/>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="ArmorGem_GildingTransfer_Help2">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-20.000000},{1.000000,-20.000000}" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="ArmorGem_GildingTransfer_Help2Clicked();" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ArmorGem_GildingTransfer_GemFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-100.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,80.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="DefaultWindow" Name="ArmorGem_GildingTransfer_BeforeGem">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,26.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ArmorGem_GildingTransfer_BeforeGemItemText">
+            <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_393}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ArmorGem_GildingTransfer_BeforeGemItem">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.500000,-18.000000}}"/>
+            <Property Name="DragAcceptName" Value="W38"/>
+            <Event Name="RBClicked" Function="ArmorGem_GildingTransfer_OnJewelItemRClicked(1)"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ArmorGem_GildingTransfer_AfterGem">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,106.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ArmorGem_GildingTransfer_AfterGemItemText">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_263}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ArmorGem_GildingTransfer_AfterGemItem">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.500000,-18.000000}}"/>
+            <Property Name="DragAcceptName" Value="W39"/>
+            <Event Name="RBClicked" Function="ArmorGem_GildingTransfer_OnJewelItemRClicked(2)"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ArmorGem_GildingTransfer_Money">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,60.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-65.000000}}"/>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ArmorGem_GildingTransfer_Currency1">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_42}"/>
+            <Window Type="TLBB_Money" Name="ArmorGem_GildingTransfer_Currency1Num">
+              <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+              <Property Name="MoneyNumber" Value="0"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="AlignFix" Value="True"/>
+              <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin"/>
+              <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin"/>
+              <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ArmorGem_GildingTransfer_Currency2">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_44}"/>
+            <Window Type="TLBB_Money" Name="ArmorGem_GildingTransfer_Currency2Num">
+              <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+              <Property Name="MoneyNumber" Value="0"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="AlignFix" Value="True"/>
+              <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin"/>
+              <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin"/>
+              <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ArmorGem_GildingTransfer_Currency3">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,40.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_46}"/>
+            <Window Type="TLBB_Money" Name="ArmorGem_GildingTransfer_Currency3Num">
+              <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="MoneyNumber" Value="0"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ArmorGem_GildingTransfer_ButtonFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace5" Name="ArmorGem_GildingTransfer_Blank">
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ArmorGem_GildingTransfer_OK">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_48}"/>
+          <Event Name="Clicked" Function="ArmorGem_GildingTransfer_OKClicked();"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ArmorGem_GildingTransfer_Cancel">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_49}"/>
+          <Event Name="Clicked" Function="ArmorGem_GildingTransfer_CloseClicked();"/>
+        </Window>
+      </Window>
+
+    </Window>
+  </Window>
+</GUILayout>

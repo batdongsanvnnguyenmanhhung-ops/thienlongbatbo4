@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Newserver_Hongbao_JSB_Buy_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,435.000000},{0.000000,260.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-162.000000},{0.500000,-130.000000}}"/>
+    <Property Name="AlwaysOnTop" Value="True"/>
+    <Event Name="Hidden" Function="Newserver_Hongbao_JSB_Buy_OnHidden();"/>
+    <Window Type="TLBB_DragTitle" Name="Newserver_Hongbao_JSB_Buy_DragTitle">
+      <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{0.000000,0.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="Text" Value="#{HBF_241219_124}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="Newserver_Hongbao_JSB_Buy_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="Newserver_Hongbao_JSB_Buy_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-26.000000},{0.000000,5.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="Newserver_Hongbao_JSB_Buy_Close_Clicked();"/>
+    </Window>
+    <Window Type="TLBB_MainFrame16" Name="Newserver_Hongbao_JSB_Buy_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_Frame_Lace62" Name="Newserver_Hongbao_JSB_Buy_ClientBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,24.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_YuanXiao_ItemBK" Name="Newserver_Hongbao_JSB_Buy_ItemInfo">
+          <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,104.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,10.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="Newserver_Hongbao_JSB_Buy_ItemInfo_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.000000,100.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,4.000000}}"/>
+            <Property Name="Text" Value="#{HBF_241219_125}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Newserver_Hongbao_JSB_Buy_BuyNumBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,380.000000},{0.000000,26.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,116.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="Newserver_Hongbao_JSB_Buy_Item1_CashText">
+            <Property Name="UnifiedSize" Value="{{0.000000,172.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{HBF_241219_126}"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="Newserver_Hongbao_JSB_Buy_Item1_CashBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{0.500000,-10.000000}}"/>
+            <Window Type="TLBB_EditBoxInput2" Name="Newserver_Hongbao_JSB_Buy_Item1_Cash">
+              <Property Name="UnifiedSize" Value="{{0.000000,175.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="ValidationString" Value="[0-9]*"/>
+              <Property Name="Text" Value="1"/>
+              <Property Name="MaxTextLength" Value="6"/>
+              <Event Name="TextChanged" Function="Newserver_Hongbao_JSB_Buy_TextChanged();"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_GuiShiButton02" Name="Newserver_Hongbao_JSB_Buy_Max">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,2.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Text" Value="#{HBF_241219_129}"/>
+            <Event Name="Clicked" Function="Newserver_Hongbao_JSB_Buy_CalMax();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="Newserver_Hongbao_JSB_Buy_Have">
+          <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{1.000000,-86.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Text" Value="#{HBF_241219_127}"/>
+          <Window Type="TLBB_SimpleText" Name="Newserver_Hongbao_JSB_Buy_HaveNum">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="#{HBF_241219_128}"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="Newserver_Hongbao_JSB_Buy_Price">
+          <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{1.000000,-68.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Text" Value="#{HBF_241219_130}"/>
+          <Window Type="TLBB_SimpleText" Name="Newserver_Hongbao_JSB_Buy_PriceNum">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="#{HBF_241219_131}"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="Newserver_Hongbao_JSB_Buy_Cash">
+          <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{1.000000,-50.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Text" Value="#{HBF_241219_132}"/>
+          <Window Type="TLBB_SimpleText" Name="Newserver_Hongbao_JSB_Buy_CashNum">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="#{HBF_241219_133}"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Newserver_Hongbao_JSB_Buy_ButtonFrame">
+          <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,198.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_GuiShiButton02" Name="Newserver_Hongbao_JSB_Buy_Item1_GetButton">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,32.000000},{0.500000,-11.000000}}"/>
+            <Event Name="Clicked" Function="Newserver_Hongbao_JSB_Buy_GetClick(1);"/>
+            <Property Name="Text" Value="#{HBF_241219_134}" />
+          </Window>
+          <Window Type="TLBB_GuiShiButton02" Name="Newserver_Hongbao_JSB_Buy_CancelButton">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,84.000000},{0.500000,-11.000000}}"/>
+            <Event Name="Clicked" Function="Newserver_Hongbao_JSB_Buy_Close_Clicked();" />
+            <Property Name="Text" Value="#{BXZP_240911_59}"/>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

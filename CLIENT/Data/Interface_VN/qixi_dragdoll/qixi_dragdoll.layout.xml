@@ -1,0 +1,862 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="QiXi_DragDoll_FrameNULL">
+      <Property Name="UnifiedSize" Value="{{0.000000,765.000000},{0.000000,512.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-383.000000},{0.500000,-256.000000}}"/>
+      <Event Name="Hidden" Function="QiXi_DragDoll_OnClose();" />
+      <Window Type="TLBB_DragTitle" Name="QiXi_DragDoll_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-29.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,-3.000000},{0.000000,15.000000}}"/>  
+          <Property Name="Text" Value=""/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+		      <Property Name="DragTarget" Value="QiXi_DragDoll_FrameNULL"/>
+        </Window>	
+      <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_BK1">
+        <Property Name="UnifiedSize" Value="{{0.000000,512.000000},{0.000000,512.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Qixi_12 image:QiXi_DragDoll_BK1"/>
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_BK2">
+        <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,483.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,512.000000},{0.000000,29.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Qixi_11 image:QiXi_DragDoll_BK2"/>
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="QiXi_DragDoll_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,27.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-64.000000},{0.000000,85.000000}}"/>
+        <Property Name="PushedImage" Value="set:Qixi_11 image:QiXi_CloseButton_Push"/>
+        <Property Name="NormalImage" Value="set:Qixi_11 image:QiXi_CloseButton_Normal"/>
+        <Property Name="HoverImage" Value="set:Qixi_11 image:QiXi_CloseButton_Hover"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="QiXi_DragDoll_OnClose();" />
+      </Window>
+      
+      
+      
+      <Window Type="DefaultWindow" Name="QiXi_DragDoll_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Window Type="DefaultWindow" Name="QiXi_DragDoll_Client1">
+          <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,22.000000}}"/>
+          
+          <Window Type="TLBB_SimpleText" Name="QiXi_DragDoll_InfoText">
+            <Property Name="UnifiedSize" Value="{{1.000000,-215.000000},{0.000000,61.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,81.000000},{0.000000,33.000000}}"/>
+            <Property Name="Text" Value="#{QQFW_190620_46}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXi_DragDoll_Doll1_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,80.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,432.000000},{0.000000,222.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll1">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value=""/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll1_Get">
+              <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,62.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-41.000000},{0.500000,-31.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_17 image:QiXi_DragDoll_Drag"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll1_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="ThanksBoom"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+			        <Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateActEnd()" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll1_Fall">
+            <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,323.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,425.000000},{0.000000,200.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Animate" Value="Qixi_DollFall"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+		      	<Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateFallEnd()" />
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXi_DragDoll_Doll4_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,80.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,626.000000},{0.000000,212.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll4">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value=""/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll4_Get">
+              <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,62.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-41.000000},{0.500000,-31.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_17 image:QiXi_DragDoll_Drag"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll4_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="ThanksBoom"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+	      		  <Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateActEnd()" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll4_Fall">
+            <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,323.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,619.000000},{0.000000,195.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Animate" Value="Qixi_DollFall"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+	      		<Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateFallEnd()" />
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXi_DragDoll_Doll5_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,80.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,93.000000},{0.000000,275.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll5">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value=""/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll5_Get">
+              <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,62.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-41.000000},{0.500000,-31.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_17 image:QiXi_DragDoll_Drag"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll5_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="ThanksBoom"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+			       <Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateActEnd()" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll5_Fall">
+            <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,323.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,79.000000},{0.000000,245.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Animate" Value="Qixi_DollFall"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+	      		<Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateFallEnd()" />
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXi_DragDoll_Doll7_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,80.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,253.000000},{0.000000,303.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll7">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value=""/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll7_Get">
+              <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,62.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-41.000000},{0.500000,-31.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_17 image:QiXi_DragDoll_Drag"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll7_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="ThanksBoom"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+	      		  <Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateActEnd()" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll7_Fall">
+            <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,323.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,244.000000},{0.000000,272.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Animate" Value="Qixi_DollFall"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+      			<Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateFallEnd()" />
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXi_DragDoll_Doll6_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,80.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,523.000000},{0.000000,184.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll6">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value=""/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll6_Get">
+              <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,62.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-41.000000},{0.500000,-31.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_17 image:QiXi_DragDoll_Drag"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll6_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="ThanksBoom"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+	      		  <Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateActEnd()" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll6_Fall">
+            <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,323.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,514.000000},{0.000000,181.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Animate" Value="Qixi_DollFall"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+	      		<Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateFallEnd()" />
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXi_DragDoll_Doll3_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,80.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,345.000000},{0.000000,252.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll3">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value=""/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll3_Get">
+              <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,62.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-41.000000},{0.500000,-31.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_17 image:QiXi_DragDoll_Drag"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll3_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="ThanksBoom"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+		      	  <Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateActEnd()" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll3_Fall">
+            <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,323.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,334.000000},{0.000000,234.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Animate" Value="Qixi_DollFall"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+	      		<Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateFallEnd()" />
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXi_DragDoll_Doll2_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,80.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,172.000000},{0.000000,207.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll2">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value=""/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Doll2_Get">
+              <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,62.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-41.000000},{0.500000,-31.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_17 image:QiXi_DragDoll_Drag"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll2_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="ThanksBoom"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+	      		  <Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateActEnd()" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Doll2_Fall">
+            <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,323.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,166.000000},{0.000000,219.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Animate" Value="Qixi_DollFall"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+	      		<Event Name="AnimateEnd" Function="QiXi_DragDoll_OnAnimateFallEnd()" />
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXi_DragDoll_LeafAnimateFrame">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Leaf1">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,459.000000},{0.000000,151.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Qixi_Leaf"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Leaf2">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,225.000000},{0.000000,193.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Qixi_Leaf"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Leaf3">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,117.000000},{0.000000,204.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Qixi_Leaf"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Leaf4">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,363.000000},{0.000000,220.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Qixi_Leaf"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Leaf5">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,442.000000},{0.000000,225.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Animate" Value="Qixi_Leaf"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+
+            </Window>
+            <Window Type="TLBB_Animate" Name="QiXi_DragDoll_Leaf6">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,415.000000},{0.000000,104.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Animate" Value="Qixi_Leaf"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="QiXi_DragDoll_LineAnimate">
+            <Property Name="UnifiedSize" Value="{{0.000000,216.000000},{0.000000,50.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,365.000000},{0.000000,337.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Animate" Value="Qixi_DollArrow"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="QiXi_DragDoll_LineButton1">
+            <Property Name="UnifiedSize" Value="{{0.000000,97.000000},{0.000000,122.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-173.000000},{0.000000,336.000000}}"/>
+            <Property Name="PushedImage" Value="set:Qixi_14 image:QiXi_DragDoll_DragButton_Push"/>
+            <Property Name="NormalImage" Value="set:Qixi_14 image:QiXi_DragDoll_DragButton_Normal"/>
+            <Property Name="HoverImage" Value="set:Qixi_14 image:QiXi_DragDoll_DragButton_Hover"/>
+            <Event Name="Clicked" Function="QiXi_DragDoll_ConfirmClick()"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="QiXi_DragDoll_ZongZi1_CurrencyClient">
+            <Property Name="UnifiedSize" Value="{{0.000000,215.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-600.000000},{1.000000,-60.000000}}"/>
+            <Property Name="Tooltip" Value="#{QQFW_190620_96}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_ZongZi1_CurrencyIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.0000,0.000000},{0.00000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Tooltip" Value="#{QQFW_190620_96}"/>
+              <Property Name="Image" Value="set:Qixi_11 image:QiXi_DragDoll_LetterIcon"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Tooltip" Value="#{QQFW_190620_96}"/>
+            </Window>
+            <Window Type="TLBB_Frame_Lace33" Name="QiXi_DragDoll_ZongZi1_CurrencyBK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Tooltip" Value="#{QQFW_190620_96}"/>
+              <Window Type="TLBB_SimpleText" Name="QiXi_DragDoll_ZongZi1_CurrencyText">
+                <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.00000,25.000000},{0.00000,0.000000}}"/>
+                <Property Name="Text" Value="#{QQFW_190620_77}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                <Property Name="VertFormatting" Value="VertCentred"/>
+                <Property Name="Tooltip" Value="#{QQFW_190620_96}"/>
+              </Window>
+            </Window>
+          </Window>
+          
+          <Window Type="TLBB_SimpleText" Name="QiXi_DragDoll_ZongZi1_InfoText1">
+            <Property Name="UnifiedSize" Value="{{0.000000,250.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-618.000000},{1.000000,-29.000000}}"/>
+            <Property Name="Text" Value="#{QQFW_190620_52}"/>
+
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True" />
+            <Property Name="MouseMoveHollow" Value="True" />
+            <Property Name="MouseLButtonHollow" Value="True" />
+            <Property Name="MouseHollow" Value="True" />
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="QiXi_DragDoll_HelpButton">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-132.000000},{0.000000,77.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="PushedImage" Value="set:CommonFrame36 image:ButtonHelpNew_Pushed"/>
+            <Property Name="NormalImage" Value="set:CommonFrame36 image:ButtonHelpNew_Normal"/>
+            <Property Name="HoverImage" Value="set:CommonFrame36 image:ButtonHelpNew_Hover"/>
+            <Property Name="DisabledImage" Value="set:CommonFrame36 image:ButtonHelpNew_Disabled"/>
+            <Property Name="Tooltip" Value="#{QQFW_190620_95}"/>
+            <Event Name="Clicked" Function="QiXi_DragDoll_HelpClick()" />
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="QiXi_DragDoll_Client2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,22.000000}}"/>
+	    	  <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="DefaultWindow" Name="QiXi_DragDoll_DisplayBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,434.000000},{0.000000,374.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-217.000000},{0.500000,-187.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_DisplayBK_BK1">
+              <Property Name="UnifiedSize" Value="{{0.000000,272.000000},{0.000000,369.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK1"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_DisplayBK_BK2">
+              <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,196.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,272.000000},{0.000000,16.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK2"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_DisplayBK_BK3">
+              <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,81.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,272.000000},{0.000000,212.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK3"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_DisplayBK_BK4">
+              <Property Name="UnifiedSize" Value="{{0.000000,81.000000},{0.000000,81.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,272.000000},{0.000000,293.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK4"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_DisplayBK_BK5">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,81.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,353.000000},{0.000000,293.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK5"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_DisplayBK_BK6">
+              <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,77.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,393.000000},{0.000000,293.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK6"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="QiXi_DragDoll_Display_Close">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,27.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-47.000000},{0.000000,74.000000}}"/>
+              <Property Name="PushedImage" Value="set:Qixi_11 image:QiXi_CloseButton_Push"/>
+              <Property Name="NormalImage" Value="set:Qixi_11 image:QiXi_CloseButton_Normal"/>
+              <Property Name="HoverImage" Value="set:Qixi_11 image:QiXi_CloseButton_Hover"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="QiXi_DragDoll_OnCloseClient2();"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll1">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-77.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll1"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll1Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-77.000000},{0.500000,-117.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name3"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll4">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-77.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll2"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll4Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,47.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name7"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll5">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-77.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll3"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll5Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,47.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name1"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll7">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-77.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll4"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll7Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,47.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name4"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll6">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-77.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll5"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll6Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,144.000000},{0.000000,31.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name6"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll3">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-55.000000},{0.500000,-115.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll6"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll3Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,110.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name5"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll2">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-77.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_17 image:QiXi_DragDoll_Doll7"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Display_Doll2Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,135.000000},{0.000000,134.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name2"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ButtonCommon19" Name="QiXi_DragDoll_Display_DragButton">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,90.000000},{1.000000,-78.000000}}"/>
+              <Property Name="Text" Value="#{QQFW_190620_72}"/>
+              <Property Name="Font" Value="YouYuan9.75"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="QiXi_DragDoll_OnCloseClient2();"/>
+            </Window>
+          </Window>
+          
+        </Window>
+        <Window Type="DefaultWindow" Name="QiXi_DragDoll_Client3">
+          <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,22.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="DefaultWindow" Name="QiXi_DragDoll_FinalBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,434.000000},{0.000000,374.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-217.000000},{0.500000,-187.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_FinalBK_BK1">
+              <Property Name="UnifiedSize" Value="{{0.000000,272.000000},{0.000000,369.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK1"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_FinalBK_BK2">
+              <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,196.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,272.000000},{0.000000,16.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK2"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_FinalBK_BK3">
+              <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,81.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,272.000000},{0.000000,212.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK3"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_FinalBK_BK4">
+              <Property Name="UnifiedSize" Value="{{0.000000,81.000000},{0.000000,81.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,272.000000},{0.000000,293.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK4"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_FinalBK_BK5">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,81.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,353.000000},{0.000000,293.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK5"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_FinalBK_BK6">
+              <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,77.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,393.000000},{0.000000,293.000000}}"/>
+              <Property Name="Image" Value="set:Qixi_18 image:QiXi_DragDoll_GetBK6"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="QiXi_DragDoll_Final_Close">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,27.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-47.000000},{0.000000,74.000000}}"/>
+              <Property Name="PushedImage" Value="set:Qixi_11 image:QiXi_CloseButton_Push"/>
+              <Property Name="NormalImage" Value="set:Qixi_11 image:QiXi_CloseButton_Normal"/>
+              <Property Name="HoverImage" Value="set:Qixi_11 image:QiXi_CloseButton_Hover"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="QiXi_DragDoll_OnCloseClient2();"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll1">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-112.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll1"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll1Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,47.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name3"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll4">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-112.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll2"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll4Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,136.000000},{0.000000,132.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name7"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll5">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-112.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll3"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll5Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,47.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name1"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll7">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-112.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll4"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll7Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,47.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name4"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll6">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-112.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll5"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll6Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,144.000000},{0.000000,31.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name6"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll3">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-112.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_15 image:QiXi_DragDoll_Doll6"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll3Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,110.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name5"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll2">
+              <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,256.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-112.000000},{0.500000,-117.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Qixi_17 image:QiXi_DragDoll_Doll7"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_StaticImageNULL" Name="QiXi_DragDoll_Final_Doll2Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,85.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,47.000000}}"/>
+                <Property Name="Image" Value="set:Qixi_14 image:QiXi_CollectDoll_Name2"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="QiXi_DragDoll_Final_Package">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}" />
+              <Property Name="UnifiedPosition" Value="{{0.500000,70.000000},{0.500000,-20.000000}}" />
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_Frame_Lace47" Name="QiXi_DragDoll_Final_TextBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,330.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-140.000000},{1.000000,-45.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_SimpleText" Name="QiXi_DragDoll_Final_Text">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.600000,-10.000000}}"/>
+                <Property Name="Text" Value="#{QQFW_190620_75}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              </Window>
+            </Window>
+            
+            
+          </Window>
+        </Window>
+    </Window>
+    </Window>
+ </GUILayout>

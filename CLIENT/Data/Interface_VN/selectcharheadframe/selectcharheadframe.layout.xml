@@ -1,0 +1,286 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="SelectCharHeadFrame_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,800.000000},{0.000000,530.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-400.000000},{0.000000,148.000000}}"/>
+    <Event Name="Hidden" Function="SelectCharHeadFrame_Cancel_Clicked();" />
+    <Window Type="TLBB_DragTitle" Name="SelectCharHeadFrame_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,-2.000000}}"/>
+      <Property Name="DragTarget" Value="SelectCharHeadFrame_Frame" />
+      <Property Name="Font" Value="YouYuan9.75" />
+      <Property Name="Text" Value="#{TXKS_170208_04}" />
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="SelectCharHeadFrame_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="this:Hide();" />
+    </Window>
+
+    <Window Type="TLBB_Frame_Lace2" Name="SelectCharHeadFrame_LeftClient">
+      <Property Name="UnifiedSize" Value="{{0.000000,480.000000},{1.000000,-38.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Window Type="TLBB_NotSuperList" Name="SelectCharHeadFrame_LeftClient_StyleList">
+        <Property Name="UnifiedSize" Value="{{1.000000,-22.000000},{1.000000,-25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{0.000000,10.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="MultiColumn" Value="1" />
+        <Window Type="TLBB_NotSuperListItemCommon3" Name="SelectCharHeadFrame_LeftClient_List1">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,90.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+          <Window Type="DefaultWindow" Name="SelectCharHeadFrame_List1_Lace">
+            <Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,68.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-34.00000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_ActionButtonDress" Name="SelectCharHeadFrame_List1_Lace_BKG">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="Empty" Value="False" />
+              <Property Name="UseDefaultTooltip" Value="True" />
+              <Event Name="Clicked" Function="SelectCharHeadFrame_Clicked(1);"/>
+              <Window Type="TLBB_Animate" Name="SelectCharHeadFrame_List1_Lace_Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Animate" Value=""/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="SelectCharHeadFrame_List1_Lace_Lock">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-20.0000},{0.500000,-20.00000}}"/>
+                <Property Name="Image" Value="set:CommonFrame14 image:CharFrame_Lock"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="SelectCharHeadFrame_List1_Lace_Use">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-24.00000},{0.500000,-11.00000}}"/>
+                <Property Name="Image" Value="set:CommonFrame14 image:CharFrame_Using"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="SelectCharHeadFrame_List1_Lace_Nothing">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-20.0000},{0.500000,-20.00000}}"/>
+                <Property Name="Image" Value="set:CommonFrame15 image:CharFrame_Nothing"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SelectCharHeadFrame_List1_text">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,70.000000}}"/>
+            <Property Name="Text" Value="#{}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+
+    <Window Type="DefaultWindow" Name="SelectCharHeadFrame_RightClient">
+      <Property Name="UnifiedSize" Value="{{0.000000,300.000000},{1.000000,-25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-305.000000},{0.000000,30.000000}}"/>
+      <Window Type="TLBB_Frame_Lace2" Name="SelectCharHeadFrame_RightTop">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-38.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+        <Window Type="DefaultWindow" Name="SelectCharHeadFrame_RightClient1">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,240.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+          <Window Type="DefaultWindow" Name="SelectCharHeadFrame_RightClient1_CharHeadFrameTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SelectCharHeadFrame_RightClient1_CharHeadFrameTitle_text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}"/>
+              <Property Name="Text" Value="#{TXKS_170208_05}"/>
+              <Property Name="Font" Value="YouYuan9.75"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="SelectCharHeadFrame_RightClient1_CharHeadFrameSelected">
+            <Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,68.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-34.000000},{0.000000,30.000000}}"/>
+            <Window Type="TLBB_ActionButtonNULL" Name="SelectCharHeadFrame_RightClient1_CharHeadFrameSelected_CharHead">
+              <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.00000},{0.000000,10.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Empty" Value="False" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SelectCharHeadFrame_RightClient1_CharHeadFrameSelected_CharHeadFrame">
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.00000},{0.000000,2.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set: image:"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="SelectCharHeadFrame_RightClient1_CharHeadFrameSelected_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Animate" Value=""/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SelectCharHeadFrame_RightClient1_CharHeadFrameFrom">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-80.000000}}"/>
+            <Property Name="Text" Value="11111111"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SelectCharHeadFrame_RightClient1_CharHeadFrameLimitTime">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-40.000000}}"/>
+            <Property Name="Text" Value="#{TXKS_170208_51}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SelectCharHeadFrame_RightClient2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,188.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-188.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="SelectCharHeadFrame_RightClient2_Itemtext">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Text" Value="#{TXKS_170208_46}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="SelectCharHeadFrame_RightClient2_Item">
+            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-52.000000},{0.000000,26.000000}}"/>
+            <Property Name="DraggingEnabled" Value="True"/>
+            <Property Name="DragAcceptName" Value="G186"/>
+            <Event Name="RBClicked" Function="SelectCharHeadFrame_RightClient2_Item:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SelectCharHeadFrame_RightClient2_Itemtext1">
+            <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-80.000000}}"/>
+            <Property Name="Text" Value="#{TXKJM_171127_04}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SelectCharHeadFrame_RightClient2_Itemtext2">
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-120.000000},{1.000000,-80.000000}}"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+          </Window>
+
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="SelectCharHeadFrame_RightClient2_NeedMoneytext">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,23.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-23.000000}}"/>
+            <Property Name="Text" Value="#{TXKS_170208_08}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+            <Property Name="VertFormatting" Value="VertCentred"/>
+            <Window Type="TLBB_Money" Name="SelectCharHeadFrame_RightClient2_NeedMoney">
+              <Property Name="UnifiedSize" Value="{{0.0,100.000000},{0.000000,18.000000}" />
+              <Property Name="UnifiedPosition" Value="{{1.0,-100.000000},{0.000000,0.000000}" />
+              <Property Name="MoneyNumber" Value="50000" />
+              <Property Name="HorzFormatting" Value="RightAligned" />
+              <Property Name="AlignFix" Value="True" />
+              <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+              <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+              <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SelectCharHeadFrame_RightClient3">
+          <Property Name="Visible" Value="False"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,188.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-188.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="SelectCharHeadFrame_RightClient3_Dec">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,2.000000}}"/>
+            <Property Name="Text" Value="#{TXKS_170208_40}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SelectCharHeadFrame_RightClient5">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,188.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-188.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="SelectCharHeadFrame_RightClient5_Timetext">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Text" Value="#{TXKYH_170927_09}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SelectCharHeadFrame_RightClient5_Timetext1">
+            <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-80.000000}}"/>
+            <Property Name="Text" Value="#{TXKJM_171127_07}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+
+          <Window Type="TLBB_SimpleText" Name="SelectCharHeadFrame_RightClient5_Timetext2">
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-120.000000},{1.000000,-80.000000}}"/>
+            <Property Name="Text" Value="" />
+            <Property Name="HorzFormatting" Value="WordWrapRightAligned" />
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="SelectCharHeadFrame_RightClient5_Item">
+            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-52.000000},{0.000000,26.000000}}"/>
+            <Property Name="DraggingEnabled" Value="True"/>
+            <Property Name="DragAcceptName" Value="G186"/>
+            <Event Name="RBClicked" Function="SelectCharHeadFrame_RightClient5_Item:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="SelectCharHeadFrame_RightClient5_NeedMoneytext">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,23.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-23.000000}}"/>
+            <Property Name="Text" Value="#{TXKS_170208_08}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+            <Property Name="VertFormatting" Value="VertCentred"/>
+            <Window Type="TLBB_Money" Name="SelectCharHeadFrame_RightClient5_NeedMoney">
+              <Property Name="UnifiedSize" Value="{{0.0,100.000000},{0.000000,18.000000}" />
+              <Property Name="UnifiedPosition" Value="{{1.0,-100.000000},{0.000000,0.000000}" />
+              <Property Name="MoneyNumber" Value="50000" />
+              <Property Name="HorzFormatting" Value="RightAligned" />
+              <Property Name="AlignFix" Value="True" />
+              <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+              <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+              <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+
+      <Window Type="TLBB_Frame_Lace2" Name="SelectCharHeadFrame_RightClient4">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-38.000000}}"/>
+        <Window Type="TLBB_ButtonCommon" Name="SelectCharHeadFrame_Accept">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.000000,3.000000}" />
+          <Property Name="Text" Value="" />
+          <Property Name="Tooltip" Value="#{}"/>
+          <Event Name="Clicked" Function="SelectCharHeadFrame_OK_Clicked();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="SelectCharHeadFrame_Cancel">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,50.000000},{0.000000,3.000000}" />
+          <Property Name="Text" Value="" />
+          <Property Name="Tooltip" Value="#{}"/>
+          <Event Name="Clicked" Function="SelectCharHeadFrame_Use_Clicked();" />
+        </Window>
+
+
+      </Window>
+
+    </Window>
+  </Window>
+</GUILayout>

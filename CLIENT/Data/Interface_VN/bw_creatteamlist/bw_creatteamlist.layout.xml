@@ -1,0 +1,118 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame14" Name="BW_CreatTeamList_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,560.000000},{0.000000,424.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-280.000000},{0.500000,-212.000000}}"/>
+    <Event Name="Hidden" Function="BW_CreatTeamList_CloseClicked();" />
+    <Window Type="TLBB_DragTitle" Name="BW_CreatTeamList_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,0.000000}}"/>
+      <Property Name="DragTarget" Value="BW_CreatTeamList_Frame"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{BWDH_241114_170}" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="BW_CreatTeamList_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,5.000000}}"/>
+      <Event Name="Clicked" Function="BW_CreatTeamList_CloseClicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="BW_CreatTeamList_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-60.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,29.000000}}"/>
+      <Window Type="TLBB_Frame_Lace6" Name="BW_CreatTeamList_TopFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,122.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="BW_CreatTeamList_ExplainText">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{BWDH_241114_171}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="BW_CreatTeamList_ExplainText_Help">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-24.000000},{1.000000,-24.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="BW_CreatTeamList_ExplainText_Help_Clicked();"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="BW_CreatTeamList_ListFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,210.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,124.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_MultiColumnList" Name="BW_CreatTeamList_ListInfo">
+          <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{1.000000,-4.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,2.000000}}"/>
+          <Property Name="ColumnHeader" Value="text:#{BWDH_241114_173} width:0.15 id:0" />
+          <Property Name="ColumnHeader" Value="text:#{BWDH_241114_174} width:0.30 id:1" />
+          <Property Name="ColumnHeader" Value="text:#{BWDH_241114_175} width:0.30 id:2" />
+          <Property Name="ColumnHeader" Value="text:#{BWDH_241114_176} width:0.25 id:3" />
+          <Property Name="ForceVertScrollbar" Value="False"/>
+          <Property Name="ColumnsSizable" Value="False"/>
+          <Property Name="ColumnsMovable" Value="False"/>
+          <Event Name="SelectionChanged" Function="BW_CreatTeamList_ListInfo_On_SelectionChanged();"/>
+        </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BW_CreatTeamList_ButtonFrame">
+          <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{1.000000,-30.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_SimpleText" Name="BW_CreatTeamList_TextGoto">
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-11.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="#{BWDH_241114_202}" />
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="BW_CreatTeamList_NumPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.500000,-11.000000}}"/>
+          <Property Name="MaxTextLength" Value="4" />
+          <Property Name="ValidationString" Value="[0-9]*" />
+          <Property Name="DefaultEditBox" Value="True"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BW_CreatTeamList_TextPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.500000,-11.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="#{BWDH_241114_203}" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon2" Name="BW_CreatTeamList_GotoPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,145.000000},{0.500000,-11.000000}}"/>
+          <Property Name="Text" Value="#{BWDH_241114_204}" />
+          <Event Name="Clicked" Function="BW_CreatTeamList_GotoPageClicked();"/>
+        </Window>        
+        <Window Type="TLBB_ButtonCommon2" Name="BW_CreatTeamList_UpPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.500000,-11.000000}}"/>
+          <Property Name="Text" Value="#{BWDH_241114_178}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="BW_CreatTeamList_Pre_Click(1)"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BW_CreatTeamList_CurrentlyPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-11.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="#{BWDH_241114_179}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon2" Name="BW_CreatTeamList_DownPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,30.000000},{0.500000,-11.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Text" Value="#{BWDH_241114_180}"/>
+          <Event Name="Clicked" Function="BW_CreatTeamList_Next_Click(1)"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="BW_CreatTeamList_TeamInfo">
+          <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-110.000000},{0.500000,-11.000000}}"/>
+          <Property Name="Text" Value="#{BWDH_241114_181}" />
+          <Event Name="Clicked" Function="BW_CreatTeamList_TeamInfo_Clicked();"/>
+        </Window>
+      </Window>        
+    </Window>    
+
+  </Window>
+</GUILayout>

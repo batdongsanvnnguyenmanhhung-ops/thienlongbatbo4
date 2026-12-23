@@ -1,0 +1,137 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="GSChat_Frame">
+      <Property Name="UnifiedSize" Value="{{0.000000,365.000000},{0.000000,495.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-182.000000},{0.50000,-248.000000}}"/>
+      <Property Name="MouseLButtonHollow" Value="False" />
+      <Window Type="TLBB_DragTitle" Name="GSChat_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-98.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+        <Property Name="DragTarget" Value="GSChat_Frame" />
+            <Property Name="Text" Value="#{GMGJTX_XML_111128_29}" />
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="GSChat_Help">
+          <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+          <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*GSChat&quot;);' />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="GSChat_Close">
+          <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+          <Event Name="Clicked" Function="GSChat_Close_Clicked();" />
+        </Window>
+      <Window Type="TLBB_ButtonNULL" Name="GSChat_Mini">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-55.000000},{0.000000,7.000000}" />
+        <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Property Name="HoverImage" Value="set:Button8 image:Minibtn_Hover" />
+        <Property Name="NormalImage" Value="set:Button8 image:Minibtn_Normal" />
+        <Property Name="PushedImage" Value="set:Button8 image:Minibtn_Pushed" />
+        <Property Name="DisabledImage" Value="set:Button8 image:Minibtn_Disabled" />
+        <Event Name="Clicked" Function="GSChat_Mini_Clicked();" />
+      </Window>
+        <Window Type="DefaultWindow" Name="GSChat_Function_Frame">
+            <Property Name="AbsolutePosition" Value="x:7.000000 y:31.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-40.000000}" />
+             <Window Type="TLBB_Frame_Lace3" Name="GSChat_Text_Bk">
+               <Property Name="UnifiedSize" Value="{{1.000000,-73.000000},{0.000000,22.000000}}"/>
+               <Property Name="UnifiedPosition" Value="{{0.000000,67.000000},{0.000000,7.200005}}"/>
+               <Window Type="TLBB_SimpleText" Name="GSChat_Text_1">
+                 <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+                 <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,0.000000}}"/>
+                 <Property Name="Text" Value="GM_001" />
+                 <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                 <Property Name="VertFormatting" Value="VertCentred" />
+               </Window>
+               <Window Type="TLBB_SimpleText" Name="GSChat_Text_2">
+                 <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+                 <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,0.000000}}"/>
+                 <Property Name="Text" Value="[空闲]" />
+                 <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                 <Property Name="VertFormatting" Value="VertCentred" />
+
+               </Window>
+            </Window>
+          <Window Type="TLBB_ButtonCommon" Name="GSChat_Record">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,67.000000},{0.000000,36.00000}}"/>
+            <Property Name="Text" Value="#{GS_130923_16}"/>
+            <Event Name="Clicked" Function="GSChat_Record_Clicked();" />
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="GSChat_Evaluate">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,147.000000},{0.000000,36.00000}}"/>
+            <Property Name="Text" Value="#{GS_130923_17}"/>
+            <Event Name="Clicked" Function="GSChat_Evaluate_Clicked();" />
+          </Window>
+          <Window Type="TLBB_MultiIMEEditBox" Name="GSChat_Edit">
+            <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,128.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-150.00000}}"/>
+            <Property Name="DefaultEditBox" Value="True"/>
+            <Property Name="MaxTextLength" Value="200" />
+            <Property Name="SelectedTextColour" Value="FFFFFFFF"/>
+            <Event Name="TextAccepted" Function="GSChat_Send_Clicked();" />
+          </Window>
+          <Window Type="TLBB_Frame_Lace1" Name="GSChat_ChatHistory">
+            <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,247.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-395.799988}}"/>
+            <Window Type="TLBB_IMChatHistory" Name="GSChat_HistoryContent">
+              <Property Name="ChatBoardNumber" Value="100" />
+              <Property Name="BoardKillTimer" Value="5" />
+              <Property Name="MouseLButtonHollow" Value="False" />
+              <Property Name="UnifiedSize" Value="{{1.000000,-7.000000},{1.000000,-11.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,5.000000}}"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="GSChat_Head_Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,56.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,2.200005}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="GSChat_Head">
+              <Property Name="AbsolutePosition" Value="x:4.000000 y:4.000000" />
+              <Property Name="AbsoluteSize" Value="w:48 h:48" />
+              <Property Name="RiseOnClick" Value="False" />
+              <Property Name="Image" Value="set:CommonFrame20 image:GMChat_LOGO"/>
+            </Window>
+          </Window>
+
+          <Window Type="TLBB_Frame_Lace5" Name="GSChat_Blank">
+                <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{1.000000,-20.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-167.000000},{0.000000,20.000000}" />
+            </Window>
+          <Window Type="TLBB_ButtonNULL" Name="GSChat_LetterColor">
+            <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{1.000000,-18.000000}}"/>
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_714}"/>
+            <Property Name="PushedImage" Value="set:Button2 image:BtnA_Pushed"/>
+            <Property Name="NormalImage" Value="set:Button2 image:BtnA_Normal"/>
+            <Property Name="HoverImage" Value="set:Button2 image:BtnA_Hover"/>
+            <Property Name="DisabledImage" Value="set:Button2 image:BtnA_Disable"/>
+            <Event Name="Clicked" Function="GSChat_SelectTextColor();"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="GSChat_Face">
+            <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{1.000000,-18.000000}}"/>
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_144}"/>
+            <Property Name="PushedImage" Value="set:Button2 image:BtnFace_Pushed"/>
+            <Property Name="NormalImage" Value="set:Button2 image:BtnFace_Normal"/>
+            <Property Name="HoverImage" Value="set:Button2 image:BtnFace_Hover"/>
+            <Property Name="DisabledImage" Value="set:Button2 image:BtnFace_Disable"/>
+            <Event Name="Clicked" Function="GSChat_SelectFaceMotion();"/>
+          </Window>
+            <Window Type="TLBB_ButtonCommon" Name="GSChat_Clean">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-124.000000},{1.000000,-20.000000}" />
+                <Property Name="AbsoluteSize" Value="w:60.000000 h:20.000000" />
+                <Property Name="Text" Value="#{GS_130923_39}" />
+                <Event Name="Clicked" Function="GSChat_Clean_Clicked();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="GSChat_Send">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-64.000000},{1.000000,-20.000000}" />
+                <Property Name="AbsoluteSize" Value="w:60.000000 h:20.000000" />
+                <Property Name="Text" Value="#{INTERFACE_XML_264}" />
+                <Event Name="Clicked" Function="GSChat_Send_Clicked();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

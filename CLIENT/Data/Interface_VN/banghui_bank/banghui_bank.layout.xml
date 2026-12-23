@@ -1,0 +1,646 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="Banghui_Bank_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,538.000000},{0.000000,360.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-215.000000},{0.200000,0.000000}}"/>
+    <Window Type="TLBB_ButtonClose" Name="Banghui_Bank_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="Banghui_Bank_Close_Clicked();" />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="Banghui_Bank_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}" />
+      <Property Name="DragTarget" Value="Banghui_Bank_Frame" />
+      <Property Name="Font" Value="YouYuan9.75" />
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{BHYH_140808_13}" />
+    </Window>
+    <Window Type="DefaultWindow" Name="Banghui_Bank_Client">
+      <Property Name="AbsolutePosition" Value="x:7.000000 y:30.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}" />
+      <Window Type="TLBB_ButtonFenYe2" Name="Banghui_Bank_QuChu">
+        <Property Name="UnifiedSize" Value="{{0.000000,91.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+        <Property Name="Text" Value="#{BHYH_140808_14}" />
+        <Event Name="Clicked" Function="Banghui_Bank_QuChu_Clicked(1);" />
+      </Window>
+      <Window Type="TLBB_ButtonFenYe2" Name="Banghui_Bank_Jilu">
+        <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,89.000000},{0.000000,6.000000}}"/>
+        <Property Name="Text" Value="#{BHYH_140808_15}" />
+        <Event Name="Clicked" Function="Banghui_Bank_Jilu_Clicked();" />
+      </Window>
+      <Window Type="TLBB_ButtonFenYe2" Name="Banghui_Bank_Shezhi">
+        <Property Name="UnifiedSize" Value="{{0.000000,124.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,225.000000},{0.000000,6.000000}}"/>
+        <Property Name="Text" Value="#{BHYH_140808_16}" />
+        <Event Name="Clicked" Function="Banghui_Bank_Shezhi_Click();" />
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="Banghui_Bank_Shuomingqu">
+        <Property Name="UnifiedSize" Value="{{0.000000,514.000000},{0.000000,120.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,28.000000}}"/>
+        <Property Name="Text" Value="#{BHYH_140808_17}" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+      <Window Type="DefaultWindow" Name="Banghui_Bank_Item_Set">
+        <Property Name="UnifiedSize" Value="{{0.000000,378.000000},{0.000000,75.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,19.000000},{0.000000,160.000000}}"/>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item1">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="DragAcceptName" Value="b00" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item1:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item2">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,0.000000}}"/>
+          <Property Name="DragAcceptName" Value="b01" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item2:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item3">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,0.000000}}"/>
+          <Property Name="DragAcceptName" Value="b02" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item3:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item4">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,114.000000},{0.000000,0.000000}}"/>
+          <Property Name="DragAcceptName" Value="b03" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item4:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item5">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,152.000000},{0.000000,0.000000}}"/>
+          <Property Name="DragAcceptName" Value="b04" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item5:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item6">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,190.000000},{0.000000,0.000000}}"/>
+          <Property Name="DragAcceptName" Value="b05" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item6:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item7">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,0.000000}}"/>
+          <Property Name="DragAcceptName" Value="b06" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item7:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item8">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,266.000000},{0.000000,0.000000}}"/>
+          <Property Name="DragAcceptName" Value="b07" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item8:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item9">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,304.000000},{0.000000,0.000000}}"/>
+          <Property Name="DragAcceptName" Value="b08" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item9:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item10">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,342.000000},{0.000000,0.000000}}"/>
+          <Property Name="DragAcceptName" Value="b09" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item10:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item11">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,38.000000}}"/>
+          <Property Name="DragAcceptName" Value="b10" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item11:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item12">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="DragAcceptName" Value="b11" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item12:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item13">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,38.000000}}"/>
+          <Property Name="DragAcceptName" Value="b12" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item13:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item14">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,114.000000},{0.000000,38.000000}}"/>
+          <Property Name="DragAcceptName" Value="b13" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item14:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item15">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,152.000000},{0.000000,38.000000}}"/>
+          <Property Name="DragAcceptName" Value="b14" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item15:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item16">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,190.000000},{0.000000,38.000000}}"/>
+          <Property Name="DragAcceptName" Value="b15" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item16:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item17">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,38.000000}}"/>
+          <Property Name="DragAcceptName" Value="b16" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item17:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item18">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,266.000000},{0.000000,38.000000}}"/>
+          <Property Name="DragAcceptName" Value="b17" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item18:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item19">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,304.000000},{0.000000,38.000000}}"/>
+          <Property Name="DragAcceptName" Value="b18" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item19:DoAction();"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Banghui_Bank_Item20">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,342.000000},{0.000000,38.000000}}"/>
+          <Property Name="DragAcceptName" Value="b19" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="Empty" Value="True" />
+          <Event Name="RBClicked" Function="Banghui_Bank_Item20:DoAction();"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Banghui_Bank_Text2">
+        <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.000000,256.000000}}"/>
+        <Property Name="Text" Value="#{BHYH_140808_84}" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+      <Window Type="DefaultWindow" Name="Banghui_Bank_patulousBox_Set">
+        <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,219.000000},{0.000000,249.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Banghui_Bank_patulousBox1_bk">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.0,0.000000}}" />
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+          <Property Name="Image" Value="set:CommonItem image:ActionBK" />
+          <Window Type="TLBB_ActionButtonNULL" Name="Banghui_Bank_patulousBox_1">
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:32.000000 h:32.000000" />
+            <Property Name="Empty" Value="False" />
+            <Property Name="DragAcceptName" Value="R1" />
+            <Property Name="NormalImage" Value="set:Buttons image:Coffer_Normal" />
+            <Property Name="HoverImage" Value="set:Buttons image:Coffer_Hover" />
+            <Property Name="PushedImage" Value="set:Buttons image:Coffer_Hover" />
+            <Property Name="DisabledImage" Value="set:Buttons image:Coffer_Disable" />
+            <Event Name="Clicked" Function="Banghui_Bank_patulousBox_Clicked(1);" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Banghui_Bank_patulousBox1_bkTips">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.0,0.000000}}" />
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+          <Property Name="Text" Value=""/>
+          <Property Name="Tooltip" Value="#{BHYH_140808_18}"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Banghui_Bank_patulousBox2_bk">
+          <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,0.000000}}" />
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+          <Property Name="Image" Value="set:CommonItem image:ActionBK" />
+          <Window Type="TLBB_ActionButtonNULL" Name="Banghui_Bank_patulousBox_2">
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:32.000000 h:32.000000" />
+            <Property Name="Empty" Value="False" />
+            <Property Name="DragAcceptName" Value="R2" />
+            <Event Name="Clicked" Function="Banghui_Bank_patulousBox_Clicked(2);" />
+            <Property Name="NormalImage" Value="set:Buttons image:Coffer_Normal" />
+            <Property Name="HoverImage" Value="set:Buttons image:Coffer_Hover" />
+            <Property Name="PushedImage" Value="set:Buttons image:Coffer_Hover" />
+            <Property Name="DisabledImage" Value="set:Buttons image:Coffer_Disable" />
+            <Event Name="Clicked" Function="Banghui_Bank_patulousBox_Clicked(2);" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Banghui_Bank_patulousBox2_bkTips">
+          <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,0.000000}}" />
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+          <Property Name="Text" Value=""/>
+          <Property Name="Tooltip" Value="#{BHYH_140808_19}"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Banghui_Bank_patulousBox3_bk">
+          <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,0.000000}}" />
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+          <Property Name="Image" Value="set:CommonItem image:ActionBK" />
+          <Window Type="TLBB_ActionButtonNULL" Name="Banghui_Bank_patulousBox_3">
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:32.000000 h:32.000000" />
+            <Property Name="Empty" Value="False" />
+            <Property Name="DragAcceptName" Value="R3" />
+            <Event Name="Clicked" Function="Banghui_Bank_patulousBox_Clicked(3);" />
+            <Property Name="NormalImage" Value="set:Buttons image:Coffer_Normal" />
+            <Property Name="HoverImage" Value="set:Buttons image:Coffer_Hover" />
+            <Property Name="PushedImage" Value="set:Buttons image:Coffer_Hover" />
+            <Property Name="DisabledImage" Value="set:Buttons image:Coffer_Disable" />
+            <Event Name="Clicked" Function="Banghui_Bank_patulousBox_Clicked(3);" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Banghui_Bank_patulousBox3_bkTips">
+          <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,0.000000}}" />
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+          <Property Name="Text" Value=""/>
+          <Property Name="Tooltip" Value="#{BHYH_140808_20}"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Banghui_Bank_patulousBox4_bk">
+          <Property Name="UnifiedPosition" Value="{{0.000000,114.000000},{0.000000,0.000000}}" />
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+          <Property Name="Image" Value="set:CommonItem image:ActionBK" />
+          <Window Type="TLBB_ActionButtonNULL" Name="Banghui_Bank_patulousBox_4">
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:32.000000 h:32.000000" />
+            <Property Name="Empty" Value="False" />
+            <Property Name="DragAcceptName" Value="R4" />
+            <Event Name="Clicked" Function="Banghui_Bank_patulousBox_Clicked(4);" />
+            <Property Name="NormalImage" Value="set:Buttons image:Coffer_Normal" />
+            <Property Name="HoverImage" Value="set:Buttons image:Coffer_Hover" />
+            <Property Name="PushedImage" Value="set:Buttons image:Coffer_Hover" />
+            <Property Name="DisabledImage" Value="set:Buttons image:Coffer_Disable" />
+            <Event Name="Clicked" Function="Banghui_Bank_patulousBox_Clicked(4);" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Banghui_Bank_patulousBox4_bkTips">
+          <Property Name="UnifiedPosition" Value="{{0.000000,114.000000},{0.000000,0.000000}}" />
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+          <Property Name="Text" Value=""/>
+          <Property Name="Tooltip" Value="#{BHYH_140808_21}"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Banghui_Bank_patulousBox5_bk">
+          <Property Name="UnifiedPosition" Value="{{0.000000,152.000000},{0.000000,0.000000}}" />
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+          <Property Name="Image" Value="set:CommonItem image:ActionBK" />
+          <Window Type="TLBB_ActionButtonNULL" Name="Banghui_Bank_patulousBox_5">
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:32.000000 h:32.000000" />
+            <Property Name="Empty" Value="False" />
+            <Property Name="DragAcceptName" Value="R5" />
+            <Event Name="Clicked" Function="Banghui_Bank_patulousBox_Clicked(5);" />
+            <Property Name="NormalImage" Value="set:Buttons image:Coffer_Normal" />
+            <Property Name="HoverImage" Value="set:Buttons image:Coffer_Hover" />
+            <Property Name="PushedImage" Value="set:Buttons image:Coffer_Hover" />
+            <Property Name="DisabledImage" Value="set:Buttons image:Coffer_Disable" />
+            <Event Name="Clicked" Function="Banghui_Bank_patulousBox_Clicked(5);" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Banghui_Bank_patulousBox5_bkTips">
+          <Property Name="UnifiedPosition" Value="{{0.000000,152.000000},{0.000000,0.000000}}" />
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+          <Property Name="Text" Value=""/>
+          <Property Name="Tooltip" Value="#{BHYH_140808_22}"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace3" Name="Banghui_Bank_Xianshiqu">
+        <Property Name="UnifiedSize" Value="{{0.000000,380.000000},{0.000000,58.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,241.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Banghui_Bank_XianshiquText">
+          <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,89.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{BHYH_140808_24}" />
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="Banghui_Bank_XianshiquText1">
+          <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,30.000000}}"/>
+          <Property Name="Text" Value="#{BHYH_140808_25}" />
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="Banghui_Bank_XianshiquText2">
+          <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{0.000000,30.000000}}"/>
+          <Property Name="Text" Value="#{BHYH_140808_26}" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace3" Name="Banghui_BankRecord_JiLuquK">
+        <Property Name="UnifiedSize" Value="{{0.000000,519.000000},{0.000000,270.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,28.000000}}"/>
+        <Window Type="TLBB_ComplexWindow" Name="Banghui_BankRecord_JiLuqu">
+          <Property Name="UnifiedSize" Value="{{0.000000,510.000000},{0.000000,262.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,4.000000}}"/>
+          <Property Name="Text" Value="" />
+          <Property Name="VertFormatting" Value="TopAligned"/>
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Banghui_BankRecord_Page">
+        <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,129.000000},{0.000000,299.000000}}"/>
+        <Window Type="TLBB_ButtonCommon2" Name="Banghui_BankRecord_UpPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+          <Property Name="Text" Value="#{BHYH_140808_77}" />
+          <Event Name="Clicked" Function="Banghui_BankRecord_UpPage_Clicked();" />
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="Banghui_BankRecord_ShuzhiPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,1.000000}}"/>
+          <Property Name="Text" Value="999/999" />
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon2" Name="Banghui_BankRecord_DownPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,111.000000},{0.000000,1.000000}}"/>
+          <Property Name="Text" Value="#{BHYH_140808_79}" />
+          <Event Name="Clicked" Function="Banghui_BankRecord_DownPage_Clicked();" />
+        </Window>
+      </Window>
+
+      <Window Type="DefaultWindow" Name="Banghui_BankInstall_SheZhiQuYu">
+        <Property Name="UnifiedSize" Value="{{0.000000,512.000000},{0.000000,193.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,103.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_SheZhiText">
+          <Property Name="UnifiedSize" Value="{{0.000000,416.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,13.000000}}"/>
+          <Property Name="Text" Value="#{BHYH_140808_58}" />
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+          <Property Name="VertFormatting" Value="BottomAligned"/>
+        </Window>
+        <Window Type="TLBB_Frame_Lace6" Name="Banghui_BankInstall_SheZhiQu">
+          <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,156.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,34.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_SheZhiQuText" >
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,7.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="Text" Value="#{BHYH_140808_89}" />
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="Banghui_BankInstall_YE1" >
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,28.000000}}"/>
+            <Property Name="Text" Value="#{BHYH_140808_90}" />
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Event Name="Clicked" Function="Banghui_BankInstall_YE_Click(1);" />
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="Banghui_BankInstall_YE2" >
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,53.000000}}"/>
+            <Property Name="Text" Value="#{BHYH_140808_91}" />
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Event Name="Clicked" Function="Banghui_BankInstall_YE_Click(2);" />
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="Banghui_BankInstall_YE3" >
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,78.000000}}"/>
+            <Property Name="Text" Value="#{BHYH_140808_92}" />
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Event Name="Clicked" Function="Banghui_BankInstall_YE_Click(3);" />
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="Banghui_BankInstall_YE4" >
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,103.000000}}"/>
+            <Property Name="Text" Value="#{BHYH_140808_93}" />
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Event Name="Clicked" Function="Banghui_BankInstall_YE_Click(4);" />
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="Banghui_BankInstall_YE5" >
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,128.000000}}"/>
+            <Property Name="Text" Value="#{BHYH_140808_94}" />
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Event Name="Clicked" Function="Banghui_BankInstall_YE_Click(5);" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace6" Name="Banghui_BankInstall_SheZhiQuK">
+          <Property Name="UnifiedSize" Value="{{0.000000,386.000000},{0.000000,156.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,128.000000},{0.000000,34.000000}}"/>
+          <Window Type="DefaultWindow" Name="Banghui_BankInstall_SheZhiQu1">
+            <Property Name="UnifiedSize" Value="{{0.000000,124.000000},{0.000000,150.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,28.000000},{0.000000,6.000000}}"/>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Banghui_BankInstall_SheZhiQu1Text" >
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_59}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX1" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,23.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW1" >
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_61}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX2" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,41.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW2" >
+              <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,38.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_62}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX3" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,59.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW3" >
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,56.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_63}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX4" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,77.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW4" >
+              <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,74.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_64}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX5" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,95.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="#{}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW5" >
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,92.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_65}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX6" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,113.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW6" >
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,110.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_66}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX7" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,131.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW7" >
+              <Property Name="UnifiedSize" Value="{{0.000000,71.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,128.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_67}" />
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="Banghui_BankInstall_SheZhiQu2">
+            <Property Name="UnifiedSize" Value="{{0.000000,134.000000},{0.000000,150.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,163.000000},{0.000000,6.000000}}"/>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Banghui_BankInstall_SheZhiQu2Text" >
+              <Property Name="UnifiedSize" Value="{{0.000000,113.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_60}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX8" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,23.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW8" >
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_61}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX9" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,41.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW9" >
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,38.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_62}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX10" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,57.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW10" >
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,56.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_63}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX11" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,77.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW11" >
+              <Property Name="UnifiedSize" Value="{{0.000000,76.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,74.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_64}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX12" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,95.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW12" >
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,92.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_65}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX13" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,113.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW13" >
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,110.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_66}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Banghui_BankInstall_DX14" >
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,131.000000}}"/>
+              <Property Name="CheckMode" Value="0" />
+              <Property Name="Tooltip" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Banghui_BankInstall_ZW14" >
+              <Property Name="UnifiedSize" Value="{{0.000000,73.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,128.000000}}"/>
+              <Property Name="Text" Value="#{BHYH_140808_67}" />
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace5" Name="Banghui_Bank_Blank">
+        <Property Name="UnifiedSize" Value="{{1.000000,-44.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}}"/>
+      </Window>
+      <Window Type="TLBB_Frame_Lace5" Name="Banghui_Bank_Blank1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-97.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}}"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Banghui_Bank_Guanbi">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{1.000000,-20.000000}}" />
+        <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+        <Property Name="Text" Value="#{BHYH_140808_69}" />
+        <Event Name="Clicked" Function="Banghui_Bank_Close_Clicked();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Banghui_Bank_Retain">
+        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-94.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{BHYH_140808_68}" />
+        <Event Name="Clicked" Function="Banghui_Bank_Retain_Clicked();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,784 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="TodayCampaignListNew">
+    <Property Name="UnifiedSize" Value="{{0.000000,1000.000000},{0.000000,650.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-500.000000},{0.500000,-325.000000}}"/>
+    <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_LT">
+      <Property Name="UnifiedSize" Value="{{0.000000,127.000000},{0.000000,33.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,45.000000},{0.000000,0.000000}}"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="Image" Value="set:CommonFrame35 image:TodayCampaign_L"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_RT">
+      <Property Name="UnifiedSize" Value="{{0.000000,127.000000},{0.000000,33.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-172.000000},{0.000000,0.000000}}"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="Image" Value="set:CommonFrame35 image:TodayCampaign_B"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_MainFrame14" Name="TodayCampaignListNew_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-10.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,10.000000}}"/>
+      <Window Type="TLBB_DragTitle" Name="TodayCampaignListNew_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,0.000000}}"/>
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="Text" Value="#{HDRCYH_130118_26}"/>
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+        <Property Name="DragTarget" Value="TodayCampaignListNew"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_ButtonClose" Name="TodayCampaignListNew_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,5.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="TodayCampaignListNew_OnClosed();"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="TodayCampaignListNew_TopClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,30.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_ButtonCheckNULL" Name="TodayCampaignListNew_Fenye1">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-22.000000}}"/>
+          <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_PageXS_Selected"/>
+          <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_PageXS_Normal"/>
+          <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_PageXS_Hover"/>
+          <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_PageXS_Normal"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="TodayCampaignListNew_SwitchPage(1);"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="TodayCampaignListNew_Fenye2">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{1.000000,-22.000000}}"/>
+          <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_PageQT_Selected"/>
+          <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_PageQT_Normal"/>
+          <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_PageQT_Hover"/>
+          <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_PageQT_Normal"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="TodayCampaignListNew_SwitchPage(2);"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="TodayCampaignListNew_Fenye3">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,152.000000},{1.000000,-22.000000}}"/>
+          <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_PageJR_Selected"/>
+          <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_PageJR_Normal"/>
+          <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_PageJR_Hover"/>
+          <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_PageJR_Normal"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="TodayCampaignListNew_SwitchPage(3);"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="TodayCampaignListNew_BeiWangLu">
+          <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{1.000000,-24.000000}}"/>
+          <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_BeiWangLu_Pushed"/>
+          <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_BeiWangLu_Normal"/>
+          <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_BeiWangLu_Hover"/>
+          <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_BeiWangLu_Disabled"/>
+          <Event Name="Clicked" Function="TodayCampaignListNew_BeiWangLu_Clicked();"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon12" Name="TodayCampaignListNew_Switch">
+          <Property Name="Visible" Value="False"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-120.000000},{1.000000,-20.000000}}"/>
+          <Property Name="Text" Value="#{HDRC_170722_11}"/>
+          <Property Name="Tooltip" Value="#{HDRC_170722_05}"/>
+          <Event Name="Clicked" Function="TodayCampaignListNew_SwitchToOld();"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="TodayCampaignListNew_LeftClient">
+        <Property Name="UnifiedSize" Value="{{0.000000,596.000000},{1.000000,-178.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,68.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_ListTitle">
+          <Property Name="UnifiedSize" Value="{{0.000000,596.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_List_TitleBK"/>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Title1_activity">
+            <Property Name="UnifiedSize" Value="{{0.310000,0.000000},{1.000000,0.000000}" />
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="Text" Value="#{HDRCYH_130118_17}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Title1_level">
+            <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.310000,50.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="Text" Value="#{HDRCYH_130118_19}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Title1_type">
+            <Property Name="UnifiedSize" Value="{{0.130000,0.000000},{1.000000,0.000000}" />
+            <Property Name="UnifiedPosition" Value="{{0.440000,0.000000},{0.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="Text" Value="#{HDRCYH_130118_20}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Title1_num">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}" />
+            <Property Name="UnifiedPosition" Value="{{0.570000,0.000000},{0.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="Text" Value="#{HDRCYH_130118_21}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Title1_huoyue">
+            <Property Name="UnifiedSize" Value="{{0.130000,0.000000},{1.000000,0.000000}" />
+            <Property Name="UnifiedPosition" Value="{{0.670000,0.000000},{0.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="Text" Value="#{HYCT_20210629_112}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Title1_state">
+            <Property Name="UnifiedSize" Value="{{0.200000,-16.000000},{1.000000,0.000000}" />
+            <Property Name="UnifiedPosition" Value="{{0.800000,0.000000},{0.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="Text" Value="#{HDRCYH_130118_22}" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_AchievementWindow" Name="TodayCampaignListNew_List1">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+          <Event Name="EventElementButton2Click" Function="TodayCampaignListNew_OnButton2Click();"/>
+          <Event Name="EventElementButton1Click" Function="TodayCampaignListNew_OnButton1Click();"/>
+          <Event Name="ElementLClick" Function="TodayCampaignListNew_OnItemClick();"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="TodayCampaignListNew_RightClient">
+        <Property Name="UnifiedSize" Value="{{0.000000,380.000000},{1.000000,-178.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-389.000000},{0.000000,68.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_Title2">
+          <Property Name="UnifiedSize" Value="{{0.000000,380.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_RightTitleBK"/>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Title2_info">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Font" Value="YouYuan13"/>
+            <Property Name="Text" Value="#{HDRC_XML_02}"/>
+            <Property Name="TextColor" Value="FFE1C482"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="TodayCampaignListNew_List2">
+          <Property Name="UnifiedSize" Value="{{0.000000,380.000000},{0.000000,443.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-440.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_List2BK1">
+            <Property Name="UnifiedSize" Value="{{0.000000,380.000000},{0.000000,236.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_RightBK1"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_List2BK2">
+            <Property Name="UnifiedSize" Value="{{0.000000,380.000000},{0.000000,207.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,236.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_RightBK2"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="TodayCampaignListNew_ImageBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,330.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_Image">
+              <Property Name="UnifiedSize" Value="{{0.000000,330.000000},{0.000000,146.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Image" Value="set:N_HDRC1 image:N_HDRC1_1"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_ImageMask">
+              <Property Name="UnifiedSize" Value="{{0.000000,330.000000},{0.000000,73.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-73.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ImageMask"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_text1_point">
+            <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,104.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_Point"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text1_1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-25.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,100.000000}}"/>
+            <Property Name="Text" Value="#{HDRC_170722_17}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text1">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Text" Value="#{}"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="TodayCampaignListNew_Alltime">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,0.000000}}"/>
+              <Property Name="Tooltip" Value="#{HDRC_170722_05}"/>
+              <Property Name="Text" Value="#{HDRC_170722_29}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="TodayCampaignListNew_Alltime_Click();"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_text5_point">
+            <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,126.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_Point"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text5_1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-25.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,122.000000}}"/>
+            <Property Name="Text" Value="#{HYCT_20210629_107}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text5">
+              <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Text" Value="#{}"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon12" Name="TodayCampaignListNew_Zhengzhao">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-56.000000},{0.000000,0.000000}}"/>
+              <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_Zhengzhao_Pushed"/>
+              <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_Zhengzhao_Normal"/>
+              <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_Zhengzhao_Hover"/>
+              <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_Zhengzhao_Disabled"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="TodayCampaignListNew_Zhengzhao_Clicked();"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_text6_point">
+            <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,163.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_Point"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text6_1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-25.000000},{0.000000,45.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,160.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Text" Value="#{HYCT_20210629_108}"/>
+            <Property Name="VertFormatting" Value="TopAligned"/>
+            <Window Type="TLBB_ActionButton" Name="TodayCampaignListNew_Item1">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.100000,-24.000000},{1.000000,-24.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TodayCampaignListNew_Item2">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.200000,-24.000000},{1.000000,-24.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TodayCampaignListNew_Item3">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.300000,-24.000000},{1.000000,-24.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TodayCampaignListNew_Item4">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.400000,-24.000000},{1.000000,-24.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TodayCampaignListNew_Item5">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-24.000000},{1.000000,-24.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TodayCampaignListNew_Item6">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.600000,-24.000000},{1.000000,-24.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TodayCampaignListNew_Item7">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,-24.000000},{1.000000,-24.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TodayCampaignListNew_Item8">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.800000,-24.000000},{1.000000,-24.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TodayCampaignListNew_Item9">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.900000,-24.000000},{1.000000,-24.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TodayCampaignListNew_Item10">
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-24.000000},{1.000000,-24.000000}}"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_text7_point">
+            <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,224.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_Point"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text7_1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-25.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,220.000000}}"/>
+            <Property Name="Text" Value="#{HYCT_20210629_83}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text7">
+              <Property Name="UnifiedSize" Value="{{0.000000,260.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-260.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_text8_point">
+            <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,249.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_Point"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text8_1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-25.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,245.000000}}"/>
+            <Property Name="Text" Value="#{HYCT_20210629_84}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text8">
+              <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-240.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text1_2">
+            <Property Name="UnifiedSize" Value="{{1.000000,-25.000000},{0.000000,16.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,10.000000}}"/>
+            <Property Name="Text" Value="#{HDRC_170722_17}"/>
+            <Property Name="Visible" Value="False"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text2_1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-25.000000},{0.000000,16.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,34.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Property Name="Text" Value="#{HDRC_170722_18}"/>
+            <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text2">
+              <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-138.000000},{0.000000,-1.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text3_1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-25.000000},{0.000000,16.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,58.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Property Name="Text" Value="#{HDRC_170722_19}"/>
+            <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text3">
+              <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-138.000000},{0.000000,-1.000000}}"/>
+              <Property Name="Text" Value="10"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_textXF">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-120.000000},{0.000000,-1.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_text4_point">
+            <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{1.000000,-158.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_Point"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text4_1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-25.000000},{0.000000,110.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{1.000000,-160.000000}}"/>
+            <Property Name="VertFormatting" Value="TopAligned"/>
+            <Property Name="Text" Value="#{HDRC_170722_20}"/>
+            <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_text4">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,90.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-90.000000}}"/>
+              <Property Name="Text" Value="#{}"/>
+              <Property Name="VertScrollbar" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              <Property Name="VertFormatting" Value="TopAligned"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_BottomClient">
+        <Property Name="UnifiedSize" Value="{{0.000000,930.000000},{0.000000,72.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-465.000000},{1.000000,-105.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_BottomBK"/>
+        <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_BottomLine1">
+          <Property Name="UnifiedSize" Value="{{0.000000,1.000000},{0.000000,62.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,478.000000},{0.500000,-31.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_BottomLine"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_BottomLine2">
+          <Property Name="UnifiedSize" Value="{{0.000000,1.000000},{0.000000,62.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,632.000000},{0.500000,-31.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_BottomLine"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="TodayCampaignListNew_DailyActivity">
+          <Property Name="UnifiedSize" Value="{{0.000000,478.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="DefaultWindow" Name="TodayCampaignListNew_HuoyueBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,410.000000},{0.000000,9.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-205.000000},{0.000000,38.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_ActivitySchedule_ProgressBK" Name="TodayCampaignListNew_Bk1_Huoyue">
+              <Property Name="UnifiedSize" Value="{{0.000000,400.000000},{0.000000,5.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-200.000000},{0.000000,2.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Window Type="TLBB_ProgressActivitySchedule" Name="TodayCampaignListNew_Huoyue">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Tooltip" Value="#{HDRCYH_130118_03}"/>
+                <Property Name="CurrentProgress" Value="1.000000"/>
+                <Property Name="RiseOnClick" Value="False"/>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TodayCampaignListNew_HuoyueLine">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_HuoyueLine1">
+                <Property Name="UnifiedSize" Value="{{0.000000,6.000000},{0.000000,9.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ProgressLeftLine"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_HuoyueLine2">
+                <Property Name="UnifiedSize" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,2.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ProgressMiddleLine"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_HuoyueLine3">
+                <Property Name="UnifiedSize" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,85.000000},{0.000000,2.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ProgressMiddleLine"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_HuoyueLine4">
+                <Property Name="UnifiedSize" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,125.000000},{0.000000,2.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ProgressMiddleLine"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_HuoyueLine5">
+                <Property Name="UnifiedSize" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,165.000000},{0.000000,2.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ProgressMiddleLine"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_HuoyueLine6">
+                <Property Name="UnifiedSize" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,205.000000},{0.000000,2.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ProgressMiddleLine"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_HuoyueLine7">
+                <Property Name="UnifiedSize" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,245.000000},{0.000000,2.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ProgressMiddleLine"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_HuoyueLine8">
+                <Property Name="UnifiedSize" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,2.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ProgressMiddleLine"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_HuoyueLine9">
+                <Property Name="UnifiedSize" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,325.000000},{0.000000,2.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ProgressMiddleLine"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_HuoyueLine10">
+                <Property Name="UnifiedSize" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,365.000000},{0.000000,2.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ProgressMiddleLine"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_HuoyueLine11">
+                <Property Name="UnifiedSize" Value="{{0.000000,6.000000},{0.000000,9.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-8.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ProgressRightLine"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="TodayCampaignListNew_Icon2">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,20.000000}}"/>
+            <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox1_Pushed"/>
+            <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox1_Normal"/>
+            <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox1_Hover"/>
+            <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox1_Disabled"/>
+            <Property Name="Tooltip" Value="#{HYHL_101230_29}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="TodayCampaignListNew_HuoYueHaoLiFunc(1);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_Icon2Tip">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-10.000000},{0.000000,6.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Icon2Disabled">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="Tooltip" Value="#{HYHL_101230_29}"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="TodayCampaignListNew_Icon4">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,20.000000}}"/>
+            <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox2_Pushed"/>
+            <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox2_Normal"/>
+            <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox2_Hover"/>
+            <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox2_Disabled"/>
+            <Property Name="Tooltip" Value="#{HYHL_101230_30}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="TodayCampaignListNew_HuoYueHaoLiFunc(2);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_Icon4Tip">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-10.000000},{0.000000,6.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Icon4Disabled">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="Tooltip" Value="#{HYHL_101230_30}"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="TodayCampaignListNew_Icon6">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,144.000000},{0.000000,20.000000}}"/>
+            <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox3_Pushed"/>
+            <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox3_Normal"/>
+            <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox3_Hover"/>
+            <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox3_Disabled"/>
+            <Property Name="Tooltip" Value="#{HYHL_101230_31}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="TodayCampaignListNew_HuoYueHaoLiFunc(3);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_Icon6Tip">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-10.000000},{0.000000,6.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Icon6Disabled">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,144.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="Tooltip" Value="#{HYHL_101230_31}"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="TodayCampaignListNew_Icon8">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,384.000000},{0.000000,20.000000}}"/>
+            <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox4_Pushed"/>
+            <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox4_Normal"/>
+            <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox4_Hover"/>
+            <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_GiftBox4_Disabled"/>
+            <Property Name="Tooltip" Value="#{HYHL_101230_32}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="TodayCampaignListNew_HuoYueHaoLiFunc(4);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_Icon8Tip">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-10.000000},{0.000000,6.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Icon8Disabled">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,384.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="Tooltip" Value="#{HYHL_101230_32}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Huoyue_Text0">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+            <Property Name="Tooltip" Value="#{HDRCYH_130118_02}"/>
+            <Property Name="Text" Value="#{HDRCYH_130118_01}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Huoyue_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,48.000000}}"/>
+            <Property Name="TextColor" Value="FF00FF00"/>
+            <Property Name="Text" Value="1"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Huoyue_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,48.000000}}"/>
+            <Property Name="TextColor" Value="FF00FF00"/>
+            <Property Name="Text" Value="50"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Huoyue_Text3">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,48.000000}}"/>
+            <Property Name="TextColor" Value="FF00FF00"/>
+            <Property Name="Text" Value="150"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Huoyue_Text4">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,382.000000},{0.000000,48.000000}}"/>
+            <Property Name="TextColor" Value="FF00FF00"/>
+            <Property Name="Text" Value="450"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_Huoyue_Text5">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,420.000000},{0.000000,48.000000}}"/>
+            <Property Name="TextColor" Value="FF00FF00"/>
+            <Property Name="Text" Value="500"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="TodayCampaignListNew_WeeklyActivity">
+          <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,460.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_WeeklyHuoyue_Text0">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,5.000000}}"/>
+            <Property Name="Text" Value="#{HYCT_20210629_80}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_WeeklyHuoyue_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-54.000000},{0.000000,48.000000}}"/>
+            <Property Name="TextColor" Value="FF00FF00"/>
+            <Property Name="Text" Value="%s0"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_WeeklyHuoyue_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,16.000000},{0.000000,48.000000}}"/>
+            <Property Name="TextColor" Value="FF00FF00"/>
+            <Property Name="Text" Value="%s0"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="TodayCampaignListNew_WeeklyGift1">
+            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-52.000000},{0.000000,27.000000}}"/>
+            <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_WeekGiftBox_Pushed"/>
+            <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_WeekGiftBox_Normal"/>
+            <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_WeekGiftBox_Hover"/>
+            <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_WeekGiftBox_Disabled"/>
+            <Property Name="Tooltip" Value="#{HYCT_20210629_86}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="TodayCampaignListNew_HuoYueHaoLiFunc_Week(1);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_WeeklyGift1Tip">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-10.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_WeeklyGift1Disabled">
+            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-52.000000},{0.000000,27.000000}}"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="Tooltip" Value="#{HYCT_20210629_86}"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="TodayCampaignListNew_WeeklyGift2">
+            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,18.000000},{0.000000,27.000000}}"/>
+            <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_MonthGiftBox_Pushed"/>
+            <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_MonthGiftBox_Normal"/>
+            <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_MonthGiftBox_Hover"/>
+            <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_MonthGiftBox_Disabled"/>
+            <Property Name="Tooltip" Value="#{HYCT_20210629_91}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="TodayCampaignListNew_HuoYueHaoLiFunc_Week(2);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="TodayCampaignListNew_WeeklyGift2Tip">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-10.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_WeeklyGift2Disabled">
+            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,18.000000},{0.000000,27.000000}}"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="Tooltip" Value="#{HYCT_20210629_91}"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="TodayCampaignListNew_WeeklyShopActivity">
+          <Property Name="UnifiedSize" Value="{{0.000000,280.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,652.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_WeeklyShopCurrency">
+            <Property Name="UnifiedSize" Value="{{0.000000,250.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.500000,-22.000000}}"/>
+            <Property Name="Text" Value="#{HYCT_20210629_81}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TodayCampaignListNew_AllShopCurrency">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.500000,2.000000}}"/>
+            <Property Name="Text" Value="#{HYCT_20210629_121}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="TodayCampaignListNew_WeeklyShop">
+            <Property Name="UnifiedSize" Value="{{0.000000,124.000000},{0.000000,27.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,10.000000},{0.700000,-14.000000}}"/>
+            <Property Name="PushedImage" Value="set:ActivitySchedule image:ActivitySchedule_HuaYuJi_Pushed"/>
+            <Property Name="NormalImage" Value="set:ActivitySchedule image:ActivitySchedule_HuaYuJi_Normal"/>
+            <Property Name="HoverImage" Value="set:ActivitySchedule image:ActivitySchedule_HuaYuJi_Hover"/>
+            <Property Name="DisabledImage" Value="set:ActivitySchedule image:ActivitySchedule_HuaYuJi_Disabled"/>
+            <Event Name="Clicked" Function="TodayCampaignListNew_WeeklyShop_Clicked();"/>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

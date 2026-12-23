@@ -1,0 +1,109 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="ChongLou_GemEffectChange_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,460.000000},{0.000000,300.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-230.000000},{0.500000,-197.000000}}"/>
+    <Event Name="Hidden" Function="ChongLou_GemEffectChange_OnHidden();"/>
+    <Window Type="TLBB_ButtonHelp" Name="ChongLou_GemEffectChange_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="Helper:GotoHelper('*ChongLou_GemEffectChange');"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="ChongLou_GemEffectChange_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,24.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+      <Property Name="DragTarget" Value="ChongLou_GemEffectChange_Frame"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="Text" Value="#{CLTX_240904_06}"/>
+      <Property Name="VertFormatting" Value="VertCentred"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="ChongLou_GemEffectChange_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="ChongLou_GemEffectChange_CloseClicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="ChongLou_GemEffectChange_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="DefaultWindow" Name="ChongLou_GemEffectChange_InfoFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace3" Name="ChongLou_GemEffectChange_InfoBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,78.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="ChongLou_GemEffectChange_InfoText">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+            <Property Name="Text" Value="#{CLTX_240904_07}"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ChongLou_GemEffectChange_EquipFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,100.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="ChongLou_GemEffectChange_Compose_EquipItemText">
+          <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-10.000000}}"/>
+          <Property Name="Text" Value="#{CLTX_240904_08}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="ChongLou_GemEffectChange_EquipItem">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.500000,-18.000000}}"/>
+          <Property Name="DragAcceptName" Value="W48"/>
+          <Event Name="RBClicked" Function="ChongLou_GemEffectChange_Equip_OnRBClicked()"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ChongLou_GemEffectChange_EffectFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,160.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="ChongLou_GemEffectChange_ChangeEffectText">
+          <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-11.000000}}"/>
+          <Property Name="Text" Value="#{CLTX_240904_09}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="ChongLou_GemEffectChange_ChangeEffectItem">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.500000,-18.000000}}"/>
+          <Property Name="DragAcceptName" Value="W49"/>
+          <Event Name="RBClicked" Function="ChongLou_GemEffectChange_Item_OnRBClicked()"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ChongLou_GemEffectChange_ButtonFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace5" Name="ChongLou_GemEffectChange_Blank">
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ChongLou_GemEffectChange_OK">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{CLTX_240904_10}"/>
+          <Property Name="Tooltip" Value="#{CLTX_240904_11}"/>
+          <Event Name="Clicked" Function="ChongLou_GemEffectChange_OK_Clicked();"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ChongLou_GemEffectChange_Cancel">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_49}"/>
+          <Event Name="Clicked" Function="ChongLou_GemEffectChange_CloseClicked();"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="ChongLou_GemEffectChange_ItemCountText">
+        <Property Name="UnifiedSize" Value="{{0.000000,300.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-150.000000},{1.000000,-50.000000}}"/>
+        <Property Name="Text" Value="#{CLTX_240904_34}"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

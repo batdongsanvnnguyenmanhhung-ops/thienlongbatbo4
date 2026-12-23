@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="MijiGuideQuest_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,251.000000},{0.000000,365.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-125.500000},{0.500000,-150.000000}}"/>
+    <Window Type="TLBB_ButtonHelp" Name="MijiGuideQuest_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,29.000000},{0.000000,6.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="MijiGuideQuest_DragTitle">
+      <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,1.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,25.000000}}"/>
+      <Property Name="DragTarget" Value="MijiGuideQuest_Frame" />
+      <Window Type="TLBB_SimpleText" Name="MijiGuideQuest_Title">
+        <Property Name="Position" Value="x:0.0 y:0.0" />
+        <Property Name="Size" Value="w:1.0 h:1.0" />
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="MijiGuideQuest_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,6.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+             <Event Name="Clicked" Function="MijiGuideQuest_OnCloseClicked();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="MijiGuideQuest_Frame_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-37.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}"/>
+      <Window Type="TLBB_Frame_Lace6" Name="MijiGuideQuest_Frame_Object">
+        <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-33.000000},{0.000000,10.000000}}"/>
+        <Property Name="FrameEnabled" Value="True" />
+        <Property Name="BackgroundEnabled" Value="True" />
+        <Window Type="TLBB_StaticImageNULL" Name="MijiGuideQuest_Frame_Object_Icon">
+          <Property Name="AbsolutePosition" Value="x:8.000000 y:7.000000" />
+          <Property Name="AbsoluteSize" Value="w:50 h:50" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="MijiGuideQuest_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-100.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,75.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="Text" Value="" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_StopWatch" Name="MijiGuideQuest_Num">
+        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-24.000000},{1.000000,-23.000000}}"/>
+        <Property Name="Text" Value="5"/>
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+ 			      <Event Name="ReachedZero" Function="MijiGuideQuest_Jishi_TimeReach();"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

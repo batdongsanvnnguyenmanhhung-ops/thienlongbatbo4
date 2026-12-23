@@ -1,0 +1,373 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="PetLevelup_Frame">
+    <Property Name="UnifiedPosition" Value="{{0.35,0},{0.12,0}}" />
+    <Property Name="UnifiedSize" Value="{{0,407},{0.0,500}}" />
+    <Event Name="Hidden" Function="PetLevelup_Frame_OnHiden();" />
+    <Window Type="TLBB_DragTitle" Name="PetLevelup_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}" />
+      <Property Name="DragTarget" Value="PetLevelup_Frame" />
+      <Window Type="TLBB_SimpleTextFrame" Name="PetLevelup_SkillType_Text">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}" />
+        <Property Name="Font" Value="YouYuan9.75" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="#{INTERFACE_XML_1214}" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="PetLevelup_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="PetLevelup_Hide();" />
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="PetLevelup_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*PetSkillStudy&quot;);' />
+    </Window>
+    <Window Type="DefaultWindow" Name="PetLevelup_Function_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-66.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,32.000000}}"/>
+      <Window Type="TLBB_FramePet" Name="PetLevelup_PetModel_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,160.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_MeshWindow" Name="PetLevelup_PetModel">
+          <Property Name="Position" Value="x:0.1 y:0.1" />
+          <Property Name="Size" Value="w:0.8 h:0.85" />
+          <Property Name="ShowControl" Value="PetLevelup_Frame" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Function_Frame_PetHead">
+          <Property Name="UnifiedPosition" Value="{{0.500000,-34.000000},{0.000000,0.000000}" />
+          <Property Name="AbsoluteSize" Value="w:68.000000 h:26.000000" />
+          <Property Name="Image" Value="set:CommonItem image:PetFrame_Head" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="PetLevelup_Model_TurnLeft">
+          <Property Name="UnifiedPosition" Value="{{0.1,0.000000},{1.0,-31.0}" />
+          <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+          <Event Name="MouseButtonDown" Function="PetLevelup_Modle_TurnLeft(1);" />
+          <Event Name="MouseButtonUp" Function="PetLevelup_Modle_TurnLeft(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="PetLevelup_Model_TurnRight">
+          <Property Name="UnifiedPosition" Value="{{0.9,-25.000000},{1.0,-31.0}" />
+          <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+          <Event Name="MouseButtonDown" Function="PetLevelup_Modle_TurnRight(1);" />
+          <Event Name="MouseButtonUp" Function="PetLevelup_Modle_TurnRight(0);" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PetLevelup_Skill_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,224.000000},{0.000000,70.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-112.000000},{0.000000,170.000000}}"/>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill1">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(1);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill1_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill2">
+          <Property Name="AbsolutePosition" Value="x:38.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(2);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill2_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill3">
+          <Property Name="AbsolutePosition" Value="x:76.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(3);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill3_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill4">
+          <Property Name="AbsolutePosition" Value="x:114.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(4);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill4_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill5">
+          <Property Name="AbsolutePosition" Value="x:152.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(5);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill5_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill6">
+          <Property Name="AbsolutePosition" Value="x:190.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(6);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill6_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill7">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:35.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(7);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill7_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill8">
+          <Property Name="AbsolutePosition" Value="x:38.000000 y:35.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(8);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill8_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill9">
+          <Property Name="AbsolutePosition" Value="x:76.000000 y:35.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(9);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill9_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill10">
+          <Property Name="AbsolutePosition" Value="x:114.000000 y:35.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(10);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill10_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill11">
+          <Property Name="AbsolutePosition" Value="x:152.000000 y:35.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(11);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill11_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill12">
+          <Property Name="AbsolutePosition" Value="x:190.000000 y:35.000000" />
+          <Property Name="AbsoluteSize" Value="w:34.0 h:34.0" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Event Name="Clicked" Function="PetLevelup_Skill_Clicked(12);" />
+          <Window Type="TLBB_StaticImageNULL" Name="PetLevelup_Skill12_Mask">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PetLevelup_Info">
+        <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.000000,190.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.000000,245.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="PetLevelup_Text2">
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,3.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,34.000000}" />
+          <Property Name="Text" Value="#{ZSYH_170111_48}" />
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+          <Property Name="VertFormatting" Value="TopAligned" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill02">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.000000,3.000000}}"/>
+          <Property Name="DragAcceptName" Value="G66" />
+          <Event Name="Clicked" Function="PetLevelup_Btn_Click(2);" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PetLevelup_Text3">
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,43.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,34.000000}" />
+          <Property Name="Text" Value="#{ZSYH_170111_53}" />
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred"/>
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill03">
+          <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.000000,43.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PetLevelup_Text1">
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,83.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,34.000000}" />
+          <Property Name="Text" Value="#{ZSYH_170111_49}" />
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+          <Property Name="VertFormatting" Value="TopAligned" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="PetLevelup_Skill01">
+          <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.000000,83.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}" />
+          <Property Name="DragAcceptName" Value="G65" />
+          <Event Name="Clicked" Function="PetLevelup_Btn_Click(1);" />
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetLevelup_Static1">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-66.000000}}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Text" Value="#{ZSYH_170111_54}" />
+          <Window Type="TLBB_Money" Name="PetLevelup_Money1">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="MoneyNumber" Value="0" />
+            <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+            <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+            <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetLevelup_Static2">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-44.000000}}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Text" Value="#{ZSYH_170111_55}" />
+          <Window Type="TLBB_Money" Name="PetLevelup_Money2">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="MoneyNumber" Value="0" />
+            <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+            <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+            <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetLevelup_Static3">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-22.000000}}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Text" Value="#{ZSYH_170111_56}" />
+          <Window Type="TLBB_Money" Name="PetLevelup_Money3">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="MoneyNumber" Value="0" />
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="PetLevelup_Up">
+      <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-30.000000}}"/>
+      <Property Name="Text" Value="#{ZSYH_170111_116}" />
+      <Property Name="Tooltip" Value="#{ZSYH_170111_117}"/>
+      <Window Type="TLBB_Animate" Name="PetLevelup_Animate">
+        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,20.000000}}"/>
+        <Property Name="Animate" Value="YBNotice_90" />
+        <Event Name="Clicked" Function="PetLevelup_QuickDo();" />
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="PetLevelup_Check">
+      <Property Name="UnifiedSize" Value="{{0.000000,197.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{1.000000,-30.000000}}"/>
+      <Window Type="TLBB_ButtonCheck" Name="PetLevelup_Blank_ButtonCheck">
+        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,4.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="Selected" Value="True"/>
+        <Property Name="Tooltip" Value="#{ZSYH_170111_119}"/>
+        <Event Name="Clicked" Function=""/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="PetLevelup_Blank_ButtonCheckText">
+        <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,1.000000}}"/>
+        <Property Name="Text" Value="#{ZSYH_170111_106}"/>
+        <Property Name="Tooltip" Value="#{ZSYH_170111_61}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="PetLevelup_Accept">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-111.000000},{1.000000,-30.000000}}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,20.000000}}" />
+      <Property Name="Text" Value="#{INTERFACE_XML_633}" />
+      <Event Name="Clicked" Function="PetLevelup_Do();" />
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="PetLevelup_Cancel">
+      <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{1.000000,-30.000000}}"/>
+      <Property Name="Text" Value="#{INTERFACE_XML_1059}" />
+      <Event Name="Clicked" Function="PetLevelup_Hide();" />
+    </Window>
+  </Window>
+</GUILayout>

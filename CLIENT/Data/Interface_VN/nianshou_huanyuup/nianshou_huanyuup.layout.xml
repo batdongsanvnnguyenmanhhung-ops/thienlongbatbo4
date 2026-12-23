@@ -1,0 +1,168 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrame1" Name="Nianshou_HuanyuUp_Frame">
+		<Property Name="UnifiedPosition" Value="{{0.25,0},{0.10,0}}" />
+		<Property Name="AbsoluteSize" Value="w:640 h:340" />
+		<Event Name="Hidden" Function="Nianshou_HuanyuUp_OnHidden();" />		
+		<Window Type="TLBB_DragTitle" Name="Nianshou_HuanyuUp_DragTitle">
+			<Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+			<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+			<Property Name="DragTarget" Value="Nianshou_HuanyuUp_Frame" />
+			<Property Name="Font" Value="YouYuan9.75" />
+			<Property Name="HorzFormatting" Value="HorzCentred" />
+			<Property Name="VertFormatting" Value="VertCentred" />
+			<Property Name="Text" Value="#{ZSWG_181211_77}" />
+		</Window>
+		<Window Type="TLBB_ButtonHelp" Name="Nianshou_HuanyuUp_Help">
+			<Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+			<Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+			<Event Name="Clicked" Function='Helper:GotoHelper(&quot;*Nianshou_HuanyuUp&quot;);' />
+		</Window>
+		<Window Type="TLBB_ButtonClose" Name="Nianshou_HuanyuUp_Close">
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+			<Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+			<Event Name="Clicked" Function="Nianshou_HuanyuUp_Close();"/>
+		</Window>
+    <Window Type="TLBB_FramePet" Name="Nianshou_HuanyuUp_FakeObject_Frame" >
+      <Property Name="UnifiedSize" Value="{{0.000000,317.000000},{0.000000,300.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,30.000000}}"/>
+      <Property Name="RiseOnClick" Value="False" />
+      <Window Type="TLBB_MeshWindow" Name="Nianshou_HuanyuUp_FakeObject" >
+        <Property Name="UnifiedSize" Value="{{0.800000,-12.000000},{0.900000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.100000,6.000000},{0.100000,8.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="ShowControl" Value="Nianshou_HuanyuUp_Frame" />
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Nianshou_HuanyuUp_Jian">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,275.000000},{0.000000,25.000000}}"/>
+        <Property Name="Tooltip" Value="#{INTERFACE_20071227_01}"/>
+        <Property Name="PushedImage" Value="set:CommonFrame6 image:TuJian_Pushed"/>
+        <Property Name="NormalImage" Value="set:CommonFrame6 image:TuJian_Normal"/>
+        <Property Name="HoverImage" Value="set:CommonFrame6 image:TuJian_Hover"/>
+		<Event Name="Clicked" Function="Nianshou_HuanyuUp_Jian();"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Nianshou_HuanyuUp_FakeObject_Frame_PetHead" >
+        <Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-34.000000},{0.000000,0.000000}}"/>
+        <Property Name="Image" Value="set:CommonItem image:PetFrame_Head" />
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Nianshou_HuanyuUp_Style">
+        <Property Name="UnifiedSize" Value="{{1.000000,-160.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{1.000000,-65.000000}}"/>
+        <Property Name="Text" Value="#{VNNS_230104_02}" />
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Nianshou_HuanyuUp_Style1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-160.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{1.000000,-40.000000}}"/>
+        <Property Name="Text" Value="#{VNNS_230104_01}" />
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+      </Window>
+      <Window Type="TLBB_ButtonTurnLeft" Name="Nianshou_HuanyuUp_Model_TurnLeft" >
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,49.000000},{0.000000,255.000000}}"/>
+		<Event Name="MouseButtonDown" Function="Nianshou_HuanyuUp_Pet_Modle_TurnLeft(1)" />
+		<Event Name="MouseButtonUp" Function="Nianshou_HuanyuUp_Pet_Modle_TurnLeft(0)" />
+      </Window>
+      <Window Type="TLBB_ButtonTurnRight" Name="Nianshou_HuanyuUp_Model_TurnRight" >
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,244.000000},{0.000000,255.000000}}"/>
+		<Event Name="MouseButtonDown" Function="Nianshou_HuanyuUp_Pet_Modle_TurnRight(1)" />
+        <Event Name="MouseButtonUp" Function="Nianshou_HuanyuUp_Pet_Modle_TurnRight(0)" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_Frame_Lace1" Name="Nianshou_HuanyuUp_bk1">
+      <Property Name="UnifiedSize" Value="{{0.000000,315.000000},{0.000000,155.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,317.000000},{0.000000,30.000000}}"/>
+      <Window Type="TLBB_SimpleText" Name="Nianshou_HuanyuUp_Text1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{ZSWG_181211_86}" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_Frame_Lace1" Name="Nianshou_HuanyuUp_bk2">
+      <Property Name="UnifiedSize" Value="{{0.000000,315.000000},{0.000000,62.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,317.000000},{0.000000,184.000000}}"/>
+      <Window Type="TLBB_SimpleText" Name="Nianshou_HuanyuUp_Text2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{ZSWG_181211_80}" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="Nianshou_HuanyuUp_Item">
+        <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.500000,-17.000000}}"/>
+        <Property Name="DraggingEnabled" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+		<Property Name="DragAcceptName" Value="W33" />
+        <Event Name="RBClicked" Function="Nianshou_HuanyuUp_OnActionItemRClicked();" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Nianshou_HuanyuUp_MoneyInfo" >
+      <Property Name="UnifiedPosition" Value="{{0.000000,317.000000},{0.000000,244.000000}" />
+      <Property Name="AbsoluteSize" Value="w:315.000000 h:22.000000" />
+      <Property Name="Text" Value="#{ZSWG_181211_81}" />
+      <Property Name="TextColor" Value="FFFFF263" />
+      <Window Type="TLBB_Money" Name="Nianshou_HuanyuUp_Money1" >
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}" />
+        <Property Name="CopperIcon" Value="set:Button6 image:Lace_JiaoziTong" />
+        <Property Name="GoldIcon" Value="set:Button6 image:Lace_JiaoziJin" />
+        <Property Name="HorzFormatting" Value="RightAligned" />
+        <Property Name="MoneyNumber" Value="0" />
+        <Property Name="SilverIcon" Value="set:Button6 image:Lace_JiaoziYin" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Nianshou_HuanyuUp_Money2">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-104.000000},{0.500000,-10.000000}}"/>
+        <Property Name="Text" Value="" />
+        <Property Name="HorzFormatting" Value="RightAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Nianshou_HuanyuUp_SelfJiaozi_Info" >
+      <Property Name="UnifiedPosition" Value="{{0.000000,317.000000},{0.000000,263.000000}" />
+      <Property Name="AbsoluteSize" Value="w:315.000000 h:22.000000" />
+      <Property Name="Text" Value="#{ZSWG_181211_82}" />
+      <Property Name="TextColor" Value="FFFFF263" />
+      <Window Type="TLBB_Money" Name="Nianshou_HuanyuUp_SelfJiaozi" >
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}" />
+        <Property Name="CopperIcon" Value="set:Button6 image:Lace_JiaoziTong" />
+        <Property Name="GoldIcon" Value="set:Button6 image:Lace_JiaoziJin" />
+        <Property Name="HorzFormatting" Value="RightAligned" />
+        <Property Name="MoneyNumber" Value="0" />
+        <Property Name="SilverIcon" Value="set:Button6 image:Lace_JiaoziYin" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Nianshou_HuanyuUp_SelfMoney_Info" >
+      <Property Name="UnifiedPosition" Value="{{0.000000,317.000000},{0.000000,285.000000}" />
+      <Property Name="AbsoluteSize" Value="w:315.000000 h:22.000000" />
+      <Property Name="Text" Value="#{ZSWG_181211_83}" />
+      <Property Name="TextColor" Value="FFFFF263" />
+      <Window Type="TLBB_Money" Name="Nianshou_HuanyuUp_SelfMoney" >
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}" />
+        <Property Name="HorzFormatting" Value="RightAligned" />
+        <Property Name="MoneyNumber" Value="0" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="Nianshou_HuanyuUp_OK">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-30.000000}" />
+      <Property Name="AbsoluteSize" Value="w:50.000000 h:20.000000" />
+      <Property Name="Text" Value="#{ZSWG_181211_84}" />
+	  <Event Name="Clicked" Function="Nianshou_HuanyuUp_OK_Clicked();"/>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="Nianshou_HuanyuUp_Cancel">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-57.000000},{1.000000,-30.000000}" />
+      <Property Name="AbsoluteSize" Value="w:50.000000 h:20.000000" />
+      <Property Name="Text" Value="#{ZSWG_181211_85}" />
+	  <Event Name="Clicked" Function="Nianshou_HuanyuUp_Close();"/>
+    </Window>
+	</Window>
+</GUILayout>

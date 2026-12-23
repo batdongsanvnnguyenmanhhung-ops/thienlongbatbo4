@@ -1,0 +1,375 @@
+<?xml version="1.0"?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="CatBank_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,900.000000},{0.000000,600.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.50000,-450.000000},{0.50000,-300.000000}}"/>
+    <Event Name="Hidden" Function="CatBank_OnHiden();" />
+    <Window Type="TLBB_DragTitle" Name="CatBank_DragTitle">
+      <Property Name="UnifiedPosition" Value="{{0.500000,-130.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,260.000000},{0.000000,50.000000}" />
+      <Property Name="DragTarget" Value="CatBank_Frame"/>
+      		<Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="CatBank_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-68.000000},{0.000000,14.000000}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}" />
+      <Property Name="PushedImage" Value="set:CatBank image:CatBankClose_Pushed"/>
+      <Property Name="NormalImage" Value="set:CatBank image:CatBankClose_Normal"/>
+      <Property Name="HoverImage" Value="set:CatBank image:CatBankClose_Hover"/>
+      <Property Name="DisabledImage" Value="set:CatBank image:CatBankClose_Disabled"/>
+      		<Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="CatBank_CloseFunction();"/>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="CatBank_BK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="Image" Value="set:CatBank image:CatBankBK"/>
+      <Window Type="DefaultWindow" Name="CatBank_TextFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-140.000000},{0.000000,100.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.00000,70.000000},{0.00000,70.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="CatBank_TipsText">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.00000,5.000000},{0.000000,5.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="Text" Value="#{XMWF_210514_84}"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="CatBank_UseButton">
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,44.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.00000,-160.000000},{1.00000,-45.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="PushedImage" Value="set:CatBank image:CatBankUse_Pushed"/>
+          <Property Name="NormalImage" Value="set:CatBank image:CatBankUse_Normal"/>
+          <Property Name="HoverImage" Value="set:CatBank image:CatBankUse_Hover"/>
+          <Property Name="DisabledImage" Value="set:CatBank image:CatBankUse_Disabled"/>
+          <Property Name="Tooltip" Value="#{XMWF_210514_47}"/>
+          <Event Name="Clicked" Function="CatBank_UseButtonClk(); "/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="CatBank_Space_Frame">
+        <Property Name="UnifiedPosition" Value="{{0.50000,-369.000000},{0.000000,170.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,738.000000},{0.000000,390.000000}" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="DefaultWindow" Name="CatBank_Cat1">
+          <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,190.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000080},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat1Image">
+            <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:Cat01"/>
+            <Event Name="MouseEnter" Function="CatBank_MouseMove(1); "/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat1Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat1NumberBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{1.000000,-22.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:CatBankTextBK"/>
+            <Window Type="TLBB_SimpleText" Name="CatBank_Cat1Number">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.500000,-10.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="Text" Value="#{XMWF_210514_75}"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="CatBank_Cat2">
+          <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,190.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,150.000080},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat2Image">
+            <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:Cat02"/>
+            <Event Name="MouseEnter" Function="CatBank_MouseMove(2); "/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat2Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat2NumberBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{1.000000,-22.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:CatBankTextBK"/>
+            <Window Type="TLBB_SimpleText" Name="CatBank_Cat2Number">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.500000,-10.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="Text" Value="#{XMWF_210514_75}"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="CatBank_Cat3">
+          <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,190.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,300.000080},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat3Image">
+            <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:Cat03"/>
+            <Event Name="MouseEnter" Function="CatBank_MouseMove(3); "/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat3Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat3NumberBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{1.000000,-22.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:CatBankTextBK"/>
+            <Window Type="TLBB_SimpleText" Name="CatBank_Cat3Number">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.500000,-10.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="Text" Value="#{XMWF_210514_75}"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="CatBank_Cat4">
+          <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,190.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,450.000080},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat4Image">
+            <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:Cat04"/>
+            <Event Name="MouseEnter" Function="CatBank_MouseMove(4); "/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat4Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat4NumberBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{1.000000,-22.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:CatBankTextBK"/>
+            <Window Type="TLBB_SimpleText" Name="CatBank_Cat4Number">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.500000,-10.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="Text" Value="#{XMWF_210514_75}"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="CatBank_Cat5">
+          <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,190.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,600.000080},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat5Image">
+            <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:Cat05"/>
+            <Event Name="MouseEnter" Function="CatBank_MouseMove(5); "/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat5Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat5NumberBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{1.000000,-22.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:CatBankTextBK"/>
+            <Window Type="TLBB_SimpleText" Name="CatBank_Cat5Number">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.500000,-10.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="Text" Value="#{XMWF_210514_75}"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="CatBank_Cat6">
+          <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,190.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000080},{0.000000,200.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat6Image">
+            <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:Cat06"/>
+            <Event Name="MouseEnter" Function="CatBank_MouseMove(6); "/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat6Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat6NumberBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{1.000000,-22.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:CatBankTextBK"/>
+            <Window Type="TLBB_SimpleText" Name="CatBank_Cat6Number">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.500000,-10.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="Text" Value="#{XMWF_210514_75}"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="CatBank_Cat7">
+          <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,190.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,150.000080},{0.000000,200.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat7Image">
+            <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:Cat07"/>
+            <Event Name="MouseEnter" Function="CatBank_MouseMove(7); "/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat7Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat7NumberBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{1.000000,-22.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:CatBankTextBK"/>
+            <Window Type="TLBB_SimpleText" Name="CatBank_Cat7Number">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.500000,-10.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="Text" Value="#{XMWF_210514_75}"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="CatBank_Cat8">
+          <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,190.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,300.000080},{0.000000,200.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat8Image">
+            <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:Cat08"/>
+            <Event Name="MouseEnter" Function="CatBank_MouseMove(8); "/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat8Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat8NumberBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{1.000000,-22.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:CatBankTextBK"/>
+            <Window Type="TLBB_SimpleText" Name="CatBank_Cat8Number">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.500000,-10.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="Text" Value="#{XMWF_210514_75}"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="CatBank_Cat9">
+          <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,190.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,450.000080},{0.000000,200.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat9Image">
+            <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:Cat09"/>
+            <Event Name="MouseEnter" Function="CatBank_MouseMove(9); "/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat9Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat9NumberBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{1.000000,-22.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:CatBankTextBK"/>
+            <Window Type="TLBB_SimpleText" Name="CatBank_Cat9Number">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.500000,-10.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="Text" Value="#{XMWF_210514_75}"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="CatBank_Cat10">
+          <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,190.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,600.000080},{0.000000,200.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat10Image">
+            <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:Cat10"/>
+            <Event Name="MouseEnter" Function="CatBank_MouseMove(10); "/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat10Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="CatBank_Cat10NumberBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{1.000000,-22.000000}}"/>
+            <Property Name="Image" Value="set:CatBank image:CatBankTextBK"/>
+            <Window Type="TLBB_SimpleText" Name="CatBank_Cat10Number">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.500000,-10.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="Text" Value="#{XMWF_210514_75}"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

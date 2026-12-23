@@ -1,0 +1,145 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrameNULL" Name="Rune_Gifts_BatchBuy_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,335.000000},{0.000000,220.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-145.000000},{0.50000,-120.000000}}"/>
+    <Event Name="Hidden" Function="Rune_Gifts_BatchBuy_OnHidden()"/>
+    <Property Name="AlwaysOnTop" Value="True" />
+    <Window Type="TLBB_Frame_Lace68" Name="Rune_Gifts_BatchBuy_Frame2">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Window Type="TLBB_ButtonNULL" Name="Rune_Gifts_BatchBuy_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{0.000000,2.000000}}"/>
+        <Event Name="Clicked" Function="Rune_Gifts_BatchBuy_OnHidden();"/>
+        <Property Name="PushedImage" Value="set:Rune_Star01 image:Rune_ClosePush"/>
+        <Property Name="NormalImage" Value="set:Rune_Star01 image:Rune_CloseNomal"/>
+        <Property Name="HoverImage" Value="set:Rune_Star01 image:Rune_CloseHover"/>
+      </Window>
+    </Window>
+		<Window Type="TLBB_DragTitle" Name="Rune_Gifts_BatchBuy_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,27.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,-2.000000}}"/>
+			<Property Name="DragTarget" Value="Rune_Gifts_BatchBuy_Frame"/>
+			<Property Name="Text" Value="#{TYLW_200616_30}"/>
+			<Property Name="HorzFormatting" Value="HorzCentred"/>
+			<Property Name="Font" Value="YouYuan9.75"/>
+		</Window>
+		<Window Type="TLBB_MainFrame19" Name="Rune_Gifts_BatchBuy_Function_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,22.000000}}"/>
+      <Window Type="TLBB_ActionButton" Name="Rune_Gifts_BatchBuy_Item">
+        <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,56.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Rune_Gifts_BatchBuyBtnNumberBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_SimpleText" Name="Rune_Gifts_BatchBuyBtnNumber">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+            <Property Name="Text" Value="99"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Rune_Gifts_BatchBuy_ItemInfo">
+        <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,56.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.000000,11.000000}}"/>
+        <Property Name="Image" Value="set:Rune_Star06 image:Rune_ImageBK"/>
+        <Window Type="TLBB_SimpleText" Name="Rune_Gifts_BatchBuy_ItemName">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Rune_Gifts_BatchBuy_ItemPrice">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,32.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="Text" Value="#{TYLW_200616_31}"/>
+        </Window>
+      </Window>
+			<Window Type="TLBB_SimpleText" Name="Rune_Gifts_BatchBuy_TextNum">
+				<Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,76.000000}}"/>
+        <Property Name="Text" Value="#{XZJC_200309_197}"/>
+			</Window>
+      <Window Type="TLBB_EditBoxInput2" Name="Rune_Gifts_BatchBuy_NumberInput">
+        <Property Name="ValidationString" Value="[0-9]*"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,92.000000},{0.000000,76.000000}}"/>
+        <Property Name="Text" Value="1"/>
+        <Property Name="MaxTextLength" Value="6"/>
+        <Event Name="TextChanged" Function="Rune_Gifts_BatchBuy_TextChanged();"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon22" Name="Rune_Gifts_BatchBuy_Number_Max">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,76.000000}}"/>
+        <Property Name="Text" Value="#{TYLW_200616_35}"/>
+        <Property Name="Font" Value="YouYuan13"/>
+        <Event Name="Clicked" Function="Rune_Gifts_BatchBuy_CalMax();"/>
+      </Window>
+			<Window Type="TLBB_SimpleTextFrame" Name="Rune_Gifts_BatchBuy_TextNeed">
+				<Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-90.000000}}"/>
+        <Property Name="Text" Value="#{TYLW_200616_36}"/>
+				<Window Type="TLBB_SimpleText" Name="Rune_Gifts_BatchBuy_TextNeedNum">
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+					<Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="Text" Value="#{}"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_SimpleTextFrame" Name="Rune_Gifts_BatchBuy_TextHave">
+				<Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-66.000000}}"/>
+        <Property Name="Text" Value="#{TYLW_200616_37}"/>
+				<Window Type="TLBB_SimpleText" Name="Rune_Gifts_BatchBuy_TextHaveNum">
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+					<Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="Text" Value="#{}"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_ButtonCommon22" Name="Rune_Gifts_BatchBuy_OK">
+				<Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{1.000000,-40.000000}}"/>
+        <Property Name="Text" Value="#{TYLW_200616_38}"/>
+        <Property Name="Font" Value="YouYuan13"/>
+        <Event Name="Clicked" Function="Rune_Gifts_BatchBuy_OKClick();"/>
+			</Window>
+			<Window Type="TLBB_ButtonCommon22" Name="Rune_Gifts_BatchBuy_Cancel">
+				<Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,225.000000},{1.000000,-40.000000}}"/>
+        <Property Name="Text" Value="#{TYLW_200616_39}"/>
+        <Property Name="Font" Value="YouYuan13"/>
+        <Event Name="Clicked" Function="Rune_Gifts_BatchBuy_CancelClick();"/>
+			</Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Rune_Gifts_BatchBuyBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,70.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-78.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Rune_Star07 image:HillR"/>
+      </Window>
+		</Window>
+	</Window>
+</GUILayout>

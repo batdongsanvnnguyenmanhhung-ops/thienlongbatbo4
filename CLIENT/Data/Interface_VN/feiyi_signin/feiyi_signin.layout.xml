@@ -1,0 +1,134 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Feiyi_SignInFrame">
+    <Property Name="UnifiedSize" Value="{{0.000000,812.000000},{0.000000,532.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-406.000000},{0.500000,-266.000000}}"/>
+    <Event Name="Hidden" Function="Feiyi_SignIn_Clear()" />
+    <Window Type="TLBB_ButtonNULL" Name="Feiyi_SignIn_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-57.000000},{0.000000,32.000000}}"/>
+      <Property Name="PushedImage" Value="set:FeiYi1 image:FeiYi_Close_Pushed"/>
+      <Property Name="NormalImage" Value="set:FeiYi1 image:FeiYi_Close_Normal"/>
+      <Property Name="HoverImage" Value="set:FeiYi1 image:FeiYi_Close_Hover"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="Feiyi_SignIn_OnClose()"/>
+    </Window>   
+    <Window Type="TLBB_StaticImageNULL" Name="Feiyi_SignIn_BKClient">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="Image" Value="set:FeiYi1 image:FeiYi_BK"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>      
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="Feiyi_SignIn_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-70.000000},{0.000000,76.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{0.000000,0.000000}}"/>
+      <Property Name="DragTarget" Value="Feiyi_SignInFrame"/>
+    </Window>  
+    <Window Type="DefaultWindow" Name="Feiyi_SignIn_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-28.000000},{1.000000,-98.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{0.000000,80.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="DefaultWindow" Name="Feiyi_SignIn_Progress">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,8.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>        
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_ButtonNULL" Name="Feiyi_SignIn_LeftArrow">
+          <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,48.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,21.000000},{0.500000,-33.000000}}"/>
+          <Property Name="PushedImage" Value="set:FeiYi1 image:FeiYi_L_Pushed"/>
+          <Property Name="NormalImage" Value="set:FeiYi1 image:FeiYi_L_Normal"/>
+          <Property Name="HoverImage" Value="set:FeiYi1 image:FeiYi_L_Hover"/>
+          <Property Name="DisabledImage" Value="set:FeiYi1 image:FeiYi_L_Disabled"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="Feiyi_SignIn_LeftArrowClicked()"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="Feiyi_SignIn_RightArrow">
+          <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,48.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.500000,-32.000000}}"/>
+          <Property Name="PushedImage" Value="set:FeiYi1 image:FeiYi_R_Pushed"/>
+          <Property Name="NormalImage" Value="set:FeiYi1 image:FeiYi_R_Normal"/>
+          <Property Name="HoverImage" Value="set:FeiYi1 image:FeiYi_R_Hover"/>
+          <Property Name="DisabledImage" Value="set:FeiYi1 image:FeiYi_R_Disabled"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="Feiyi_SignIn_RightArrowClicked()"/>
+        </Window>         
+        <Window Type="TLBB_StaticImageNULL" Name="Feiyi_SignIn_ImageBkB">
+          <Property Name="UnifiedSize" Value="{{0.000000,622.000000},{0.000000,304.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,66.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:FeiYi1 image:FeiYi_Img1"/>
+        </Window>
+
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Feiyi_SignIn_Button">
+        <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,50.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-186.000000},{1.000000,-84.000000}}"/>
+        <Property Name="PushedImage" Value="set:FeiYi1 image:FeiYi_Reward_Pushed"/>
+        <Property Name="NormalImage" Value="set:FeiYi1 image:FeiYi_Reward_Normal"/>
+        <Property Name="HoverImage" Value="set:FeiYi1 image:FeiYi_Reward_Hover"/>        
+        <Property Name="DisabledImage" Value="set:FeiYi1 image:FeiYi_Reward_Over"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="Feiyi_SignIn_Clicked()"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Feiyi_SignIn_Text">
+        <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{1.000000,-54.000000}}"/>
+        <Property Name="Text" Value="#{FYHD_230414_34}"/>
+        <Property Name="TextColor" Value="FF800000"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Feiyi_SignIn_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,-84.000000},{0.000000,54.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{FYHD_230414_29}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Feiyi_SignIn_Info2">
+        <Property Name="UnifiedSize" Value="{{0.000000,420.000000},{0.000000,40.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-240.000000},{1.000000,-70.000000}}"/>
+        <Property Name="Text" Value="#{作品名}"/>
+        <Property Name="Font" Value="YouYuan18"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Feiyi_SignIn_Info3">
+        <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-40.000000},{1.000000,-37.000000}}"/>
+        <Property Name="Text" Value="#{作者名}"/>
+        <Property Name="Font" Value="YouYuan13"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+      </Window> 
+      <Window Type="TLBB_ButtonNULL" Name="Feiyi_SignIn_Help">
+        <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-64.000000},{0.000000,34.000000}}"/>
+        <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Reward_Help_Pushed"/>
+        <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Reward_Help_Normal"/>
+        <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Reward_Help_Hover"/>
+        <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Reward_Help_Disabled"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="Feiyi_SignIn_Help()"/>
+      </Window>                  
+    </Window>
+  </Window>
+</GUILayout>

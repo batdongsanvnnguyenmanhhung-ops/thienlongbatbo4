@@ -1,0 +1,160 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrameNULL" Name="WinterShop_BatchBuy_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,290.000000},{0.000000,220.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-145.000000},{0.50000,-120.000000}}"/>
+    <Event Name="Hidden" Function="WinterShop_BatchBuy_OnHidden()"/>
+    <Property Name="AlwaysOnTop" Value="True" />
+    <Window Type="TLBB_ButtonClose" Name="WinterShop_BatchBuy_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-26.000000},{0.000000,5.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="WinterShop_BatchBuy_OnClose();"/>
+    </Window>    
+
+		<Window Type="TLBB_DragTitle" Name="WinterShop_BatchBuy_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,2.000000}}"/>
+			<Property Name="DragTarget" Value="WinterShop_BatchBuy_Frame"/>
+			<Property Name="Text" Value="#{DJWH_231201_45}"/>
+			<Property Name="HorzFormatting" Value="HorzCentred"/>
+			<Property Name="Font" Value="YouYuan9.75"/>
+		</Window>
+		<Window Type="TLBB_MainFrame16" Name="WinterShop_BatchBuy_Function_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="TLBB_Frame_Lace62" Name="WinterShop_BatchBuy_ClientBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,23.000000}}"/>
+        <Window Type="TLBB_ActionButton" Name="WinterShop_BatchBuy_Item">
+          <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,56.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,14.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="WinterShop_BatchBuyBtnNumberBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,12.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_SimpleText" Name="WinterShop_BatchBuyBtnNumber">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+              <Property Name="Text" Value="99"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="WinterShop_BatchBuy_ItemInfo">
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,56.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+          <Property Name="Image" Value="set:Winter_Shop_Pic1 image:Winter_Shop_Pic1_ItemBK"/>
+          <Window Type="TLBB_SimpleText" Name="WinterShop_BatchBuy_ItemName">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,4.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Text" Value="#{DJWH_231201_46}"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="WinterShop_BatchBuy_Coin">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-190.000000},{1.000000,-32.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Winter_Shop_Pic1 image:Winter_Shop_Pic1_Coin"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>        
+          <Window Type="TLBB_SimpleText" Name="WinterShop_BatchBuy_ItemPrice">
+            <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,32.000000},{0.000000,28.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Text" Value="#{DJWH_231201_47}"/>
+          </Window>
+          <!-- <Window Type="TLBB_StaticImageNULL" Name="WinterShop_BatchBuy_ItemLimitiImage">
+            <Property Name="UnifiedSize" Value="{{0.000000,37.000000},{0.000000,43.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-37.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="Image" Value="set:Rune_Star01 image:rixian"/>
+          </Window> -->
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="WinterShop_BatchBuy_TextNum">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,76.000000}}"/>
+          <Property Name="Text" Value="#{DJWH_231201_48}"/>
+        </Window>
+        <Window Type="TLBB_EditBoxInput2" Name="WinterShop_BatchBuy_NumberInput">
+          <Property Name="ValidationString" Value="[0-9]*"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,76.000000}}"/>
+          <Property Name="Text" Value="1"/>
+          <Property Name="MaxTextLength" Value="6"/>
+      <Event Name="TextChanged" Function="WinterShop_BatchBuy_TextChanged()"/>
+        </Window>
+        <Window Type="TLBB_GuiShiButton02" Name="WinterShop_BatchBuy_Number_Max">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,76.000000}}"/>
+          <Property Name="Text" Value="#{DJWH_231201_49}"/>
+          <Property Name="Font" Value="YouYuan13"/>
+          <Event Name="Clicked" Function="WinterShop_BatchBuy_OnMax()"/>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="WinterShop_BatchBuy_TextNeed">
+          <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-90.000000}}"/>
+          <Property Name="Text" Value="#{DJWH_231201_50}"/>
+          <Window Type="TLBB_SimpleText" Name="WinterShop_BatchBuy_TextNeedNum">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="#{DJWH_231201_52}"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="WinterShop_BatchBuy_TextHave">
+          <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-66.000000}}"/>
+          <Property Name="Text" Value="#{DJWH_231201_54}"/>
+          <Window Type="TLBB_SimpleText" Name="WinterShop_BatchBuy_TextHaveNum">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="#{DJWH_231201_56}"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_GuiShiButton02" Name="WinterShop_BatchBuy_Choose">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{1.000000,-40.000000}}"/>
+          <Property Name="Text" Value="#{DJWH_231201_57}"/>
+          <Property Name="Font" Value="YouYuan13"/>
+          <Event Name="Clicked" Function="WinterShop_BatchBuy_OnOK()"/>
+        </Window>
+        <Window Type="TLBB_GuiShiButton02" Name="WinterShop_BatchBuy_Waive">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{1.000000,-40.000000}}"/>
+          <Property Name="Text" Value="#{DJWH_231201_58}"/>
+          <Property Name="Font" Value="YouYuan13"/>
+          <Event Name="Clicked" Function="WinterShop_BatchBuy_OnClose()"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="WinterShop_BatchBuyBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-78.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Rune_Star07 image:HillR"/>
+        </Window>
+
+      </Window>
+
+      
+		</Window>
+	</Window>
+</GUILayout>

@@ -1,0 +1,249 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="BieYePlanting_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,686.000000},{0.000000,636.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-323.000000},{0.500000,-317.000000}}"/>
+    <Event Name="Moved" Function="BieYePlanting_OnMoved();" />
+    <Event Name="Hidden" Function="BieYePlanting_Close();" />
+    <Window Type="TLBB_DragTitle" Name="BieYePlanting_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="DragTarget" Value="BieYePlanting_Frame" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="Text" Value="#{JYYC_160622_21}"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="BieYePlanting_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="BieYePlanting_Close();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="BieYePlanting_Frame_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-38.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,29.000000}}"/>
+      <Property Name="RiseOnClick" Value="False" />
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePlanting_Info">
+				<Property Name="UnifiedSize" Value="{{1.000000,-1.000000},{1.000000,-384.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{JYYC_160622_22}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+      <Window Type="TLBB_ButtonFenYe2" Name="BieYePlanting_Button1">
+				<Property Name="UnifiedSize" Value="{{0.000000,95.000000},{0.000000,21.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,224.000000}}"/>
+        <Property Name="Tooltip" Value="#{}"/>
+        <Property Name="Text" Value="#{JYYC_160622_142}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="Clicked" Function="BieYePlanting_SwitchPage(1);" />
+      </Window>
+      <Window Type="TLBB_ButtonFenYe2" Name="BieYePlanting_Button2">
+				<Property Name="UnifiedSize" Value="{{0.000000,101.000000},{0.000000,21.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,91.000000},{0.000000,224.000000}}"/>
+        <Property Name="Tooltip" Value="#{}"/>
+        <Property Name="Text" Value="#{JYYC_160622_143}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="Clicked" Function="BieYePlanting_SwitchPage(2);" />
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="BieYePlanting_Bk1_Lace">
+				<Property Name="UnifiedSize" Value="{{0.000000,285.000000},{0.000000,265.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-355.000000}}"/>
+        <Window Type="TLBB_AchievementWindow" Name="BieYePlanting_Bk1">
+					<Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,2.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="ElementLClick" Function="BieYePlanting_ListContentItemClick();"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="BieYePlanting_Bk2">
+				<Property Name="UnifiedSize" Value="{{0.000000,383.000000},{0.000000,287.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-384.000000},{1.000000,-378.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_Frame_Lace2" Name="BieYePlanting_Bk2_Lace">
+					<Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{1.000000,-66.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_MeshWindow" Name="BieYePlanting__FakeObject">
+            <Property Name="Position" Value="x:0.043243 y:0.041199" />
+            <Property Name="Size" Value="w:0.918919 h:0.876405" />
+            <Property Name="MouseHollow" Value="True" />
+          </Window>
+          <Window Type="TLBB_ButtonTurnLeft" Name="BieYePlanting_TurnLeft">
+						<Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{1.000000,-33.000000}}"/>
+            <Event Name="MouseButtonDown" Function="BieYePlanting_TurnLeft(1);"/>
+            <Event Name="MouseButtonUp" Function="BieYePlanting_TurnLeft(0);" />
+            <Event Name="CaptureLost" Function="BieYePlanting_TurnLeft(0);" />
+          </Window>
+          <Window Type="TLBB_ButtonTurnRight" Name="BieYePlanting_TurnRight">
+						<Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-36.000000},{1.000000,-33.000000}}"/>
+            <Event Name="MouseButtonDown" Function="BieYePlanting_TurnRight(1);"/>
+            <Event Name="MouseButtonUp" Function="BieYePlanting_TurnRight(0);" />
+            <Event Name="CaptureLost" Function="BieYePlanting_TurnRight(0);" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BieYePlanting_Info2">
+						<Property Name="UnifiedSize" Value="{{0.000000,124.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,45.000000},{1.000000,-42.000000}}"/>
+            <Property Name="Text" Value="#{JYYC_160622_159}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="BieYePlanting_StarSet">
+            <Property Name="UnifiedSize" Value="{{0.000000,102.000000},{0.000000,21.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-145.000000},{1.000000,-29.000000}}"/>
+            <Window Type="TLBB_StarPic" Name="BieYePlanting_Star1">
+              <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,2.000000}}"/>
+            </Window>
+            <Window Type="TLBB_StarPic" Name="BieYePlanting_Star2">
+              <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,23.000000},{0.000000,2.000000}}"/>
+            </Window>
+            <Window Type="TLBB_StarPic" Name="BieYePlanting_Star3">
+              <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,2.000000}}"/>
+            </Window>
+            <Window Type="TLBB_StarPic" Name="BieYePlanting_Star4">
+              <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,63.000000},{0.000000,2.000000}}"/>
+            </Window>
+            <Window Type="TLBB_StarPic" Name="BieYePlanting_Star5">
+              <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,83.000000},{0.000000,2.000000}}"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePlanting_Bk2_Text1">
+					<Property Name="UnifiedSize" Value="{{0.000000,122.000000},{0.000000,60.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,-1.000000},{1.000000,-60.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="BieYePlanting_Bk2_Text1Info">
+						<Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,38.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="Text" Value="#{JYYC_160622_28}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BieYePlanting_Bk2_Time">
+						<Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,18.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,36.000000}}"/>
+            <Property Name="Text" Value="#{}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePlanting_Bk2_Text2">
+					<Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,60.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,123.000000},{1.000000,-60.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="BieYePlanting_Bk2_Text2Info">
+						<Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,36.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="Text" Value="#{JYYC_160622_29}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BieYePlanting_Bk2_Number">
+						<Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,18.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,36.000000}}"/>
+            <Property Name="Text" Value="#{}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePlanting_Bk2_Text">
+					<Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,60.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,260.000000},{1.000000,-60.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="BieYePlanting_Bk2_TextInfo">
+						<Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,31.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="Text" Value="#{JYYC_160622_25}"/>
+          </Window>
+          <Window Type="TLBB_Money" Name="BieYePlanting_Bk2_DemandMoney">
+						<Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,18.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,36.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+            <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+            <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BieYePlanting_Bk2_DemandYuanbao">
+						<Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,20.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,36.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="BieYePlanting_Cost">
+        <Property Name="UnifiedSize" Value="{{0.980000,0.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.010000,0.000000},{1.000000,-87.000000}}"/>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePlanting_Cost_HaveJiaoZi">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_43}"/>
+          <Window Type="TLBB_JiaoZi" Name="BieYePlanting_Cost_HaveJiaoZiNum">
+            <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,2.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePlanting_Cost_HaveGold">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{KVKCS_110620_100}"/>
+          <Window Type="TLBB_Money" Name="BieYePlanting_Cost_HaveGoldNum">
+            <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,2.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePlanting_Cost_HaveYuanBao">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,40.000000}}"/>
+          <Property Name="Text" Value="#{JYYC_160622_201}"/>
+          <Window Type="TLBB_SimpleText" Name="BieYePlanting_Cost_HaveYuanBaoNum">
+            <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,2.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="BieYePlanting_OK">
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-163.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{JYYC_160622_31}" />
+        <Event Name="Clicked" Function="BieYePlanting_Buttons_Clicked();" />
+        <Window Type="TLBB_Animate" Name="BieYePlanting_OK_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,20.000000}}"/>
+          <Property Name="Animate" Value="YBNotice_90" />
+          <Property Name="Tooltip" Value="" />
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="BieYePlanting_Bk3">
+        <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-23.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_ButtonCheck" Name="BieYePlanting_Bk3_Check">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,6.000000}}"/>
+          <Property Name="CheckMode" Value="0"/>
+          <Property Name="Tooltip" Value="#{JYYC_160622_304}"/>
+          <Event Name="Clicked" Function="BieYePlanting_Check_Clicked();" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BieYePlanting_Bk3_Check_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,4.000000}}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned"/>
+          <Property Name="Text" Value="#{JYYC_160622_303}"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="BieYePlanting_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-83.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{BYFUR_160531_46}" />
+        <Event Name="Clicked" Function="BieYePlanting_Close();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

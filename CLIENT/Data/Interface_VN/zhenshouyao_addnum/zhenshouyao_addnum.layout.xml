@@ -1,0 +1,159 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="ZhenShouYao_AddNum_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,460.000000},{0.000000,448.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-230.000000},{0.500000,-222.000000}}"/>
+    <Event Name="Hidden" Function="ZhenShouYao_AddNum_OnHidden();"/>
+    <Window Type="TLBB_DragTitle" Name="ZhenShouYao_AddNum_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,-2.000000}}"/>
+      <Property Name="DragTarget" Value="ZhenShouYao_AddNum_Frame"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="Text" Value="#{YBYY_230721_05}"/>
+      <Property Name="VertFormatting" Value="VertCentred"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="ZhenShouYao_AddNum_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="ZhenShouYao_AddNum_OnClose();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="ZhenShouYao_AddNum_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_Frame_Lace2" Name="ZhenShouYao_AddNum_InfoFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,138.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_SimpleText" Name="ZhenShouYao_AddNum_Info">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+          <Property Name="Text" Value="#{YBYY_230721_06}"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZhenShouYao_AddNum_FileFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-131.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,113.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="DefaultWindow" Name="ZhenShouYao_AddNum_BeforeFile">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,56.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ZhenShouYao_AddNum_BeforeFileItemText">
+            <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{YBYY_230721_07}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ZhenShouYao_AddNum_BeforeFileItem">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.500000,-18.000000}}"/>
+            <Property Name="DragAcceptName" Value="W46"/>
+            <Property Name="DraggingEnabled" Value="True" />
+            <Event Name="RBClicked" Function="ZhenShouYao_AddNum_OnRClickActionButton(1);"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZhenShouYao_AddNum_UseFile">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,56.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,120.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ZhenShouYao_AddNum_UseFileItemText">
+            <Property Name="UnifiedSize" Value="{{0.000000,250.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{YBYY_230721_09}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ZhenShouYao_AddNum_UseFileItem">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.500000,-18.000000}}"/>
+            <Property Name="DragAcceptName" Value="W47"/>
+            <Property Name="DraggingEnabled" Value="True" />
+            <Event Name="RBClicked" Function="ZhenShouYao_AddNum_OnRClickActionButton(2);"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZhenShouYao_AddNum_AddFile">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,80.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ZhenShouYao_AddNum_AddFileItemText">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{YBYY_230721_08}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="ZhenShouYao_AddNum_AddFile_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-100.000000},{0.500000,-10.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="ZhenShouYao_AddNum_AddFileTxt">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{YBYY_230721_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZhenShouYao_AddNum_AfterFile">
+          <Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,228.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ZhenShouYao_AddNum_AfterFileItemText">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{YBYY_230721_11}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="ZhenShouYao_AddNum_AttrAfter_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-104.000000},{0.500000,-10.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="ZhenShouYao_AddNum_AfterFileTxt">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{YBYY_230721_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZhenShouYao_AddNum_RemainFile">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,180.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ZhenShouYao_AddNum_RemainFileItemText">
+            <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{YBYY_230721_08}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="ZhenShouYao_AddNum_AttrRemain_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-100.000000},{0.500000,-10.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="ZhenShouYao_AddNum_RemainFileTxt">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{YBYY_230721_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZhenShouYao_AddNum_ButtonFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace5" Name="ZhenShouYao_AddNum_Blank">
+          <Property Name="UnifiedSize" Value="{{1.000000,-100.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ZhenShouYao_AddNum_ConfirmClick">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-100.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{YBYY_230721_12}"/>
+          <Event Name="Clicked" Function="ZhenShouYao_AddNum_ConfirmClick();"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ZhenShouYao_AddNum_Cancel">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{YBYY_230721_13}"/>
+          <Event Name="Clicked" Function="ZhenShouYao_AddNum_OnClose();"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,156 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="InfantSelectHairStyle_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,480.000031},{0.000000,351.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-240.000000},{0.150000,0.0000000}}"/>
+    <Event Name="Hidden" Function="InfantSelectHairStyle_OnHiden_Internel();" />
+    <Window Type="TLBB_ButtonHelp" Name="InfantSelectHairStyle_Help">
+      <Property Name="Visible" Value="False"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,29.000000},{0.000000,6.000000}}"/>
+      <Event Name="Clicked" Function="Helper:GotoHelper('*InfantSelectHairStyle');"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="InfantSelectHairStyle_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,3.000000}}"/>
+      <Property Name="Text" Value="#{INTERFACE_XML_79}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="InfantSelectHairStyle_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="InfantSelectHairStyle_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,6.000000}}"/>
+      <Event Name="Clicked" Function="this:Hide();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="InfantSelectHairStyle_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-61.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Window Type="TLBB_FramePlayerOther" Name="InfantSelectHairStyle_FakeObject">
+        <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,275.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,7.600006},{0.000000,3.200012}}"/>
+        <Window Type="TLBB_MeshWindow" Name="InfantSelectHairStyle_Model">
+          <Property Name="UnifiedSize" Value="{{0.900000,-0.099991},{0.900000,2.500000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.050000,-0.450000},{0.050000,-1.750008}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="InfantSelectHairStyle_TurnLeft">
+          <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.150000,0.000000},{1.000000,-25.000000}}"/>
+          <Event Name="MouseButtonDown" Function="InfantSelectHairStyle_Model_OnLeft(1);" />
+          <Event Name="MouseButtonUp" Function="InfantSelectHairStyle_Model_OnLeft(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="InfantSelectHairStyle_TurnRight">
+          <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.850000,-22.000000},{1.000000,-25.000000}}"/>
+          <Event Name="MouseButtonDown" Function="InfantSelectHairStyle_Model_OnRight(1);" />
+          <Event Name="MouseButtonUp" Function="InfantSelectHairStyle_Model_OnRight(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="InfantSelectHairStyle_Subtract">
+          <Property Name="UnifiedSize" Value="{{0.000000,20.000008},{0.000000,19.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.650000,44.150009},{0.900000,-36.500000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="PushedImage" Value="set:CreateRole1 image:BtnSub_Pushed"/>
+          <Property Name="NormalImage" Value="set:CreateRole1 image:BtnSub_Normal"/>
+          <Property Name="HoverImage" Value="set:CreateRole1 image:BtnSub_Hover"/>
+          <Event Name="Clicked" Function="InfantSelectHairStyle_ZoomOut();"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="InfantSelectHairStyle_Plus">
+          <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,19.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.650000,43.150009},{0.900000,-72.500000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="PushedImage" Value="set:CreateRole1 image:BtnAdd_Pushed"/>
+          <Property Name="NormalImage" Value="set:CreateRole1 image:BtnAdd_Normal"/>
+          <Property Name="HoverImage" Value="set:CreateRole1 image:BtnAdd_Hover"/>
+          <Event Name="Clicked" Function="InfantSelectHairStyle_ZoomIn();"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_NotSuperList" Name="InfantSelectHairStyle_StyleList">
+        <Property Name="UnifiedSize" Value="{{0.000000,216.000000},{0.000000,160.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.510000,8.430014},{0.010000,1.100005}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="MultiColumn" Value="1" />
+        <Window Type="TLBB_NotSuperListItemCommon3" Name="InfantSelectHairStyle_SuperListItem">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="InfantSelectHairStyle_Style1">
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False" />
+            <Property Name="UseDefaultTooltip" Value="True" />
+            <Event Name="Clicked" Function="InfantSelectHairstyle_Clicked(1);" />
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairStyle_SuperListItemActionLock1">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairstyle_SuperListItemActionDef1">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairStyle_SuperListItemActionTry1">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="InfantSelectHairStyle_Notice">
+        <Property Name="UnifiedSize" Value="{{1.000000,-245.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,241.000000},{0.000000,166.000000}}"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="InfantSelectHairStyle_Text">
+        <Property Name="VertFormatting" Value="TopAligned"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-246.000000},{0.990000,-180.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{0.010000,176.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_535}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="InfantSelectHairStyle_Bottom">
+      <Property Name="UnifiedSize" Value="{{1.000000,-18.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,9.000000},{1.000000,-30.000000}}"/>
+      <Window Type="TLBB_Frame_Lace5" Name="InfantSelectHairStyle_Blank">
+        <Property Name="UnifiedSize" Value="{{1.000000,-99.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}}"/>
+        <Window Type="TLBB_ButtonCheck" Name="InfantSelectHairStyle_Blank_Queren">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,4.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="InfantSelectHairStyle_Blank_Queren_Clicked();" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="InfantSelectHairStyle_Blank_Queren_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,1.000000}}"/>
+          <Property Name="Text" Value="#{KJXF_161121_01}"/>
+          <Property Name="Tooltip" Value="#{KJXF_161121_11}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="InfantSelectHairStyle_Accept">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-97.000000},{0.000000,1.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_557}"/>
+        <Event Name="Clicked" Function="InfantSelectHairStyle_OnOk();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="InfantSelectHairStyle_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,1.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_542}"/>
+        <Event Name="Clicked" Function="InfantSelectHairStyle_OnCancel();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

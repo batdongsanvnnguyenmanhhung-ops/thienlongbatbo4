@@ -1,0 +1,174 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="DailyShop_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,600.000000},{0.000000,540.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-280.000000},{0.500000,-285.000000}}"/>
+    <Window Type="TLBB_DragTitle" Name="DailyShop_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-120.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+      <Property Name="Text" Value="#{RXLB_240709_03}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="DailyShop_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="DailyShop_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-26.000000},{0.000000,4.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="DailyShop_Close_Clicked();"/>
+    </Window>
+    <Window Type="TLBB_MainFrame16" Name="DailyShop_BKFrame">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_Frame_Lace36" Name="DailyShop_BKClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,24.000000}}"/>
+        <Window Type="TLBB_Frame_Lace24" Name="DailyShop_ExplainBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,-56.000000},{0.000000,100.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,28.000000},{0.000000,26.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="DailyShop_Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-38.000000},{1.000000,-42.000000}}"/>
+            <Property Name="PushedImage" Value="set:CommonFrame36 image:ButtonHelpNew_Pushed"/>
+            <Property Name="NormalImage" Value="set:CommonFrame36 image:ButtonHelpNew_Normal"/>
+            <Property Name="HoverImage" Value="set:CommonFrame36 image:ButtonHelpNew_Hover"/>
+            <Property Name="DisabledImage" Value="set:CommonFrame36 image:ButtonHelpNew_Disabled"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="DailyShop_HelpClick()"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DailyShop_Explain_Text">
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="Text" Value="#{RXLB_240709_04}"/>
+
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace43" Name="DailyShop_Shop_BK">
+          <Property Name="UnifiedSize" Value="{{1.000000,-56.000000},{0.000000,340.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,28.000000},{0.000000,140.000000}}"/>
+          <Window Type="TLBB_NotSuperList" Name="DailyShop_Shop_ClientList">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_NotSuperListItemCommon3" Name="DailyShop_Shop_ListContent">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,72.000000}}" />
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_Frame_Lace58" Name="DailyShop_Shop_SelectClient">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,68.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="DailyShop_Shop_Title">
+                  <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,24.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,32.000000},{0.500000,-12.000000}}"/>
+                  <Property Name="Text" Value="#{RXLB_240709_06}"/>
+                  <Property Name="TextColor" Value="FF800000"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="Font" Value="YouYuan11.25"/>
+                </Window>
+                <Window Type="DefaultWindow" Name="DailyShop_ItemClient">
+                  <Property Name="UnifiedSize" Value="{{0.000000,216.000000},{0.000000,36.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.500000,-18.000000}}"/>
+                  <Window Type="TLBB_ActionButton" Name="DailyShop_Item1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-18.000000}}"/>
+                    <Window Type="TLBB_StaticImageNULL" Name="DailyShop_Item1_TipsIcon">
+                      <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+                      <Property Name="UnifiedPosition" Value="{{0.500000,-14.000000},{0.500000,-14.000000}}"/>
+                      <Property Name="RiseOnClick" Value="False"/>
+                      <Property Name="MouseRButtonHollow" Value="True"/>
+                      <Property Name="MouseMoveHollow" Value="True"/>
+                      <Property Name="MouseLButtonHollow" Value="True"/>
+                      <Property Name="MouseHollow" Value="True"/>
+                      <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiahao_Normal"/>
+                    </Window>
+                  </Window>
+                  <Window Type="TLBB_StaticImageNULL" Name="DailyShop_JiaHao1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.500000,-6.000000}}"/>
+                    <Property Name="Image" Value="set:NewExterior6 image:NewExterior_Add_Disable"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                  </Window>
+                  <Window Type="TLBB_ActionButton" Name="DailyShop_Item2">
+                    <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.500000,-18.000000}}"/>
+                    <Window Type="TLBB_StaticImageNULL" Name="DailyShop_Item2_TipsIcon">
+                      <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+                      <Property Name="UnifiedPosition" Value="{{0.500000,-14.000000},{0.500000,-14.000000}}"/>
+                      <Property Name="RiseOnClick" Value="False"/>
+                      <Property Name="MouseRButtonHollow" Value="True"/>
+                      <Property Name="MouseMoveHollow" Value="True"/>
+                      <Property Name="MouseLButtonHollow" Value="True"/>
+                      <Property Name="MouseHollow" Value="True"/>
+                      <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiahao_Normal"/>
+                    </Window>
+                  </Window>
+                  <Window Type="TLBB_StaticImageNULL" Name="DailyShop_JiaHao2">
+                    <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,102.000000},{0.500000,-6.000000}}"/>
+                    <Property Name="Image" Value="set:NewExterior6 image:NewExterior_Add_Disable"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                  </Window>
+                  <Window Type="TLBB_ActionButton" Name="DailyShop_Item3">
+                    <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.500000,-18.000000}}"/>
+                    <Window Type="TLBB_StaticImageNULL" Name="DailyShop_Item3_TipsIcon">
+                      <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+                      <Property Name="UnifiedPosition" Value="{{0.500000,-14.000000},{0.500000,-14.000000}}"/>
+                      <Property Name="RiseOnClick" Value="False"/>
+                      <Property Name="MouseRButtonHollow" Value="True"/>
+                      <Property Name="MouseMoveHollow" Value="True"/>
+                      <Property Name="MouseLButtonHollow" Value="True"/>
+                      <Property Name="MouseHollow" Value="True"/>
+                      <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiahao_Normal"/>
+                    </Window>
+                  </Window>
+                  <Window Type="TLBB_StaticImageNULL" Name="DailyShop_JiaHao3">
+                    <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,162.000000},{0.500000,-6.000000}}"/>
+                    <Property Name="Image" Value="set:NewExterior6 image:NewExterior_Add_Disable"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                  </Window>
+                  <Window Type="TLBB_ActionButton" Name="DailyShop_Item4">
+                    <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.500000,-18.000000}}"/>
+                    <Window Type="TLBB_StaticImageNULL" Name="DailyShop_Item4_TipsIcon">
+                      <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+                      <Property Name="UnifiedPosition" Value="{{0.500000,-14.000000},{0.500000,-14.000000}}"/>
+                      <Property Name="RiseOnClick" Value="False"/>
+                      <Property Name="MouseRButtonHollow" Value="True"/>
+                      <Property Name="MouseMoveHollow" Value="True"/>
+                      <Property Name="MouseLButtonHollow" Value="True"/>
+                      <Property Name="MouseHollow" Value="True"/>
+                      <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiahao_Normal"/>
+                    </Window>
+                  </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="DailyShop_PurchaseClient">
+                  <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-144.000000},{0.000000,0.000000}}"/>
+                  <Window Type="TLBB_ButtonCommon19" Name="DailyShop_PurchaseBtn">
+                    <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,28.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-112.000000},{0.500000,-14.000000}}"/>
+                    <Property Name="Text" Value="#{RXLB_240709_18}"/>
+                    <Property Name="Font" Value="YouYuan11.25"/>
+                    <Event Name="Clicked" Function="DailyShop_PurchaseBtn_Clicked()"/>
+                  </Window>
+                  <Window Type="TLBB_SimpleText" Name="DailyShop_PurchaseBtn_Tips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,14.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-59.000000},{1.000000,-20.000000}}"/>
+                    <Property Name="Text" Value="#{RXLB_240709_17}"/>
+                    <Property Name="TextColor" Value="FFC04800"/>
+                    <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  </Window>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+
+    </Window>
+  </Window>
+</GUILayout>

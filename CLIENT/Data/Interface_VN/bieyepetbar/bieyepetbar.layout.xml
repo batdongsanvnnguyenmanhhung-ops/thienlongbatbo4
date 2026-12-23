@@ -1,0 +1,387 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrame0" Name="BieYePetBar_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,998.000000},{0.000000,652.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-502.000000},{0.500000,-349.000000}}"/>
+		<Property Name="AttachEnabled" Value="False"/>
+		<Event Name="Hidden" Function="BieYePetBar_Close_Click();"/>
+		<Window Type="TLBB_DragTitle" Name="BieYePetBar_DragTitle">
+			<Property Name="UnifiedSize" Value="{{1.000000,-160.000000},{0.000000,25.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,1.000000}}"/>
+			<Property Name="Text" Value="#{JYSL_160518_12}"/>
+			<Property Name="Font" Value="YouYuan9.75"/>
+			<Property Name="DragTarget" Value="BieYePetBar_Frame"/>
+		</Window>
+		<Window Type="TLBB_ButtonClose" Name="BieYePetBar_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,6.000000}}"/>
+			<Event Name="Clicked" Function="BieYePetBar_Close_Click();"/>
+		</Window>
+		<Window Type="DefaultWindow" Name="BieYePetBar_Frame_Client">
+			<Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-45.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_Frame_Info">
+				<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-405.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{JYSL_160518_13}"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+			</Window>
+			<Window Type="TLBB_FramePet" Name="BieYePetBar_Model_Frame">
+				<Property Name="UnifiedSize" Value="{{0.000000,260.000000},{0.000000,199.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{1.000000,-404.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Window Type="TLBB_MeshWindow" Name="Pet_ModelObject">
+					<Property Name="UnifiedSize" Value="{{0.800000,-12.000000},{0.900000,-30.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.100000,6.000000},{0.100000,8.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="BieYePetBar_Model_Frame_PetHead">
+					<Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,26.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-34.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="Image" Value="set:CommonItem image:PetFrame_Head"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="BieYePetBar_Model_NeedLevel">
+					<Property Name="UnifiedSize" Value="{{0.000000,79.000000},{0.000000,15.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,16.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_16}"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="BieYePetBar_Model_Level">
+					<Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,15.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,16.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_17}"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="BieYePetBar_Model_Type">
+					<Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.300000,0.000000},{1.000000,-36.000000}}"/>
+					<Property Name="Tooltip" Value="#{INTERFACE_XML_857}"/>
+					<Property Name="TextColor" Value="FFFFF263"/>
+					<Property Name="HorzFormatting" Value="HorzCentred"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="BieYePetBar_Model_Jieduan">
+					<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,18.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{1.000000,-18.000000}}"/>
+					<Property Name="TextColor" Value="FFFF00FF"/>
+					<Property Name="Text" Value="????????????"/>
+					<Property Name="HorzFormatting" Value="HorzCentred"/>
+				</Window>
+				<Window Type="TLBB_ButtonTurnLeft" Name="BieYePetBar_Model_TurnLeft">
+					<Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{1.000000,-58.000000}}"/>
+					<Event Name="MouseButtonUp" Function="BieYePetBar_TurnLeft(0);"/>
+					<Event Name="MouseButtonDown" Function="BieYePetBar_TurnLeft(1);"/>
+					<Event Name="CaptureLost" Function="BieYePetBar_TurnLeft(0);"/>
+				</Window>
+				<Window Type="TLBB_ButtonTurnRight" Name="BieYePetBar_Model_TurnRight">
+					<Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,50.000000},{1.000000,-58.000000}}"/>
+					<Event Name="MouseButtonUp" Function="BieYePetBar_TurnRight(0);"/>
+					<Event Name="MouseButtonDown" Function="BieYePetBar_TurnRight(1);"/>
+					<Event Name="CaptureLost" Function="BieYePetBar_TurnRight(0);"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="BieYePetBar_Model_Proficient_Text">
+					<Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,31.000000}}"/>
+					<Property Name="Tooltip" Value="#{BSJT_130114_04}"/>
+					<Property Name="Text" Value="#{BSJT_130114_03}"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace3" Name="BieYePetBar_TheHaveListBK">
+				<Property Name="UnifiedSize" Value="{{1.000000,-270.000000},{0.000000,199.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,266.000000},{1.000000,-404.000000}}"/>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_TheHaveList">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,25.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_14}"/>
+					<Property Name="HorzFormatting" Value="HorzCentred"/>
+				</Window>
+				<Window Type="TLBB_ListBoxCommon" Name="BieYePetBar_List">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-50.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,25.000000}}"/>
+					<Event Name="MouseRClick" Function="BieYePetBar_ShowTargetPet();"/>
+					<Event Name="ItemSelectionChanged" Function="BieYePetBar_List_Selected();"/>
+				</Window>
+				<Window Type="TLBB_ButtonCommon" Name="BieYePetBar_TheHave_button1">
+					<Property Name="UnifiedSize" Value="{{0.250000,-2.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-25.000000}}"/>
+					<Property Name="Tooltip" Value="#{JYSL_160518_18}"/>
+					<Property Name="Text" Value="#{JYSL_160518_21}"/>
+					<Event Name="Clicked" Function="BieYePetBar_Promote_Click(1);"/>
+				</Window>
+				<Window Type="TLBB_ButtonCommon" Name="BieYePetBar_TheHave_button2">
+					<Property Name="UnifiedSize" Value="{{0.250000,-2.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.250000,0.500000},{1.000000,-25.000000}}"/>
+					<Property Name="Tooltip" Value="#{JYSL_160518_19}"/>
+					<Property Name="Text" Value="#{JYSL_160518_22}"/>
+					<Event Name="Clicked" Function="BieYePetBar_Promote_Click(2);"/>
+				</Window>
+				<Window Type="TLBB_ButtonCommon" Name="BieYePetBar_TheHave_button3">
+					<Property Name="UnifiedSize" Value="{{0.250000,-2.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{1.000000,-25.000000}}"/>
+					<Property Name="Tooltip" Value="#{JYSL_160518_225}"/>
+					<Property Name="Text" Value="#{BYFUR_160531_75}"/>
+					<Event Name="Clicked" Function="BieYePetBar_Choose_Click();"/>
+				</Window>
+				<Window Type="TLBB_ButtonCommon" Name="BieYePetBar_TheHave_button4">
+					<Property Name="UnifiedSize" Value="{{0.250000,-2.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.750000,-2.500000},{1.000000,-25.000000}}"/>
+					<Property Name="Tooltip" Value="#{JYSL_160518_226}"/>
+					<Property Name="Text" Value="#{JYSL_160518_70}"/>
+					<Event Name="Clicked" Function="BieYePetBar_Refuse_Click();"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace6" Name="BieYePetBar_PetBK1">
+				<Property Name="UnifiedSize" Value="{{0.330000,0.000000},{0.000000,203.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-203.000000}}"/>
+				<Window Type="TLBB_StaticImageNULL" Name="BieYePetBar_Pet_Tu1">
+					<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,6.000000}}"/>
+					<Property Name="AlwaysOnTop" Value="True"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_PetName1">
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,56.000000},{0.000000,6.000000}}"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_Petlevel1">
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,56.000000},{0.000000,30.000000}}"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_PetTrain1">
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,56.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_26}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_PetTrain1_Text">
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_TrainLevel">
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,102.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_243}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_TrainLevel_Text">
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_Traintime1">
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,125.000000}}"/>
+					<Property Name="Text" Value="#{JYQY_160810_52}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_Traintime1_Text">
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_TrainExp1">
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,79.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_29}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_TrainExp1_Text">
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_ButtonCommon" Name="BieYePetBar_Retrieve1">
+					<Property Name="UnifiedSize" Value="{{0.265000,68.875008},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-81.500000},{1.000000,-29.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_41}"/>
+					<Event Name="Clicked" Function="BieYePetBar_Retrieve_Click(1);"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_NeedLevel1">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,40.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{1.000000,-49.000000}}"/>
+					<Property Name="Text" Value="{}"/>
+					<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace2" Name="BieYePetBar_PetBK1_Unable">
+				<Property Name="Visible" Value="False"/>
+				<Property Name="UnifiedSize" Value="{{0.330000,0.000000},{0.000000,203.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-203.000000}}"/>
+				<Window Type="TLBB_StaticImageNULL" Name="BieYePetBar_PetBK1_Unable_BK">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="Image" Value="set:ZSFKQ1 image:ZSFKQ1_Sanji"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace6" Name="BieYePetBar_PetBK2">
+				<Property Name="Visible" Value="False"/>
+				<Property Name="UnifiedSize" Value="{{0.330000,0.000000},{0.000000,203.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.335000,0.000000},{1.000000,-203.000000}}"/>
+				<Window Type="TLBB_StaticImageNULL" Name="BieYePetBar_Pet_Tu2">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,6.000000}}"/>
+					<Property Name="AlwaysOnTop" Value="True"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_PetName2">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,56.000000},{0.000000,6.000000}}"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_Petlevel2">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,56.000000},{0.000000,30.000000}}"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_PetTrain2">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,56.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_26}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_PetTrain2_Text">
+						<Property Name="Visible" Value="False"/>
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_PetTrain2Level">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,102.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_243}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_PetTrain2Level_Text">
+						<Property Name="Visible" Value="False"/>
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_Traintime2">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,125.000000}}"/>
+					<Property Name="Text" Value="#{JYQY_160810_52}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_Traintime2_Text">
+						<Property Name="Visible" Value="False"/>
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_TrainExp2">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,79.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_29}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_TrainExp2_Text">
+						<Property Name="Visible" Value="False"/>
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_ButtonCommon" Name="BieYePetBar_Retrieve2">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{0.265000,68.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-81.000000},{1.000000,-29.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_41}"/>
+					<Event Name="Clicked" Function="BieYePetBar_Retrieve_Click(2);"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_NeedLevel2">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,40.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{1.000000,-49.000000}}"/>
+					<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace2" Name="BieYePetBar_PetBK2_Unable">
+				<Property Name="UnifiedSize" Value="{{0.330000,0.000000},{0.000000,203.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.335000,0.000000},{1.000000,-203.000000}}"/>
+				<Window Type="TLBB_StaticImageNULL" Name="BieYePetBar_PetBK2_Unable_BK">
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="Image" Value="set:ZSFKQ1 image:ZSFKQ1_Sanji"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace6" Name="BieYePetBar_PetBK3">
+				<Property Name="Visible" Value="False"/>
+				<Property Name="UnifiedSize" Value="{{0.330000,0.000000},{0.000000,203.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.665000,0.000000},{1.000000,-203.000000}}"/>
+				<Window Type="TLBB_StaticImageNULL" Name="BieYePetBar_Pet_Tu3">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,6.000000}}"/>
+					<Property Name="AlwaysOnTop" Value="True"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_PetName3">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,56.000000},{0.000000,6.000000}}"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_Petlevel3">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,56.000000},{0.000000,30.000000}}"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_PetTrain3">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,56.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_26}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_PetTrain3_Text">
+						<Property Name="Visible" Value="False"/>
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_PetTrain3Level">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,102.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_243}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_PetTrain3Level_Text">
+						<Property Name="Visible" Value="False"/>
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_Traintime3">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,125.000000}}"/>
+					<Property Name="Text" Value="#{JYQY_160810_52}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_Traintime3_Text">
+						<Property Name="Visible" Value="False"/>
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_TrainExp3">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,23.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,79.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_29}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePetBar_TrainExp3_Text">
+						<Property Name="Visible" Value="False"/>
+						<Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,23.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,1.000000}}"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_ButtonCommon" Name="BieYePetBar_Retrieve3">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{0.265000,68.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-81.000000},{1.000000,-29.000000}}"/>
+					<Property Name="Text" Value="#{JYSL_160518_41}"/>
+					<Event Name="Clicked" Function="BieYePetBar_Retrieve_Click(3);"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_NeedLevel3">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,40.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{1.000000,-49.000000}}"/>
+					<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace2" Name="BieYePetBar_PetBK3_Unable">
+				<Property Name="UnifiedSize" Value="{{0.330000,0.000000},{0.000000,203.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.665000,0.000000},{1.000000,-203.000000}}"/>
+				<Window Type="TLBB_StaticImageNULL" Name="BieYePetBar_PetBK3_Unable_BK">
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="Image" Value="set:ZSFKQ2 image:ZSFKQ1_Wuji"/>
+				</Window>
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

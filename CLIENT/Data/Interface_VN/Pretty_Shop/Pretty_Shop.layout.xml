@@ -1,0 +1,942 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Pretty_Shop_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,697.000000},{0.000000,558.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-350.000000},{0.500000,-279.000000}}"/>
+    <Event Name="Hidden" Function="Pretty_Shop_OnHiden()"/>
+    <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_FrameBK">
+      <Property Name="UnifiedSize" Value="{{0.000000,697.000000},{0.000000,558.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="Image" Value="set:Pretty01 image:Pretty_BK"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="Pretty_Shop_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,34.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="DragTarget" Value="Pretty_Shop_Frame"/>
+      <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_title">
+        <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,6.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Pretty01 image:Pretty_Title2"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="Pretty_Shop_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,24.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-33.000000},{0.000000,10.000000}}"/>
+      <Property Name="PushedImage" Value="set:NewExterior3 image:NewExterior_guanbi_Pushed"/>
+      <Property Name="NormalImage" Value="set:NewExterior3 image:NewExterior_guanbi_Normal"/>
+      <Property Name="HoverImage" Value="set:NewExterior3 image:NewExterior_guanbi_Hover"/>
+      <Event Name="Clicked" Function="Pretty_Shop_OnClosed();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="Pretty_Shop_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="DefaultWindow" Name="Pretty_Shop_TopBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,46.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,34.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Pic">
+          <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-344.000000},{0.500000,-22.000000}}"/>
+          <Property Name="Image" Value="set:Pretty01 image:Normal_1"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Pic2">
+          <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-273.000000},{0.500000,-4.000000}}"/>
+          <Property Name="Image" Value="set:Pretty01 image:Logo"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Pretty_Shop_Text">
+          <Property Name="UnifiedSize" Value="{{1.000000,-526.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-250.000000},{0.500000,-8.000000}}"/>
+          <Property Name="Text" Value="#{WGPF_191106_13}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="HorzFormatting" Value="LeftAligned"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_PicDOT">
+          <Property Name="UnifiedSize" Value="{{0.000000,8.000000},{0.000000,8.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-15.000000},{0.500000,-10.000000}}"/>
+          <Property Name="Image" Value="set:Pretty01 image:TaskTip"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Pretty_Shop_Text2">
+          <Property Name="UnifiedSize" Value="{{0.000000,320.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.500000,-17.000000}}"/>
+          <Property Name="Text" Value="#{WGPF_191106_37}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Pretty_Shop_Text_Fanchang">
+          <Property Name="UnifiedSize" Value="{{0.000000,430.000000},{0.000000,21.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-91.000000},{0.500000,2.000000}}"/>
+          <Property Name="Text" Value="#{ZNFCSZ_210316_24}"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Pretty_Shop_LeftBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-639.000000},{1.000000,-81.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,81.000000}}"/>
+        <Window Type="DefaultWindow" Name="Pretty_Shop_Bk1">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button01_0">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level1_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level1"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level1_Pushed"/>
+            <Property Name="Selected" Value="True"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(1);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button01_0Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button01_0_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button02_0">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,36.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level2_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level2"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level2_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(2);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button02_0Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button02_0_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,36.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button03_0">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,72.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level3_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level3"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level3_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(3);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button03_0Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button03_0_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,72.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button04_0">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,108.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level4_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level4"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level4_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(4);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button04_0Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button04_0_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,108.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button05_0">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,144.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level5_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level5"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level5_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(5);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button05_0Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button05_0_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,144.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button06_0">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,180.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level6_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level6"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level6_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(6);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button06_0Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button06_0_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,180.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button07_0">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,216.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level7_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level7"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level7_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(7);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button07_0Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button07_0_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,216.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button08_0">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,252.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level8_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level8"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level8_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(8);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button08_0Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button08_0_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,252.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button09_0">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,288.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level9_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level9"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level9_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(9);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button09_0Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button09_0_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,288.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button10_0">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,324.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level10_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level10"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level10_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(10);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button10_0Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button10_0_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,324.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button11_0">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,360.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level11_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level11"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level11_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(11);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button11_0Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button11_0_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,360.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Pretty_Shop_Bk2">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_ButtonTime">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:TimeLimit_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:TimeLimit"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:TimeLimit_Pushed"/>
+            <Property Name="Selected" Value="True"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(0);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_ButtonTimeLock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_ButtonTime_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button01">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,36.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level1_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level1"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level1_Pushed"/>
+            <Property Name="Selected" Value="True"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(1);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button01Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button01_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,36.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button02">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,72.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level2_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level2"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level2_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(2);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button02Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button02_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,72.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button03">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,108.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level3_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level3"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level3_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(3);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button03Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button03_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,108.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button04">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,144.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level4_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level4"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level4_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(4);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button04Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button04_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,144.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button05">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,180.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level5_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level5"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level5_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(5);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button05Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button05_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,180.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button06">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,216.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level6_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level6"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level6_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(6);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button06Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button06_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,216.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button07">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,252.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level7_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level7"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level7_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(7);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button07Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button07_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,252.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button08">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,288.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level8_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level8"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level8_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(8);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button08Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button08_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,288.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button09">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,324.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level9_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level9"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level9_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(9);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button09Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button09_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,324.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button10">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,360.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level10_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level10"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level10_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(10);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button10Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button10_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,360.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Pretty_Shop_Button11">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,396.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="PushedImage" Value="set:Pretty01 image:Level11_Pushed"/>
+            <Property Name="NormalImage" Value="set:Pretty01 image:Level11"/>
+            <Property Name="HoverImage" Value="set:Pretty01 image:Level11_Pushed"/>
+            <Event Name="Clicked" Function="PS_Select_Catalog(11);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button11Lock">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_Button11_tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,396.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Pretty_Shop_RightBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,631.000000},{1.000000,-81.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,81.000000}}"/>
+        <Window Type="DefaultWindow" Name="Pretty_Shop_Content">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_NotSuperList" Name="Pretty_Shop_Lace">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-5.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,5.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MultiColumn" Value="1" />
+            <Window Type="TLBB_NotSuperListItemCommon10" Name="Pretty_Shop_CoinAItem1">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,89.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_CoinAItem1_TimeBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,80.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Pretty01 image:TimeBK"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="Pretty_Shop_CoinAItem1Btn">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Window Type="TLBB_ActionButton" Name="Pretty_Shop_CoinAItem1_Icon">
+                  <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                  <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_CoinAItem1_NumBK">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                  </Window>
+                  <Window Type="TLBB_SimpleText" Name="Pretty_Shop_CoinAItem1_Num">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="AlwaysOnTop" Value="True"/>
+                  </Window>
+                  <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_CoinAItem1_IconMark">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                    <Property Name="AlwaysOnTop" Value="True"/>
+                  </Window>
+                  <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_CoinAItem1_IconMark2">
+                    <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,23.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-17.000000},{0.000000,1.000000}}"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="Image" Value="set:Pretty01 image:WeekLimit_Sign"/>
+                    <Property Name="AlwaysOnTop" Value="True"/>
+                  </Window>
+                  <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_CoinAItem1_IconMark3">
+                    <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,23.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-18.000000},{0.000000,1.000000}}"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="Image" Value="set:Pretty01 image:Limit_Sign"/>
+                    <Property Name="AlwaysOnTop" Value="True"/>
+                  </Window>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_CoinAItem1_DiscountSign">
+                  <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,177.000000},{0.000000,65.000000}}"/>
+                  <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_xianshi"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Pretty_Shop_CoinAItem1_EyeSign">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{1.000000,-25.000000}}"/>
+                  <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed"/>
+                  <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal"/>
+                  <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover"/>
+                  <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="Pretty_Shop_CoinAItem1_Discount">
+                <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+                <Property Name="Text" Value="9.9折"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+                <Property Name="Font" Value="SongTiBmp12"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_CoinAItem1_DiscountBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+                <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_CoinAItem1_CostSign">
+                <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,59.000000}}"/>
+                <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="Pretty_Shop_CoinAItem1_Cost">
+                <Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,16.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,59.000000}}"/>
+                <Property Name="Text" Value="#{WGPF_191106_77}"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="Pretty_Shop_CoinAItem1_Name">
+                <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+                <Property Name="Text" Value="#{}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+
+        <Window Type="DefaultWindow" Name="Pretty_Shop_Bottom">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-26.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="Pretty_Shop_TimeText">
+            <Property Name="UnifiedSize" Value="{{0.000000,335.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{}"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_YuanbaoDOT">
+            <Property Name="UnifiedSize" Value="{{0.000000,8.000000},{0.000000,8.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,479.000000},{0.500000,-4.000000}}"/>
+            <Property Name="Image" Value="set:Pretty01 image:TaskTip"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Pretty_Shop_Text_Daibi">
+            <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,350.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{WGPF_191106_85}"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Pretty_Shop_DaibiDOT">
+            <Property Name="UnifiedSize" Value="{{0.000000,8.000000},{0.000000,8.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,333.000000},{0.500000,-4.000000}}"/>
+            <Property Name="Image" Value="set:Pretty01 image:TaskTip"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Pretty_Shop_TextYuanbao">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,496.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{}"/>
+          </Window>
+        </Window>
+
+
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

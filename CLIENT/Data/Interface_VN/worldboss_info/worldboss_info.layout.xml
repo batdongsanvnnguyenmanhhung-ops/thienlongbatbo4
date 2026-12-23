@@ -1,0 +1,95 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame_FB" Name="WorldBoss_Info_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,400.000000},{0.000000,220.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{1.000000,-450.000000},{1.000000,-480.000000}}"/>
+    <Property Name="AttachEnabled" Value="True"/>
+    <Window Type="TLBB_DragTitle" Name="WorldBoss_Info_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,2.000000}}"/>
+      <Property Name="DragTarget" Value="WorldBoss_Info_Frame"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{SJBS_240124_97}" />
+    </Window>
+    <Window Type="TLBB_ButtonFB_Mini" Name="WorldBoss_Info_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,2.000000}}"/>
+      <Property Name="Text" Value="" />
+      <Event Name="Clicked" Function="WorldBoss_Info_CloseClicked();"/>
+    </Window>
+    <Window Type="TLBB_ButtonFB_Help" Name="WorldBoss_Info_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="WorldBoss_Info_Help_Clicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="WorldBoss_Info_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-32.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,32.000000}}"/>
+      <Window Type="TLBB_FB_TimeBK" Name="WorldBoss_Info_InfoBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,85.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="WorldBoss_Info_CountdownIcon">
+          <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,10.000000}}"/>
+          <Property Name="Image" Value="set:CommonFrame38 image:FB_Time"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="WorldBoss_Info_BasicInfo1">
+          <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-85.000000},{0.000000,8.000000}}"/>
+          <Property Name="Text" Value="#{SJBS_240124_99}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+
+        <Window Type="TLBB_StopWatch" Name="WorldBoss_Info_TimeWatch">
+          <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,244.000000},{0.000000,7.000000}}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Event Name="ReachedZero" Function="WorldBoss_Info_OnTimer();"/>
+          <Property Name="Tooltip" Value=""/>
+          <Property Name="Text" Value="00:00"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_FB_Own" Name="WorldBoss_Info_MenpaiInfoBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,32.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,120.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="WorldBoss_Info_BasicInfo2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,7.000000}}"/>
+          <Property Name="Text" Value="#{SJBS_240124_100}"/>
+          <Property Name="Tooltip" Value="#{SJBS_240124_219}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="WorldBoss_Info_BasicInfo3">
+        <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,64.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,10.000000}}"/>
+        <Property Name="Text" Value="#{SJBS_240124_218}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="WorldBoss_Info_BasicInfo4">
+        <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,260.000000},{1.000000,-26.000000}}"/>
+        <Property Name="Text" Value="#{SJBS_240124_226}"/>
+        <Property Name="HorzFormatting" Value="RightAligned"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="WorldBoss_Info_BasicInfo5">
+        <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-72.000000},{1.000000,-26.000000}}"/>
+        <Property Name="Text" Value="#{SJBS_240124_227}"/>
+        <Property Name="HorzFormatting" Value="LeftAligned"/>
+      </Window>
+      <Window Type="TLBB_WorldBoss_Button" Name="WorldBoss_Info_ListBtn">
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-40.000000},{1.000000,-26.000000}}"/>
+        <Property Name="Text" Value="#{SJBS_240124_101}" />
+        <Event Name="Clicked" Function="WorldBoss_Info_ListClicked();"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

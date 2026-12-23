@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame0" Name="BieYeRankingList_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,831.000000},{0.000000,550.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-407.000000},{0.500000,-286.000000}}"/>
+    <Event Name="Hidden" Function="BieYeRankingList_OnHide()"/>
+    <Window Type="TLBB_DragTitle" Name="BieYeRankingList_DragTitle">
+			<Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,25.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,1.000000}}"/>
+      <Property Name="DragTarget" Value="BieYeRankingList_Frame" />
+      <Window Type="TLBB_SimpleText" Name="BieYeRankingList_Title">
+        <Property Name="Position" Value="x:0.0 y:0.0" />
+        <Property Name="Size" Value="w:1.0 h:1.0" />
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="#{BYRACE_170214_108}" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="BieYeRankingList_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,5.000000}}"/>
+      <Event Name="Clicked" Function="BieYeRankingList_OnClose()" />
+    </Window>
+    <Window Type="DefaultWindow" Name="BieYeRankingList_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-48.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Window Type="TLBB_Frame_Lace6" Name="BieYeRankingList_Explain_BK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,140.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeRankingList_Explain_Image">
+					<Property Name="UnifiedSize" Value="{{0.000000,795.000000},{0.000000,120.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:XFHLY03 image:BieYeRankingList_Show"/>
+        </Window>
+
+        <Window Type="DefaultWindow" Name="BieYeRankingList_Explain">
+					<Property Name="UnifiedSize" Value="{{0.000000,512.000000},{0.000000,55.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-65.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeRankingList_Explain1_image">
+            <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,1.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Image" Value="set:Card_JD1 image:Card_JD1_LightStar"/>
+          </Window>
+        <Window Type="TLBB_ButtonNULL" Name="BieYeRankingList_Explain1_btn">
+						<Property Name="UnifiedSize" Value="{{0.000000,269.000000},{0.000000,20.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,-1.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="BieYeRankingList_OnShowPrize()" />
+          <Window Type="TLBB_SimpleText" Name="BieYeRankingList_Explain1_btntext">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Text" Value="#{BYRACE_170214_162}" />
+            <Property Name="Tooltip" Value="#{BYRACE_170214_173}"/>
+			      <Property Name="MouseHollow" Value="True" />
+          </Window>
+        </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeRankingList_Explain2_image">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,23.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Image" Value="set:Button1 image:BtnHelp_Normal"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="BieYeRankingList_Explain2_btn">
+						<Property Name="UnifiedSize" Value="{{0.000000,490.000000},{0.000000,38.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,18.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="BieYeRankingList_OnShowHelp()" />
+            <Window Type="TLBB_SimpleText" Name="BieYeRankingList_Explain2_btntext">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              <Property Name="Text" Value="#{BYRACE_170214_57}" />
+              <Property Name="Tooltip" Value="#{BYRACE_170214_174}"/>
+              <Property Name="MouseHollow" Value="True" />
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BieYeRankingList_FirstScore">
+          <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-150.000000},{0.500000,-57.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Text" Value="#{BYRACE_170214_58}" />
+          <Property Name="Tooltip" Value="#{BYRACE_170214_59}"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeRankingList_Flower_Icon">
+          <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-28.000000},{0.500000,-55.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame2 image:ZhenShouHeart_Hong"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeRankingList_Bk">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-140.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,140.000000}}"/>
+        <Window Type="DefaultWindow" Name="BieYeRankingList_TopInfo">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,5.000000}}"/>
+          <Window Type="TLBB_ButtonCommon" Name="BieYeRankingList_MyEnroll">
+						<Property Name="UnifiedSize" Value="{{0.000000,208.000000},{0.000000,20.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{BYRACE_170214_60}" />
+            <Event Name="Clicked" Function="BieYeRankingList_OnCheckMe()"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="BieYeRankingList_SetPrize">
+						<Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,218.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{BYRACE_170214_125}" />
+			<Event Name="Clicked" Function="BieYeRankingList_OnSetPrize()"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="BieYeRankingList_Refresh">
+						<Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,20.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-71.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{BYRACE_170214_61}" />
+            <Event Name="Clicked" Function="BieYeRankingList_OnRefresh()"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeRankingList_List0">
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-35.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,30.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="BieYeRankingList_List0_Text">
+						<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Text" Value="#{BYRACE_170214_62}" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_AchievementWindow" Name="BieYeRankingList_List1">
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-35.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,30.000000}}"/>
+          <Event Name="ElementLClick" Function="BieYeRankingList_OnItemClick()"/>
+		  <Event Name="ElementRClick" Function="BieYeRankingList_OnItemRClick();"/>
+          <Event Name="EventElementButton1Click" Function="BieYeRankingList_OnButton1Click();"/>
+          <Event Name="EventElementButton2Click" Function="BieYeRankingList_OnButton2Click();"/>
+        </Window>
+       
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

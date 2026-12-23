@@ -1,0 +1,308 @@
+<?xml version="1.0" ?>
+<GUILayout><!-- ui-fixes-20261121 r17 --><!-- ui-fixes-20261121 r15 -->
+    <Window Type="TLBB_MainFrame1" Name="Armor_Upstage_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,460.000000},{0.000000,578.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-230.000000},{0.500000,-289.000000}}"/>
+        <Event Name="Hidden" Function="Armor_Upstage_OnHidden();"/>
+        <Window Type="TLBB_ButtonHelp" Name="Armor_Upstage_Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+            <Event Name="Clicked" Function="Helper:GotoHelper('*Armor_Upstage');"/>
+        </Window>
+        <Window Type="TLBB_DragTitle" Name="Armor_Upstage_DragTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,4.000000}}"/>
+            <Property Name="DragTarget" Value="Armor_Upstage_Frame"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="Text" Value="#{NJBZ_220816_58}"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="Armor_Upstage_Close">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+            <Event Name="Clicked" Function="Armor_Upstage_CloseClicked();"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="Armor_Upstage_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_Frame_Lace3" Name="Armor_Upstage_InfoFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,104.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="Armor_Upstage_Info">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-10.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,5.000000}}"/>
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                    <Property Name="VertFormatting" Value="TopAligned"/>
+                    <Property Name="Text" Value="#{NJBZ_220816_59}"/>
+                </Window>
+                <Window Type="TLBB_ButtonHelp" Name="Armor_Upstage_Help2">
+                    <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-20.000000},{1.000000,-20.000000}" />
+                    <Property Name="AlwaysOnTop" Value="True"/>
+                    <Event Name="Clicked" Function="Armor_Upstage_Help2Clicked();" />
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="Armor_Upstage_ChooseFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,98.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="Armor_Upstage_ChooseTitle">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    <Property Name="Text" Value="#{NJBZ_220816_60}"/>
+                </Window>
+                <Window Type="TLBB_ButtonCheckForRMBShop" Name="Armor_Upstage_Choose_Item1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,28.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{1.000000,-30.000000}}"/>
+                    <Property Name="Text" Value="Thiên Mệnh"/>
+                    <Property Name="CheckMode" Value="2"/>
+                    <Event Name="MouseLButtonDown" Function="Armor_Upstage_Choose_ItemClicked(1);"/>
+                </Window>
+                <Window Type="TLBB_ButtonCheckForRMBShop" Name="Armor_Upstage_Choose_Item2">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,28.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-65.000000},{1.000000,-30.000000}}"/>
+                    <Property Name="Text" Value="Thiên Ngự"/>
+                    <Property Name="CheckMode" Value="2"/>
+                    <Event Name="MouseLButtonDown" Function="Armor_Upstage_Choose_ItemClicked(2);"/>
+                </Window>
+                <Window Type="TLBB_ButtonCheckForRMBShop" Name="Armor_Upstage_Choose_Item3">
+                    <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,28.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-132.000000},{1.000000,-30.000000}}"/>
+                    <Property Name="Text" Value="Thiên Ảnh"/>
+                    <Property Name="CheckMode" Value="2"/>
+                    <Event Name="MouseLButtonDown" Function="Armor_Upstage_Choose_ItemClicked(3);"/>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="Armor_Upstage_AttrFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,360.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,160.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="Armor_Upstage_UnlockedInfoTips">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,10.000000}}"/>
+                    <Property Name="Text" Value="#{NJBZ_220816_224}"/>
+                    <Property Name="HorzFormatting" Value="HorzCentred"/>
+                </Window>
+                <Window Type="DefaultWindow" Name="Armor_Upstage_UpdateInfo">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="Armor_Upstage_Before">
+                        <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="Text" Value="#{NJBZ_220816_63}"/>
+                        <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Armor_Upstage_Arrow">
+                        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-50.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="Image" Value="set:MijiUI image:MijiUIarrow_hov"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Armor_Upstage_After">
+                        <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-155.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="Text" Value="#{NJBZ_220816_67}"/>
+                        <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="Armor_Upstage_AttrInfo">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,202.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,60.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="TLBB_Frame_Lace3" Name="Armor_Upstage_AttrBefore_BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{1.000000,-10.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrBefore1">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,5.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_69}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrBefore2">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,28.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_69}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrBefore3">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,51.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_69}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrBefore4">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,74.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_69}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrBefore5">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,97.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_69}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrBefore6">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,120.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_69}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrBefore7">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,143.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_69}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrBefore8">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,166.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_69}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace3" Name="Armor_Upstage_AttrAfter_BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{1.000000,-10.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-185.000000},{0.000000,5.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrAfter1">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,5.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_70}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrAfter2">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,28.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_70}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrAfter3">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,51.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_70}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrAfter4">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,74.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_70}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrAfter5">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,97.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_70}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrAfter6">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,120.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_70}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrAfter7">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,143.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_70}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Armor_Upstage_AttrAfter8">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,166.000000}}"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_70}"/>
+                            <Property Name="HorzFormatting" Value="LeftAligned"/>
+                        </Window>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="Armor_Upstage_Need">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-94.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="Armor_Upstage_NeedItemText">
+                        <Property Name="UnifiedSize" Value="{{0.000000,250.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="Text" Value="#{NJBZ_220816_71}"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Armor_Upstage_NeedItemNum">
+                        <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="HorzFormatting" Value="HorzCentred"/>
+                        <Property Name="Text" Value="#{NJBZ_220816_375}"/>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="Armor_Upstage_Money">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,60.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-65.000000}}"/>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Armor_Upstage_Currency1">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                        <Property Name="Text" Value="#{NJBZ_220816_42}"/>
+                        <Window Type="TLBB_Money" Name="Armor_Upstage_Currency1Num">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+                            <Property Name="MoneyNumber" Value="0"/>
+                            <Property Name="HorzFormatting" Value="RightAligned"/>
+                            <Property Name="AlignFix" Value="True"/>
+                            <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin"/>
+                            <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin"/>
+                            <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Armor_Upstage_Currency2">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+                        <Property Name="Text" Value="#{NJBZ_220816_44}"/>
+                        <Window Type="TLBB_Money" Name="Armor_Upstage_Currency2Num">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+                            <Property Name="MoneyNumber" Value="0"/>
+                            <Property Name="HorzFormatting" Value="RightAligned"/>
+                            <Property Name="AlignFix" Value="True"/>
+                            <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin"/>
+                            <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin"/>
+                            <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Armor_Upstage_Currency3">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,40.000000}}"/>
+                        <Property Name="Text" Value="#{NJBZ_220816_46}"/>
+                        <Window Type="TLBB_Money" Name="Armor_Upstage_Currency3Num">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+                            <Property Name="HorzFormatting" Value="RightAligned"/>
+                            <Property Name="MoneyNumber" Value="0"/>
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="Armor_Upstage_ButtonFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_Frame_Lace5" Name="Armor_Upstage_Blank">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Armor_Upstage_OK">
+                    <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{NJBZ_220816_48}"/>
+                    <Event Name="Clicked" Function="Armor_Upstage_OKClicked();"/>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Armor_Upstage_Cancel">
+                    <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{NJBZ_220816_49}"/>
+                    <Event Name="Clicked" Function="Armor_Upstage_CloseClicked();"/>
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

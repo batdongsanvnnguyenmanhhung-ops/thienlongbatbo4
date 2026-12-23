@@ -1,0 +1,79 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="GuiShi_Exchange_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,380.000000},{0.000000,210.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-190.000000},{0.500000,-105.000000}}"/>
+    <Property Name="AlwaysOnTop" Value="True" />
+    <Window Type="DefaultWindow" Name="GuiShi_Exchange_FrameBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}" />
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+      <Window Type="TLBB_GuiShiTitle02" Name="GuiShi_Exchange_DragTitleBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_DragTitle" Name="GuiShi_Exchange_DragTitle">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,5.000000}}"/>
+          <Property Name="DragTarget" Value="GuiShi_Exchange_Frame"/>
+          <Property Name="Text" Value="#{HSBSSP_210714_08}"/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="GuiShi_Exchange_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-28.000000},{0.000000,10.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="PushedImage" Value="set:GuiShiBase image:GuiShiClose_Pushed"/>
+        <Property Name="NormalImage" Value="set:GuiShiBase image:GuiShiClose_Normal"/>
+        <Property Name="HoverImage" Value="set:GuiShiBase image:GuiShiClose_Hover"/>
+        <Event Name="Clicked" Function="GuiShi_Exchange_Close_Clicked();"/>
+      </Window>
+      <Window Type="TLBB_GuiShiFrame02" Name="GuiShi_Exchange_MainFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-23.000000}" />
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,23.000000}" />
+      </Window>
+    </Window>
+
+    <Window Type="DefaultWindow" Name="GuiShi_Exchange_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-50.000000},{1.000000,-60.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,45.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Window Type="TLBB_SimpleText" Name="GuiShi_Exchange_Info">
+        <Property Name="UnifiedSize" Value="{{0.960000,0.000000},{0.500000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.020000,0.000000},{0.000000,5.000000}}"/>
+        <Property Name="Text" Value="#{HSBSSP_210714_01}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        <Property Name="Font" Value="SongTiBmp12"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="GuiShi_Exchange_ItemNumberBk">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.600000,0.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="GuiShi_Exchange_BuyNum_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{HSBSSP_210714_02}"/>
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="GuiShi_Exchange_NumberInput">
+          <Property Name="ValidationString" Value="[0-9]*"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.700000,-13.000000},{0.000000,0.000000}}"/>
+          <Property Name="MaxTextLength" Value="6"/>
+          <Property Name="DefaultEditBox" Value="True"/>
+          <Event Name="TextChanged" Function="GuiShi_Exchange_TextChanged();" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_GuiShiButton01" Name="GuiShi_Exchange_Buy">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{HSBSSP_210714_03}"/>
+        <Event Name="Clicked" Function="GuiShi_Exchange_Buy_Clicked();"/>
+      </Window>
+      <Window Type="TLBB_GuiShiButton01" Name="GuiShi_Exchange_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{HSBSSP_210714_04}"/>
+        <Event Name="Clicked" Function="GuiShi_Exchange_Close_Clicked();"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

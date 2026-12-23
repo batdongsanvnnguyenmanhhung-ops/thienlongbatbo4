@@ -1,0 +1,260 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame_FB" Name="ZM_Boss_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,342.000000},{0.000000,384.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{1.000000,-426.000000},{1.000000,-503.000000}}"/>
+    <Property Name="AttachEnabled" Value="true"/>
+    <Window Type="DefaultWindow" Name="ZM_Boss_Frame_BK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="TLBB_DragTitle" Name="ZM_Boss_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-120.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{ZMB_230124_35}"/>
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="DragTarget" Value="ZM_Boss_Frame"/>
+      </Window>
+      <Window Type="TLBB_ButtonFB_Help" Name="ZM_Boss_Help">
+        <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="ZM_Boss_Help_Clicked()"/>
+      </Window>
+      <Window Type="TLBB_ButtonFB_Mini" Name="ZM_Boss_OnClosed">
+        <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,2.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="ZM_Boss_OnClosed_Clicked()"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZM_Boss_Progress_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_FB_TimeBK" Name="ZM_Boss_InfoBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,60.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="DefaultWindow" Name="ZM_Boss_PersonalInfo">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZM_Boss_PersonalInfo_Rank">
+              <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{ZMB_230124_45}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZM_Boss_PersonalInfo_Rank_Num">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{ZMB_230124_46}"/>
+              <Property Name="Tooltip" Value="#{ZMB_230124_230}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZM_Boss_PersonalInfo_Score">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,145.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{ZMB_230124_47}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZM_Boss_PersonalInfo_Score_Num">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,254.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{ZMB_230124_46}"/>
+              <Property Name="Tooltip" Value="#{ZMB_230124_231}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZM_Boss_CountdownIcon">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,10.000000}}"/>
+            <Property Name="Image" Value="set:CommonFrame38 image:FB_Time"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ZM_Boss_CountdownInfo">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,55.000000},{0.000000,8.000000}}"/>
+            <Property Name="Text" Value="#{ZMB_230124_36}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_StopWatch" Name="ZM_Boss_CountdownInfo_Time">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,214.000000},{0.000000,7.000000}}"/>
+            <Property Name="Text" Value="00:00"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ReachedZero" Function=""/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ZM_Boss_CountdownInfo_TimeFinish">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,7.000000}}"/>
+            <Property Name="Text" Value="#{HSLX_230720_58}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ReachedZero" Function=""/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZM_Boss_FightInfo">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,320.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_DPS_Rank">
+            <Property Name="UnifiedSize" Value="{{0.300000,-35.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{ZMB_230124_50}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_Reward">
+            <Property Name="UnifiedSize" Value="{{0.400000,-40.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.300000,-24.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{ZMB_230124_52}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_Next_Rank">
+            <Property Name="UnifiedSize" Value="{{0.300000,-10.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.700000,-66.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{ZMB_230124_54}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_Next_MyRank">
+            <Property Name="UnifiedSize" Value="{{0.200000,-20.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.800000,-6.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{ZMB_230124_234}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_FB_Other" Name="ZM_Boss_TopList_List_Frame">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,256.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,60.000000}}"/>
+          <Window Type="TLBB_FB_ListTitle" Name="ZM_Boss_TopList_ListTitleBK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="DefaultWindow" Name="ZM_Boss_TopList_ListTitle">
+              <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.000000,32.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_Title_Rank">
+                <Property Name="UnifiedSize" Value="{{0.300000,-25.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{ZMB_230124_42}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_Title_Name">
+                <Property Name="UnifiedSize" Value="{{0.400000,-40.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.300000,-15.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{ZMB_230124_51}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_Title_AllScore">
+                <Property Name="UnifiedSize" Value="{{0.300000,-10.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.700000,-50.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{ZMB_230124_53}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_Title_Score">
+                <Property Name="UnifiedSize" Value="{{0.200000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.800000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{ZMB_230124_232}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="ZM_Boss_TopList_List">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,32.000000}}"/>
+            <Window Type="TLBB_NotSuperList4" Name="ZM_Boss_TopList_ListFrame">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="EventElementCheckButton1Click" Function=""/>
+              <Event Name="EventElementButton1Click" Function=""/>
+              <Event Name="ElementRClick" Function=""/>
+              <Window Type="TLBB_NotSuperListItemCommon3" Name="ZM_Boss_TopList_AItem">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_AItem_Rank">
+                  <Property Name="UnifiedSize" Value="{{0.300000,-25.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,-2.000000},{0.000000,0.000000}}"/>
+                  <Property Name="Text" Value="#{HSLX_230720_53}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_AItem_Name">
+                  <Property Name="UnifiedSize" Value="{{0.400000,-40.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.300000,-16.000000},{0.000000,0.000000}}"/>
+                  <Property Name="Text" Value="#{HSLX_230720_53}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_AItem_AllScore">
+                  <Property Name="UnifiedSize" Value="{{0.300000,-10.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.700000,-50.000000},{0.000000,0.000000}}"/>
+                  <Property Name="Text" Value="#{HSLX_230720_53}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="ZM_Boss_TopList_AItem_Score">
+                  <Property Name="UnifiedSize" Value="{{0.200000,-20.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.800000,10.000000},{0.000000,0.000000}}"/>
+                  <Property Name="Text" Value="#{ZMB_230124_233}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame0" Name="PetBankMain_Frame">
+        <Property Name="UnifiedSize" Value="{{0,500},{0,320}}" />
+        <Property Name="UnifiedPosition" Value="{{0.6,-500},{0.3,0}}" />
+        <Event Name="Hidden" Function="PetBankMain_CloseUI();" />
+        <Window Type="TLBB_DragTitle" Name="PetBankMain_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:40 y:6" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}" />
+            <Property Name="Font" Value="YouYuan11.25" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="Text" Value="#{ZSYH_120503_17}" />
+            <Property Name="DragTarget" Value="PetBankMain_Frame" />
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="PetBankMain_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,14.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*PetBankMain&quot;);" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="PetBankMain_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-19.000000},{0.000000,14.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="PetBankMain_Close_Click();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="PetBankMain_Frame_Client">
+            <Property Name="AbsolutePosition" Value="x:6.000000 y:32.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-41.000000}}" />
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetBankMain_TheHaveList">
+                <Property Name="UnifiedSize" Value="{{0,238},{0,25}}" />
+                <Property Name="UnifiedPosition" Value="{{0,250},{0,1}}" />
+                <Property Name="Text" Value="Khả tồn trân thú: 0/2" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Tooltip" Value="#{ZSYH_120503_24}" />
+            </Window>
+            <Window Type="TLBB_MeshWindow" Name="PetBankMain_FakeObject">
+                <Property Name="UnifiedSize" Value="{{0,242},{0,235}}" />
+                <Property Name="UnifiedPosition" Value="{{0,0},{0,0}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="TLBB_ButtonTurnLeft" Name="PetBankMain_Model_TurnLeft">
+                    <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0,4},{1,-29}}" />
+                    <Event Name="MouseButtonDown" Function="PetBankMain_TurnLeft(1);" />
+                    <Event Name="MouseButtonUp" Function="PetBankMain_TurnLeft(0);" />
+                    <Event Name="CaptureLost" Function="PetBankMain_TurnLeft(0);" />
+                </Window>
+                <Window Type="TLBB_ButtonTurnRight" Name="PetBankMain_TurnRight">
+                    <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1,-29},{1,-29}}" />
+                    <Event Name="MouseButtonDown" Function="PetBankMain_TurnRight(1);" />
+                    <Event Name="MouseButtonUp" Function="PetBankMain_TurnRight(0);" />
+                    <Event Name="CaptureLost" Function="PetBankMain_TurnRight(0);" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetBankMain_Type">
+                    <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.300000,0.000000},{1.000000,-36.000000}}" />
+                    <Property Name="Tooltip" Value="#{INTERFACE_XML_857}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetBankMain_NeedLevel">
+                    <Property Name="UnifiedSize" Value="{{0,150},{0,18}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,3.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="Cấp : 95" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetBankMain_Level">
+                    <Property Name="UnifiedSize" Value="{{0,81},{0,18}}" />
+                    <Property Name="UnifiedPosition" Value="{{1,-85},{0,3}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="Cấp bậc: 124" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_ListBoxCommon" Name="PetBankMain_List">
+                <Property Name="UnifiedSize" Value="{{0,238},{1,-68}}" />
+                <Property Name="UnifiedPosition" Value="{{0,250},{0,25}}" />
+                <Event Name="ItemSelectionChanged" Function="PetBankMain_List_Selected();" />
+                <Event Name="MouseRClick" Function="PetBankMain_ShowTargetPet();" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace3" Name="PetBankMain_Choose_Blank">
+                <Property Name="UnifiedSize" Value="{{1,0},{0,34}}" />
+                <Property Name="UnifiedPosition" Value="{{0,0},{1,-36}}" />
+                <Window Type="TLBB_ButtonCommon" Name="PetBankMain_Choose_Button">
+                    <Property Name="UnifiedSize" Value="{{0,86},{0,26}}" />
+                    <Property Name="UnifiedPosition" Value="{{0,4},{0.5,-13}}" />
+                    <Property Name="Text" Value="#{JYSL_160518_137}" />
+                    <Property Name="Tooltip" Value="#{ZSYH_120503_26}" />
+                    <Event Name="Clicked" Function="PetBankMain_Choose_Click();" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="PetBankMain_Refuse_Button">
+                    <Property Name="UnifiedSize" Value="{{0,96},{0,26}}" />
+                    <Property Name="UnifiedPosition" Value="{{0,96},{0.5,-13}}" />
+                    <Property Name="Text" Value="#{ZSYH_120503_23}" />
+                    <Property Name="Tooltip" Value="#{ZSYH_120503_28}" />
+                    <Event Name="Clicked" Function="PetBankMain_Refuse_Click();" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="PetBankMain_Refuse_xiedaizhenshouliebiao">
+                    <Property Name="UnifiedSize" Value="{{0,284},{0,26}}" />
+                    <Property Name="UnifiedPosition" Value="{{0,198},{0.5,-13}}" />
+                    <Property Name="Text" Value="List Trân Thú" />
+                    <Property Name="Tooltip" Value="Bật hoặc tắt mang theo danh sách Trân Thú " />
+                    <Event Name="Clicked" Function="PetBankMain_OpenBagList_Click();" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

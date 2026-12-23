@@ -1,0 +1,2321 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="PetNeidan_Shop_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,716.000000},{0.000000,608.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-358.000000},{0.500000,-304.000000}}"/>
+    <Window Type="TLBB_DragTitle" Name="PetNeidan_Shop_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,-4.000000}}"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{NDSD_20230510_7}" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="PetNeidan_Shop_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="PetNeidan_Shop_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Property Name="Visible" Value="False"/>
+      <Event Name="Clicked" Function=""/>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="PetNeidan_Shop_Help2">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{0.000000,35.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="PetNeidan_Shop_Help_Clicked();"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="PetNeidan_Shop_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Event Name="Clicked" Function="PetNeidan_Shop_OnHiden();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="PetNeidan_Shop_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,26.000000}}"/>
+      <Window Type="DefaultWindow" Name="PetNeidan_Shop_ItemClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,520.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="DefaultWindow" Name="PetNeidan_Shop_FenyeClient">
+          <Property Name="UnifiedSize" Value="{{0.000000,605.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_ButtonFenYe2" Name="PetNeidan_Shop_Fenye_Button01">
+            <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+            <Property Name="Tooltip" Value="#{NDSD_20230510_10}"/>
+            <Property Name="Text" Value="#{NDSD_20230510_9}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="PetNeidan_Shop_Fenye_Click(1)"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="PetNeidan_Shop_Fenye_Button02">
+            <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{0.000000,2.000000}}"/>
+            <Property Name="Tooltip" Value="#{NDSD_20230510_12}"/>
+            <Property Name="Text" Value="#{NDSD_20230510_11}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="PetNeidan_Shop_Fenye_Click(2)"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="PetNeidan_Shop_Fenye_Button03">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,260.000000},{0.000000,2.000000}}"/>
+            <Property Name="Tooltip" Value="#{NDSD_20230510_47}"/>
+            <Property Name="Text" Value="#{NDSD_20230510_46}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="PetNeidan_Shop_Fenye_Click(3)"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="PetNeidan_Shop_Fenye_Button04">
+            <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,410.000000},{0.000000,2.000000}}"/>
+            <Property Name="Tooltip" Value="#{NDSD_20230510_49}"/>
+            <Property Name="Text" Value="#{NDSD_20230510_48}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="PetNeidan_Shop_Fenye_Click(4)"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetNeidan_Shop_FenyeClient2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,28.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="PetNeidan_Shop_Fenye2_Button01">
+            <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+            <Property Name="Tooltip" Value="#{NDSD_20230510_10}"/>
+            <Property Name="Text" Value="#{NDSD_20230510_40}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="PetNeidan_Shop_Fenye2_Click(1)"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="PetNeidan_Shop_Fenye2_Button02">
+            <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,2.000000}}"/>
+            <Property Name="Tooltip" Value="#{NDSD_20230510_12}"/>
+            <Property Name="Text" Value="#{NDSD_20230510_42}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="PetNeidan_Shop_Fenye2_Click(2)"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="PetNeidan_Shop_Fenye2_Button03">
+            <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,2.000000}}"/>
+            <Property Name="Tooltip" Value="#{NDSD_20230510_12}"/>
+            <Property Name="Text" Value="#{NDSD_20230510_44}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="PetNeidan_Shop_Fenye2_Click(3)"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace1" Name="PetNeidan_Shop_ItemList">
+          <Property Name="UnifiedSize" Value="{{0.000000,700.000000},{0.000000,462.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,55.000000}}"/>
+          <Property Name="MultiColumn" Value="1"/>
+          <Property Name="VScrollMode" Value="Hide"/>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem1">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem1_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem1Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem1_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem1_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem1_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem1_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem1_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem1_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem1_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem1_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem1_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem1_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem1_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem1_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem1_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem2">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,234.000000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem2_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem2Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem2_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem2_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem2_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem2_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem2_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem2_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem2_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem2_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem2_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem2_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem2_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem2_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem2_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem3">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,466.000000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem3_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem3Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem3_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem3_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem3_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem3_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem3_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem3_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem3_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem3_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem3_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem3_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem3_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem3_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem3_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem4">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,97.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem4_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem4Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem4_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem4_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem4_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem4_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem4_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem4_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem4_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem4_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem4_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem4_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem4_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem4_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem4_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem5">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,234.000000},{0.000000,94.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem5_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem5Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem5_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem5_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem5_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem5_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem5_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem5_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem5_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem5_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem5_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem5_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem5_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem5_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem5_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem6">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,466.000000},{0.000000,94.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem6_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem6Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem6_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem6_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem6_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem6_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem6_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem6_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem6_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem6_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem6_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem6_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem6_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem6_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem6_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem7">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,186.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem7_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem7Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem7_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem7_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem7_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem7_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem7_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem7_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem7_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem7_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem7_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem7_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem7_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem7_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem7_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem8">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,234.000000},{0.000000,186.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem8_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem8Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem8_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem8_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem8_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem8_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem8_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem8_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem8_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem8_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem8_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem8_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem8_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem8_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem8_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem9">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,466.000000},{0.000000,186.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem9_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem9Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem9_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem9_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem9_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem9_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem9_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem9_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem9_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem9_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem9_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem9_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem9_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem9_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem9_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem10">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,278.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem10_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem10Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem10_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem10_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem10_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem10_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem10_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem10_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem10_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem10_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem10_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem10_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem10_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem10_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem10_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem11">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,234.000000},{0.000000,278.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem11_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem11Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem11_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem11_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem11_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem11_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem11_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem11_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem11_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem11_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem11_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem11_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem11_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem11_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem11_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem12">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,466.000000},{0.000000,278.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem12_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem12Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem12_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem12_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem12_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem12_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem12_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem12_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem12_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem12_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem12_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem12_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem12_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem12_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem12_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem13">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,370.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem13_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem13Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem13_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem13_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem13_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem13_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem13_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem13_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem13_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem13_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem13_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem13_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem13_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem13_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem13_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem14">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,234.000000},{0.000000,370.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem14_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem14Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem14_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem14_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem14_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem14_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem14_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem14_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem14_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem14_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem14_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Visible" Value="False"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem14_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem14_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem14_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem14_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_ShopItem15">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,90.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,466.000000},{0.000000,370.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem15_TimeBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,5.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Pretty01 image:"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="PetNeidan_ShopItem15Btn">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_ActionButton" Name="PetNeidan_ShopItem15_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.500000,-23.500000}}"/>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem15_Icon_Discount">
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:CommonFrame20 image:Item_Discount"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem15_NumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Pretty01 image:IconNumberBK"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem15_Num">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-46.000000}}"/>
+                  <Property Name="Text" Value="99"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem15_IconMark">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem15_IconMark1">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Day"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem15_IconMark2">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem15_IconMark3">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,7.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem15_Discount">
+              <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,7.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_13}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="Font" Value="SongTiBmp12"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem15_DiscountBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,53.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,6.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Discount_BK"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_ShopItem15_CostSign">
+              <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,39.000000}}"/>
+              <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem15_Cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,55.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_14}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PetNeidan_ShopItem15_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,11.000000}}"/>
+              <Property Name="Text" Value="#{NDSD_20230510_15}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PetNeidan_Shop_CurrencyClient1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-32.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_Shop_CurrencyIcon1">
+          <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+          <Property Name="Tooltip" Value="#{}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:PetNeidan_Shop image:YuanYe_Low"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PetNeidan_Shop_Currency1">
+          <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,27.000000},{0.000000,4.000000}}"/>
+          <Property Name="Tooltip" Value="#{NDSD_20230510_73}"/>
+          <Property Name="Text" Value="#{NDSD_20230510_19}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_Shop_CurrencyIcon2">
+          <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,208.000000},{0.000000,0.000000}}"/>
+          <Property Name="Tooltip" Value="#{}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:PetNeidan_Shop image:YuanYe_Mid"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PetNeidan_Shop_Currency2">
+          <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,229.000000},{0.000000,4.000000}}"/>
+          <Property Name="Tooltip" Value="#{NDSD_20230510_74}"/>
+          <Property Name="Text" Value="#{NDSD_20230510_18}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_Shop_CurrencyIcon3">
+          <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,409.000000},{0.000000,1.000000}}"/>
+          <Property Name="Tooltip" Value="#{}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:PetNeidan_Shop image:YuanYe_High"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PetNeidan_Shop_Currency3">
+          <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,430.000000},{0.000000,4.000000}}"/>
+          <Property Name="Tooltip" Value="#{NDSD_20230510_75}"/>
+          <Property Name="Text" Value="#{NDSD_20230510_17}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PetNeidan_Shop_CurrencyClient2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-32.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_Shop_CurrencyIcon4">
+          <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-8.000000}}"/>
+          <Property Name="Tooltip" Value="#{}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Pretty01 image:Small_Yuanbao"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PetNeidan_Shop_Currency4">
+          <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,0.000000}}"/>
+          <Property Name="Tooltip" Value="#{NDSD_20230510_22}"/>
+          <Property Name="Text" Value="#{NDSD_20230510_20}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_Shop_CurrencyIcon5">
+          <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,207.000000},{0.500000,-9.000000}}"/>
+          <Property Name="Tooltip" Value="#{}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="Image" Value="set:CommonFrame38 image:Icon_GoldCoin2"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="PetNeidan_Shop_Currency5">
+          <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,220.000000},{0.000000,0.000000}}"/>
+          <Property Name="Tooltip" Value="#{NDSD_20230510_23}"/>
+          <Property Name="Text" Value="#{NDSD_20230510_21}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace3" Name="PetNeidan_Shop_BottomClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-58.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_ButtonCommon2" Name="PetNeidan_Shop_UpPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,77.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-112.000000},{0.500000,-11.000000}}"/>
+          <Property Name="Text" Value="#{HYCT_20210629_104}" />
+          <Event Name="Clicked" Function="PetNeidan_Shop_PageUp();"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetNeidan_Shop_CurrentlyPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-11.000000}}"/>
+          <Property Name="Text" Value="#{NDSD_20230510_16}" />
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon2" Name="PetNeidan_Shop_DownPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,77.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,35.000000},{0.500000,-11.000000}}"/>
+          <Property Name="Text" Value="#{HYCT_20210629_106}" />
+          <Event Name="Clicked" Function="PetNeidan_Shop_PageDown();"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

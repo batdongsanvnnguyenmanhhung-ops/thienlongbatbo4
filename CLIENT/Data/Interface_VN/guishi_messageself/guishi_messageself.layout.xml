@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="DefaultWindow" Name="GuiShi_MessageSelf_Window">
+    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+    <Property Name="AlwaysOnTop" Value="True" />
+  <Window Type="DefaultWindow" Name="GuiShi_MessageSelf_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,400.000000},{0.000000,220.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-200.000000},{0.500000,-110.000000}}"/>
+    <Window Type="DefaultWindow" Name="GuiShi_MessageSelf_FrameBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}" />
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+      <Window Type="TLBB_GuiShiTitle02" Name="GuiShi_MessageSelf_DragTitleBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,360.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_DragTitle" Name="GuiShi_MessageSelf_DragTitle">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+          <Property Name="DragTarget" Value="GuiShi_MessageSelf_Frame"/>
+          <Property Name="Text" Value="#{}"/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="GuiShi_MessageSelf_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-28.000000},{0.000000,10.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="PushedImage" Value="set:GuiShiBase image:GuiShiClose_Pushed"/>
+        <Property Name="NormalImage" Value="set:GuiShiBase image:GuiShiClose_Normal"/>
+        <Property Name="HoverImage" Value="set:GuiShiBase image:GuiShiClose_Hover"/>
+        <Event Name="Clicked" Function="GuiShi_MessageSelf_ClickClose()"/>
+      </Window>
+      <Window Type="TLBB_GuiShiFrame02" Name="GuiShi_MessageSelf_MainFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-23.000000}" />
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,23.000000}" />
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="GuiShi_MessageSelf_Frame_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-50.000000},{1.000000,-60.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,45.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True" />
+      <Window Type="TLBB_SelfWindow" Name="GuiShi_MessageSelf_Text">
+        <Property Name="AbsolutePosition" Value="x:2.000000 y:0.000000" />
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-29.000000}" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="MaxWidth" Value="290" />
+        <Property Name="MinHeight" Value="25" />
+        <Property Name="Text" Value="#{}" />
+      </Window>
+      <Window Type="TLBB_GuiShiButton01" Name="GuiShi_MessageSelf_OK">
+        <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-286.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{GSDG_190729_113}"/>
+        <Event Name="Clicked" Function="GuiShi_MessageSelf_OK_Clicked();"/>
+      </Window>
+      <Window Type="TLBB_GuiShiButton01" Name="GuiShi_MessageSelf_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-143.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{GSDG_190729_114}"/>
+        <Event Name="Clicked" Function="GuiShi_MessageSelf_Cancel_Clicked();"/>
+      </Window>
+    </Window>
+  </Window>
+  </Window>
+</GUILayout>

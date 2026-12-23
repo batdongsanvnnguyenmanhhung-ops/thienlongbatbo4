@@ -1,0 +1,434 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame5" Name="SafeCenter_MobilePhone_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,719.000000},{0.000000,510.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-360.000000},{0.500000,-300.000000}}"/>
+    <Property Name="AttachEnabled" Value="True"/>
+    <Window Type="TLBB_ButtonClose" Name="SafeCenter_MobilePhone_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="this:Hide();"/>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="SafeCenter_MobilePhone_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*SafeCenter_MobilePhone&quot;);' />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="SafeCenter_MobilePhone_TITLE">
+      <Property Name="UnifiedSize" Value="{{1.000000,-100.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,1.000000}}"/>
+      <Property Name="TextColor" Value="FFFFFF00"/>
+      <Property Name="Text" Value="#{AQZX_130812_03}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="SafeCenter_MobilePhone_Frame"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="SafeCenter_MobilePhone_Background_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-7.000000},{1.000000,-20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,31.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="DefaultWindow" Name="SafeCenter_MobilePhone_BackgroundUp_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,686.000000},{0.000000,75.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,4.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_MobilePhone_MainButton_SafeScore">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_01 image:SafeCenter_BtnSafeSocre_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_01 image:SafeCenter_BtnSafeSocre_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_01 image:SafeCenter_BtnSafeSocre_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_04 image:SafeCenter_BtnSafeSocre_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_MobilePhone_OpenSafeScore();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="安全评分"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_MobilePhone_MainButton_SafePattern">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.132000,-5.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafePattern_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafePattern_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafePattern_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_04 image:SafeCenter_BtnSafePattern_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_MobilePhone_OpenSafePattern();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="安全模式"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_MobilePhone_MainButton_MobilePhone">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.264000,-5.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_03 image:SafeCenter_BtnMobilePhone_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_03 image:SafeCenter_BtnMobilePhone_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_03 image:SafeCenter_BtnMobilePhone_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_04 image:SafeCenter_BtnMobilePhone_Disable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="认证手机"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_MobilePhone_MainButton_SafeTime">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.396000,-10.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeTime_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeTime_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeTime_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnSafeTime_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_MobilePhone_OpenSafeTime();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="安全时间"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_MobilePhone_MainButton_AccountProtection">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.528000,-11.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_04 image:SafeCenter_BtnAccountProtection_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_04 image:SafeCenter_BtnAccountProtection_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_04 image:SafeCenter_BtnAccountProtection_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnAccountProtection_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_MobilePhone_OpenAccountProtection();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="账号密保"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_MobilePhone_MainButton_SecondPassword">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.660000,-11.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_03 image:SafeCenter_BtnSecondPassword_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_03 image:SafeCenter_BtnSecondPassword_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_03 image:SafeCenter_BtnSecondPassword_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnSecondPassword_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_MobilePhone_OpenSecondPassword();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="二级密码"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_MobilePhone_MainButton_SafeCheck">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.792000,-13.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeCheck_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeCheck_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeCheck_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnSafeCheck_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_MobilePhone_OpenSafeCheck();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="安全验证"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_MobilePhone_MainButton_LockUnlock">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.925000,-19.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_03 image:SafeCenter_BtnLockUnlock_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_03 image:SafeCenter_BtnLockUnlock_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_03 image:SafeCenter_BtnLockUnlock_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnLockUnlock_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_MobilePhone_OpenLockUnlock();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="加锁解锁"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="SafeCenter_MobilePhone_BackgroundRight_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,163.000000},{0.000000,391.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,547.000000},{0.000000,79.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_MobilePhone_Image_lace1">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_MobilePhone_Image1">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_160}"/>
+            <Event Name="Clicked" Function="SafeCenter_MobilePhone_GW_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_MobilePhone_Image_lace2">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,69.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_MobilePhone_Image2">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_161}"/>
+            <Event Name="Clicked" Function="SafeCenter_MobilePhone_ZHPT_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_MobilePhone_Image_lace3">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,134.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_MobilePhone_Image3">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_162}"/>
+            <Event Name="Clicked" Function="SafeCenter_MobilePhone_KFZX_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_MobilePhone_Image_2weima">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,156.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,199.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_MobilePhone_2weima">
+            <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{1.000000,-3.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="Image" Value="set:SafeCenter_07 image:SafeCenter_erweima"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_2weimaText">
+          <Property Name="UnifiedSize" Value="{{0.000000,157.000000},{1.000000,-355.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,356.000000}}"/>
+          <Property Name="Text" Value="#{AQZX_130812_183}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="SafeCenter_MobilePhone_WeGame_BackgroundRight_Frame">
+      <Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,163.000000},{0.000000,391.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,547.000000},{0.000000,79.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_MobilePhone_WeGame_Image_lace1">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_MobilePhone_WeGame_Image1">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_160}"/>
+            <Event Name="Clicked" Function="SafeCenter_MobilePhone_GW_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_MobilePhone_WeGame_Image_lace3">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,69.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_MobilePhone_WeGame_Image3">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_162}"/>
+            <Event Name="Clicked" Function="SafeCenter_MobilePhone_KFZX_Clicked();"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="SafeCenter_MobilePhone_BackgroundDown_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,547.000000},{0.000000,408.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,76.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <!--Frame3-->
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_MobilePhone_BackgroundDown_Frame3">
+          <Property Name="UnifiedSize" Value="{{0.000000,545.000000},{0.000000,387.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,7.000000}}"/>
+          <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_MobilePhone_Frame3_Lace1">
+            <Property Name="UnifiedSize" Value="{{0.000000,541.000000},{0.000000,218.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_Lace1_SimpleText">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value="#{AQZX_130812_36}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonGreen" Name="SafeCenter_MobilePhone_Frame3_Button">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,408.000000},{0.000000,293.000000}}"/>
+            <Property Name="Text" Value="#{AQZX_130812_140}"/>
+            <Event Name="Clicked" Function="SafeCenter_MobilePhone_ComfirmPhoneNumber_Clicked();"/>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="SafeCenter_MobilePhone_Frame3_Lace2">
+            <Property Name="UnifiedSize" Value="{{0.000000,236.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,84.000000},{0.000000,293.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_Frame3_Lace2_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,236.000000},{0.000000,25.000000}}"/>
+              <Property Name="Text" Value="#{AQZX_130812_38}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+        </Window>
+        <!--Frame3-->
+        <!--WeGame-->
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_MobilePhone_WeGame_BackgroundDown_Frame3">
+          <Property Name="UnifiedSize" Value="{{0.000000,545.000000},{0.000000,387.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,7.000000}}"/>
+          <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_MobilePhone_WeGame_Frame3_Lace1">
+            <Property Name="UnifiedSize" Value="{{0.000000,541.000000},{0.000000,312.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_Lace1_SimpleText">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value="#{AQZX_130812_36}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="SafeCenter_MobilePhone_WeGame_Frame1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,70.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,315.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_Text1_1">
+              <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,16.000000}}"/>
+              <Property Name="Text" Value="#{SJRZ_180827_03}"/>
+            </Window>
+            <Window Type="TLBB_Frame_Lace3" Name="SafeCenter_MobilePhone_WeGame_Text1">
+              <Property Name="UnifiedSize" Value="{{0.000000,136.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-108.000000},{0.000000,16.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_Text1_2">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{SJRZ_180827_05}"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ButtonGreen" Name="SafeCenter_MobilePhone_WeGame_Button1">
+              <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,32.000000},{0.000000,16.000000}}"/>
+              <Property Name="Text" Value="认证绑定手机"/>
+              <Event Name="Clicked" Function="SafeCenter_MobilePhone_WeGame_ApprovedPhoneNumber_Clicked();"/>
+            </Window>
+            <Window Type="TLBB_ButtonGreen" Name="SafeCenter_MobilePhone_WeGame_Refresh">
+              <Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,134.000000},{0.000000,16.000000}}"/>
+              <Property Name="Text" Value="#{WEJR_230303_33}"/>
+              <Event Name="Clicked" Function="SafeCenter_MobilePhone_WeGame_Refresh_Clicked();"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_Frame1_1">
+              <Property Name="UnifiedSize" Value="{{0.000000,314.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,161.000000},{0.000000,52.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_CYJ_Text1">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{SJRZ_180827_12}"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_MobilePhone_WeGame_GetButton1">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,50.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,477.000000},{0.000000,10.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="SafeCenter_MobilePhone_WeGame_GetPrize_Clicked();"/>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="SafeCenter_MobilePhone_WeGame_Frame2">
+            <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,70.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,315.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_Text2_1">
+              <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,16.000000}}"/>
+              <Property Name="Text" Value="#{SJRZ_180827_03}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_Text2_2">
+              <Property Name="UnifiedSize" Value="{{0.000000,67.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,4.000000}}"/>
+              <Property Name="Text" Value="#{SJRZ_180827_04}"/>
+            </Window>
+            <Window Type="TLBB_Frame_Lace3" Name="SafeCenter_MobilePhone_WeGame_ShouJiHaoNum2_1">
+              <Property Name="UnifiedSize" Value="{{0.000000,113.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-60.000000},{0.000000,4.000000}}"/>
+              <Property Name="Text" Value="175****8899"/>
+              <Property Name="MaxTextLength" Value="20"/>
+              <Property Name="DefaultEditBox" Value="True"/>
+              <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_ShouJiHaoNum2_2">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value=""/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_EditBoxNormal" Name="SafeCenter_MobilePhone_WeGame_RenzhengNum2_2">
+              <Property Name="ValidationString" Value="[0-9]*"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,113.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-60.000000},{0.000000,25.000000}}"/>
+              <Property Name="Text" Value="#{SJRZ_180827_09}"/>
+              <Property Name="MaxTextLength" Value="20"/>
+              <Event Name="Activated" Function="SafeCenter_MobilePhone_WeGame_InputCode_OnActived();" />
+              <Property Name="DefaultEditBox" Value="True"/>
+            </Window>
+            <Window Type="TLBB_ButtonGreen" Name="SafeCenter_MobilePhone_WeGame_Button2_1">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,54.000000},{0.000000,4.000000}}"/>
+              <Property Name="Text" Value="#{SJRZ_180827_07}"/>
+              <Event Name="Clicked" Function="SafeCenter_MobilePhone_WeGame_GetPhoneText_Clicked();"/>
+            </Window>
+            <Window Type="TLBB_ButtonGreen" Name="SafeCenter_MobilePhone_WeGame_Button2_2">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,54.000000},{0.000000,25.000000}}"/>
+              <Property Name="Text" Value="#{SJRZ_180827_11}"/>
+              <Event Name="Clicked" Function="SafeCenter_MobilePhone_WeGame_RenZheng_Clicked();"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_Frame2_1">
+              <Property Name="UnifiedSize" Value="{{0.000000,320.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,155.000000},{0.000000,52.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_CYJ_Text2">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{SJRZ_180827_12}"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_MobilePhone_WeGame_GetButton2">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,50.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,477.000000},{0.000000,10.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="SafeCenter_MobilePhone_WeGame_GetPrize_Clicked();"/>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="SafeCenter_MobilePhone_WeGame_Frame3">
+            <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,70.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,315.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_Text3_1">
+              <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,16.000000}}"/>
+              <Property Name="Text" Value="#{SJRZ_180827_03}"/>
+            </Window>
+            <Window Type="TLBB_Frame_Lace3" Name="SafeCenter_MobilePhone_WeGame_Text3_2">
+              <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-75.000000},{0.000000,16.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_Text">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{SJRZ_180827_25}"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_Frame3_1">
+              <Property Name="UnifiedSize" Value="{{0.000000,314.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,161.000000},{0.000000,52.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Window Type="TLBB_SimpleText" Name="SafeCenter_MobilePhone_WeGame_CYJ_Text3">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{SJRZ_180827_12}"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_MobilePhone_WeGame_GetButton3">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,50.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,477.000000},{0.000000,10.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="SafeCenter_MobilePhone_WeGame_GetPrize_Clicked();"/>
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_MobilePhone_WeGame_Mask3">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+        <!--WeGame-->
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

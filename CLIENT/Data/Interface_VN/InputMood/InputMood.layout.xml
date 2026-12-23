@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="InputMood_Frame">
+		<Property Name="UnifiedPosition" Value="{{0.351563,0.000000},{0.266666,0.000000}}"/>
+		<Property Name="AbsoluteSize" Value="w:306.000000 h:128.000000"/>
+        <Event Name="Hidden" Function="InputMood_OnHiden();" />
+        <Window Type="TLBB_DragTitle" Name="InputMood_DragTitle">
+          <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+			<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+          <Property Name="DragTarget" Value="InputMood_Frame" />
+            <Window Type="TLBB_SimpleText" Name="InputMood_PageName">
+				<Property Name="Position" Value="x:0.000000 y:0.000000"/>
+				<Property Name="Size" Value="w:1.000000 h:1.000000"/>
+                <Property Name="Font" Value="YouYuan9.75"/>
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Text" Value="#{INTERFACE_XML_72}" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="InputMood_Help">
+			<Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+          <Property Name="Text" Value="TLBB_ButtonHelp" />
+			<Event Name="Clicked" Function="Helper:GotoHelper('*InputMood');"/>
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="InputMood_Close">
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+          <Property Name="Text" Value="TLBB_ButtonClose" />
+            <Event Name="Clicked" Function="this:Hide();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="InputMood_Frame_Client">
+            <Property Name="AbsolutePosition" Value="x:7.000000 y:31.000000" />
+			<Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-40.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="InputMood_Text">
+				<Property Name="Position" Value="x:0.050000 y:0.200000"/>
+				<Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{INTERFACE_XML_529}" />
+            </Window>
+            <Window Type="TLBB_EditBoxNormal" Name="InputMood_Input">
+				<Property Name="Position" Value="x:0.350000 y:0.200000"/>
+				<Property Name="UnifiedSize" Value="{{0.550000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="MaxTextLength" Value="18" />
+                <Property Name="Text" Value="#{INTERFACE_XML_900}" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="InputMood_Blank">
+				<Property Name="UnifiedPosition" Value="{{0.000000,126.000000},{1.000000,-20.000000}}"/>
+				<Property Name="UnifiedSize" Value="{{1.000000,-208.000000},{0.000000,20.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="InputMood_OK">
+				<Property Name="UnifiedPosition" Value="{{1.000000,-84.000000},{1.000000,-20.000000}}"/>
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+                <Event Name="Clicked" Function="InputMood_EventOK();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="InputMood_Cancel">
+				<Property Name="UnifiedPosition" Value="{{1.000000,-44.000000},{1.000000,-20.000000}}"/>
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+                <Event Name="Clicked" Function="InputMood_EventCancel();" />
+            </Window>
+          <Window Type="TLBB_ButtonCommon" Name="InputMood_ShowMood">
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-20.000000}}"/>
+				<Property Name="AbsoluteSize" Value="w:126.000000 h:20.000000"/>
+            <Property Name="Text" Value="#{LTQH_XML_100}" />
+			      <Event Name="Clicked" Function="InputMood_ShowMood_Clicked();" />
+          </Window>
+        </Window>
+    </Window>
+</GUILayout>

@@ -1,0 +1,163 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="WuhunMagicUp_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,500.000000},{0.000000,480.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-128.000000},{0.500000,-200.000000}}"/>
+    <Event Name="Hidden" Function="WuhunMagicUp_OnHiden();" />
+    <Window Type="TLBB_DragTitle" Name="WuhunMagicUp_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="DragTarget" Value="WuhunMagicUp_Frame" />
+      <Window Type="TLBB_SimpleText" Name="WuhunMagicUp_Title">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="Font" Value="YouYuan9.75"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="WuhunMagicUp_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Property Name="Text" Value="TLBB_ButtonHelp" />
+      <Event Name="Clicked" Function="WuhunMagicUp_Help_Clicked()" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="WuhunMagicUp_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Property Name="Text" Value="TLBB_ButtonClose" />
+      <Event Name="Clicked" Function="this:Hide();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="WuhunMagicUp_Frame_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-39.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,30.000000}}"/>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="WuhunMagicUp_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,220.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="WuhunMagicUp_Info2">
+        <Property Name="UnifiedSize" Value="{{0.650000,30.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,234.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="WuhunMagicUp_Object1">
+        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.650000,50.000000},{0.000000,234.000000}}"/>
+        <Property Name="DraggingEnabled" Value="True"/>
+        <Property Name="DragAcceptName" Value="G85" />
+        <Event Name="RBClicked" Function="WuhunMagicUp_Resume_Equip();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="WuhunMagicUp_Info3">
+        <Property Name="UnifiedSize" Value="{{0.650000,30.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,287.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="WuhunMagicUp_Object2">
+        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.650000,50.000000},{0.000000,287.000000}}"/>
+        <Property Name="DragAcceptName" Value="G86" />
+        <Property Name="DraggingEnabled" Value="True" />
+        <Event Name="RBClicked" Function="WuhunMagicUp_Resume_Item();" />
+        <Window Type="TLBB_SimpleText" Name="WuhunMagicUp_Object2_Info">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,20.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="WuhunMagicUp_Money_Text">
+        <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{1.000000,-89.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="Text" Value="#{INTERFACE_XML_789}" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_Money" Name="WuhunMagicUp_DemandMoney">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MoneyNumber" Value="0" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="AlignFix" Value="True" />
+          <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+          <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+          <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="WuhunMagicUp_Jiaozi_Text">
+        <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{1.000000,-67.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="Text" Value="#{BDJB_051210_1}" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_Money" Name="WuhunMagicUp_SelfJiaozi">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MoneyNumber" Value="0" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="AlignFix" Value="True" />
+          <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+          <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+          <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="WuhunMagicUp_SelfMoney_Text">
+        <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{1.000000,-45.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="Text" Value="#{INTERFACE_XML_834}" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_Money" Name="WuhunMagicUp_SelfMoney">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="MoneyNumber" Value="0" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace5" Name="WuhunMagicUp_Blank">
+        <Property Name="UnifiedSize" Value="{{1.000000,-95.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+        <Window Type="DefaultWindow" Name="WuhunMagicUp_Blank_QuerenLace">
+          <Property Name="UnifiedSize" Value="{{0.000000,185.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ButtonCheck" Name="WuhunMagicUp_Blank_Queren">
+            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Selected" Value="True"/>
+            <Event Name="Clicked" Function="WuhunMagicUp_Queren_Clicked();" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="WuhunMagicUp_Blank_Queren_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,186.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,1.000000}}"/>
+            <Property Name="Text" Value="#{WHYH_161121_6}"/>
+            <Property Name="Tooltip" Value="#{WHYH_161121_85}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="WuhunMagicUp_OK">
+        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-91.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+        <Event Name="Clicked" Function="WuhunMagicUp_OK_Clicked();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="WuhunMagicUp_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+        <Event Name="Clicked" Function="this:Hide();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

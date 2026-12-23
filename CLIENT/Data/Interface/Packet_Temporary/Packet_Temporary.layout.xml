@@ -1,0 +1,87 @@
+<?xml version="1.0"?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="Packet_Temporary_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,446.000000},{0.000000,300.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{1.00000,-648.000000},{1.00000,-455.000000}}"/>
+    <Event Name="Hidden" Function="Packet_Temporary_OnHiden();" /> 
+    <Window Type="TLBB_DragTitle" Name="Packet_Temporary_DragTitle">
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,2.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}" />
+      <Property Name="DragTarget" Value="Packet_Temporary_Frame"/>
+      <Property Name="Font" Value="YouYuan11.25"/>
+      <Property Name="VertFormatting" Value="VertCentred"/>        
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="Text" Value="#{SSCK_180821_02}"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="Packet_Temporary_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+      <Event Name="Clicked" Function="Packet_Temporary_CloseFunction();"/>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="Packet_Temporary_Help">
+      <Property Name="UnifiedPosition" Value="{{0.500000,50.000000},{0.000000,7.000000}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="Visible" Value="False"/>
+      <Event Name="Clicked" Function="Packet_Temporary_HelpFunction();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="Packet_Temporary_BK">
+      <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,30.000000}}"/>
+      <Window Type="DefaultWindow" Name="Packet_Temporary_Space_Frame">
+        <Property Name="UnifiedPosition" Value="{{0.00000,6.000000},{0.000000,4.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,426.000000},{0.000000,210.000000}" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_NotSuperList" Name="Packet_Temporary_ActionsList">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-8.000000}}" />
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}" />
+          <Property Name="SelectMode" Value="Single" />
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="MultiColumn" Value="1" />
+          <Window Type="TLBB_NotSuperListItemCommon3" Name="Packet_Temporary_SuperListItem">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="Packet_Temporary_SuperListItemAction">
+                <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-23.000000},{0.500000,-23.000000}}"/>
+              </Window>
+            </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace3" Name="Packet_Temporary_TextFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.00000,5.000000},{1.00000,-54.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Packet_Temporary_TipsText">
+          <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.00000,5.000000},{0.500000,-9.000000}}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned"/>
+          <Property Name="Text" Value="#{SSCK_180821_03}"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Packet_Temporary_CleanButton">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.00000,-63.000000},{1.00000,-29.000000}}"/>
+        <Property Name="Text" Value="#{SSCK_180821_12}"/>
+        <Property Name="Tooltip" Value=""/>
+        <Event Name="Clicked" Function="Packet_Temporary_CleanButtonClk(); "/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Packet_Temporary_PutButton">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.00000,-123.000000},{1.00000,-29.000000}}"/>
+        <Property Name="Visible" Value="False"/>
+        <Property Name="Text" Value="#{SSCK_180821_23}"/>
+        <Property Name="Tooltip" Value="#{SSCK_180821_24}"/>
+        <Event Name="Clicked" Function="Packet_Temporary_MoveAllItemToPacket(); "/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Packet_Temporary_DeleteButton">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.00000,5.000000},{1.00000,-29.000000}}"/>
+        <Property Name="Visible" Value="False"/>
+        <Property Name="Text" Value="#{SSCK_180821_15}"/>
+        <Property Name="Tooltip" Value="#{SSCK_180821_16}"/>
+        <Event Name="Clicked" Function="Packet_Temporary_CleanAllItem(); "/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

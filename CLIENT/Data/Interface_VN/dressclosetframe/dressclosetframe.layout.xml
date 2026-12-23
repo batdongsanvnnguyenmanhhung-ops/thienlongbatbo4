@@ -1,0 +1,524 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame14" Name="DressCloset_Frame">
+    <Property Name="UnifiedPosition" Value="{{0.500000,-400.00000},{0.150000,0.000000}" />
+    <Property Name="AbsoluteSize" Value="w:800.000000 h:500.000000"  />
+    <Event Name="Hidden" Function="DressClosetFrame_ClickClose();" />
+    <Window Type="TLBB_Frame_Closet_Title" Name="DressCloset_Title">
+      <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,27.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.000000,-2.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="DressCloset_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:0.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="DressCloset_Frame" />
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="Text" Value="#{HCG_190117_07}" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="DressCloset_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="DressClosetFrame_ClickClose();" />
+    </Window>
+    <Window Type="TLBB_Frame_Closet_Back1" Name="DressCloset_Lace2">
+      <Property Name="UnifiedSize" Value="{{0.000000,272.000000},{0.000000,54.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{0.000000,32.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_DressFrame" Name="DressCloset_ShowClient">
+      <Property Name="UnifiedSize" Value="{{0.000000,274.000000},{0.000000,400.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,32.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_MeshWindow" Name="DressCloset_ShowModel">
+        <Property Name="UnifiedSize" Value="{{0.800000,0.000000},{0.809000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.100000,0.000000},{0.050000,0.000000}}"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="DressCloset_ShowName">
+        <Property Name="UnifiedSize" Value="{{1.000000,-100.000000},{0.000000,40.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{1.000000,-45.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        <Property Name="Text" Value="#{HCG_190117_09}" />
+      </Window>
+      <Window Type="TLBB_ButtonTurnLeft" Name="DressCloset_Show_ButtonL">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{1.000000,-55.000000}}"/>
+        <Event Name="MouseButtonDown" Function="DressClosetFrame_TurnLeft(1);" />
+        <Event Name="MouseButtonUp" Function="DressClosetFrame_TurnLeft(0);" />
+      </Window>
+      <Window Type="TLBB_ButtonTurnRight" Name="DressCloset_Show_ButtonR">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{1.000000,-55.000000}}"/>
+        <Event Name="MouseButtonDown" Function="DressClosetFrame_TurnRight(1);" />
+        <Event Name="MouseButtonUp" Function="DressClosetFrame_TurnRight(0);" />
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="DressCloset_Show_Item">
+        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-68.000000},{0.000000,20.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="Tooltip" Value="#{HCG_190117_08}"/>
+        <Property Name="Visible" Value="False"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="DressCloset_ShowCover">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,31.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-31.000000}}"/>
+        <Property Name="Image" Value="set:ButtonCloset image:ClosetFlower2"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="DressCloset_ShowCover2">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,31.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Image" Value="set:ButtonCloset image:ClosetFlower2_2"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="DressCloset_ShowCover3">
+        <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,41.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-97.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Image" Value="set:ButtonCloset image:ClosetLight"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="DressCloset_ShowCover6">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-4.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:ButtonCloset image:ClosetLine2"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="DressCloset_ShowCover4">
+        <Property Name="UnifiedSize" Value="{{0.000000,4.000000},{1.000000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:ButtonCloset image:ClosetLine1"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="DressCloset_ShowCover5">
+        <Property Name="UnifiedSize" Value="{{0.000000,4.000000},{1.000000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-4.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:ButtonCloset image:ClosetLine1"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_Frame_Closet_Back2" Name="DressCloset_Bank">
+      <Property Name="UnifiedPosition" Value="{{1.0000000,-516.000000},{0.000000,32.000000}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,506.000000},{0.000000,400.000000}" />
+      <Property Name="RiseOnClick" Value="false" />
+      <Window Type="DefaultWindow" Name="DressCloset_BankClient">
+        <Property Name="UnifiedPosition" Value="{{0.5000000,-228.000000},{0.000000,25.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,456.000000},{0.000000,316.000000}" />
+        <Property Name="RiseOnClick" Value="false" />
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank1">
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K00" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(1);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(1);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank2">
+          <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K01" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(2);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(2);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank3">
+          <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K02" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(3);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(3);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank4">
+          <Property Name="UnifiedPosition" Value="{{0.000000,176.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K03" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(4);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(4);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank5">
+          <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K04" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(5);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(5);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank6">
+          <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K05" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(6);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(6);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank7">
+          <Property Name="UnifiedPosition" Value="{{0.000000,344.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K06" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(7);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(7);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank8">
+          <Property Name="UnifiedPosition" Value="{{0.000000,400.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K07" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(8);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(8);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank9">
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,67.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K08" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(9);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(9);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank10">
+          <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,67.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K09" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(10);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(10);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank11">
+          <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,67.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K10" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(11);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(11);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank12">
+          <Property Name="UnifiedPosition" Value="{{0.000000,176.000000},{0.000000,67.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K11" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(12);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(12);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank13">
+          <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{0.000000,67.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K12" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(13);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(13);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank14">
+          <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{0.000000,67.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K13" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(14);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(14);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank15">
+          <Property Name="UnifiedPosition" Value="{{0.000000,344.000000},{0.000000,67.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K14" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(15);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(15);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank16">
+          <Property Name="UnifiedPosition" Value="{{0.000000,400.000000},{0.000000,67.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K15" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(16);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(16);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank17">
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,134.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K16" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(17);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(17);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank18">
+          <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,134.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K17" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(18);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(18);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank19">
+          <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,134.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K18" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(19);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(19);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank20">
+          <Property Name="UnifiedPosition" Value="{{0.000000,176.000000},{0.000000,134.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K19" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(20);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(20);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank21">
+          <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{0.000000,134.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K20" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(21);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(21);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank22">
+          <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{0.000000,134.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K21" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(22);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(22);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank23">
+          <Property Name="UnifiedPosition" Value="{{0.000000,344.000000},{0.000000,134.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K22" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(23);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(23);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank24">
+          <Property Name="UnifiedPosition" Value="{{0.000000,400.000000},{0.000000,134.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K23" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(24);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(24);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank25">
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,201.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K24" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(25);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(25);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank26">
+          <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,201.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K25" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(26);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(26);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank27">
+          <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,201.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K26" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(27);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(27);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank28">
+          <Property Name="UnifiedPosition" Value="{{0.000000,176.000000},{0.000000,201.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K27" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(28);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(28);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank29">
+          <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{0.000000,201.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K28" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(29);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(29);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank30">
+          <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{0.000000,201.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K29" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(30);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(30);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank31">
+          <Property Name="UnifiedPosition" Value="{{0.000000,344.000000},{0.000000,201.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K30" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(31);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(31);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank32">
+          <Property Name="UnifiedPosition" Value="{{0.000000,400.000000},{0.000000,201.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K31" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(32);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(32);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank33">
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,268.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K32" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(33);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(33);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank34">
+          <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,268.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K33" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(34);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(34);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank35">
+          <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,268.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K34" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(35);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(35);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank36">
+          <Property Name="UnifiedPosition" Value="{{0.000000,176.000000},{0.000000,268.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K35" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(36);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(36);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank37">
+          <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{0.000000,268.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K36" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(37);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(37);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank38">
+          <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{0.000000,268.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K37" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(38);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(38);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank39">
+          <Property Name="UnifiedPosition" Value="{{0.000000,344.000000},{0.000000,268.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K38" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(39);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(39);" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="DressCloset_Bank40">
+          <Property Name="UnifiedPosition" Value="{{0.000000,400.000000},{0.000000,268.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}" />
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="K39" />
+          <Event Name="RBClicked" Function="DressClosetFrame_ItemBtnClicked(40);" />
+          <Event Name="Clicked" Function="DressClosetFrame_ItemBtnSubClicked(40);" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="DressCloset_BankFrontBtn">
+        <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,28.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{1.000000,-44.000000}}"/>
+        <Property Name="PushedImage" Value="set:Button13 image:Btn_Left_Pushed"/>
+        <Property Name="NormalImage" Value="set:Button13 image:Btn_Left_Normal"/>
+        <Property Name="HoverImage" Value="set:Button13 image:Btn_Left_Hover"/>
+        <Property Name="DisabledImage" Value="set:Button13 image:Btn_Left_Disable"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="DressClosetFrame_ClickFrontBtn();" />
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="DressCloset_BankNextBtn">
+        <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,28.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-200.000000},{1.000000,-44.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="PushedImage" Value="set:Button13 image:Btn_Right_Pushed"/>
+        <Property Name="NormalImage" Value="set:Button13 image:Btn_Right_Normal"/>
+        <Property Name="HoverImage" Value="set:Button13 image:Btn_Right_Hover"/>
+        <Property Name="DisabledImage" Value="set:Button13 image:Btn_Right_Disable"/>
+        <Event Name="Clicked" Function="DressClosetFrame_ClickNextBtn();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="DressCloset_BankText">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-50.000000},{1.000000,-40.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="Text" Value="#{HCG_190117_13}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="DressCloset_ShowRestore">
+        <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,27.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{1.000000,-45.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="PushedImage" Value="set:ButtonCloset image:Return_Btn_Push"/>
+        <Property Name="NormalImage" Value="set:ButtonCloset image:Return_Btn_Normal"/>
+        <Property Name="HoverImage" Value="set:ButtonCloset image:Return_Btn_Hover"/>
+        <Property Name="DisabledImage" Value="set:ButtonCloset image:Return_Btn_Dis"/>
+        <Property Name="Tooltip" Value="#{HCG_190117_16}" />
+        <Event Name="Clicked" Function="DressClosetFrame_ClickRestoreBtn();" />
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="DressCloset_ShowClearUp">
+        <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,27.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-108.000000},{1.000000,-45.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="PushedImage" Value="set:ButtonCloset image:ClearUp_Btn_Push"/>
+        <Property Name="NormalImage" Value="set:ButtonCloset image:ClearUp_Btn_Normal"/>
+        <Property Name="HoverImage" Value="set:ButtonCloset image:ClearUp_Btn_Hover"/>
+        <Property Name="DisabledImage" Value="set:ButtonCloset image:ClearUp_Btn_Dis"/>
+        <Property Name="Tooltip" Value="" />
+        <Event Name="Clicked" Function="DressClosetFrame_ClickClearUpBtn();" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="DressCloset_ShowReturn">
+      <Property Name="UnifiedSize" Value="{{0.000000,136.000000},{0.000000,27.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-68.000000},{1.000000,-62.000000}}"/>
+      <Property Name="PushedImage" Value="set:ButtonCloset image:ReturnCloset_Btn_Push"/>
+      <Property Name="NormalImage" Value="set:ButtonCloset image:ReturnCloset_Btn_Normal"/>
+      <Property Name="HoverImage" Value="set:ButtonCloset image:ReturnCloset_Btn_Hover"/>
+      <Property Name="Tooltip" Value="#{HCG_190117_11}" />
+      <Event Name="Clicked" Function="DressClosetFrame_ClickBackBtn();" />
+    </Window>
+  </Window>
+</GUILayout>

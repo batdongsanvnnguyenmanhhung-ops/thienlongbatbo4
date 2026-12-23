@@ -1,0 +1,166 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="Shop_BulkBuying_Frame_Ex">
+    <Property Name="Position" Value="x:0.42 y:0.15" />
+    <Property Name="AbsoluteSize" Value="w:220 h:188" />
+    <Window Type="TLBB_DragTitle" Name="Shop_BulkBuying_DragTitle_Ex">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="Shop_BulkBuying_Frame_Ex" />
+      <Window Type="TLBB_SimpleText" Name="Shop_BulkBuying_PageHeader_Ex">
+        <Property Name="Position" Value="x:0.000000 y:0.000000" />
+        <Property Name="Size" Value="w:1.000000 h:1.000000" />
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="Text" Value="#{ZSKL_151111_8}" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="Shop_BulkBuying_CloseEx">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="this:Hide();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="Shop_BulkBuying_Function_Frame_Ex">
+      <Property Name="UnifiedSize" Value="{{1.000000,-18.000000},{1.000000,-31.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,26.000000}}"/>
+      <Window Type="TLBB_ActionButton" Name="Shop_BulkBuying_Item_Ex">
+        <Property Name="AbsolutePosition" Value="x:0.000000 y:5.000000"/>
+        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Shop_BulkBuying_ItemIcon_Ex">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="Shop_BulkBuying_ItemInfo_Ex">
+        <Property Name="AbsolutePosition" Value="x:35.000000 y:4.000000"/>
+        <Property Name="AbsoluteSize" Value="w:167.000000 h:36.000000"/>
+        <Window Type="TLBB_SimpleText" Name="Shop_BulkBuying_ItemInfo_Text_Ex">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+          <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Shop_BulkBuying_Money1_Bk_Ex">
+          <Property Name="AbsolutePosition" Value="x:88.000000 y:19.000000" />
+          <Property Name="AbsoluteSize" Value="w:80.000000 h:18.000000" />
+          <Window Type="TLBB_Money" Name="Shop_BulkBuying_Money1_Ex">
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="MoneyMaxColour" Value="FFFF0000" />
+            <Property Name="MoneyNumber" Value="0" />
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Shop_BulkBuying_Text1_Ex">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.22,6.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.35,0.000000},{0.000000,20.000000}" />
+        <Property Name="Text" Value="#{ZSKL_151111_1}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_EditBoxNormal" Name="Shop_BulkBuying_IME_Ex">
+        <Property Name="UnifiedPosition" Value="{{0.35,0.000000},{0.22,6.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.45,0.000000},{0.000000,20.000000}" />
+        <Property Name="MaxTextLength" Value="5" />
+        <Property Name="ValidationString" Value="[0-9]*" />
+        <Event Name="TextChanged" Function="Shop_BulkBuying_IME_Ex_TextChanged();" />
+        <Property Name="Text" Value="99999" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Shop_BulkBuying_Max_Ex">
+        <Property Name="UnifiedPosition" Value="{{0.35,92.000000},{0.22,6.000000}" />
+        <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+        <Property Name="Text" Value="#{INTERFACE_XML_903}" />
+        <Event Name="Clicked" Function="Shop_BulkBuying_Max_Ex_Clicked();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Shop_BulkBuying_Text3_Ex">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.40,0.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.35,0.000000},{0.000000,20.000000}" />
+        <Property Name="Text" Value="#{INTERFACE_XML_789}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="Shop_BulkBuying_Money2_Bk_Ex">
+        <Property Name="UnifiedPosition" Value="{{0.35000000,0.000000},{0.40,0.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.65,0.000000},{0.000000,22.000000}" />
+        <Window Type="TLBB_Money" Name="Shop_BulkBuying_Money2_Ex">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.0,-5.000000},{0.000000,20.000000}" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="MoneyMaxColour" Value="FFFF0000" />
+          <Property Name="MoneyNumber" Value="0" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Shop_BulkBuying_Text4_Ex">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.70,0.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.35,0.000000},{0.000000,20.000000}" />
+        <Property Name="Text" Value="#{INTERFACE_XML_834}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="Shop_BulkBuying_Money3_Bk_Ex">
+        <Property Name="UnifiedPosition" Value="{{0.35000000,0.000000},{0.70,0.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.65,0.000000},{0.000000,22.000000}" />
+        <Window Type="TLBB_Money" Name="Shop_BulkBuying_Money3_Ex">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.0,-5.000000},{0.000000,20.000000}" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="MoneyMaxColour" Value="FFFF0000" />
+          <Property Name="MoneyNumber" Value="0" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Shop_BulkBuying_Text5_Ex">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.55,0.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.35,0.000000},{0.000000,20.000000}" />
+        <Property Name="Text" Value="#{BDJB_051210_1}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="Shop_BulkBuying_Money4_Bk_Ex">
+        <Property Name="UnifiedPosition" Value="{{0.35000000,0.000000},{0.55,0.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.65,0.000000},{0.000000,22.000000}" />
+        <Window Type="TLBB_Money" Name="Shop_BulkBuying_Money4_Ex">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.0,-5.000000},{0.000000,20.000000}" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="MoneyMaxColour" Value="FFFF0000" />
+          <Property Name="MoneyNumber" Value="0" />
+          <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+          <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+          <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Shop_BulkBuying_Accept_Ex">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-79.000000},{1.000000,-20.000000}" />
+        <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+        <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+        <Event Name="Clicked" Function="Shop_BulkBuying_Accept_Ex_Clicked();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Shop_BulkBuying_Cancel_Ex">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{1.000000,-20.000000}" />
+        <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+        <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+        <Event Name="Clicked" Function="this:Hide();" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_Frame_Lace5" Name="Shop_BulkBuying_Blank_Ex">
+      <Property Name="UnifiedPosition" Value="{{0.0,5.000000},{1.000000,-24.000000}" />
+      <Property Name="UnifiedSize" Value="{{1.0,-90.000000},{0.000000,20.000000}" />
+      <Property Name="RiseOnClick" Value="False" />
+    </Window>
+    <Window Type="TLBB_HLine" Name="Shop_BulkBuying_Line1_Ex">
+      <Property Name="UnifiedPosition" Value="{{0.0,5.000000},{1.000000,-28.000000}" />
+      <Property Name="UnifiedSize" Value="{{1.0,-9.000000},{0.000000,4.000000}" />
+      <Property Name="RiseOnClick" Value="False" />
+    </Window>
+
+  </Window>
+</GUILayout>

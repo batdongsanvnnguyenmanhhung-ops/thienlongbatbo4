@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame0" Name="BW_RankingList_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,670.000000},{0.000000,470.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-335.000000},{0.500000,-280.000000}}"/>
+  	<Event Name="Hidden" Function="BW_RankingList_Close()"/>
+    <Window Type="TLBB_DragTitle" Name="BW_RankingList_DragTitle">
+      <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,2.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,20.000000}}"/>
+      <Property Name="DragTarget" Value="BW_RankingList_Frame" />
+      <Window Type="TLBB_SimpleText" Name="BW_RankingList_Title">
+        <Property Name="Position" Value="x:0.0 y:0.0" />
+        <Property Name="Size" Value="w:1.0 h:1.0" />
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="#{BWPH_180815_02}" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="BW_RankingList_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,5.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="BW_RankingList_Close();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="BW_RankingList_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-48.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Window Type="TLBB_SimpleText" Name="BW_RankingList_ClientText">
+        <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,40.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,0.000000}}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+        <Property Name="Text" Value="#{BWPH_180815_70}"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="BW_RankingList_CheckBox_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,40.000000}}"/>
+        <Window Type="TLBB_ButtonFenYe2" Name="BW_RankingList_CheckBox_Yeqian1">
+          <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,25.000000}}"/>
+          <Property Name="Text" Value="#{BWPH_210908_01}"/>
+          <Property Name="Selected" Value="True"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="MouseLButtonDown" Function="BW_RankingList_ChangeTabIndex(0);"/>
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="BW_RankingList_CheckBox_Yeqian2">
+          <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,100.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{BWPH_180815_03}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="MouseLButtonDown" Function="BW_RankingList_ChangeTabIndex(1)"/>
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="BW_RankingList_CheckBox_Yeqian3">
+          <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{BWPH_180815_04}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="MouseLButtonDown" Function="BW_RankingList_ChangeTabIndex(2)"/>
+        </Window>
+        <!-- <Window Type="TLBB_ButtonFenYe2" Name="BW_RankingList_CheckBox_Yeqian4">
+          <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,270.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{BWPH_180815_05}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="MouseLButtonDown" Function="BW_RankingList_ChangeTabIndex(3)"/>
+        </Window> -->
+      </Window>
+    <Window Type="DefaultWindow" Name="BW_RankingList_Bk1">
+      <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-64.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,64.000000}}"/>
+      <Window Type="TLBB_MultiColumnList3" Name="BW_RankingList_Title_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}"/>
+        <Property Name="ForceHorzScrollbar" Value="False" />
+        <Property Name="SortSettingEnabled" Value="False" />
+        <Property Name="SelectionMode" Value="RowSingle" />
+        <Property Name="ColumnHeader" Value="text: width:0.15 id:0" />
+        <Property Name="ColumnHeader" Value="text: width:0.20 id:1" />
+        <Property Name="ColumnHeader" Value="text: width:0.20 id:2" />
+        <Property Name="ColumnHeader" Value="text: width:0.15 id:3" />
+        <Property Name="ColumnHeader" Value="text: width:0.15 id:4" />
+        <Property Name="ColumnHeader" Value="text: width:0.15 id:5" />
+
+        <Property Name="ColumnsSizable" Value="False" />
+        <Property Name="ColumnsMovable" Value="False" />
+        <Property Name="ColumnsAdjust" Value="True" />   
+      </Window>
+      <Window Type="DefaultWindow" Name="BW_RankingList_TitleText_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_Title1">
+          <Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="#{BWPH_180815_06}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_Title2">
+          <Property Name="UnifiedSize" Value="{{0.200000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.150000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="#{BWPH_180815_07}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_Title3">
+          <Property Name="UnifiedSize" Value="{{0.200000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="#{BWPH_180815_08}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_Title4">
+          <Property Name="UnifiedSize" Value="{{0.130000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.560000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="#{BWPH_180815_09}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_Title5">
+          <Property Name="UnifiedSize" Value="{{0.130000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.710000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="#{BWPH_180815_10}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_Title6">
+          <Property Name="UnifiedSize" Value="{{0.130000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.860000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="#{BWPH_180815_11}"/>
+        </Window>
+        <!-- <Window Type="TLBB_SimpleText" Name="BW_RankingList_Title7">
+          <Property Name="UnifiedSize" Value="{{0.130000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.870000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="#{BWPH_180815_12}"/>
+        </Window> -->
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="BW_RankingList_List1_FrameBK">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-40.000000}" />
+      </Window>
+      <Window Type="TLBB_AchievementWindow" Name="BW_RankingList_List1_Frame">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-40.000000}" />
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="ElementLClick" Function="BW_RankingList_OnItemClick()"/>
+        <Event Name="EventElementButton1Click" Function="BW_RankingList_OnButton1Click();"/>
+		    <Event Name="EventElementCheckButton1Click" Function="BW_RankingList_OnCheckButton1Click();"/>
+			<Event Name="ElementRClick" Function="BW_RankingList_OnItemRClick();"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="BW_RankingList_MyClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-20.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_MyClient_Rank">
+          <Property Name="UnifiedSize" Value="{{0.150000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="#{BWPH_180815_19}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_MyClient_Name">
+          <Property Name="UnifiedSize" Value="{{0.200000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.150000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="玩家名字六字"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_MyClient_Step">
+          <Property Name="UnifiedSize" Value="{{0.200000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="#{BWPH_180815_14}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_MyClient_Level">
+          <Property Name="UnifiedSize" Value="{{0.130000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.560000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="123"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_MyClient_Menpai">
+          <Property Name="UnifiedSize" Value="{{0.130000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.710000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="峨眉"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BW_RankingList_MyClient_WinNum">
+          <Property Name="UnifiedSize" Value="{{0.130000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.860000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="999"/>
+        </Window>
+        <!-- <Window Type="TLBB_SimpleText" Name="BW_RankingList_MyClient_WinPercent">
+          <Property Name="UnifiedSize" Value="{{0.130000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.870000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="99%"/>
+        </Window> -->
+      </Window>
+    </Window>
+    </Window>
+  </Window>
+</GUILayout>

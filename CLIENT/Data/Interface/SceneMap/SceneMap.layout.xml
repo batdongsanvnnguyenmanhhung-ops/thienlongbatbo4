@@ -1,0 +1,421 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame0" Name="SceneMap_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-215.000000},{1.000000,-88.000000}}" />
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}" />
+        <Property Name="AttachEnabled" Value="False" />
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Event Name="Hidden" Function="SceneMap_OnHidden();" />
+        <Window Type="TLBB_DragTitle" Name="SceneMap_SceneName">
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,4.000000}}" />
+            <Property Name="Font" Value="YouYuan11.25" />
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="ScemeMap_Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}" />
+            <Event Name="Clicked" Function="Helper:GotoHelper('*SceneMap');" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="ScemeMap_CloseButtons">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}" />
+            <Event Name="Clicked" Function="SceneMap_Close();" />
+        </Window>
+        <Window Type="TLBB_SimpleTextFrameLeft" Name="SceneMap_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,18.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,38.000000}}" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Property Name="Text" Value="#{INTERFACE_XML_663}" />
+        </Window>
+        <Window Type="TLBB_SimpleTextFrameRight" Name="SceneMap_Crood">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,155.000000},{0.000000,38.000000}}" />
+        </Window>
+        <Window Type="TLBB_ComboList" Name="sceneMap_ComboList">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.500000,-50.000000},{0.000000,38.000000}}" />
+            <Event Name="ListSelectionAccepted" Function="sceneMap_ComboList_Changed()" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SceneMap_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,18.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{1.000000,-200.000000},{0.000000,38.000000}}" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Property Name="Text" Value="#{INTERFACE_XML_237}" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+        </Window>
+        <Window Type="TLBB_ButtonSub" Name="ScemeMap_ZoomButtons1">
+            <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{1.000000,-215.000000},{0.000000,39.000000}}" />
+            <Event Name="Clicked" Function="SceneMap_ZoomMode( 0 );" />
+        </Window>
+        <Window Type="TLBB_ButtonAdd" Name="ScemeMap_ZoomButtons2">
+            <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{0.000000,39.000000}}" />
+            <Event Name="Clicked" Function="SceneMap_ZoomMode( 1 );" />
+        </Window>
+        <Window Type="TLBB_SceneMap" Name="SceneMap_Board">
+            <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,62.000000}}" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-30.000000},{1.000000,-100.000000}}" />
+            <Property Name="AutoReset" Value="false" />
+            <Property Name="IconImage" Value="type:Icon2 set:UIIcons image:Map_Teammate" />
+            <Property Name="IconImage" Value="type:Icon15 set:UIIcons image:Map_Gurid" />
+            <Property Name="IconImage" Value="type:Icon8 set:UIIcons image:Map_NPC" />
+            <Property Name="IconImage" Value="type:Icon16 set:UIIcons image:Map_Trip" />
+            <Property Name="IconImage" Value="type:Icon17 set:CommonFrame7 image:Phoenix_RedStone" />
+            <Property Name="IconImage" Value="type:Icon18 set:CommonFrame7 image:Phoenix_BlueStone" />
+            <Property Name="IconImage" Value="type:Icon19 set:CommonFrame7 image:Phoenix_BlackStone" />
+            <Property Name="IconImage" Value="type:Icon20 set:CommonFrame7 image:Phoenix_Qi" />
+            <Property Name="IconImage" Value="type:Icon21 set:CommonFrame11 image:Ding_Liao" />
+            <Property Name="IconImage" Value="type:Icon22 set:CommonFrame11 image:Ding_Song" />
+            <Property Name="IconImage" Value="type:Icon23 set:CommonFrame11 image:Ding_Normal" />
+            <Property Name="IconImage" Value="type:Icon24 set:UIIcons image:Map_Union" />
+            <Property Name="IconImage" Value="type:Icon25 set:Button11 image:Fbcc0_1" />
+            <Property Name="IconImage" Value="type:Icon26 set:Button11 image:Fbcc0_2" />
+            <Property Name="IconImage" Value="type:Icon27 set:Button11 image:Fbcc0_3" />
+            <Property Name="IconImage" Value="type:Icon28 set:Button11 image:Fbcc0_4" />
+            <Property Name="IconImage" Value="type:Icon29 set:CommonFrame3 image:MaZei" />
+            <Property Name="IconImage" Value="type:Icon31 set:CommonFrame25 image:EightKing_Ding" />
+            <Property Name="IconImage" Value="type:Icon32 set:CommonFrame25 image:EightKing_Shenyutai_Red_Normal" />
+            <Property Name="IconImage" Value="type:Icon33 set:CommonFrame25 image:EightKing_Shenyutai_End" />
+            <Property Name="IconImage" Value="type:Icon34 set:CommonFrame25 image:EightKing_Shenyutai_Blue_Normal" />
+            <Property Name="IconImage" Value="type:Icon35 set:Ach image:Ach_PVPWDTXTABZZSD" />
+            <Property Name="IconImage" Value="type:Icon36 set:Ach image:Ach_PVPWDTXTABSD" />
+            <Property Name="IconImage" Value="type:Icon37 set:Button11 image:Fbcc0_1" />
+            <Property Name="IconImage" Value="type:Icon38 set:CommonFrame25 image:Yuxueshishi_Zhuluzhangu" />
+            <Property Name="IconImage" Value="type:Icon39 set:Ach2 image:Ach_Frame_7zhounian_y" />
+            <Property Name="IconImage" Value="type:Icon40 set:Ach2 image:Ach_Frame_7zhounian_zj" />
+            <Property Name="IconImage" Value="type:Icon41 set:Ach2 image:Ach_Frame_7zhounian_ll" />
+            <Property Name="IconImage" Value="type:Icon42 set:Ach2 image:Ach_Frame_BOSS_Large" />
+            <Property Name="IconImage" Value="type:Icon43 set:Ach2 image:Ach_Frame_BOSS_Small" />
+            <Property Name="IconImage" Value="type:Icon44 set:CommonFrame25 image:Yuxueshishi_Wuzhen_Baizhan" />
+            <Property Name="IconImage" Value="type:Icon45 set:CommonFrame25 image:Yuxueshishi_Wuzhen_Qianhun" />
+            <Property Name="IconImage" Value="type:Icon46 set:CommonFrame25 image:Yuxueshishi_Wuzhen_Wanxiang" />
+            <Property Name="IconImage" Value="type:Icon47 set:CommonFrame25 image:BangHui_YanHui" />
+            <Property Name="IconImage" Value="type:Icon48 set:CommonFrame25 image:BangHui_JuBaoPen" />
+            <Property Name="IconImage" Value="type:Icon49 set:CommonFrame25 image:BangHui_FeiCuiDui" />
+            <Property Name="IconImage" Value="type:Icon50 set:CommonFrame25 image:BangHui_MaNaoDui" />
+            <Property Name="IconImage" Value="type:Icon51 set:CommonFrame25 image:BangHui_ShuiJingDui" />
+            <Property Name="IconImage" Value="type:Icon52 set:BHJH_Quest1 image:BHJH_Quest_Tab_Helper" />
+            <Property Name="IconImage" Value="type:Icon53 set:BHJH_Quest1 image:BHJH_Quest_Tab_Fish" />
+            <Property Name="IconImage" Value="type:Icon54 set:BHJH_Quest1 image:BHJH_Quest_Tab_Bug" />
+            <Property Name="IconImage" Value="type:Icon55 set:BHJH_Quest1 image:BHJH_Quest_Tab_Gather" />
+            <Property Name="IconImage" Value="type:Icon56 set:BHJH_Quest2 image:BHJH_Quest_Bug_Tips" />
+            <Property Name="IconImage" Value="type:Icon57 set:BHJH_Quest3 image:BHJH_Quest_Thief_Tips" />
+            <Property Name="IconImage" Value="type:Icon58 set:BHJH_Quest3 image:BHJH_Quest_Ore_Tips" />
+            <Property Name="IconImage" Value="type:Icon59 set:BHJH_Quest3 image:BHJH_Quest_Saddle_Tips" />
+            <Property Name="IconImage" Value="type:Icon60 set:BHJH_Quest3 image:BHJH_Quest_Herb_Tips" />
+            <Property Name="IconImage" Value="type:Icon61 set:BHJH_Quest3 image:BHJH_Quest_Wood_Tips" />
+            <Property Name="IconImage" Value="type:Icon62 set:BHJH_Quest3 image:BHJH_Quest_Water_Tips" />
+            <Property Name="IconImage" Value="type:Icon63 set:BHJH_Quest3 image:BHJH_Quest_Helper_Tips" />
+            <Property Name="IconImage" Value="type:Icon64 set:BHJH_Quest3 image:BHJH_Quest_Fish_Tips" />
+            <Property Name="IconImage" Value="type:Icon65 set:TServerUI1 image:Qinglong_Red" />
+            <Property Name="IconImage" Value="type:Icon66 set:TServerUI1 image:Qinglong_Yellow" />
+            <Property Name="IconImage" Value="type:Icon67 set:TServerUI1 image:Qinglong_Blue" />
+            <Property Name="IconImage" Value="type:Icon68 set:TServerUI1 image:Baihu_Red" />
+            <Property Name="IconImage" Value="type:Icon69 set:TServerUI1 image:Baihu_Yellow" />
+            <Property Name="IconImage" Value="type:Icon70 set:TServerUI1 image:Baihu_Blue" />
+            <Property Name="IconImage" Value="type:Icon71 set:TServerUI1 image:Zhuque_Red" />
+            <Property Name="IconImage" Value="type:Icon72 set:TServerUI1 image:Zhuque_Yellow" />
+            <Property Name="IconImage" Value="type:Icon73 set:TServerUI1 image:Zhuque_Blue" />
+            <Property Name="IconImage" Value="type:Icon74 set:TServerUI1 image:Xuanwu_Red" />
+            <Property Name="IconImage" Value="type:Icon75 set:TServerUI1 image:Xuanwu_Yellow" />
+            <Property Name="IconImage" Value="type:Icon76 set:TServerUI1 image:Xuanwu_Blue" />
+            <Property Name="IconImage" Value="type:Icon77 set:TServerUI1 image:Taiji_Red" />
+            <Property Name="IconImage" Value="type:Icon78 set:TServerUI1 image:Taiji_Yellow" />
+            <Property Name="IconImage" Value="type:Icon79 set:TServerUI1 image:Taiji_Blue" />
+            <Property Name="IconImage" Value="type:Icon80 set:TServerUI8 image:Qinglong_DoubleRed" />
+            <Property Name="IconImage" Value="type:Icon81 set:TServerUI8 image:Qinglong_DoubleYellow" />
+            <Property Name="IconImage" Value="type:Icon82 set:TServerUI8 image:Qinglong_DoubleBlue" />
+            <Property Name="IconImage" Value="type:Icon83 set:TServerUI8 image:Baihu_DoubleRed" />
+            <Property Name="IconImage" Value="type:Icon84 set:TServerUI8 image:Baihu_DoubleYellow" />
+            <Property Name="IconImage" Value="type:Icon85 set:TServerUI8 image:Baihu_DoubleBlue" />
+            <Property Name="IconImage" Value="type:Icon86 set:TServerUI8 image:Zhuque_DoubleRed" />
+            <Property Name="IconImage" Value="type:Icon87 set:TServerUI8 image:Zhuque_DoubleYellow" />
+            <Property Name="IconImage" Value="type:Icon88 set:TServerUI8 image:Zhuque_DoubleBlue" />
+            <Property Name="IconImage" Value="type:Icon89 set:TServerUI8 image:Xuanwu_DoubleRed" />
+            <Property Name="IconImage" Value="type:Icon90 set:TServerUI8 image:Xuanwu_DoubleYellow" />
+            <Property Name="IconImage" Value="type:Icon91 set:TServerUI8 image:Xuanwu_DoubleBlue" />
+            <Property Name="IconImage" Value="type:Icon92 set:TServerUI8 image:Taiji_DoubleRed" />
+            <Property Name="IconImage" Value="type:Icon93 set:TServerUI8 image:Taiji_DoubleYellow" />
+            <Property Name="IconImage" Value="type:Icon94 set:TServerUI8 image:Taiji_DoubleBlue" />
+            <Property Name="IconImage" Value="type:Icon95 set:BHSDUI1 image:BHSD_Gold" />
+            <Property Name="IconImage" Value="type:Icon96 set:BHSDUI1 image:BHSD_Silver" />
+            <Property Name="IconImage" Value="type:Icon97 set:BHSDUI1 image:BHSD_Copper" />
+            <Property Name="IconImage" Value="type:Icon98 set:BazhounianUI image:HuaChe1" />
+            <Property Name="IconImage" Value="type:Icon99 set:BazhounianUI image:HuaChe2" />
+            <Property Name="IconImage" Value="type:Icon100 set:BazhounianUI image:HuaChe3" />
+            <Property Name="IconImage" Value="type:Icon101 set:BazhounianUI image:Longzhou" />
+            <Property Name="IconImage" Value="type:Icon102 set:CommonFrame25 image:TAB_rose" />
+            <Property Name="IconImage" Value="type:Icon103 set:MiniMap_Icon7 image:Gold" />
+            <Property Name="IconImage" Value="type:Icon104 set:MiniMap_Icon7 image:Silver" />
+            <Property Name="IconImage" Value="type:Icon105 set:UIIcons image:LeaderOpening" />
+            <Property Name="IconImage" Value="type:Icon106 set:UIIcons image:MemberOpening" />
+            <Property Name="IconImage" Value="type:Icon107 set:Union1 image:Union_LeaderIcon_S" />
+            <Property Name="IconImage" Value="type:Icon108 set:Union1 image:Union_MemberIcon_S" />
+            <Property Name="IconImage" Value="type:Icon109 set:UIIcons image:Map_OtherPlayer" />
+            <Property Name="IconImage" Value="type:Icon110 set:BazhounianUI image:Milu_Hover" />
+            <Property Name="IconImage" Value="type:Icon111 set:BazhounianUI image:Milu_Normal" />
+            <Property Name="IconImage" Value="type:Icon112 set:BazhounianUI image:Milu_Pushed" />
+            <Property Name="IconImage" Value="type:Icon113 set:T3Basice image:Jinpai" />
+            <Property Name="IconImage" Value="type:Icon114 set:T3Basice image:Yinpai" />
+            <Property Name="IconImage" Value="type:Icon115 set:BazhounianUI image:Qiyu_caishen" />
+            <Property Name="IconImage" Value="type:Icon116 set:BazhounianUI image:Qiyu_baitu" />
+            <Property Name="IconImage" Value="type:Icon117 set:BazhounianUI image:Qiyu_wuniang" />
+            <Property Name="IconImage" Value="type:Icon118 set:BazhounianUI image:Qiyu_xigua" />
+            <Property Name="IconImage" Value="type:Icon119 set:BazhounianUI image:HuaChe4" />
+            <Property Name="IconImage" Value="type:Icon120 set:UIIcons1 image:Xiaoxiao_1" />
+            <Property Name="IconImage" Value="type:Icon121 set:UIIcons1 image:Xiaoxiao_2" />
+            <Property Name="IconImage" Value="type:Icon122 set:BazhounianUI image:Nianshou" />
+            <Property Name="IconImage" Value="type:Icon123 set:BazhounianUI image:Canzhuo1" />
+            <Property Name="IconImage" Value="type:Icon124 set:BazhounianUI image:Canzhuo2" />
+            <Property Name="IconImage" Value="type:Icon125 set:BazhounianUI image:Anniversary12_HuaChe" />
+            <Property Name="IconImage" Value="type:Icon126 set:CommonFrame37 image:RuiShou" />
+            <Property Name="IconImage" Value="type:Icon127 set:BazhounianUI image:HuaChe13_THYL" />
+            <Property Name="IconImage" Value="type:Icon128 set:T3ZhengBaSai4 image:FlagFeng" />
+            <Property Name="IconImage" Value="type:Icon129 set:T3ZhengBaSai4 image:FlagLong" />
+            <Property Name="IconImage" Value="type:Icon130 set:T3ZhengBaSai4 image:FlagShi" />
+            <Property Name="IconImage" Value="type:Icon131 set:T3ZhengBaSai4 image:FlagSong" />
+            <Property Name="IconImage" Value="type:Icon132 set:T3ZhengBaSai4 image:FlagUnNamed" />
+            <Property Name="IconImage" Value="type:Icon133 set:T3ZhengBaSai4 image:ReviveFeng" />
+            <Property Name="IconImage" Value="type:Icon134 set:T3ZhengBaSai4 image:ReviveLocked" />
+            <Property Name="IconImage" Value="type:Icon135 set:T3ZhengBaSai4 image:ReviveLong" />
+            <Property Name="IconImage" Value="type:Icon136 set:T3ZhengBaSai4 image:ReviveShi" />
+            <Property Name="IconImage" Value="type:Icon137 set:T3ZhengBaSai4 image:ReviveUnNamed" />
+            <Property Name="IconImage" Value="type:Icon138 set:T3ZhengBaSai4 image:ReviveSong" />
+            <Property Name="IconImage" Value="type:Icon139 set:T3ZhengBaSai4 image:ShangJiang" />
+            <Property Name="IconImage" Value="type:Icon140 set:T3ZhengBaSai4 image:ZhongJiang" />
+            <Property Name="IconImage" Value="type:Icon141 set:T3ZhengBaSai4 image:ShaoJiang" />
+            <Property Name="IconImage" Value="type:Icon142 set:T3ZhengBaSai4 image:Vehicle" />
+            <Property Name="IconImage" Value="type:Icon143 set:T3Basice image:Jinpai" />
+            <Property Name="IconImage" Value="type:Icon144 set:T3Basice image:Yinpai" />
+            <Property Name="IconImage" Value="type:Icon145 set:T3ZhengBaSai4 image:FlagLocked" />
+            <Property Name="IconImage" Value="type:Icon150 set:BazhounianUI image:Anniversary14_HuaChe" />
+            <Property Name="IconImage" Value="type:Icon151 set:T3JinLingGuanZhan image:GuanZhan_Dot_Red" />
+            <Property Name="IconImage" Value="type:Icon152 set:T3JinLingGuanZhan image:GuanZhan_Dot_Green" />
+            <Property Name="IconImage" Value="type:Icon153 set:T3JinLingGuanZhan image:GuanZhan_Dot_Blue" />
+            <Property Name="IconImage" Value="type:Icon154 set:MapIcons image:Icon154" />
+            <Property Name="IconImage" Value="type:Icon155 set:MapIcons image:Icon155" />
+            <Property Name="IconImage" Value="type:Icon156 set:MapIcons image:Icon156" />
+            <Property Name="IconImage" Value="type:Icon157 set:MapIcons image:Icon157" />
+            <Property Name="IconImage" Value="type:Icon158 set:MapIcons image:Icon158" />
+            <Property Name="IconImage" Value="type:Icon159 set:MapIcons image:Icon159" />
+            <Property Name="IconImage" Value="type:Icon160 set:MapIcons image:Icon160" />
+            <Property Name="IconImage" Value="type:Icon161 set:XiaKeXing01 image:XiaKeXing01_MiniMap1" />
+            <Property Name="IconImage" Value="type:Icon162 set:XiaKeXing01 image:XiaKeXing01_MiniMap2" />
+            <Property Name="IconImage" Value="type:Icon163 set:XiaKeXing01 image:XiaKeXing01_MiniMap3" />
+            <Property Name="IconImage" Value="type:Icon164 set:BazhounianUI image:HuaChe5" />
+            <Property Name="IconImage" Value="type:Icon165 set:SongliaoKuafu image:Song_Normal" />
+            <Property Name="IconImage" Value="type:Icon166 set:SongliaoKuafu image:Liao_Normal" />
+            <Property Name="IconImage" Value="type:Icon167 set:SongliaoKuafu image:QingLong_Normal" />
+            <Property Name="IconImage" Value="type:Icon168 set:SongliaoKuafu image:BaiHu_Normal" />
+            <Property Name="IconImage" Value="type:Icon169 set:SongliaoKuafu image:ZhuQue_Normal" />
+            <Property Name="IconImage" Value="type:Icon170 set:SongliaoKuafu image:XuanWu_Normal" />
+            <Property Name="IconImage" Value="type:Icon171 set:Anniversary2022_PandaFeed image:FeedPanda_SceneMap" />
+            <Property Name="IconImage" Value="type:Icon172 set:MiniMap_Icon20 image:Xianglan" />
+            <Property Name="IconImage" Value="type:Icon173 set:MiniMap_Icon20 image:Yinjin" />
+            <Property Name="IconImage" Value="type:Icon174 set:MiniMap_Icon20 image:Fengwei" />
+            <Property Name="IconImage" Value="type:Icon175 set:MapIcons image:Icon165" />
+            <Property Name="IconImage" Value="type:Icon176 set:MapIcons image:Icon166" />
+            <Property Name="IconImage" Value="type:Icon177 set:MiniMap_Icon20 image:huachexunyou" />
+            <Property Name="IconImage" Value="type:Icon178 set:Tianjiangfuyuan01 image:Box_Gold" />
+            <Property Name="IconImage" Value="type:Icon179 set:Tianjiangfuyuan01 image:Box_Silver" />
+            <Property Name="IconImage" Value="type:Icon180 set:Tianjiangfuyuan01 image:Box_Brass" />
+            <Property Name="IconImage" Value="type:Icon181 set:Tianjiangfuyuan01 image:XiaoXiaKe" />
+            <Property Name="IconImage" Value="type:Icon182 set:CampPVP2023_2 image:CampPVP2023_TabMap" />
+            <Property Name="IconImage" Value="type:Icon183 set:MiniMap_Icon21 image:TTT_AXl" />
+            <Property Name="IconImage" Value="type:Icon184 set:MiniMap_Icon21 image:TTT_DBX" />
+            <Property Name="IconImage" Value="type:Icon185 set:MiniMap_Icon21 image:TTT_XBX" />
+            <Property Name="IconImage" Value="type:Icon186 set:CampPVP2023_2 image:CampPVP2023_TabMap_Black" />
+            <Property Name="IconImage" Value="type:Icon187 set:CampPVP2023_2 image:CampPVP2023_TabMap_White" />
+            <Property Name="IconImage" Value="type:Icon188 set:CampPVP2023_2 image:CampPVP2023_TabMap_Wait" />
+            <Property Name="IconImage" Value="type:Icon189 set:MapIcons image:icon167" />
+            <Property Name="IconImage" Value="type:Icon190 set:MapIcons image:icon167" />
+            <Property Name="IconImage" Value="type:Icon191 set:MapIcons image:icon167" />
+            <Property Name="IconImage" Value="type:Icon192 set:MiniMap_Icon21 image:TJZF_DJT" />
+            <Property Name="IconImage" Value="type:Icon193 set:MiniMap_Icon21 image:TJZF_DJTH" />
+            <Property Name="IconImage" Value="type:Icon194 set:MiniMap_Icon21 image:TJZF_QSH" />
+            <Property Name="IconImage" Value="type:Icon195 set:MiniMap_Icon21 image:TJZF_XJT" />
+            <Property Name="IconImage" Value="type:Icon196 set:MiniMap_Icon21 image:TJZF_XJTH" />
+            <Property Name="IconImage" Value="type:Icon197 set:MiniMap_Icon21 image:TJZF_JJ" />
+            <Property Name="IconImage" Value="type:Icon198 set:MiniMap_Icon21 image:ShaoLin" />
+            <Property Name="IconImage" Value="type:Icon199 set:MiniMap_Icon21 image:MingJiao" />
+            <Property Name="IconImage" Value="type:Icon200 set:MiniMap_Icon21 image:GaiBang" />
+            <Property Name="IconImage" Value="type:Icon201 set:MiniMap_Icon21 image:WuDang" />
+            <Property Name="IconImage" Value="type:Icon202 set:MiniMap_Icon21 image:EMei" />
+            <Property Name="IconImage" Value="type:Icon203 set:MiniMap_Icon21 image:XingXiu" />
+            <Property Name="IconImage" Value="type:Icon204 set:MiniMap_Icon21 image:TianLong" />
+            <Property Name="IconImage" Value="type:Icon205 set:MiniMap_Icon21 image:TianShan" />
+            <Property Name="IconImage" Value="type:Icon206 set:MiniMap_Icon21 image:XiaoYao" />
+            <Property Name="IconImage" Value="type:Icon207 set:MiniMap_Icon21 image:MuRong" />
+            <Property Name="IconImage" Value="type:Icon208 set:MiniMap_Icon21 image:TangMen" />
+            <Property Name="IconImage" Value="type:Icon209 set:MiniMap_Icon21 image:GuiGu" />
+            <Property Name="IconImage" Value="type:Icon210 set:MiniMap_Icon21 image:TaoHuaDao" />
+            <Property Name="IconImage" Value="type:Icon211 set:MiniMap_Icon21 image:JueQingGu" />
+            <Property Name="IconImage" Value="type:Icon212 set:MiniMap_Icon20 image:2024huache" />
+            <Property Name="IconImage" Value="type:Icon213 set:ShijieBoss image:ShijieBoss_MRF" />
+            <Property Name="IconImage" Value="type:Icon214 set:ShijieBoss image:ShijieBoss_BBT" />
+            <Property Name="IconImage" Value="type:Icon215 set:ShijieBoss image:ShijieBoss_DBC" />
+            <Property Name="IconImage" Value="type:Icon216 set:ShijieBoss image:ShijieBoss_FBE" />
+            <Property Name="IconImage" Value="type:Icon217 set:ShijieBoss image:ShijieBoss_GYQ" />
+            <Property Name="IconImage" Value="type:Icon218 set:MapIcons image:Icon218" />
+            <Property Name="IconImage" Value="type:Icon219 set:MapIcons image:Icon219" />
+            <Property Name="IconImage" Value="type:Icon220 set:MapIcons image:Icon220" />
+            <Property Name="IconImage" Value="type:Icon221 set:MapIcons image:Icon221" />
+            <Property Name="IconImage" Value="type:Icon222 set:MapIcons image:Icon222" />
+            <Property Name="IconImage" Value="type:Icon223 set:DaHua_PvE image:DaHua_PvEniu2" />
+            <Property Name="IconImage" Value="type:Icon224 set:DaHua_PvE image:DaHua_PvEhou2" />
+            <Property Name="IconImage" Value="type:Icon225 set:DaHua_PvE image:DaHua_PvEshen2" />
+            <Property Name="IconImage" Value="type:Icon226 set:DaHua_PvE image:DaHua_PvEniu3" />
+            <Property Name="IconImage" Value="type:Icon227 set:DaHua_PvE image:DaHua_PvE_NvYao" />
+            <Property Name="IconImage" Value="type:Icon228 set:DaHua_PvE image:DaHua_PvEshen3" />
+            <Property Name="IconImage" Value="type:Icon229 set:MapIcons image:Icon229" />
+            <Property Name="IconImage" Value="type:Icon230 set:CJ_Boss image:CJ_Box" />
+            <Property Name="IconImage" Value="type:Icon231 set:MiniMap_Icon21 image:ErenGu" />
+            <Property Name="IconImage" Value="type:Icon232 set:CJ_Boss image:CJ_Box" />
+            <Property Name="IconImage" Value="type:Icon233 set:CJ_Mask image:CJ_Mask" />
+            <Property Name="IconImage" Value="type:Icon234 set:CJ_Boss image:CJ_Boss_FWCZ" />
+            <Property Name="IconImage" Value="type:Icon235 set:CJ_Boss image:CJ_Boss_HLLW" />
+            <Property Name="IconImage" Value="type:Icon236 set:CJ_Boss image:CJ_Boss_HTSJ" />
+            <Property Name="IconImage" Value="type:Icon237 set:CJ_Boss image:CJ_Boss_SYSR" />
+            <Property Name="IconImage" Value="type:Icon238 set:CJ_Boss image:CJ_Boss_XFWT" />
+            <Property Name="IconImage" Value="type:Icon239 set:CJ_Boss image:CJ_Box_1" />
+            <Property Name="IconImage" Value="type:Icon240 set:Frozen_PVP image:Frozen_PVPBig" />
+            <Property Name="IconImage" Value="type:Icon241 set:Frozen_PVP image:Frozen_PVPDSmall" />
+            <Property Name="IconImage" Value="type:Icon242 set:Frozen_PVP image:Frozen_PVPAirdrop" />
+            <Property Name="IconImage" Value="type:Icon243 set:Frozen_PVP image:Frozen_PVPMaps" />
+            <Property Name="IconImage" Value="type:Icon244 set:Frozen_PVP image:Frozen_PVPAirdropPre" />
+            <Property Name="IconImage" Value="type:Icon245 set:Frozen_GeCao image:Frozen_GeCao_BingJing0" />
+            <Property Name="IconImage" Value="type:Icon246 set:Frozen_GeCao image:Frozen_GeCao_BingJingRed" />
+            <Property Name="IconImage" Value="type:Icon247 set:Frozen_GeCao image:Frozen_GeCao_BingJingYellow" />
+            <Property Name="IconImage" Value="type:Icon248 set:Frozen_GeCao image:Frozen_GeCao_BingJingBlue" />
+            <Property Name="IconImage" Value="type:Icon249 set:Frozen_GeCao image:Frozen_GeCao_BingJingGreen" />
+            <Property Name="IconImage" Value="type:Icon250 set:Frozen_GeCao image:Frozen_GeCao_BingJingPurple" />
+            <Property Name="IconImage" Value="type:Icon251 set:Frozen_PVP image:Frozen_PVPAirdropSmall" />
+            <Property Name="IconImage" Value="type:Icon252 set:Frozen_PVP image:Frozen_PVPAirdropSmallPre" />
+            <Property Name="IconImage" Value="type:Icon253 set:Frozen_PVP image:Frozen_PVPTiger" />
+            <Property Name="AnimateImage" Value="type:Animate8 animate:Minimap_Direction2" />
+            <Property Name="AnimateImage" Value="type:Animate9 animate:Minimap_Direction" />
+            <Property Name="AnimateImage" Value="type:Animate10 animate:Minimap_arrow" />
+            <Property Name="AnimateImage" Value="type:Animate16 animate:Minimap_Direction2" />
+            <Property Name="FlashAnimateImage" Value="type:FlashAnimateImage8 animate:ActiveFlash" />
+            <Property Name="FlashAnimateImage" Value="type:FlashAnimateImage16 animate:ActiveFlash" />
+            <Property Name="FlashAnimateImage" Value="type:FlashAnimateImage146 animate:ActiveFlash" />
+            <Property Name="BlueCircleImage" Value="type:0 index:0 splitValue:256 set:CJ_Hit512x512 image:CJ_Hit512x512" />
+            <Property Name="BlueCircleImage" Value="type:0 index:1 splitValue:128 set:CJ_Hit256x256 image:CJ_Hit256x256" />
+            <Property Name="BlueCircleImage" Value="type:0 index:2 splitValue:64 set:CJ_Hit128x128 image:CJ_Hit128x128" />
+            <Property Name="BlueCircleImage" Value="type:0 index:3 splitValue:32 set:CJ_Hit64x64 image:CJ_Hit64x64" />
+            <Property Name="BlueCircleImage" Value="type:0 index:4 splitValue:-1 set:CJ_Hit32x32 image:CJ_Hit32x32" />
+            <Property Name="IconImage" Value="type:Icon254 set:Frozen_BXJR image:Frozen_BXJRSD" />
+            <Property Name="IconImage" Value="type:Icon255 set:Frozen_BXJR image:Frozen_BXJRYD" />
+            <Property Name="IconImage" Value="type:Icon256 set:CommonFrame39 image:NewFanzei" />
+            <Property Name="IconImage" Value="type:Icon257 set:CommonFrame39 image:NewXiaoxiao" />
+            <Property Name="IconImage" Value="type:Icon258 set:MiniMap_Icon21 image:XiaKeTL_Boss1" />
+            <Property Name="IconImage" Value="type:Icon259 set:MiniMap_Icon21 image:XiaKeTL_Boss2" />
+            <Property Name="IconImage" Value="type:Icon260 set:MiniMap_Icon20 image:Xianglan" />
+            <Property Name="IconImage" Value="type:Icon261 set:MiniMap_Icon20 image:2025huache" />
+            <Property Name="IconImage" Value="type:Icon262 set:WarMarker image:WarMarker_Tuan_JinGong_MapIcon" />
+            <Property Name="IconImage" Value="type:Icon263 set:WarMarker image:WarMarker_Tuan_FangShou_MapIcon" />
+            <Property Name="IconImage" Value="type:Icon264 set:WarMarker image:WarMarker_Tuan_JiHe_MapIcon" />
+            <Property Name="IconImage" Value="type:Icon265 set:WarMarker image:WarMarker_Tuan_CheLi_MapIcon" />
+            <Property Name="IconImage" Value="type:Icon266 set:WarMarker image:WarMarker_Bang_JinGong_MapIcon" />
+            <Property Name="IconImage" Value="type:Icon267 set:WarMarker image:WarMarker_Bang_FangShou_MapIcon" />
+            <Property Name="IconImage" Value="type:Icon268 set:WarMarker image:WarMarker_Bang_JiHe_MapIcon" />
+            <Property Name="IconImage" Value="type:Icon269 set:WarMarker image:WarMarker_Bang_CheLi_MapIcon" />
+            <Property Name="IconImage" Value="type:Icon270 set:TianShiDiLi image:LongJuanFeng_1" />
+            <Property Name="IconImage" Value="type:Icon271 set:TianShiDiLi image:LongJuanFeng_2" />
+            <Property Name="IconImage" Value="type:Icon272 set:TianShiDiLi image:LongJuanFeng_3" />
+            <Property Name="IconImage" Value="type:Icon273 set:TianShiDiLi image:LongJuanFeng_1" />
+            <Property Name="IconImage" Value="type:Icon274 set:TianShiDiLi image:LuoShi" />
+            <Property Name="IconImage" Value="type:Icon275 set:TianShiDiLi image:BingBao" />
+            <Property Name="IconImage" Value="type:Icon276 set:TianShiDiLi image:LongJuanFeng_1" />
+            <Property Name="IconImage" Value="type:Icon277 set:TianShiDiLi image:LvLong" />
+            <Property Name="IconImage" Value="type:Icon286 set:Frozen_PVP image:Frozen_PVPSZ" />
+            <Property Name="IconImage" Value="type:Icon287 set:Frozen_PVP image:Frozen_PVPSZYG" />
+            <Property Name="IconImage" Value="type:Icon288 set:MapIcons image:Icon286" />
+            <Property Name="BlueCircleImage" Value="type:1 index:0 splitValue:256 set:CJ_Warn512x512 image:CJ_Warn512x512" />
+            <Property Name="BlueCircleImage" Value="type:1 index:1 splitValue:128 set:CJ_Warn256x256 image:CJ_Warn256x256" />
+            <Property Name="BlueCircleImage" Value="type:1 index:2 splitValue:64 set:CJ_Warn128x128 image:CJ_Warn128x128" />
+            <Property Name="BlueCircleImage" Value="type:1 index:3 splitValue:32 set:CJ_Warn64x64 image:CJ_Warn64x64" />
+            <Property Name="BlueCircleImage" Value="type:1 index:4 splitValue:-1 set:CJ_Warn32x32 image:CJ_Warn32x32" />
+            <Property Name="MouseHollow" Value="false" />
+            <Event Name="MouseMove" Function="SceneMap_UpdateInfo();" />
+            <Event Name="MouseEnter" Function="SceneMap_UpdateInfo();" />
+            <Event Name="MouseLeave" Function="SceneMap_UpdateInfo();" />
+            <Event Name="MouseRButtonDownCtrl" Function="SceneMap_GM_GotoPos();" />
+            <Event Name="MouseLButtonClick" Function="SceneMap_GotoDirectly();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="SceneMap_Move">
+            <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,100.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{1.000000,-155.000000}}" />
+            <Property Name="AlwaysOnTop" Value="True" />
+            <Window Type="TLBB_ButtonNULL" Name="SceneMap_MoveUp">
+                <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,33.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,33.000000},{0.000000,0.000000}}" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_751}" />
+                <Property Name="PushedImage" Value="set:Buttons image:SceneMap_Up_Pushed" />
+                <Property Name="NormalImage" Value="set:Buttons image:SceneMap_Up_Normal" />
+                <Property Name="HoverImage" Value="set:Buttons image:SceneMap_Up_Hover" />
+                <Event Name="MouseLButtonDown" Function="SceneMap_Board:DoScroll(1);" />
+                <Event Name="MouseButtonUp" Function="SceneMap_Board:DoScroll(0);" />
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="SceneMap_MoveDown">
+                <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,33.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,33.000000},{0.000000,66.000000}}" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_753}" />
+                <Property Name="PushedImage" Value="set:Buttons image:SceneMap_Down_Pushed" />
+                <Property Name="NormalImage" Value="set:Buttons image:SceneMap_Down_Normal" />
+                <Property Name="HoverImage" Value="set:Buttons image:SceneMap_Down_Hover" />
+                <Event Name="MouseLButtonDown" Function="SceneMap_Board:DoScroll(2);" />
+                <Event Name="MouseButtonUp" Function="SceneMap_Board:DoScroll(0);" />
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="SceneMap_MoveL">
+                <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,33.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,33.000000}}" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_755}" />
+                <Property Name="PushedImage" Value="set:Buttons image:SceneMap_Left_Pushed" />
+                <Property Name="NormalImage" Value="set:Buttons image:SceneMap_Left_Normal" />
+                <Property Name="HoverImage" Value="set:Buttons image:SceneMap_Left_Hover" />
+                <Event Name="MouseLButtonDown" Function="SceneMap_Board:DoScroll(3);" />
+                <Event Name="MouseButtonUp" Function="SceneMap_Board:DoScroll(0);" />
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="SceneMap_MoveR">
+                <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,33.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,33.000000}}" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_754}" />
+                <Property Name="PushedImage" Value="set:Buttons image:SceneMap_Right_Pushed" />
+                <Property Name="NormalImage" Value="set:Buttons image:SceneMap_Right_Normal" />
+                <Property Name="HoverImage" Value="set:Buttons image:SceneMap_Right_Hover" />
+                <Event Name="MouseLButtonDown" Function="SceneMap_Board:DoScroll(4);" />
+                <Event Name="MouseButtonUp" Function="SceneMap_Board:DoScroll(0);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SceneMap_Text3">
+            <Property Name="UnifiedSize" Value="{{0.000000,538.000000},{0.000000,20.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-38.000000}}" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Property Name="Text" Value="#{KCJXL_130417_1}" />
+            <Property Name="HorzFormatting" Value="WordWrapCentred" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="sceneMap_LargeMap">
+            <Property Name="UnifiedSize" Value="{{0.000000,182.000000},{0.000000,20.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{1.000000,-350.000000},{1.000000,-38.000000}}" />
+            <Property Name="Tooltip" Value="#{DTQH_090305_4} " />
+            <Property Name="Text" Value="#{DTQH_090305_2}" />
+            <Event Name="Clicked" Function="sceneMap_LargeMap_Clicked();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="sceneMap_back">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,20.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{1.000000,-165.000000},{1.000000,-38.000000}}" />
+            <Property Name="Tooltip" Value="#{SJXL_120423_14}" />
+            <Property Name="Text" Value="#{SJXL_120423_14}" />
+            <Event Name="Clicked" Function="SceneMap_Show_CurrentScene();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="sceneMap_Zongmen">
+            <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,20.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{1.000000,-435.000000},{1.000000,-38.000000}}" />
+            <Property Name="Tooltip" Value="" />
+            <Property Name="Text" Value="#{ZMCJ_230719_15}" />
+            <Event Name="Clicked" Function="" />
+        </Window>
+    </Window>
+</GUILayout>

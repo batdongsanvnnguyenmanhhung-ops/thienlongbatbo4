@@ -1,0 +1,103 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="BieYeRankingList_SetPrize_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,572.000000},{0.000000,316.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.366211,-49.000061},{0.120000,50.840004}}"/>
+		<Event Name="Hidden" Function="BieYeRankingList_SetPrize_OnHide()"/>
+        <Window Type="TLBB_DragTitle" Name="BieYeRankingList_SetPrize_PageHeader_Name">
+			<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+            <Property Name="Text" Value="#{BYRACE_170214_132}" />
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="DragTarget" Value="BieYeRankingList_SetPrize_Frame" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="BieYeRankingList_SetPrize_Button_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+			<Event Name="Clicked" Function="BieYeRankingList_SetPrize_OnClose()" />
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeRankingList_SetPrize_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="BieYeRankingList_SetPrize_Desc_Frame">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-150.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="BieYeRankingList_SetPrize_Desc_Text">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-28.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,18.000061},{0.000000,-0.839996}}"/>
+                  <Property Name="Text" Value="#{BYRACE_170214_133}"/>
+                  <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="BieYeRankingList_SetPrize_MainBK">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,80.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-150.000000}}"/>
+              <Window Type="TLBB_EditBoxNormal" Name="BieYeRankingList_SetPrize_Num">
+                <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,110.00000},{0.000000,25.0000}}"/>
+                <Property Name="MaxTextLength" Value="4" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+				<Event Name="TextChanged" Function="BieYeRankingList_SetPrize_OnNumChanged()"/>
+              </Window>
+              <Window Type="TLBB_ButtonAdd" Name="BieYeRankingList_SetPrize_Addition_Button">
+                <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,220.00000},{0.00000,28.0000}}"/>
+				<Event Name="Clicked" Function="BieYeRankingList_SetPrize_OnAdd()" />
+              </Window>
+              <Window Type="TLBB_ButtonSub" Name="BieYeRankingList_SetPrize_Decrease_Button">
+                <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,237.00000},{0.00000,28.0000}}"/>
+				<Event Name="Clicked" Function="BieYeRankingList_SetPrize_OnDec()" />
+              </Window>
+            </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeRankingList_SetPrize_Money_Text">
+				<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-70.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Property Name="Text" Value="#{BYRACE_170214_134}" />
+            <Property Name="HorzFormatting" Value="LeftAligned" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Window Type="TLBB_Money" Name="BieYeRankingList_SetPrize_DemandMoney">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MoneyNumber" Value="0" />
+              <Property Name="HorzFormatting" Value="RightAligned" />
+
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeRankingList_SetPrize_SelfMoney_Text">
+				<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-45.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Property Name="Text" Value="#{BYRACE_170214_135}" />
+            <Property Name="HorzFormatting" Value="LeftAligned" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Window Type="TLBB_Money" Name="BieYeRankingList_SetPrize_SelfMoney">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned" />
+              <Property Name="MoneyNumber" Value="0" />
+
+            </Window>
+          </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="BieYeRankingList_SetPrize_Blank">
+				<Property Name="UnifiedSize" Value="{{1.000000,-125.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="BieYeRankingList_SetPrize_Accept">
+				<Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-123.000000},{1.000000,-20.000000}}"/>
+                <Property Name="Text" Value="#{BYRACE_170214_145}" />
+				<Event Name="Clicked" Function="BieYeRankingList_SetPrize_OnOk()" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="BieYeRankingList_SetPrize_Cancel">
+				<Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{1.000000,-20.000000}}"/>
+                <Property Name="Text" Value="#{BYRACE_170214_35}" />
+				<Event Name="Clicked" Function="BieYeRankingList_SetPrize_OnClose()" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

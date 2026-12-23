@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="YuanbaoExchange_Frame">
+        <Property Name="UnifiedPosition" Value="{{0.5,-200},{0.15,0}}" />
+        <Property Name="AbsoluteSize" Value="w:400 h:360" />
+        <Window Type="TLBB_DragTitle" Name="YuanbaoExchange_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:45.000000 y:1.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-90.000000},{0.000000,20.000000}}" />
+            <Property Name="DragTarget" Value="YuanbaoExchange_Frame" />
+            <Property Name="Text" Value="#{INTERFACE_XML_84}" />
+            <Property Name="Font" Value="YouYuan11.25" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="YuanbaoExchange_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,4.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*YuanbaoExchange&quot;);" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="YuanbaoExchange_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,4.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="YuanbaoExchange_Cancel_Clicked();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="YuanbaoExchange_Function_Frame">
+            <Property Name="AbsolutePosition" Value="x:7.000000 y:36.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-45.000000}}" />
+            <Window Type="TLBB_SimpleText" Name="YuanbaoExchange_Text2">
+                <Property Name="Text" Value="#{INTERFACE_XML_527}" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="AbsolutePosition" Value="x:10 y:90" />
+                <Property Name="AbsoluteSize" Value="w:367 h:26" />
+            </Window>
+            <Window Type="TLBB_EditBoxNormal" Name="YuanbaoExchange_Moral_Value">
+                <Property Name="MaxTextLength" Value="6" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+                <Event Name="TextChanged" Function="YuanbaoExchange_Count_Change();" />
+                <Property Name="AbsolutePosition" Value="x:10 y:122" />
+                <Property Name="AbsoluteSize" Value="w:267 h:28" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="YuanbaoExchange_Max">
+                <Property Name="Text" Value="#{INTERFACE_XML_903}" />
+                <Event Name="Clicked" Function="YuanbaoExchange_Max_Clicked();" />
+                <Property Name="AbsolutePosition" Value="x:287 y:122" />
+                <Property Name="AbsoluteSize" Value="w:80 h:28" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="YuanbaoExchange_Text3">
+                <Property Name="Text" Value="#{INTERFACE_XML_790}" />
+                <Property Name="HorzFormatting" Value="LeftAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="AbsolutePosition" Value="x:10 y:160" />
+                <Property Name="AbsoluteSize" Value="w:367 h:24" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="YuanbaoExchange_Text1">
+                <Property Name="Text" Value="#{INTERFACE_XML_474}" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="VertFormatting" Value="TopAligned" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="AbsolutePosition" Value="x:10 y:192" />
+                <Property Name="AbsoluteSize" Value="w:367 h:64" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="YuanbaoExchange_Text4">
+                <Property Name="Text" Value="#{INTERFACE_XML_961}" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="VertFormatting" Value="TopAligned" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="AbsolutePosition" Value="x:10 y:6" />
+                <Property Name="AbsoluteSize" Value="w:367 h:78" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="YuanbaoExchange_Blank">
+                <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{1.000000,-20.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-160.000000},{0.000000,20.000000}}" />
+                <Property Name="Visible" Value="False" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="YuanbaoExchange_OK">
+                <Property Name="Text" Value="#{INTERFACE_XML_258}" />
+                <Event Name="Clicked" Function="YuanbaoExchange_OK_Clicked();" />
+                <Property Name="AbsolutePosition" Value="x:167 y:277" />
+                <Property Name="AbsoluteSize" Value="w:96 h:28" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="YuanbaoExchange_Cancel">
+                <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+                <Event Name="Clicked" Function="YuanbaoExchange_Cancel_Clicked();" />
+                <Property Name="AbsolutePosition" Value="x:277 y:277" />
+                <Property Name="AbsoluteSize" Value="w:90 h:28" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="YuanbaoExchange_ChongZhi">
+                <Property Name="Text" Value="#{DHYB_180524_43}" />
+                <Event Name="Clicked" Function="YuanbaoExchange_ChongZhi_Clicked();" />
+                <Property Name="AbsolutePosition" Value="x:10 y:277" />
+                <Property Name="AbsoluteSize" Value="w:90 h:28" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

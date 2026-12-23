@@ -1,0 +1,1085 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="FengmingShop_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,698.000000},{0.0000000,472.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-349.000000},{0.500000,-226.000000}}"/>
+    <Event Name="Hidden" Function="FengmingShop_Close();" />
+    <Window Type="TLBB_DragTitle" Name="FengmingShop_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{FMSD_220705_13}" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="FengmingShop_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="FengmingShop_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Event Name="Clicked" Function="FengmingShop_OnHiden();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="FengmingShop_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-38.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,29.000000}}"/>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="FengmingShop_InfoBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,2.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_SimpleText" Name="FengmingShop_Info">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-6.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Text" Value="#{FMSD_220705_14}" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCheckForRMBShop" Name="FengmingShop_But1">
+        <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,64.000000}}"/>
+        <Property Name="Text" Value="#{FMSD_220705_15}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="Clicked" Function="FengmingShop_ChangeShowTab(0);"/>
+      </Window>
+      <Window Type="TLBB_ButtonCheckForRMBShop" Name="FengmingShop_But2">
+        <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,137.000000},{0.000000,64.000000}}"/>
+        <Property Name="Text" Value="#{FMSD_220705_16}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="Clicked" Function="FengmingShop_ChangeShowTab(1);"/>
+      </Window>
+      <Window Type="TLBB_ButtonCheckForRMBShop" Name="FengmingShop_But3">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,267.000000},{0.000000,64.000000}}"/>
+        <Property Name="Text" Value="#{FMSD_220705_17}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="Clicked" Function="FengmingShop_ChangeShowTab(2);"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="FengmingShop_ItemClient">
+        <Property Name="UnifiedSize" Value="{{0.000000,678.000000},{0.000000,310.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,86.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="DefaultWindow" Name="FengmingShop_ItemList">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MultiColumn" Value="1"/>
+          <Property Name="VScrollMode" Value="Hide"/>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item1Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item1BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item1">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(1);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item1_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item1_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item1_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item1Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item1Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item1Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item1Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item2Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,226.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item2BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item2">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(2);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item2_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item2_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item2_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item2Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item2Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item2Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Week"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item2Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item3Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,452.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item3BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item3">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(3);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item3_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item3_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item3_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item3Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item3Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item3Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item3Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item4Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,62.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item4BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item4">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(4);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item4_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item4_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item4_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item4Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item4Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item4Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item4Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item5Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item5BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item5">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(5);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item5_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item5_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item5_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item5Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item5Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item5Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item5Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item6Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,452.000000},{0.000000,62.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item6BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item6">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(6);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item6_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item6_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item6_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item6Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item6Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item6Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item6Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item7Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,124.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item7BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item7">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(7);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item7_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item7_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item7_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item7Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item7Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item7Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item7Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item8Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,226.000000},{0.000000,124.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item8BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item8">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(8);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item8_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item8_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item8_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item8Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item8Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item8Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item8Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item9Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,452.000000},{0.000000,124.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item9BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item9">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(9);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item9_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item9_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item9_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item9Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item9Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item9Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item9Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item10Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,186.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item10BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item10">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(10);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item10_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item10_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item10_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item10Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item10Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item10Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item10Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item11Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,226.000000},{0.000000,186.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item11BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item11">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(11);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item11_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item11_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item11_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item11Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item11Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item11Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item11Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item12Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,452.000000},{0.000000,186.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item12BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item12">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(12);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item12_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item12_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item12_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item12Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item12Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item12Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item12Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item13Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,248.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item13BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item13">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(13);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item13_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item13_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item13_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item13Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item13Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item13Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item13Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item14Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,226.000000},{0.000000,248.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item14BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item14">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(14);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item14_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item14_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item14_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item14Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item14Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item14Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item14Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FengmingShop_Item15Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,62.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,452.000000},{0.000000,248.000000}}"/>
+            <Window Type="TLBB_Frame_Lace3" Name="FengmingShop_Item15BK">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="FengmingShop_Item15">
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}"/>
+                <Event Name="Clicked" Function="FengmingShop_Clicked(15);"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item15_Mask">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item15_BuyLimitNumBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+                  <Window Type="TLBB_SimpleText" Name="FengmingShop_Item15_BuyLimitNum">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+                    <Property Name="Text" Value="99"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FengmingShop_Item15Info">
+                <Property Name="UnifiedSize" Value="{{0.000000,166.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item15Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Text" Value="#道具六字名字"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_Item15Info_Limit">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FengmingShop_Item15Info_Dynamic">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{1.000000,-26.000000}}"/>
+                  <Property Name="Text" Value="#{FMSD_220705_20}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="FengmingShop_BottomClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-30.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_StaticImageNULL" Name="FengmingShop_CurrencyIcon1">
+          <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-13.000000}}"/>
+          <Property Name="Tooltip" Value="#{}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:ActivitySchedule image:THGB"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="FengmingShop_Currency1">
+          <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,32.000000},{0.000000,5.000000}}"/>
+          <Property Name="Tooltip" Value="#{}"/>
+          <Property Name="Text" Value="#{FMSD_220705_21}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="FengmingShop_Currency2">
+          <Property Name="UnifiedSize" Value="{{0.000000,95.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,145.000000},{0.000000,5.000000}}"/>
+          <Property Name="Tooltip" Value="#{}"/>
+          <Property Name="Text" Value="#{FMSD_220705_55}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon2" Name="FengmingShop_UpPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-85.000000},{0.500000,-10.000000}}"/>
+          <Property Name="Text" Value="#{FMSD_220705_22}" />
+          <Property Name="Visible" Value="False"/>
+          <Event Name="Clicked" Function="FengmingShop_PageUp();"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="FengmingShop_CurrentlyPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-10.000000}}"/>
+          <Property Name="Text" Value="#{FMSD_220705_24}" />
+          <Property Name="Visible" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon2" Name="FengmingShop_DownPage">
+          <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,35.000000},{0.500000,-10.000000}}"/>
+          <Property Name="Text" Value="#{FMSD_220705_23}" />
+          <Property Name="Visible" Value="False"/>
+          <Event Name="Clicked" Function="FengmingShop_PageDown();"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon2" Name="FengmingShop_Piliang">
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-75.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{FMSD_220705_25}"/>
+          <Event Name="Clicked" Function="FengmingShop_PiliangClk();"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,125 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="Expzaohuadan_Frame">
+		<Property Name="UnifiedPosition" Value="{{0.500000,-243.000000},{0.500000,-170.000000}}"/>
+		<Property Name="AbsoluteSize" Value="w:528.000000 h:361.000000"/>
+        <Event Name="Hidden" Function="Expzaohuadan_OnHiden();" />
+        <Window Type="TLBB_DragTitle" Name="Expzaohuadan_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+            <Property Name="DragTarget" Value="Expzaohuadan_Frame" />
+            <Window Type="TLBB_SimpleText" Name="Expzaohuadan_Title">
+				<Property Name="Position" Value="x:0.000000 y:0.000000"/>
+				<Property Name="Size" Value="w:1.000000 h:1.000000"/>
+                <Property Name="Font" Value="YouYuan9.75"/>
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="#{LZZHD_130520_33}" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="Expzaohuadan_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Property Name="Text" Value="TLBB_ButtonHelp" />
+            <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*EquipEnchange&quot;);' />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="Expzaohuadan_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Property Name="Text" Value="TLBB_ButtonClose" />
+            <Event Name="Clicked" Function="this:Hide();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="Expzaohuadan_Frame_Client">
+            <Property Name="AbsolutePosition" Value="x:7.000000 y:30.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}" />
+            <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_Frame_Lace3" Name="Expzaohuadan_Frame1_Info">
+				<Property Name="Position" Value="x:0.000000 y:0.000000"/>
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,133.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="Expzaohuadan_Frame1_Info1">
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,1.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{1.000000,-1.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="TextColor" Value="FFFFF263" /> 
+				        <Property Name="Text" Value="    %s级造化丹的基础经验为：xxxxxxxx，使用造化丹后今日杀怪数将增加X，同时根据您选择的使用方法，给予对应的经验值。                您当前的今日杀怪数为：6888，使用后今日杀怪数为：10000。         将进入沉迷状态，其中3000只怪只能获得50%收益。啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊" />
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="Expzaohuadan_Frame2_Info">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,189.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,133.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="Expzaohuadan_Frame2_Info0">
+					<Property Name="UnifiedSize" Value="{{0.000000,495.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+              <Property Name="Text" Value="#{LZZHD_130520_38}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Expzaohuadan_Frame1_Button1">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,43.000000}}"/>
+              <Property Name="CheckMode" Value="1" />
+              <Event Name="Clicked" Function="Expzaohuadan_SelResult(1);" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Expzaohuadan_Frame2_Info1">
+					<Property Name="UnifiedSize" Value="{{0.000000,405.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,40.000000}}"/>
+              <Property Name="Text" Value="#{LZZHD_130520_39}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Expzaohuadan_Frame1_Button2">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,73.000000}}"/>
+              <Event Name="Clicked" Function="Expzaohuadan_SelResult(2);" />
+              <Property Name="CheckMode" Value="1" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Expzaohuadan_Frame2_Info2">
+					<Property Name="UnifiedSize" Value="{{0.000000,405.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,70.000000}}"/>
+              <Property Name="Text" Value="#{LZZHD_130520_45}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Expzaohuadan_Frame1_Button3">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,103.000000}}"/>
+              <Property Name="CheckMode" Value="1" />
+              <Event Name="Clicked" Function="Expzaohuadan_SelResult(3);" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Expzaohuadan_Frame2_Info3">
+					<Property Name="UnifiedSize" Value="{{0.000000,405.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,100.000000}}"/>
+              <Property Name="Text" Value="#{LZZHD_130520_45}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Expzaohuadan_Frame1_Button4">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,133.000000}}"/>
+              <Event Name="Clicked" Function="Expzaohuadan_SelResult(4);" />
+              <Property Name="CheckMode" Value="1" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Expzaohuadan_Frame2_Info4">
+					<Property Name="UnifiedSize" Value="{{0.000000,405.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,130.000000}}"/>
+              <Property Name="Text" Value="#{LZZHD_130520_45}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="Expzaohuadan_Blank">
+				<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}}"/>
+				<Property Name="UnifiedSize" Value="{{1.000000,-139.000000},{0.000000,20.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="Expzaohuadan_OK">
+				<Property Name="UnifiedPosition" Value="{{1.000000,-138.000000},{1.000000,-20.000000}}"/>
+				<Property Name="AbsoluteSize" Value="w:71.000000 h:20.000000"/>
+                <Property Name="Text" Value="#{LZZHD_130520_46}" />
+                <Event Name="Clicked" Function="Expzaohuadan_Buttons_Clicked();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="Expzaohuadan_Cancel">
+				<Property Name="UnifiedPosition" Value="{{1.000000,-68.000000},{1.000000,-20.000000}}"/>
+				<Property Name="AbsoluteSize" Value="w:66.000000 h:20.000000"/>
+                <Property Name="Text" Value="#{LZZHD_130520_47}" />
+                <Event Name="Clicked" Function="this:Hide();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

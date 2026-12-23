@@ -1,0 +1,362 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame0" Name="SongliaoKuafu_Score_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,980.000000},{0.000000,570.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-490.000000},{0.500000,-285.000000}}"/>
+    <Event Name="Hidden" Function="SongliaoKuafu_Score_Hide()"/>
+    <Window Type="TLBB_DragTitle" Name="SongliaoKuafu_Score_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,24.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+      <Property Name="Text" Value="#{SLDZ_220216_101}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="SongliaoKuafu_Score_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="SongliaoKuafu_Score_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="SongliaoKuafu_Score_Close_Clicked()"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="SongliaoKuafu_Score_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-23.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,23.000000}}"/>
+
+      <Window Type="TLBB_Frame_Lace2" Name="SongliaoKuafu_Score_TopClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.000000,70.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,12.000000}}"/>
+        <Window Type="DefaultWindow" Name="SongliaoKuafu_Score_Song">
+          <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,65.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="SongliaoKuafu_Score_Song_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,50.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,14.000000}}"/>
+            <Property Name="PushedImage" Value="set:SongliaoKuafu image:SongliaoKuafuSong_Hover"/>
+            <Property Name="HoverImage" Value="set:SongliaoKuafu image:SongliaoKuafuSong_Hover"/>
+            <Property Name="NormalImage" Value="set:SongliaoKuafu image:SongliaoKuafuSong_Normal"/>
+            <Event Name="Clicked" Function="SongliaoKuafu_Score_Icon_Clicked(1)"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="SongliaoKuafu_Score_Song_Win">
+            <Property Name="UnifiedSize" Value="{{0.000000,49.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-55.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:T3ZhengBaSai4 image:Victory_S"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SongliaoKuafu_Score_Liao">
+          <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,65.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,215.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="SongliaoKuafu_Score_Liao_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,50.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,14.000000}}"/>
+            <Property Name="PushedImage" Value="set:SongliaoKuafu image:SongliaoKuafuLiao_Hover"/>
+            <Property Name="HoverImage" Value="set:SongliaoKuafu image:SongliaoKuafuLiao_Hover"/>
+            <Property Name="NormalImage" Value="set:SongliaoKuafu image:SongliaoKuafuLiao_Normal"/>
+            <Event Name="Clicked" Function="SongliaoKuafu_Score_Icon_Clicked(2)"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="SongliaoKuafu_Score_Liao_Win">
+            <Property Name="UnifiedSize" Value="{{0.000000,49.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-55.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:T3ZhengBaSai4 image:Victory_S"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="SongliaoKuafu_Score_Prize">
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,55.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-78.000000},{0.000000,10.000000}}"/>
+          <Property Name="PushedImage" Value="set:T3ZhengBaSai4 image:PrizeClicked"/>
+          <Property Name="NormalImage" Value="set:T3ZhengBaSai4 image:PrizeNormal"/>
+          <Property Name="HoverImage" Value="set:T3ZhengBaSai4 image:PrizeHover"/>
+          <Event Name="Clicked" Function="SongliaoKuafu_Score_Prize_Clicked();"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="SongliaoKuafu_Score_List_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{0.000000,405.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,85.000000}}"/>
+        <Window Type="TLBB_ButtonNULL" Name="SongliaoKuafu_Score_Fresh_Button">
+          <Property Name="UnifiedSize" Value="{{0.000000,21.000000},{0.000000,19.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-21.000000},{0.000000,0.000000}}"/>
+          <Property Name="PushedImage" Value="set:T3ZhengBaSai1 image:Refresh_Pushed"/>
+          <Property Name="NormalImage" Value="set:T3ZhengBaSai1 image:Refresh_Normal"/>
+          <Property Name="HoverImage" Value="set:T3ZhengBaSai1 image:Refresh_Hover"/>
+          <Property Name="DisableImage" Value="set:T3ZhengBaSai1 image:Refresh_Disabled"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="SongliaoKuafu_Score_FreshButtonClicked()"/>
+        </Window>
+        <Window Type="TLBB_MultiColumnList3" Name="SongliaoKuafu_Score_ListTitle">
+          <Property Name="UnifiedSize" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}" />
+          <Property Name="ForceHorzScrollbar" Value="False" />
+          <Property Name="SortSettingEnabled" Value="False" />
+          <Property Name="SelectionMode" Value="RowSingle" />
+          <Property Name="ColumnHeader" Value="text: width:0.08 id:0" />
+          <Property Name="ColumnHeader" Value="text: width:0.15 id:1" />
+          <Property Name="ColumnHeader" Value="text: width:0.08 id:2" />
+          <Property Name="ColumnHeader" Value="text: width:0.11 id:3" />
+          <Property Name="ColumnHeader" Value="text: width:0.11 id:4" />
+          <Property Name="ColumnHeader" Value="text: width:0.11 id:5" />
+          <Property Name="ColumnHeader" Value="text: width:0.11 id:6" />
+          <Property Name="ColumnHeader" Value="text: width:0.08 id:7" />
+          <Property Name="ColumnHeader" Value="text: width:0.08 id:8" />
+          <Property Name="ColumnHeader" Value="text: width:0.08 id:9" />
+          <Property Name="ColumnsSizable" Value="False" />
+          <Property Name="ColumnsMovable" Value="False" />
+          <Property Name="ColumnsAdjust" Value="True" />
+          <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_Title_Rank">
+            <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{SLDZ_220216_88}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_Title_Name">
+            <Property Name="UnifiedSize" Value="{{0.140000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.080000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{SLDZ_220216_89}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_Title_Kill">
+            <Property Name="UnifiedSize" Value="{{0.070000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.230000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{SLDZ_220216_23}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_Title_Damage">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.3100000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{SLDZ_220216_24}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_Title_Treat">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.4200000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{SLDZ_220216_25}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_Title_Hurt">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.5300000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{SLDZ_220216_26}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_Title_AvoidInjury">
+            <Property Name="UnifiedSize" Value="{{0.100000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.6400000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{SLDZ_220216_177}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_Title_Score">
+            <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,15.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{SLDZ_220216_27}"/>
+            <Property Name="VertFormatting" Value="TopAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_Title_BuildingScore">
+            <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,15.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.8300000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{SLDZ_220216_28}"/>
+            <Property Name="VertFormatting" Value="TopAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_Title_AllScore">
+            <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.910000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Text" Value="#{SLDZ_220216_29}"/>
+          </Window>
+        </Window>
+
+        <Window Type="DefaultWindow" Name="SongliaoKuafu_Score_List">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-26.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,26.000000}}"/>
+          <Window Type="TLBB_NotSuperList4" Name="SongliaoKuafu_Score_ListFrame">
+            <Property Name="UnifiedSize" Value="{{1.000000,6.000000},{1.000000,-10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ElementLClick" Function=""/>
+            <Event Name="EventElementButton1Click" Function="();"/>
+            <Event Name="EventElementCheckButton1Click" Function="();"/>
+            <Event Name="ElementRClick" Function="();"/>
+            <Window Type="TLBB_NotSuperListItemCommon7" Name="SongliaoKuafu_Score_AItem">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_Rank">
+                <Property Name="UnifiedSize" Value="{{0.07000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="99"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_Name">
+                <Property Name="UnifiedSize" Value="{{0.140000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.080000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="玩家名字六字"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_Kill">
+                <Property Name="UnifiedSize" Value="{{0.070000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.220000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="999"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_Damage">
+                <Property Name="UnifiedSize" Value="{{0.110000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.3000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="9999999999"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_Treat">
+                <Property Name="UnifiedSize" Value="{{0.110000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.4100000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="9999999999"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_Hurt">
+                <Property Name="UnifiedSize" Value="{{0.110000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.5200000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="9999999999"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_AvoidInjury">
+                <Property Name="UnifiedSize" Value="{{0.110000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.6300000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="9999999999"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_Score">
+                <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.740000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="AAA"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_BuildingScore">
+                <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.820000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="AAA"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_AllScore">
+                <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.900000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="Text" Value="99"/>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+
+
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="SongliaoKuafu_Score_AItem_MyClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{1.000000,-50.000000}}"/>
+        <Property Name="Image" Value="set:T3ZhengBaSai4 image:SelfBK"/>
+        <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_MyRank">
+          <Property Name="UnifiedSize" Value="{{0.070000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="99"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_MyName">
+          <Property Name="UnifiedSize" Value="{{0.140000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.080000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="玩家名字六字"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_MyKill">
+          <Property Name="UnifiedSize" Value="{{0.070000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.220000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="999"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_MyDamage">
+          <Property Name="UnifiedSize" Value="{{0.110000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.3000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="9"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_MyTreat">
+          <Property Name="UnifiedSize" Value="{{0.110000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.4100000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="9"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_MyHurt">
+          <Property Name="UnifiedSize" Value="{{0.110000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.5200000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="9"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_MyAvoidInjury">
+          <Property Name="UnifiedSize" Value="{{0.110000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.6300000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="9999999999"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_MyScore">
+          <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.740000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="AAA"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_MyBuildingScore">
+          <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.820000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="AAA"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SongliaoKuafu_Score_AItem_MyAllScore">
+          <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.900000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value="99"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,1351 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="Pet_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,840.000000},{0.000000,550.000000}}" />
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.120000,0.000000}}" />
+        <Property Name="AttachEnabled" Value="False" />
+        <Event Name="Shown" Function="Pet_OnShow();" />
+        <Event Name="Moved" Function="Pet_OnMoved();" />
+        <Event Name="Hidden" Function="Pet_OnHidden();" />
+        <Window Type="TLBB_StaticImageNULL" Name="Pet_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+            <Property Name="Image" Value="set:MainFrame2 image:MainFrame2_16" />
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="AlwaysOnTop" Value="True" />
+        </Window>
+        <Window Type="TLBB_MainMenuFrame" Name="Pet_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-28.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,10.000000}}" />
+            <Event Name="Hidden" Function="Pet_OnHiden();" />
+            <Window Type="TLBB_DragTitle" Name="Pet_DragTitle">
+                <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,17.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-133.000000},{0.000000,30.000000}}" />
+                <Property Name="DragTarget" Value="Pet_Frame" />
+                <Window Type="TLBB_SimpleText" Name="Pet_PageHeader">
+                    <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                    <Property Name="Size" Value="w:1.000000 h:1.000000" />
+                    <Property Name="Font" Value="YouYuan11.25" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Text" Value="" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonClose" Name="Pet_Close">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,29.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+                <Event Name="Clicked" Function="Pet_CloseFunction();" />
+            </Window>
+            <Window Type="TLBB_ButtonFenYe2" Name="Pet_Client_Button01">
+                <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,23.000000},{0.000000,54.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_854}" />
+                <Property Name="CheckMode" Value="1" />
+            </Window>
+            <Window Type="TLBB_ButtonFenYe2" Name="Pet_Client_Button02">
+                <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,117.000000},{0.000000,54.000000}}" />
+                <Property Name="Text" Value="#{YSSJ_140818_4}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Pet_YuShou_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonFenYe2" Name="Pet_Client_Button03">
+                <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,211.000000},{0.000000,54.000000}}" />
+                <Property Name="Text" Value="#{ZSHP_180814_05}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Pet_HuanLing_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonFenYe2" Name="Pet_Client_Button04">
+                <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,305.000000},{0.000000,54.000000}}" />
+                <Property Name="Text" Value="#{ZSND_230428_22}" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Event Name="MouseButtonUp" Function="Pet_NeiDan_Page_Switch()" />
+                <Window Type="TLBB_StaticImageNULL" Name="Pet_Client_Button04tips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-14.000000},{0.000000,0.000000}}" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:CommonFrame14 image:Tips" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="Pet_Frame_Client">
+                <Property Name="UnifiedSize" Value="{{1.000000,-28.000000},{1.000000,-78.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,21.000000},{0.000000,73.000000}}" />
+                <Window Type="TLBB_FramePet" Name="Pet_FakeObject_Frame">
+                    <Property Name="UnifiedSize" Value="{{0.000000,317.000000},{0.000000,211.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_MeshWindow" Name="Pet_FakeObject">
+                        <Property Name="UnifiedSize" Value="{{0.800000,-12.000000},{0.900000,-30.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.100000,6.000000},{0.100000,8.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Pet_FakeObject_Frame_PetHead">
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-34.000000},{0.000000,0.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:68.000000 h:26.000000" />
+                        <Property Name="Image" Value="set:CommonItem image:PetFrame_Head" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_NeedLevel">
+                        <Property Name="AbsolutePosition" Value="x:7.000000 y:12.000000" />
+                        <Property Name="AbsoluteSize" Value="w:110.000000 h:18.000000" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Text" Value="" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Growth1">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-112.000000},{0.000000,11.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,15.000000}}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Text" Value="#{ZS_CZL}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Growth">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-82.000000},{0.000000,26.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,15.000000}}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Text" value="" />
+                        <Property Name="TextColor" Value="#G" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_986}" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="PetAttack_Type">
+                        <Property Name="AbsolutePosition" Value="x:290.000000 y:104.000000" />
+                        <Property Name="AbsoluteSize" Value="w:24.000000 h:23.000000" />
+                        <Property Name="Image" Value="set:Button6 image:PetAttack_Type1" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_ButtonNULL" Name="Pet_Jian">
+                        <Property Name="AbsolutePosition" Value="x:290.000000 y:130.000000" />
+                        <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+                        <Event Name="MouseLClick" Function="Pet_Jian_Clicked();" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_20071227_01}" />
+                        <Property Name="HoverImage" Value="set:CommonFrame6 image:TuJian_Hover" />
+                        <Property Name="NormalImage" Value="set:CommonFrame6 image:TuJian_Normal" />
+                        <Property Name="PushedImage" Value="set:CommonFrame6 image:TuJian_Pushed" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="PetFood_Type">
+                        <Property Name="AbsolutePosition" Value="x:33.000000 y:193.000000" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:15.000000" />
+                        <Property Name="Image" Value="set:UIIcons image:PetFood_Type" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Pet_Neidan_Lianhua">
+                        <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,24.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,291.000000},{0.000000,158.000000}}" />
+                        <Property Name="Image" Value="set:PetNeidan image:Lianhua1" />
+                        <Window Type="TLBB_StaticImageNULL" Name="Pet_Neidan_Lianhua_Mask">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                            <Property Name="MouseRButtonHollow" Value="True" />
+                            <Property Name="MouseMoveHollow" Value="True" />
+                            <Property Name="MouseLButtonHollow" Value="True" />
+                            <Property Name="MouseHollow" Value="True" />
+                            <Property Name="Image" Value="set:PetNeidan image:Lianhua2" />
+                            <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Pet_lock">
+                        <Property Name="AbsolutePosition" Value="x:265.000000 y:193.000000" />
+                        <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:UIIcons image:Icon_Lock" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Type">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.300000,0.000000},{1.000000,-36.000000}}" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_857}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="HorzFormatting" Value="HorzCentred" />
+                    </Window>
+                    <Window Type="TLBB_ButtonTurnLeft" Name="Pet_Model_TurnLeft">
+                        <Property Name="AbsolutePosition" Value="x:1.000000 y:185.000000" />
+                        <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+                        <Event Name="MouseButtonDown" Function="Pet_Modle_TurnLeft(1);" />
+                        <Event Name="MouseButtonUp" Function="Pet_Modle_TurnLeft(0);" />
+                        <Event Name="CaptureLost" Function="Pet_Modle_TurnLeft(0);" />
+                    </Window>
+                    <Window Type="TLBB_ButtonTurnRight" Name="Pet_Model_TurnRight">
+                        <Property Name="AbsolutePosition" Value="x:291.000000 y:185.000000" />
+                        <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+                        <Event Name="MouseButtonDown" Function="Pet_Modle_TurnRight(1);" />
+                        <Event Name="MouseButtonUp" Function="Pet_Modle_TurnRight(0);" />
+                        <Event Name="CaptureLost" Function="Pet_Modle_TurnRight(0);" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Proficient_Text">
+                        <Property Name="UnifiedSize" Value="{{0.000000,107.000000},{0.000000,18.000000}}" />
+                        <Property Name="AbsolutePosition" Value="x:7.000000 y:48.000000" />
+                        <Property Name="Text" Value="#{BSJT_130114_03}" />
+                        <Property Name="Tooltip" Value="#{BSJT_130114_04}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Model_Protect_Text">
+                        <Property Name="AbsolutePosition" Value="x:7.000000 y:66.000000" />
+                        <Property Name="AbsoluteSize" Value="w:81.000000 h:18.000000" />
+                        <Property Name="Text" Value="#{GDWPBH_090507_4}" />
+                        <Property Name="Tooltip" Value="#{GZSL_100525_1}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Quality_Text">
+                        <Property Name="AbsolutePosition" Value="x:7.000000 y:30.000000" />
+                        <Property Name="AbsoluteSize" Value="w:61.000000 h:18.000000" />
+                        <Property Name="Text" Value="#{ZSHP_180814_07}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_jieduan">
+                        <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{1.000000,-18.000000}}" />
+                        <Property Name="Text" Value="Thăng giai: Nhất giai cấp 9 (chưa truyền thừa)" />
+                        <Property Name="TextColor" Value="FFFF00FF" />
+                        <Property Name="HorzFormatting" Value="HorzCentred" />
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="Pet_Skill_Frame">
+                    <Property Name="UnifiedSize" Value="{{0.000000,211.000000},{0.000000,71.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-230.000000}}" />
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill1">
+                        <Property Name="AbsolutePosition" Value="x:1.000000 y:1.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(1);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill2">
+                        <Property Name="AbsolutePosition" Value="x:36.000000 y:1.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(2);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill3">
+                        <Property Name="AbsolutePosition" Value="x:71.000000 y:1.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(3);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill4">
+                        <Property Name="AbsolutePosition" Value="x:106.000000 y:1.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(4);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill5">
+                        <Property Name="AbsolutePosition" Value="x:141.000000 y:1.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(5);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill6">
+                        <Property Name="AbsolutePosition" Value="x:176.000000 y:1.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(6);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill7">
+                        <Property Name="AbsolutePosition" Value="x:1.000000 y:36.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(7);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill8">
+                        <Property Name="AbsolutePosition" Value="x:36.000000 y:36.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(8);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill9">
+                        <Property Name="AbsolutePosition" Value="x:71.000000 y:36.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(9);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill10">
+                        <Property Name="AbsolutePosition" Value="x:106.000000 y:36.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(10);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill11">
+                        <Property Name="AbsolutePosition" Value="x:141.000000 y:36.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(11);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Pet_Skill12">
+                        <Property Name="AbsolutePosition" Value="x:176.000000 y:36.000000" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="Pet_Skill_Clicked(12);" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace1" Name="Pet_PetName_Frame">
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-131.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Pet_PetName_Text">
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-131.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_462}" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                </Window>
+                <Window Type="TLBB_EditBoxNormal" Name="Pet_PetName">
+                    <Property Name="UnifiedSize" Value="{{0.000000,161.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,53.000000},{1.000000,-131.000000}}" />
+                    <Property Name="MaxTextLength" Value="12" />
+                    <Property Name="DefaultEditBox" Value="True" />
+                    <Event Name="TextChanged" Function="PetName_Change();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_Amend">
+                    <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,216.000000},{1.000000,-131.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_778}" />
+                    <Event Name="Clicked" Function="Pet_AmendName_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_chenghao">
+                    <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-230.000000}}" />
+                    <Event Name="Clicked" Function="Pet_chenghao_Clicked();" />
+                </Window>
+                <Window Type="TLBB_Frame_Lace1" Name="Pet_Bk1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,257.000000},{0.000000,43.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-105.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Pet_Level">
+                    <Property Name="UnifiedSize" Value="{{0.000000,76.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-103.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_230}" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Pet_Sex">
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,77.000000},{1.000000,-103.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_775}" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Pet_HuanLing">
+                    <Property Name="UnifiedSize" Value="{{0.000000,126.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-83.000000}}" />
+                    <Property Name="Text" Value="#{ZSHP_180814_05}" />
+                    <Property Name="Tooltip" Value="#{ZSHP_180814_06}" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Pet_PetID">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,127.000000},{1.000000,-103.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_856}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Pet_ConsortID">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,127.000000},{1.000000,-83.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_486}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="Pet_Peach">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,216.000000},{1.000000,-22.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_Blood">
+                    <Property Name="UnifiedSize" Value="{{0.000000,152.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-62.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_1}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_Happy">
+                    <Property Name="UnifiedSize" Value="{{0.000000,95.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,121.000000},{1.000000,-22.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_414}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_Life">
+                    <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-22.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_653}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_YanShou_Button">
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,53.000000},{1.000000,-157.000000}}" />
+                    <Property Name="Text" Value="#{ZSYSYH_130812_01}" />
+                    <Event Name="Clicked" Function="Pet_YanShou_Clicked();" />
+                    <Window Type="TLBB_Animate" Name="Pet_Quick_Up_Animate">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,24.000000}}" />
+                        <Property Name="Animate" Value="YBNotice_65" />
+                        <Property Name="Tooltip" Value="#{ZSKJT_130428_22}" />
+                        <Event Name="Clicked" Function="Pet_YanShou_Clicked();" />
+                        <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_Ronghedu">
+                    <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,153.000000},{1.000000,-62.000000}}" />
+                    <Property Name="Tooltip" Value="#{ZSHT_XML_09}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_Exp">
+                    <Property Name="UnifiedSize" Value="{{0.000000,256.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-42.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_382}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Pet_Type_UpLock_Opening">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,216.000000},{1.000000,-22.000000}}" />
+                    <Property Name="PushedImage" Value="set:CommonFrame2 image:ZhenShouHeart_Hui" />
+                    <Property Name="NormalImage" Value="set:CommonFrame2 image:ZhenShouHeart_Hong" />
+                    <Property Name="HoverImage" Value="set:CommonFrame2 image:ZhenShouHeart_Hong" />
+                    <Property Name="Tooltip" Value="#{INTERFACE_XML_857}" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Event Name="Clicked" Function="Pet_Type_UpLock_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Pet_Exp_LevelUpLock_Opening">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,237.000000},{1.000000,-22.000000}}" />
+                    <Property Name="PushedImage" Value="set:LevelUpLock image:LevelUpLock_OpenPushed" />
+                    <Property Name="NormalImage" Value="set:LevelUpLock image:LevelUpLock_OpenNormal" />
+                    <Property Name="HoverImage" Value="set:LevelUpLock image:LevelUpLock_OpenHover" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Event Name="Clicked" Function="Pet_Exp_LevelUpLock_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Pet_Exp_LevelUpLock_Locked">
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,237.000000},{1.000000,-22.000000}}" />
+                    <Property Name="PushedImage" Value="set:LevelUpLock image:LevelUpLock_LockPushed" />
+                    <Property Name="NormalImage" Value="set:LevelUpLock image:LevelUpLock_LockNormal" />
+                    <Property Name="HoverImage" Value="set:LevelUpLock image:LevelUpLock_LockHover" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="Visible" Value="False" />
+                    <Event Name="Clicked" Function="Pet_Exp_LevelUpLock_Clicked();" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Pet_List_Text">
+                    <Property Name="UnifiedSize" Value="{{0.000000,113.000000},{0.000000,21.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,318.000000},{1.000000,-179.000000}}" />
+                    <Property Name="Tooltip" Value="#{INTERFACE_XML_1137}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_859}" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                </Window>
+                <Window Type="TLBB_ButtonAdd" Name="Pet_List_Text_Addition">
+                    <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-381.000000},{0.000000,269.000000}}" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="Tooltip" Value="#{ZSYH_170111_120}" />
+                    <Event Name="Clicked" Function="Pet_ListBox_UnlockClicked();" />
+                </Window>
+                <Window Type="TLBB_ListBoxCommon" Name="Pet_List">
+                    <Property Name="UnifiedSize" Value="{{0.000000,188.000000},{0.000000,157.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,258.000000},{1.000000,-158.000000}}" />
+                    <Event Name="ListItemClick" Function="Pet_ListBox_RClicked();" />
+                    <Event Name="ItemSelectionChanged" Function="Pet_ListBox_Selected();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_Feed">
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,155.000000},{1.000000,-157.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_713}" />
+                    <Event Name="Clicked" Function="Pet_Feed_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_Domesticate">
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,104.000000},{1.000000,-157.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_807}" />
+                    <Event Name="Clicked" Function="Pet_Dome_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_Campaign">
+                    <Property Name="Visible" Value="False" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-182.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_187}" />
+                    <Event Name="Clicked" Function="Pet_Fight_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_Rest">
+                    <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-182.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_776}" />
+                    <Event Name="Clicked" Function="Pet_Relax_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_Heti">
+                    <Property Name="Visible" Value="False" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-206.000000}}" />
+                    <Property Name="Text" Value="#{ZSHT_XML_05}" />
+                    <Event Name="Clicked" Function="Pet_Possession_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_Fenli">
+                    <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-206.000000}}" />
+                    <Property Name="Text" Value="#{ZSHT_XML_06}" />
+                    <Event Name="Clicked" Function="Pet_Restore_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_LockPet">
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-157.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_974}" />
+                    <Event Name="Clicked" Function="Pet_LockPet_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_Free">
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,206.000000},{1.000000,-157.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_270}" />
+                    <Event Name="Clicked" Function="Pet_Free_Clicked();" />
+                </Window>
+                <Window Type="TLBB_Frame_Lace1" Name="Pet_bk">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-316.000000},{0.000000,23.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,316.000000},{0.000000,0.000000}}" />
+                    <Window Type="TLBB_SimpleTextFrame" Name="Pet_WuXing">
+                        <Property Name="AbsolutePosition" Value="x:10.000000 y:1.000000" />
+                        <Property Name="AbsoluteSize" Value="w:99.000000 h:20.000000" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_732}" />
+                        <Property Name="TextColor" Value="FFFFFF00" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_733}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleTextFrame" Name="Pet_GenGu">
+                        <Property Name="AbsolutePosition" Value="x:139.000000 y:1.000000" />
+                        <Property Name="AbsoluteSize" Value="w:99.000000 h:20.000000" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_286}" />
+                        <Property Name="TextColor" Value="FFFFFF00" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_287}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleTextFrame" Name="Pet_Lingxing">
+                        <Property Name="AbsolutePosition" Value="x:268.000000 y:1.000000" />
+                        <Property Name="AbsoluteSize" Value="w:99.000000 h:20.000000" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Text" Value="#{RXZS_XML_28}" />
+                        <Property Name="TextColor" Value="FFFFFF00" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Tooltip" Value="#{RXZS_XML_29}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleTextFrame" Name="Pet_Lingxing_Info">
+                        <Property Name="AbsolutePosition" Value="x:403.000000 y:1.000000" />
+                        <Property Name="AbsoluteSize" Value="w:90.000000 h:20.000000" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Text" Value="" />
+                        <Property Name="TextColor" Value="FFFFFF00" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace2" Name="Pet_Bk3">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-415.000000},{0.000000,104.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,318.000000},{0.000000,23.000000}}" />
+                    <Window Type="TLBB_SimpleText" Name="Pet_Str_Text">
+                        <Property Name="AbsolutePosition" Value="x:5.000000 y:2.000000" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_429}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_431}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Nimbus_Text">
+                        <Property Name="AbsolutePosition" Value="x:5.000000 y:22.000000" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_437}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_439}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_PhysicalStrength_Text">
+                        <Property Name="AbsolutePosition" Value="x:5.000000 y:42.000000" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_685}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_686}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Stability_Text">
+                        <Property Name="AbsolutePosition" Value="x:5.000000 y:62.000000" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_250}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_251}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Footwork_Text">
+                        <Property Name="AbsolutePosition" Value="x:5.000000 y:82.000000" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_628}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_629}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_Str">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-119.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,2.000000}}" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_431}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="1150" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_Nimbus">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-119.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,22.000000}}" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_439}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="200" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_PhysicalStrength">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-119.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,42.000000}}" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_686}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="1500" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_Stability">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-119.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,62.000000}}" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_251}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="200" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_Dexterity">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-119.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,82.000000}}" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_629}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="0" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Str_jieduan">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,2.000000}}" />
+                        <Property Name="Text" Value="(+2541)" />
+                        <Property Name="TextColor" Value="FF00ffff" />
+                        <Property Name="Tooltip" Value="#{JJKHD_120808_79}" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Nimbus_jieduan">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,22.000000}}" />
+                        <Property Name="TextColor" Value="FF00ffff" />
+                        <Property Name="Tooltip" Value="#{JJKHD_120808_80}" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_PhysicalStrength_jieduan">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,42.000000}}" />
+                        <Property Name="TextColor" Value="FF00ffff" />
+                        <Property Name="Tooltip" Value="#{JJKHD_120808_81}" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Stability_jieduan">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,62.000000}}" />
+                        <Property Name="TextColor" Value="FF00ffff" />
+                        <Property Name="Tooltip" Value="#{JJKHD_120808_82}" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_Pet_Dexterity_jieduan">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,82.000000}}" />
+                        <Property Name="TextColor" Value="FF00ffff" />
+                        <Property Name="Tooltip" Value="#{JJKHD_120808_83}" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                    </Window>
+                    <Window Type="TLBB_ButtonAdd" Name="Pet_Str_Addition">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,4.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Event Name="Clicked" Function="Pet_AutoClick_LButtonUp(1);" />
+                        <Event Name="MouseEnter" Function="Pet_AutoClick_Clear(1)" />
+                        <Event Name="MouseLeave" Function="Pet_AutoClick_Clear(1)" />
+                        <Event Name="MouseLButtonDown" Function="Pet_AutoClick_SetTimer(1)" />
+                    </Window>
+                    <Window Type="TLBB_ButtonAdd" Name="Pet_Int_Addition">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,24.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Event Name="Clicked" Function="Pet_AutoClick_LButtonUp(2);" />
+                        <Event Name="MouseEnter" Function="Pet_AutoClick_Clear(2)" />
+                        <Event Name="MouseLeave" Function="Pet_AutoClick_Clear(2)" />
+                        <Event Name="MouseLButtonDown" Function="Pet_AutoClick_SetTimer(2)" />
+                    </Window>
+                    <Window Type="TLBB_ButtonAdd" Name="Pet_PF_Addition">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,44.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Event Name="Clicked" Function="Pet_AutoClick_LButtonUp(3);" />
+                        <Event Name="MouseEnter" Function="Pet_AutoClick_Clear(3)" />
+                        <Event Name="MouseLeave" Function="Pet_AutoClick_Clear(3)" />
+                        <Event Name="MouseLButtonDown" Function="Pet_AutoClick_SetTimer(3)" />
+                    </Window>
+                    <Window Type="TLBB_ButtonAdd" Name="Pet_Sta_Addition">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,64.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Event Name="Clicked" Function="Pet_AutoClick_LButtonUp(4);" />
+                        <Event Name="MouseEnter" Function="Pet_AutoClick_Clear(4)" />
+                        <Event Name="MouseLeave" Function="Pet_AutoClick_Clear(4)" />
+                        <Event Name="MouseLButtonDown" Function="Pet_AutoClick_SetTimer(4)" />
+                    </Window>
+                    <Window Type="TLBB_ButtonAdd" Name="Pet_Dex_Addition">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,84.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Event Name="Clicked" Function="Pet_AutoClick_LButtonUp(5);" />
+                        <Event Name="MouseEnter" Function="Pet_AutoClick_Clear(5)" />
+                        <Event Name="MouseLeave" Function="Pet_AutoClick_Clear(5)" />
+                        <Event Name="MouseLButtonDown" Function="Pet_AutoClick_SetTimer(5)" />
+                    </Window>
+                    <Window Type="TLBB_ButtonSub" Name="Pet_Str_Subtraction">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-20.000000},{0.000000,4.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Event Name="Clicked" Function="Pet_AutoClick_LButtonUp(6);" />
+                        <Event Name="MouseEnter" Function="Pet_AutoClick_Clear(6)" />
+                        <Event Name="MouseLeave" Function="Pet_AutoClick_Clear(6)" />
+                        <Event Name="MouseLButtonDown" Function="Pet_AutoClick_SetTimer(6)" />
+                    </Window>
+                    <Window Type="TLBB_ButtonSub" Name="Pet_Int_Subtraction">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-20.000000},{0.000000,24.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Event Name="Clicked" Function="Pet_AutoClick_LButtonUp(7);" />
+                        <Event Name="MouseEnter" Function="Pet_AutoClick_Clear(7)" />
+                        <Event Name="MouseLeave" Function="Pet_AutoClick_Clear(7)" />
+                        <Event Name="MouseLButtonDown" Function="Pet_AutoClick_SetTimer(7)" />
+                    </Window>
+                    <Window Type="TLBB_ButtonSub" Name="Pet_PF_Subtraction">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-20.000000},{0.000000,44.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Event Name="Clicked" Function="Pet_AutoClick_LButtonUp(8);" />
+                        <Event Name="MouseEnter" Function="Pet_AutoClick_Clear(8)" />
+                        <Event Name="MouseLeave" Function="Pet_AutoClick_Clear(8)" />
+                        <Event Name="MouseLButtonDown" Function="Pet_AutoClick_SetTimer(8)" />
+                    </Window>
+                    <Window Type="TLBB_ButtonSub" Name="Pet_Sta_Subtraction">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-20.000000},{0.000000,64.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Event Name="Clicked" Function="Pet_AutoClick_LButtonUp(9);" />
+                        <Event Name="MouseEnter" Function="Pet_AutoClick_Clear(9)" />
+                        <Event Name="MouseLeave" Function="Pet_AutoClick_Clear(9)" />
+                        <Event Name="MouseLButtonDown" Function="Pet_AutoClick_SetTimer(9)" />
+                    </Window>
+                    <Window Type="TLBB_ButtonSub" Name="Pet_Dex_Subtraction">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-20.000000},{0.000000,84.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Event Name="Clicked" Function="Pet_AutoClick_LButtonUp(10);" />
+                        <Event Name="MouseEnter" Function="Pet_AutoClick_Clear(10)" />
+                        <Event Name="MouseLeave" Function="Pet_AutoClick_Clear(10)" />
+                        <Event Name="MouseLButtonDown" Function="Pet_AutoClick_SetTimer(10)" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Pet_Potential_Text">
+                    <Property Name="AbsolutePosition" Value="x:324.000000 y:129.000000" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_500}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Pet_Potential">
+                    <Property Name="AbsolutePosition" Value="x:505.000000 y:129.000000" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}" />
+                    <Property Name="Text" Value="0" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_Cancel">
+                    <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-160.000000},{0.000000,129.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+                    <Property Name="Visible" Value="False" />
+                    <Event Name="Clicked" Function="Pet_Cancel_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_Recommend">
+                    <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-242.000000},{0.000000,129.000000}}" />
+                    <Property Name="Text" Value="#{ZSZDJD_130812_01}" />
+                    <Property Name="Tooltip" Value="#{ZSZDJD_130812_02}" />
+                    <Event Name="Clicked" Function="Pet_Recommend_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="Pet_Accept">
+                    <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-160.000000},{0.000000,129.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+                    <Event Name="Clicked" Function="Pet_Accept_Clicked();" />
+                </Window>
+                <Window Type="TLBB_Frame_Lace2" Name="Pet_Bk2">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-415.000000},{0.000000,114.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,318.000000},{0.000000,151.000000}}" />
+                    <Window Type="TLBB_SimpleText" Name="Pet_StrAptitude_Text">
+                        <Property Name="UnifiedSize" Value="{{0.000000,126.000000},{0.000000,22.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_432}" />
+                        <Property Name="TextColor" Value="FFFAFFA4" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_NimbusAptitude_Text">
+                        <Property Name="AbsolutePosition" Value="x:5.000000 y:24.000000" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,126.000000},{0.000000,22.000000}}" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_440}" />
+                        <Property Name="TextColor" Value="FFFAFFA4" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_PhysicalStrengthAptitude_Text">
+                        <Property Name="AbsolutePosition" Value="x:5.000000 y:46.000000" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,126.000000},{0.000000,22.000000}}" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_687}" />
+                        <Property Name="TextColor" Value="FFFAFFA4" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_StabilityAptitude_Text">
+                        <Property Name="AbsolutePosition" Value="x:5.000000 y:68.000000" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,126.000000},{0.000000,22.000000}}" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_253}" />
+                        <Property Name="TextColor" Value="FFFAFFA4" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Pet_FootworkAptitude_Text">
+                        <Property Name="AbsolutePosition" Value="x:5.000000 y:90.000000" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,126.000000},{0.000000,22.000000}}" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_630}" />
+                        <Property Name="TextColor" Value="FFFAFFA4" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_StrAptitude">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-133.000000},{0.000000,22.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,131.000000},{0.000000,2.000000}}" />
+                        <Property Name="TextColor" Value="FFFAFFA4" />
+                        <Property Name="Text" Value="1993(+1.3%)" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_NimbusAptitude">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-133.000000},{0.000000,22.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,131.000000},{0.000000,24.000000}}" />
+                        <Property Name="TextColor" Value="FFFAFFA4" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_PhysicalStrengthAptitude">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-133.000000},{0.000000,22.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,131.000000},{0.000000,46.000000}}" />
+                        <Property Name="TextColor" Value="FFFAFFA4" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_StabilityAptitude">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-133.000000},{0.000000,22.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,131.000000},{0.000000,68.000000}}" />
+                        <Property Name="TextColor" Value="FFFAFFA4" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="Pet_DexterityAptitude">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-133.000000},{0.000000,22.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,131.000000},{0.000000,90.000000}}" />
+                        <Property Name="TextColor" Value="FFFAFFA4" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameLeft" Name="Pet_PhysicsAttack_Text">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,449.000000},{0.000000,267.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_707}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameLeft" Name="Pet_MagicAttack_Text">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,449.000000},{0.000000,289.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_471}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameLeft" Name="Pet_PhysicsRecovery_Text">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,449.000000},{0.000000,311.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_706}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameLeft" Name="Pet_MagicRecovery_Text">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,449.000000},{0.000000,333.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_470}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameLeft" Name="Pet_Miss_Text">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,449.000000},{0.000000,355.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_586}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameLeft" Name="Pet_ShootProbability_Text">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,449.000000},{0.000000,377.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_468}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameLeft" Name="Pet_CriticalAttack_Text">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,449.000000},{0.000000,399.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_338}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameLeft" Name="Pet_CriticalDefence_Text">
+                    <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,449.000000},{0.000000,421.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_337}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameRight" Name="Pet_PhysicsAttack">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-678.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,579.000000},{0.000000,267.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameRight" Name="Pet_MagicAttack">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-678.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,579.000000},{0.000000,289.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameRight" Name="Pet_PhysicsRecovery">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-678.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,579.000000},{0.000000,311.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameRight" Name="Pet_MagicRecovery">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-678.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,579.000000},{0.000000,333.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameRight" Name="Pet_Miss">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-678.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,579.000000},{0.000000,355.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameRight" Name="Pet_ShootProbability">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-678.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,579.000000},{0.000000,377.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameRight" Name="Pet_CriticalAttack">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-678.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,579.000000},{0.000000,399.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleTextFrameRight" Name="Pet_CriticalDefence">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-678.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,579.000000},{0.000000,421.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                </Window>
+                <Window Type="TLBB_Frame_Lace7" Name="Pet_Bk4">
+                    <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,358.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-96.000000},{0.000000,23.000000}}" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="PetEquip_1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,45.000000}}" />
+                    <Property Name="Empty" Value="True" />
+                    <Property Name="BackImage" Value="set:CommonFrame7 image:PetEquip_Tou" />
+                    <Property Name="DragAcceptName" Value="C1" />
+                    <Property Name="DraggingEnabled" Value="True" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="Tooltip" Value="#{ZSZB_090211_10}" />
+                    <Event Name="Clicked" Function="PetEquip_Equip_Click( 1,1 );" />
+                    <Event Name="MouseRClick" Function="PetEquip_Equip_Click( 1,0 );" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="PetEquip_2">
+                    <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-44.000000},{0.000000,110.000000}}" />
+                    <Property Name="Empty" Value="True" />
+                    <Property Name="BackImage" Value="set:CommonFrame7 image:PetEquip_Zhua" />
+                    <Property Name="DragAcceptName" Value="C2" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="DraggingEnabled" Value="True" />
+                    <Property Name="Tooltip" Value="#{ZSZB_090211_11}" />
+                    <Event Name="Clicked" Function="PetEquip_Equip_Click( 2,1 );" />
+                    <Event Name="MouseRClick" Function="PetEquip_Equip_Click( 2,0 );" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="PetEquip_3">
+                    <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,180.000000}}" />
+                    <Property Name="Empty" Value="True" />
+                    <Property Name="BackImage" Value="set:CommonFrame7 image:PetEquip_Qugan" />
+                    <Property Name="DragAcceptName" Value="C3" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="DraggingEnabled" Value="True" />
+                    <Property Name="Tooltip" Value="#{ZSZB_090211_12}" />
+                    <Event Name="Clicked" Function="PetEquip_Equip_Click( 3,1 );" />
+                    <Event Name="MouseRClick" Function="PetEquip_Equip_Click( 3,0 );" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="PetEquip_4">
+                    <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-44.000000},{0.000000,250.000000}}" />
+                    <Property Name="Empty" Value="True" />
+                    <Property Name="BackImage" Value="set:CommonFrame7 image:PetEquip_Xiangquan" />
+                    <Property Name="DragAcceptName" Value="C4" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="DraggingEnabled" Value="True" />
+                    <Property Name="Tooltip" Value="#{ZSZB_090211_13}" />
+                    <Event Name="Clicked" Function="PetEquip_Equip_Click( 4,1 );" />
+                    <Event Name="MouseRClick" Function="PetEquip_Equip_Click( 4,0 );" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="PetEquip_5">
+                    <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,320.000000}}" />
+                    <Property Name="Empty" Value="True" />
+                    <Property Name="BackImage" Value="set:CommonFrame7 image:PetEquip_Hufu" />
+                    <Property Name="DragAcceptName" Value="C5" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="DraggingEnabled" Value="True" />
+                    <Property Name="Tooltip" Value="#{ZSZB_090211_14}" />
+                    <Event Name="Clicked" Function="PetEquip_Equip_Click( 5,1 );" />
+                    <Event Name="MouseRClick" Function="PetEquip_Equip_Click( 5,0 );" />
+                </Window>
+                <Window Type="TLBB_Frame_Lace8" Name="Pet_Bk5">
+                    <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,62.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-96.000000},{0.000000,381.000000}}" />
+                    <Window Type="TLBB_StaticImageNULL" Name="Pet_IceFastness">
+                        <Property Name="UnifiedPosition" Value="{{0.300000,-14.000000},{1.000000,-26.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Property Name="Image" Value="set:UIIcons image:Ice_Repellency_Normal" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Pet_FireFastness">
+                        <Property Name="UnifiedPosition" Value="{{0.300000,3.000000},{1.000000,-26.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Property Name="Image" Value="set:UIIcons image:Fire_Repellency_Normal" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Pet_ThunderFastness">
+                        <Property Name="UnifiedPosition" Value="{{0.300000,20.000000},{1.000000,-26.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Property Name="Image" Value="set:UIIcons image:Thunder_Repellency_Normal" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="Pet_PoisonFastness">
+                        <Property Name="UnifiedPosition" Value="{{0.300000,37.000000},{1.000000,-26.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+                        <Property Name="Image" Value="set:UIIcons image:Poison_Repellency_Normal" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="OneKeyUnEquip">
+                        <Property Name="UnifiedSize" Value="{{0.000000,88.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.300000,-24.000000},{0.950000,-56.000000}}" />
+                        <Property Name="Text" Value="#{ZSZB_090211_15}" />
+                        <Event Name="Clicked" Function="OneKeyUnEquip_Clicked();" />
+                        <Property Name="Tooltip" Value="#{ZSZB_090211_16}" />
+                    </Window>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Pet_Checkbox_Frame">
+            <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{1.000000,-18.000000}}" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}" />
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_SelfEquip">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_877}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="SelfEquip_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_SelfData">
+                <Property Name="UnifiedPosition" Value="{{0.000000,35.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_882}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Pet_SelfData_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_Pet">
+                <Property Name="UnifiedPosition" Value="{{0.000000,73.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,18.000000}}" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="Text" Value="#{INTERFACE_XML_854}" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Pet_Pet_Buttontips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,105.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="Image" Value="set:CommonFrame14 image:Tips" />
+                <Property Name="AlwaysOnTop" Value="True" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_Infant">
+                <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,31.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{ZNJCS_130825_7}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Pet_Infant_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_Infant_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,31.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_01}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_Wuhun">
+                <Property Name="UnifiedPosition" Value="{{0.000000,147.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{WH_xml_XX(95)}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Pet_Wuhun_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_Wuhun_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,147.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_02}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_Xiulian">
+                <Property Name="UnifiedPosition" Value="{{0.000000,197.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{XL_XML_35}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Pet_Xiulian_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_Xiulian_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,197.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_03}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_Miji">
+                <Property Name="UnifiedPosition" Value="{{0.000000,239.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{WLMJ_130121_54}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Pet_Miji_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_Miji_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,239.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_04}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_ZhenYuan">
+                <Property Name="UnifiedPosition" Value="{{0.000000,283.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{ZYXT_120528_154}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Pet_ZhenYuan_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_ZhenYuan_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,283.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_05}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_JingMai">
+                <Property Name="UnifiedPosition" Value="{{0.000000,365.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{MPJJ_XT_XML_01}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Pet_JingMai_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_JingMai_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,365.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_06}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_ShenDing">
+                <Property Name="UnifiedPosition" Value="{{0.000000,403.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{XLDL_140606_04}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Pet_ShenDing_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_ShenDing_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,403.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_07}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_JueWei">
+                <Property Name="UnifiedPosition" Value="{{0.000000,469.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{JXJW_140822_22}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Event Name="MouseButtonUp" Function="Pet_JueWei_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_JueWei_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,469.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_08}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_BaoJian">
+                <Property Name="UnifiedPosition" Value="{{0.000000,521.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{ZZZB_150811_113}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="Pet_OpenBaoJian();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_BaoJian_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,521.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{ZZZB_150811_114}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_WuYi">
+                <Property Name="UnifiedPosition" Value="{{0.000000,582.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,47.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{WYXT_20170807_86}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="Pet_OpenWuYi();" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Pet_WuYi_Buttontips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,618.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="Image" Value="set:CommonFrame14 image:Tips" />
+                <Property Name="AlwaysOnTop" Value="True" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_WuYi_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,582.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,47.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{WYXT_20170907_302}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_ShenQi">
+                <Property Name="UnifiedPosition" Value="{{0.000000,629.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{JXSQ_170829_216}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="Pet_OpenShenQi();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_ShenQi_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,629.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{JXSQ_170829_217}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_Ride">
+                <Property Name="UnifiedPosition" Value="{{0.000000,745.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_497}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="Visible" Value="False" />
+                <Event Name="MouseButtonUp" Function="Pet_Ride_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_Armor">
+                <Property Name="UnifiedPosition" Value="{{0.000000,687.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{NJBZ_220816_11}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="Pet_Armor_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Pet_Armor_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,687.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{NJBZ_220816_12}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Pet_OtherInfo">
+                <Property Name="UnifiedPosition" Value="{{0.000000,745.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_496}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Pet_Other_Info_Page_Switch();" />
+                <Window Type="TLBB_StaticImageNULL" Name="Pet_OtherInfo_ButtonTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-10.000000},{0.000000,0.000000}}" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:CommonFrame14 image:Tips" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="Visible" Value="False" />
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

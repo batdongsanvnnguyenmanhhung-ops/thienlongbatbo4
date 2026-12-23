@@ -1,0 +1,165 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="PetZhuanXing_Frame">
+    <Property Name="UnifiedPosition" Value="{{0.35,0},{0.10,0}}" />
+    <Property Name="AbsoluteSize" Value="w:420 h:474" />
+    <Event Name="Hidden" Function="PetZhuanXing_OnHidden();" />
+    <Window Type="TLBB_DragTitle" Name="PetZhuanXing_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:0.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="PetZhuanXing_Frame" />
+      <Property Name="Font" Value="YouYuan9.75" />
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{ZSZHD_220620_04}" />
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="PetZhuanXing_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonHelp" />
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*PetHuanhua&quot;);' />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="PetZhuanXing_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonClose" />
+      <Event Name="Clicked" Function="PetZhuanXing_Close_Window();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="PetZhuanXing_Function_Frame">
+      <Property Name="AbsolutePosition" Value="x:7.000000 y:32.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-41.000000}" />
+      <Window Type="TLBB_FramePet" Name="PetZhuanXing_FakeObject_Frame">
+        <Property Name="Position" Value="x:0.000000 y:0.000000" />
+        <Property Name="AbsoluteSize" Value="w:406.000000 h:140.000000" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_MeshWindow" Name="PetZhuanXing_FakeObject">
+          <Property Name="Position" Value="x:0.100000 y:0.100000" />
+          <Property Name="Size" Value="w:0.800000 h:0.850000" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="ShowControl" Value="PetZhuanXing_Frame" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetZhuanXing_FakeObject_Frame_PetHead">
+          <Property Name="AbsolutePosition" Value="x:169.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:68.000000 h:26.000000" />
+          <Property Name="Image" Value="set:CommonItem image:PetFrame_Head" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="PetZhuanXing_Model_TurnLeft">
+          <Property Name="UnifiedPosition" Value="{{0.100000,0.299999},{1.000000,-34.000000}" />
+          <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+          <Event Name="CaptureLost" Function="PetZhuanXing_Model_TurnLeft(0);" />
+          <Event Name="MouseButtonDown" Function="PetZhuanXing_Model_TurnLeft(1);" />
+          <Event Name="MouseButtonUp" Function="PetZhuanXing_Model_TurnLeft(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="PetZhuanXing_Model_TurnRight">
+          <Property Name="UnifiedPosition" Value="{{0.840000,0.000000},{1.000000,-34.000000}" />
+          <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+          <Event Name="CaptureLost" Function="PetZhuanXing_Model_TurnRight(0);" />
+          <Event Name="MouseButtonDown" Function="PetZhuanXing_Model_TurnRight(1);" />
+          <Event Name="MouseButtonUp" Function="PetZhuanXing_Model_TurnRight(0);" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetZhuanXing_FakeObject_Image1">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,23.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.850000,20.000000},{0.000000,27.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:PetView image:Pet_Zhuanixng_Xiong"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetZhuanXing_FakeObject_Image2">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,23.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.850000,20.000000},{0.000000,27.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:PetView image:Pet_Zhuanxing_Ci"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="PetZhuanXing_Text2">
+        <Property Name="UnifiedPosition" Value="{{0.0,25.000000},{0.000000,150.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.0,280.000000},{0.000000,20.000000}" />
+        <Property Name="Text" Value="#{ZSZHD_220620_05}" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetZhuanXing_Pet_Text">
+        <Property Name="UnifiedPosition" Value="{{0.076655,0.000000},{0.000000,178.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.540070,0.000000},{0.000000,20.000000}" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="PetZhuanXing_PetList_Select">
+        <Property Name="UnifiedPosition" Value="{{0.627178,0.000000},{0.000000,178.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.306620,0.000000},{0.000000,20.000000}" />
+        <Property Name="Text" Value="#{RXZS_XML_9}" />
+        <Event Name="Clicked" Function="PetZhuanXing_SelectPet_Clicked();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="PetZhuanXing_Text3">
+        <Property Name="UnifiedSize" Value="{{0.000000,280.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,220.000000}}"/>
+        <Property Name="Text" Value="#{ZSZHD_220620_08}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="PetZhuanXing_Item">
+        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,105.000000},{0.000000,214.000000}}"/>
+        <Property Name="DraggingEnabled" Value="True"/>
+        <Property Name="DragAcceptName" Value="G203"/>
+        <Event Name="RBClicked" Function="PetZhuanXing_ClearItem();"/>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetZhuanXing_Text4">
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,260.000000}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,76.000000}" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="VertFormatting" Value="TopAligned" />
+        <Property Name="Text" Value="#{ZSZHD_220620_09}" />
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetZhuanXing_MoneyInfo">
+        <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-91.000000}}"/>
+        <Property Name="Text" Value="#{ZSZHD_220620_10}" />
+        <Window Type="TLBB_Money" Name="PetZhuanXing_Money">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}" />
+          <Property Name="CopperIcon" Value="set:Button6 image:Lace_JiaoziTong" />
+          <Property Name="GoldIcon" Value="set:Button6 image:Lace_JiaoziJin" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="MoneyNumber" Value="0" />
+          <Property Name="SilverIcon" Value="set:Button6 image:Lace_JiaoziYin" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetZhuanXing_SelfJiaozi_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-69.000000}}"/>
+        <Property Name="Text" Value="#{ZSZHD_220620_11}" />
+        <Window Type="TLBB_Money" Name="PetZhuanXing_SelfJiaozi">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}" />
+          <Property Name="CopperIcon" Value="set:Button6 image:Lace_JiaoziTong" />
+          <Property Name="GoldIcon" Value="set:Button6 image:Lace_JiaoziJin" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="MoneyNumber" Value="0" />
+          <Property Name="SilverIcon" Value="set:Button6 image:Lace_JiaoziYin" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetZhuanXing_SelfMoney_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-47.000000}}"/>
+        <Property Name="Text" Value="#{ZSZHD_220620_12}" />
+        <Window Type="TLBB_Money" Name="PetZhuanXing_SelfMoney">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="MoneyNumber" Value="0" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="PetZhuanXing_OK">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-103.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{ZSZHD_220620_29}" />
+        <Event Name="Clicked" Function="PetZhuanXing_OK_Clicked();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="PetZhuanXing_Cancel">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{1.000000,-20.000000}" />
+        <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+        <Property Name="Text" Value="#{ZSZHD_220620_30}" />
+        <Event Name="Clicked" Function="PetZhuanXing_Close_Window();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="AutoPickUpSet_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,450.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.000000,350.000000},{0.500000,-240.000000}}"/>
+    <Event Name="Hidden" Function="AutoPickUpSet_OnClose();"/>
+    <Window Type="TLBB_ButtonClose" Name="AutoPickUpSet_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Property Name="Text" Value="TLBB_ButtonClose"/>
+      <Event Name="Clicked" Function="AutoPickUpSet_CloseClicked();"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="AutoPickUpSet_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-72.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,0.000000}}"/>
+      <Property Name="Text" Value="#{QKH_20220802_65}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="AutoPickUpSet_Frame"/>
+    </Window>
+    <Window Type="TLBB_Frame_Lace1" Name="AutoPickUpSet_Text_Bk">
+      <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,100.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-420.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_SimpleText" Name="AutoPickUpSet_Text">
+        <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="Text" Value="#{QKH_20220802_27}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_NotSuperList" Name="AutoPickUpSet_CategoryList">
+      <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-144.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,134.000000}}"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Window Type="TLBB_NotSuperListItemCommon3" Name="AutoPickUpSet_TitListItem">
+        <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,40.000000}}"/>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="AutoPickUpSet_Tit">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-8.000000}}"/>
+          <Property Name="Tooltip" Value="#{ZDZD_200724_61}"/>
+          <Property Name="Text" Value="#{ZDZD_200724_60}"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_NotSuperListItemCommon3" Name="AutoPickUpSet_SetListItem2">
+        <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,24.000000}}"/>
+        <Window Type="TLBB_ButtonCheck" Name="AutoPickUpSet_PickUpBtn">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-6.000000}}"/>
+          <Property Name="Tooltip" Value="#{ZDZD_200724_61}"/>
+          <Event Name="Clicked" Function="AutoPickUpSet_OnUseLongRangeSkillClick()"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="AutoPickUpSet_PickUpTxt">
+          <Property Name="UnifiedSize" Value="{{0.000000,185.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.500000,-8.000000}}"/>
+          <Property Name="Tooltip" Value="#{ZDZD_200724_61}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="#{ZDZD_200724_60}"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,99 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="Fuli_ZhanLing_Replenish_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,384.000000},{0.000000,285.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-175.000000},{0.500000,-130.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Window Type="TLBB_Frame_Alcohol_CoverBK" Name="Fuli_ZhanLing_Replenish_FrameBK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+            <Window Type="TLBB_DragTitle" Name="Fuli_ZhanLing_Replenish_DragTitle">
+                <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,27.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.000000,18.000000}}"/>
+                <Property Name="DragTarget" Value="Fuli_ZhanLing_Replenish_Frame"/>
+                <Property Name="Text" Value="#{TLZL_190802_147}"/>
+                <Property Name="Font" Value="YouYuan9.75"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="Fuli_ZhanLing_Replenish_Close">
+                <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,26.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-28.000000},{0.000000,0.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="PushedImage" Value="set:CommonFrame37 image:Close_Pushed"/>
+                <Property Name="NormalImage" Value="set:CommonFrame37 image:Close_Normal"/>
+                <Property Name="HoverImage" Value="set:CommonFrame37 image:Close_Hover"/>
+                <Event Name="Clicked" Function="Fuli_ZhanLing_Replenish_Close_Clicked();"/>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Fuli_ZhanLing_Replenish_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,-75.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,50.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_GuiShiTextBK" Name="Fuli_ZhanLing_Replenish_Info">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,93.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="Fuli_ZhanLing_Replenish_InfoText">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+                    <Property Name="Text" Value="#{TLZL_190802_148}"/>
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="Fuli_ZhanLing_Replenish_ItemNumberBk">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,100.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="Fuli_ZhanLing_Replenish_BuyNum_Text">
+                    <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{TLZL_190802_150}"/>
+                </Window>
+                <Window Type="TLBB_EditBoxInput2" Name="Fuli_ZhanLing_Replenish_ItemNumberInput">
+                    <Property Name="ValidationString" Value="[0-9]*"/>
+                    <Property Name="UnifiedSize" Value="{{1.000000,-180.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,115.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="1"/>
+                    <Property Name="MaxTextLength" Value="6"/>
+                    <Property Name="DefaultEditBox" Value="True"/>
+                    <Event Name="TextChanged" Function="Fuli_ZhanLing_Replenish_EditEnter()" />
+                </Window>
+                <Window Type="TLBB_GuiShiButton02" Name="Fuli_ZhanLing_Replenish_MAX">
+                    <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{TLZL_190802_151}"/>
+                    <Event Name="Clicked" Function="Fuli_ZhanLing_Replenish_OnMax();"/>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="Fuli_ZhanLing_Replenish_CostBK">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,40.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,125.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="Fuli_ZhanLing_Replenish_Price">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{TLZL_190802_152}"/>
+                    <Window Type="TLBB_SimpleText" Name="Fuli_ZhanLing_Replenish_Price1">
+                        <Property Name="UnifiedSize" Value="{{0.500000,-68.000000},{1.000000,0.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.500000,68.000000},{0.000000,0.000000}}"/>
+                        <Property Name="HorzFormatting" Value="RightAligned"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Fuli_ZhanLing_Replenish_Cash">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+                    <Property Name="Text" Value="#{TLZL_190802_153}"/>
+                    <Window Type="TLBB_SimpleText" Name="Fuli_ZhanLing_Replenish_Cash1">
+                        <Property Name="UnifiedSize" Value="{{0.500000,-68.000000},{1.000000,0.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.500000,68.000000},{0.000000,0.000000}}"/>
+                        <Property Name="HorzFormatting" Value="RightAligned"/>
+                        <Property Name="Text" Value="#{TLZL_190802_154}"/>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="TLBB_GuiShiButton01" Name="Fuli_ZhanLing_Replenish_Buy">
+                <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,26.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-40.000000},{1.000000,-32.000000}}"/>
+                <Property Name="Text" Value="#{TLZL_190802_156}"/>
+                <Event Name="Clicked" Function="Fuli_ZhanLing_Replenish_OK_Clicked();"/>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

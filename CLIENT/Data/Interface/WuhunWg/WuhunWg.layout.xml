@@ -1,0 +1,238 @@
+<?xml version="1.0" ?>
+<GUILayout>
+<Window Type="TLBB_MainFrame0" Name="WuhunWg_Frame">
+<Property Name="UnifiedPosition" Value="{{0.5,-270},{0.5,-190}}" />
+<Property Name="UnifiedSize" Value="{{0,540},{0,380}}" />
+<Event Name="Hidden" Function="WuhunWg_OnHidden();" />
+<Window Type="TLBB_DragTitle" Name="WuhunWg_DragTitle">
+<Property Name="UnifiedPosition" Value="{{0,25},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-50},{0,20}}" />
+<Property Name="DragTarget" Value="WuhunWg_Frame" />
+<Window Type="TLBB_SimpleText" Name="WuhunWg_Title">
+<Property Name="UnifiedPosition" Value="{{0,0},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{1,0},{1,0}}" />
+<Property Name="Font" Value="YouYuan11.25" />
+<Property Name="HorzFormatting" Value="HorzCentred" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="Text" Value="Ngoại trang Võ Hồn" />
+</Window>
+</Window>
+<Window Type="TLBB_ButtonClose" Name="WuhunWg_Close">
+<Property Name="UnifiedPosition" Value="{{1,-19},{0,14}}" />
+<Property Name="UnifiedSize" Value="{{0,14},{0,14}}" />
+<Property Name="Text" Value="TLBB_ButtonClose" />
+<Event Name="Clicked" Function="WuhunWg_Frame:Hide();" />
+</Window>
+<Window Type="DefaultWindow" Name="WuhunWg_Frame_Client">
+<Property Name="UnifiedPosition" Value="{{0,7},{0,36}}" />
+<Property Name="UnifiedSize" Value="{{1,-13},{1,-50}}" />
+<Window Type="TLBB_FramePlayerOther" Name="WuhunWg_ModelFrame">
+<Property Name="UnifiedPosition" Value="{{0,0},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,230},{0,326}}" />
+<Property Name="RiseOnClick" Value="False" />
+<Window Type="TLBB_MeshWindow" Name="WuhunWg_FakeObject">
+<Property Name="UnifiedPosition" Value="{{0.04,0},{0.03,0}}" />
+<Property Name="UnifiedSize" Value="{{0.92,0},{0.84,0}}" />
+<Property Name="RiseOnClick" Value="False" />
+</Window>
+<Window Type="TLBB_ButtonTurnLeft" Name="WuhunWg_TurnLeft">
+<Property Name="UnifiedPosition" Value="{{0.05,0},{1,-32}}" />
+<Property Name="UnifiedSize" Value="{{0,25},{0,25}}" />
+<Event Name="MouseButtonDown" Function="WuhunWg_Turn(1, -0.3);" />
+<Event Name="MouseButtonUp" Function="WuhunWg_Turn(0, 0);" />
+<Event Name="CaptureLost" Function="WuhunWg_Turn(0, 0);" />
+</Window>
+<Window Type="TLBB_ButtonTurnRight" Name="WuhunWg_TurnRight">
+<Property Name="UnifiedPosition" Value="{{0.95,-25},{1,-32}}" />
+<Property Name="UnifiedSize" Value="{{0,25},{0,25}}" />
+<Event Name="MouseButtonDown" Function="WuhunWg_Turn(1, 0.3);" />
+<Event Name="MouseButtonUp" Function="WuhunWg_Turn(0, 0);" />
+<Event Name="CaptureLost" Function="WuhunWg_Turn(0, 0);" />
+</Window>
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_ListTitle">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,280},{0,20}}" />
+<Property Name="Text" Value="Ngoại trang (riêng, không phải Huyễn Hồn)" />
+<Property Name="TextColor" Value="FFFFF263" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_Frame_Lace1" Name="WuhunWg_ListBK">
+<Property Name="UnifiedPosition" Value="{{0,238},{0,22}}" />
+<Property Name="UnifiedSize" Value="{{0,289},{0,166}}" />
+<Property Name="RiseOnClick" Value="False" />
+<Window Type="TLBB_ActionButton" Name="WuhunWg_Item1">
+<Property Name="UnifiedPosition" Value="{{0,10},{0,9}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="WuhunWg_ItemClicked(1);" />
+<Window Type="TLBB_StaticImageNULL" Name="WuhunWg_Item1_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_Item1_Name">
+<Property Name="UnifiedPosition" Value="{{0,60},{0,9}}" />
+<Property Name="UnifiedSize" Value="{{1,-66},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_Item1_State">
+<Property Name="UnifiedPosition" Value="{{0,60},{0,31}}" />
+<Property Name="UnifiedSize" Value="{{1,-66},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_ActionButton" Name="WuhunWg_Item2">
+<Property Name="UnifiedPosition" Value="{{0,10},{0,61}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="WuhunWg_ItemClicked(2);" />
+<Window Type="TLBB_StaticImageNULL" Name="WuhunWg_Item2_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_Item2_Name">
+<Property Name="UnifiedPosition" Value="{{0,60},{0,61}}" />
+<Property Name="UnifiedSize" Value="{{1,-66},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_Item2_State">
+<Property Name="UnifiedPosition" Value="{{0,60},{0,83}}" />
+<Property Name="UnifiedSize" Value="{{1,-66},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_ActionButton" Name="WuhunWg_Item3">
+<Property Name="UnifiedPosition" Value="{{0,10},{0,113}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="WuhunWg_ItemClicked(3);" />
+<Window Type="TLBB_StaticImageNULL" Name="WuhunWg_Item3_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_Item3_Name">
+<Property Name="UnifiedPosition" Value="{{0,60},{0,113}}" />
+<Property Name="UnifiedSize" Value="{{1,-66},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_Item3_State">
+<Property Name="UnifiedPosition" Value="{{0,60},{0,135}}" />
+<Property Name="UnifiedSize" Value="{{1,-66},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_SelName">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,194}}" />
+<Property Name="UnifiedSize" Value="{{0,284},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFF263" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_SelBuff">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,214}}" />
+<Property Name="UnifiedSize" Value="{{0,284},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_SelState">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,234}}" />
+<Property Name="UnifiedSize" Value="{{0,284},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="WuhunWg_BtnUse">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,260}}" />
+<Property Name="UnifiedSize" Value="{{0,136},{0,24}}" />
+<Property Name="Text" Value="Dùng ngoại trang" />
+<Event Name="Clicked" Function="WuhunWg_Use();" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="WuhunWg_BtnOff">
+<Property Name="UnifiedPosition" Value="{{0,388},{0,260}}" />
+<Property Name="UnifiedSize" Value="{{0,136},{0,24}}" />
+<Property Name="Text" Value="Bỏ ngoại trang" />
+<Event Name="Clicked" Function="WuhunWg_Off();" />
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_Note1">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,290}}" />
+<Property Name="UnifiedSize" Value="{{0,284},{0,18}}" />
+<Property Name="Text" Value="#c808080Mở khóa: dùng Đồ Phổ (chuột phải). Buff vĩnh viễn, cộng dồn." />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_SimpleText" Name="WuhunWg_Note2">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,308}}" />
+<Property Name="UnifiedSize" Value="{{0,284},{0,18}}" />
+<Property Name="Text" Value="#c808080Hình ngoại trang hiện khi đang mang Võ Hồn." />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+</Window>
+</GUILayout>

@@ -1,0 +1,61 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="GouTianCai_HC_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,400.000000},{0.000000,240.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-200.000000},{0.500000,-120.000000}}"/>
+    <Event Name="Hidden" Function=""/>
+    <Window Type="TLBB_DragTitle" Name="GouTianCai_HC_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,2.000000}}"/>
+      <Property Name="Text" Value="#{GTCHC_211025_10}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="GouTianCai_HC_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="GouTianCai_HC_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-36.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="GouTianCai_HC_OnClose();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="GouTianCai_HC_Frame_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{1.000000,-40.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}"/>
+      <Property Name="RiseOnClick" Value="True"/>
+
+      <Window Type="TLBB_SimpleText" Name="GouTianCai_HC_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.600000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,12.000000}}"/>
+        <Property Name="Text" Value="#{GTCHC_211025_01}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+
+      <Window Type="TLBB_SimpleText" Name="GouTianCai_HC_Input">
+        <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{1.000000,-60.000000}}"/>
+        <Property Name="Text" Value="#{GTCHC_211025_02}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_EditBoxNormal" Name="GouTianCai_HC_InputValue">
+        <Property Name="ValidationString" Value="[0-9]*"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{1.000000,-60.000000}}"/>
+        <Property Name="MaxTextLength" Value="5"/>
+        <Property Name="DefaultEditBox" Value="True"/>
+        <Event Name="TextChanged" Function="GouTianCai_HC_OnMegerNumTextChange();"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="GouTianCai_HC_OK">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{GTCHC_211025_04}"/>
+        <Event Name="Clicked" Function="GouTianCai_HC_OnOK();"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="GouTianCai_HC_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,70.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{GTCHC_211025_03}"/>
+        <Event Name="Clicked" Function="GouTianCai_HC_OnCancel();"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

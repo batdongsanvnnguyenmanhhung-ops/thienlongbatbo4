@@ -1,0 +1,746 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame0" Name="GameTools_Frame">
+        <Property Name="UnifiedPosition" Value="{{0.500000,-230.000000},{0.500000,-185.000000}}" />
+        <Property Name="AbsoluteSize" Value="w:860.000000 h:360.000000" />
+        <Window Type="TLBB_DragTitle" Name="GameTools_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:45.000000 y:11.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-90.000000},{0.000000,20.000000}}" />
+            <Property Name="DragTarget" Value="GameTools_Frame" />
+            <Window Type="TLBB_SimpleText" Name="GameTools_Title">
+                <Property Name="Font" Value="YouYuan11.25" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="Text" Value="#gFF0FA0*Thiên Long Bát Bộ*Tuyết Vũ*Công cụ quản lý*Tài nguyên*" />
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                <Property Name="AbsoluteSize" Value="w:1.000000 h:1.000000" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="GameTools_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,14.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*GameTools&quot;);" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="GameTools_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-19.000000},{0.000000,14.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="this:Hide();" />
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="GameTools_FenYe1">
+            <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,22.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,322.000000}}" />
+            <Property Name="Text" Value="Tài nguyên" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="CheckMode" Value="1" />
+            <Event Name="MouseLButtonDown" Function="GameTools_ChangeTabIndex(1);" />
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="GameTools_FenYe2">
+            <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,22.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,83.000000},{0.000000,322.000000}}" />
+            <Property Name="Text" Value="Giá trị số" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="CheckMode" Value="1" />
+            <Event Name="MouseLButtonDown" Function="GameTools_ChangeTabIndex(2);" />
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="GameTools_FenYe3">
+            <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,22.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,155.000000},{0.000000,322.000000}}" />
+            <Property Name="Text" Value="Thuộc tính" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="CheckMode" Value="1" />
+            <Event Name="MouseLButtonDown" Function="GameTools_ChangeTabIndex(3);" />
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="GameTools_FenYe4">
+            <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,22.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,227.000000},{0.000000,322.000000}}" />
+            <Property Name="Text" Value="Đúc tạo" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="CheckMode" Value="1" />
+            <Event Name="MouseLButtonDown" Function="GameTools_ChangeTabIndex(4);" />
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="GameTools_FenYe5">
+            <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,22.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,299.000000},{0.000000,322.000000}}" />
+            <Property Name="Text" Value="Trang bị" />
+            <Property Name="Selected" Value="True" />
+            <Property Name="CheckMode" Value="1" />
+            <Event Name="MouseLButtonDown" Function="GameTools_ChangeTabIndex(5);" />
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="GameTools_FenYe6">
+            <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,22.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,371.000000},{0.000000,322.000000}}" />
+            <Property Name="Text" Value="Trân Thú" />
+            <Property Name="Selected" Value="True" />
+            <Property Name="CheckMode" Value="1" />
+            <Event Name="MouseLButtonDown" Function="GameTools_ChangeTabIndex(6);" />
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="GameTools_FenYe7">
+            <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,22.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,443.000000},{0.000000,322.000000}}" />
+            <Property Name="Text" Value="Siêu quản" />
+            <Property Name="Selected" Value="True" />
+            <Property Name="CheckMode" Value="1" />
+            <Event Name="MouseLButtonDown" Function="GameTools_ChangeTabIndex(7);" />
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_hongli">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,34.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Điểm Tặng" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_hongliEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition6">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_hongli(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease6">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_hongli(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_yuanbao">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,58.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Nguyên Bảo" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_yuanbaoEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition1">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_yuanbao(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease1">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_yuanbao(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_item">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,82.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Đạo cụ" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_itemEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition2">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_item(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease2">
+                <Property Name="UnifiedPosition" Value="{{0.000000,229.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_item(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_money">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,106.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Kim tệ" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_moneyEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition3">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_money(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease3">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_money(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_bindyuanbao">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,130.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Nguyên bảo" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_bindyuanbaoEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition4">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_bindyuanbao(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease4">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_bindyuanbao(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_xiongba">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,154.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Tâm pháp" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_xiongbaEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition5">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_xiongba(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease5">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_xiongba(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_level">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,178.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Cấp" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_levelEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition7">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_level(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease7">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_level(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_menpaiFrame">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,202.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Môn phái" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_ComboList" Name="GameTools_menpaiEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Event Name="ListSelectionAccepted" Function="GameTools_ListBox_Selected();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="GameTools_Addition8">
+                <Property Name="UnifiedPosition" Value="{{0.000000,164.000000},{0.000000,3.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:80.000000 h:16.000000" />
+                <Property Name="Text" Value="Chuyển đổi" />
+                <Event Name="Clicked" Function="GameTools_menpai(1);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_ZhuangTai">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,226.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Trạng thái" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_ZhuangTaiEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition17">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_ZhuangTai(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease17">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_ZhuangTai(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_BaoBao">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,250.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Trân Thú" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_BaoBaoEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition18">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_BaoBao(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease18">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_BaoBao(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_JingYan">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,274.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Kinh nghiệm" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_JingYanEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition19">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_JingYan(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease19">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_JingYan(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_HuoLi">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,298.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Hoạt lực" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_HuoLiEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition20">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_HuoLi(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease20">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_HuoLi(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_FaFangFrame">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,34.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Vật phẩm" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_FaFang1Edix">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,92.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="8" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GameTools_PiLaingNum">
+                <Property Name="UnifiedPosition" Value="{{0.000000,74.000000},{0.000000,0.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Text" Value="Số" />
+                <Property Name="AbsoluteSize" Value="w:1.000000 h:1.000000" />
+            </Window>
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_FaFang2Edix">
+                <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="8" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="GameTools_Addition9">
+                <Property Name="UnifiedPosition" Value="{{0.000000,206.000000},{0.000000,3.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:38.000000 h:16.000000" />
+                <Property Name="Text" Value="Phát" />
+                <Event Name="Clicked" Function="GameTools_FaFang(1);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_JiaoZi">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,58.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Giao tử" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_JiaoZiEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition10">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_JiaoZi(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease10">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_JiaoZi(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_JKL">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,82.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Thiện ác" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_JKLEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition11">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_JKL(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease11">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_JKL(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_MenGong">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,106.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Môn cống" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_MenGongEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition12">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_MenGong(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease12">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_MenGong(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_BangGong">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,130.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Cống hiến Bang Hội" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_BangGongEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition13">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_BangGong(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease13">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_BangGong(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_GongLi">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,154.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Công lực" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_GongLiEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition14">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_GongLi(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease14">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_GongLi(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_TiWu">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,178.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Sát khí" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_TiWuEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition15">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_TiWu(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease15">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_TiWu(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_JingCui">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,202.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Danh hiệu" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_JingCuiEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition16">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_JingCui(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease16">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_JingCui(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_JingLi">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,226.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Tinh lực" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_JingLiEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition21">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_JingLi(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease21">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_JingLi(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_DiTuFrame">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,250.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Bản đồ" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_DiTu1Edix">
+                <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,88.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="4" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GameTools_ZUOBIAOX">
+                <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,0.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Text" Value="X" />
+                <Property Name="AbsoluteSize" Value="w:1.000000 h:1.000000" />
+            </Window>
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_DiTu2Edix">
+                <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="3" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GameTools_ZUOBIAOY">
+                <Property Name="UnifiedPosition" Value="{{0.000000,82.000000},{0.000000,0.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Text" Value="Y" />
+                <Property Name="AbsoluteSize" Value="w:1.000000 h:1.000000" />
+            </Window>
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_DiTu3Edix">
+                <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="3" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="GameTools_Addition22">
+                <Property Name="UnifiedPosition" Value="{{0.000000,168.000000},{0.000000,3.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:78.000000 h:16.000000" />
+                <Property Name="Text" Value="Truyền tống" />
+                <Event Name="Clicked" Function="GameTools_DiTu(1);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_VIP">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,274.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Võ đạo" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_VIPEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition23">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_VIP(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease23">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_VIP(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameTools_NeiXi">
+            <Property Name="UnifiedPosition" Value="{{0.000000,268.000000},{0.000000,298.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,252.000000},{0.000000,22.000000}}" />
+            <Property Name="Text" Value="Kỹ năng" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_NeiXiEdix">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,3.000000}}" />
+                <Property Name="MaxTextLength" Value="20" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+            </Window>
+            <Window Type="TLBB_ButtonAdd" Name="GameTools_Addition24">
+                <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_NeiXi(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonSub" Name="GameTools_Decrease24">
+                <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                <Event Name="Clicked" Function="GameTools_NeiXi(2);" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="GameTools_ItemSearchMainFrame">
+            <Property Name="UnifiedPosition" Value="{{0.000000,528.000000},{0.000000,34.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,324.000000},{0.000000,304.000000}}" />
+            <Window Type="TLBB_SimpleText" Name="GameTools_ItemSearchTitle">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#cff99ff Tìm kiếm vật phẩm" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GameTools_SearchLabel">
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="Tìm kiếm" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+            </Window>
+            <Window Type="TLBB_EditBoxNormal" Name="GameTools_SearchEdit">
+                <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,18.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,68.000000},{0.000000,20.000000}}" />
+                <Property Name="MaxTextLength" Value="50" />
+            </Window>
+            <Window Type="TLBB_ComboList" Name="GameTools_ItemTypeList">
+                <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,192.000000},{0.000000,20.000000}}" />
+                <Event Name="ListSelectionAccepted" Function="GameTools_ItemType_Selected();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="GameTools_SearchBtn">
+                <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,251.000000},{0.000000,20.000000}}" />
+                <Property Name="Text" Value="Tìm kiếm" />
+                <Event Name="Clicked" Function="GameTools_DoSearch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GameTools_SearchStatus">
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,40.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,16.000000}}" />
+                <Property Name="TextColor" Value="FFFFFF00" />
+                <Property Name="Text" Value="" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="AlwaysOnTop" Value="True" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GameTools_ColumnHeader1">
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,56.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,16.000000}}" />
+                <Property Name="Text" Value="Số hiệu" />
+                <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GameTools_ColumnHeader2">
+                <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,56.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,16.000000}}" />
+                <Property Name="Text" Value="Tên vật phẩm" />
+                <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace2" Name="GameTools_ItemListFrame">
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,72.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{1.000000,-118.000000}}" />
+                <Window Type="TLBB_ListBoxCommon" Name="GameTools_ItemList">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                    <Event Name="ItemSelectionChanged" Function="GameTools_ItemList_Selected();" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Frame_Lace2" Name="GameTools_BottomFrame">
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{1.000000,-44.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,40.000000}}" />
+                <Window Type="TLBB_ActionButton" Name="GameTools_ItemIcon">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}" />
+                    <Property Name="Alpha" Value="1.0" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="GameTools_ItemIdLabel">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,45.000000},{0.000000,1.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,16.000000}}" />
+                    <Property Name="Text" Value="Số hiệu" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                </Window>
+                <Window Type="TLBB_EditBoxNormal" Name="GameTools_ItemIdEdit">
+                    <Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,18.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,19.000000}}" />
+                    <Property Name="MaxTextLength" Value="10" />
+                    <Property Name="ValidationString" Value="[0-9]*" />
+                    <Property Name="ReadOnly" Value="True" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="GameTools_ItemCountLabel">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,1.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,16.000000}}" />
+                    <Property Name="Text" Value="Số lượng" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                </Window>
+                <Window Type="TLBB_EditBoxNormal" Name="GameTools_ItemCountEdit">
+                    <Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,18.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,19.000000}}" />
+                    <Property Name="MaxTextLength" Value="10" />
+                    <Property Name="ValidationString" Value="[0-9]*" />
+                    <Property Name="Text" Value="1" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="GameTools_SendItemBtn">
+                    <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-122.000000},{0.000000,19.000000}}" />
+                    <Property Name="Text" Value="Gửi đi" />
+                    <Event Name="Clicked" Function="GameTools_SendSelectedItem();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="GameTools_RecallItemBtn">
+                    <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.000000,19.000000}}" />
+                    <Property Name="Text" Value="Triệt hồi" />
+                    <Event Name="Clicked" Function="GameTools_RecallLastItem();" />
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

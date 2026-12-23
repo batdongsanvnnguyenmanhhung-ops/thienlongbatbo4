@@ -1,0 +1,744 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="FreshMan_GamePass_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,1012.000000},{0.000000,578.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-506.000000},{0.500000,-289.000000}}"/>
+    <Window Type="DefaultWindow" Name="FreshMan_GamePass_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="TLBB_DragTitle" Name="FreshMan_GamePass_DragTitle">
+        <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,380.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="DragTarget" Value="FreshMan_GamePass_Frame"/>
+      </Window>
+      <Window Type="TLBB_DragTitle" Name="FreshMan_GamePass_DragTitle2">
+        <Property Name="UnifiedSize" Value="{{0.000000,934.000000},{0.000000,46.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="DragTarget" Value="FreshMan_GamePass_Frame"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="FreshMan_GamePass_ButtonLeft">
+        <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,160.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.000000,390.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_ButtonCheckNULL" Name="FreshMan_GamePass_Left_Buttontab01">
+          <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,108.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+          <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:GamePass_RewardBtn_Hover"/>
+          <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:GamePass_RewardBtn_Normal"/>
+          <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:GamePass_RewardBtn_Hover"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="FreshMan_GamePass_Project_Clicked(1)"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Left_Buttontab01_Tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="FreshMan_GamePass_Left_Buttontab02">
+          <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,108.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+          <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:GamePass_MissionBtn_Hover"/>
+          <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:GamePass_MissionBtn_Normal"/>
+          <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:GamePass_MissionBtn_Hover"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="FreshMan_GamePass_Project_Clicked(2)"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Left_Buttontab02_Tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,42.000000},{0.000000,69.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="FreshMan_GamePass_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,34.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-56.000000},{0.000000,15.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:GamePass_Close_Pushed"/>
+        <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:GamePass_Close_Normal"/>
+        <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:GamePass_Close_Hover"/>
+        <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:GamePass_Close_Disabled"/>
+        <Event Name="Clicked" Function="FreshMan_GamePass_OnClosed();"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="FreshMan_GamePass_FrameMain">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_FrameBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Freshman_GamePass01 image:GamePass_BK"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="FreshMan_GamePass_InfoClient">
+          <Property Name="UnifiedSize" Value="{{1.000000,-260.000000},{0.000000,60.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,204.000000},{0.000000,27.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_Reward_Info">
+            <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,80.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,5.000000}}"/>
+            <Property Name="Text" Value="#{XSZL_220511_04}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="FreshMan_GamePass_HelpButton">
+            <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{1.000000,-27.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value=""/>
+            <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Reward_Help_Pushed"/>
+            <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Reward_Help_Normal"/>
+            <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Reward_Help_Hover"/>
+            <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Reward_Help_Disabled"/>
+            <Event Name="Clicked" Function="FreshMan_GamePass_Help_Clicked()"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="FreshMan_GamePass_LevelProgressClient">
+          <Property Name="UnifiedSize" Value="{{0.000000,554.000000},{0.000000,40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,443.000000},{0.000000,116.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_LevelProgress_LevelNum_Client">
+            <Property Name="UnifiedSize" Value="{{0.000000,54.000000},{0.000000,37.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Freshman_GamePass01 image:GamePass_LevelBK"/>
+            <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_LevelProgress_LevelText">
+              <Property Name="UnifiedSize" Value="{{0.000000,54.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{XSZL_220511_110}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_LevelProgress_Jindu">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,16.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,55.000000},{0.000000,13.000000}}"/>
+            <Property Name="Text" Value="#{XSZL_220511_06}"/>
+            <Property Name="Tooltip" Value="#{XSZL_220511_07}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_LevelProgress_WeeklyJindu">
+            <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,16.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,205.000000},{0.000000,13.000000}}"/>
+            <Property Name="Text" Value="#{XSZL_220511_09}"/>
+            <Property Name="Tooltip" Value="#{XSZL_220511_10}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_Frame_LaceSnsGame" Name="FreshMan_GamePass_LevelProgressBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,400.000000},{0.000000,16.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{1.000000,-25.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_ProgressPropertyGreen" Name="FreshMan_GamePass_LevelProgress">
+              <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,8.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.500000,-4.000000}}"/>
+              <Property Name="Tooltip" Value="#{XSZL_220511_07}"/>
+              <Property Name="CurrentProgress" Value="1.0" />
+              <Property Name="EffectColor" Value="tl:FFfff000 tr:FFfff000 bl:FFfff000 br:FFfff000" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="FreshMan_GamePass_LevelProgress_LevelBuy">
+            <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,430.000000},{0.000000,7.000000}}"/>
+            <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Reward_LevelBuy_Pushed"/>
+            <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Reward_LevelBuy_Normal"/>
+            <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Reward_LevelBuy_Hover"/>
+            <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Reward_LevelBuy_Disabled"/>
+            <Property Name="Tooltip" Value="#{XSZL_220511_76}"/>
+            <Event Name="Clicked" Function="FreshMan_GamePass_LevelProgress_Level_ClickBuy(1)"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="FreshMan_GamePass_RewardClient">
+          <Property Name="UnifiedSize" Value="{{1.000000,-230.000000},{1.000000,-115.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,190.000000},{0.000000,110.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Window Type="DefaultWindow" Name="FreshMan_GamePass_Reward_LeftFrame">
+            <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_LeftImage">
+              <Property Name="UnifiedSize" Value="{{0.000000,233.000000},{0.000000,425.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,12.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Freshman_GamePass02 image:Gamepass_Dress"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_LeftName">
+              <Property Name="Visible" Value="False"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,161.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Freshman_GamePass02 image:Gamepass_DressName"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="FreshMan_GamePass_Reward_EyeSign">
+              <Property Name="Visible" Value="False"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,23.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,9.000000},{0.000000,155.000000}}"/>
+              <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Reward_Preview_Pushed"/>
+              <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Reward_Preview_Normal"/>
+              <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Reward_Preview_Hover"/>
+              <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Reward_Preview_Disabled"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="FreshMan_GamePass_Reward_EyeSign_Click()"/>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="FreshMan_GamePass_RightBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,540.000000},{1.000000,-56.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,247.000000},{0.000000,46.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Window Type="TLBB_ButtonNULL" Name="FreshMan_GamePass_Reward_BuyEliteButton">
+              <Property Name="UnifiedSize" Value="{{0.000000,146.000000},{0.000000,44.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,340.000000},{1.000000,-40.000000}}"/>
+              <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:GamePass_UnlockEliteBtn_Pushed"/>
+              <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:GamePass_UnlockEliteBtn_Normal"/>
+              <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:GamePass_UnlockEliteBtn_Hover"/>
+              <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:GamePass_UnlockEliteBtn_Disabled"/>
+              <Event Name="Clicked" Function="FreshMan_GamePass_Reward_ElitePass_ClickBuy(1)"/>
+              <Window Type="TLBB_Animate" Name="FreshMan_GamePass_Reward_BuyEliteButtonAnimate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="Freshman_GamePass_EliteAnimate"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="FreshMan_GamePass_RightFrame">
+              <Property Name="UnifiedSize" Value="{{0.000000,540.000000},{0.000000,370.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_EliteBlock">
+                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,14.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,354.000000},{0.000000,9.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Image" Value="set:Freshman_GamePass01 image:Reward_EliteLock"/>
+              </Window>
+              <Window Type="DefaultWindow" Name="FreshMan_GamePass_Reward_TenthLevel_Client">
+                <Property Name="Visible" Value="False"/>
+                <Property Name="UnifiedSize" Value="{{0.000000,516.000000},{0.000000,56.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-56.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_TenthLevelBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,516.000000},{0.000000,56.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_Reward_TenthLevel">
+                  <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,40.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-20.000000}}"/>
+                  <Property Name="Text" Value="10" />
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="FreshMan_GamePass_Reward_TenthLevel_NormalItem1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.500000,-19.000000}}"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                  <Window Type="TLBB_Animate" Name="FreshMan_GamePass_Reward_TenthLevel_NormalItem1_Animate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="Animate" Value="JunXian_Flash3"/>
+                  </Window>
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="FreshMan_GamePass_Reward_TenthLevel_NormalItem2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.500000,-19.000000}}"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                  <Window Type="TLBB_Animate" Name="FreshMan_GamePass_Reward_TenthLevel_NormalItem2_Animate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="Animate" Value="JunXian_Flash3"/>
+                  </Window>
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="FreshMan_GamePass_Reward_TenthLevel_EliteItem1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,298.000000},{0.50000,-19.000000}}"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                  <Window Type="TLBB_Animate" Name="FreshMan_GamePass_Reward_TenthLevel_EliteItem1_Animate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="Animate" Value="JunXian_Flash3"/>
+                  </Window>
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="FreshMan_GamePass_Reward_TenthLevel_EliteItem2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,338.000000},{0.50000,-19.000000}}"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                  <Window Type="TLBB_Animate" Name="FreshMan_GamePass_Reward_TenthLevel_EliteItem2_Animate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="Animate" Value="JunXian_Flash3"/>
+                  </Window>
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="FreshMan_GamePass_RewardFrame">
+                <Property Name="UnifiedSize" Value="{{0.000000,540.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Window Type="DefaultWindow" Name="FreshMan_GamePass_RewardListBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,540.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_RewardTitleBK">
+                    <Property Name="UnifiedSize" Value="{{0.000000,518.000000},{0.000000,33.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Image" Value="set:Freshman_GamePass01 image:Rewar_List_Title"/>
+                  </Window>
+                  <Window Type="TLBB_NotSuperList" Name="FreshMan_GamePass_RewardList">
+                    <Property Name="UnifiedSize" Value="{{0.000000,535.000000},{0.000000,333.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,32.000000}}"/>
+                    <Property Name="SelectMode" Value="Single" />
+                    <Window Type="TLBB_NotSuperListItemCommon3" Name="FreshMan_GamePass_RewardContent">
+                      <Property Name="UnifiedSize" Value="{{0.000000,516.000000},{0.000000,44.000000}}"/>
+                      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                      <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_RewardLevel">
+                        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,40.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-20.000000}}"/>
+                        <Property Name="Text" Value="100" />
+                        <Property Name="TextColor" Value="FF800000"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                      </Window>
+                      <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_Line">
+                        <Property Name="UnifiedSize" Value="{{0.000000,516.000000},{0.000000,44.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="Image" Value="set:Freshman_GamePass01 image:Reward_ListBK"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_SPLine">
+                          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,43.000000}}"/>
+                          <Property Name="RiseOnClick" Value="False"/>
+                          <Property Name="Image" Value="set:Freshman_GamePass01 image:Reward_SpecialBK"/>
+                        </Window>
+                      </Window>
+                      <Window Type="TLBB_ActionButton" Name="FreshMan_GamePass_Reward_NormalItem1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.500000,-19.000000}}"/>
+                        <Window Type="TLBB_Animate" Name="FreshMan_GamePass_Reward_NormalItem1_Animate">
+                          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                          <Property Name="RiseOnClick" Value="False"/>
+                          <Property Name="MouseRButtonHollow" Value="True"/>
+                          <Property Name="MouseMoveHollow" Value="True"/>
+                          <Property Name="MouseLButtonHollow" Value="True"/>
+                          <Property Name="MouseHollow" Value="True"/>
+                          <Property Name="Animate" Value="JunXian_Flash3"/>
+                        </Window>
+                      </Window>
+                      <Window Type="TLBB_ActionButton" Name="FreshMan_GamePass_Reward_NormalItem2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.500000,-19.000000}}"/>
+                        <Window Type="TLBB_Animate" Name="FreshMan_GamePass_Reward_NormalItem2_Animate">
+                          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                          <Property Name="RiseOnClick" Value="False"/>
+                          <Property Name="MouseRButtonHollow" Value="True"/>
+                          <Property Name="MouseMoveHollow" Value="True"/>
+                          <Property Name="MouseLButtonHollow" Value="True"/>
+                          <Property Name="MouseHollow" Value="True"/>
+                          <Property Name="Animate" Value="JunXian_Flash3"/>
+                        </Window>
+                      </Window>
+                      <Window Type="TLBB_ButtonNULL" Name="FreshMan_GamePass_Reward_BasicGetButton">
+                        <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,25.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,223.000000},{0.500000,-12.000000}}"/>
+                        <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Pushed"/>
+                        <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Normal"/>
+                        <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Hover"/>
+                        <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Disabled"/>
+                        <Property Name="Tooltip" Value=""/>
+                      </Window>
+                      <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_BasicGetMark">
+                        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,224.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="Image" Value="set:Freshman_GamePass01 image:Reward_Received" />
+                        <Property Name="RiseOnClick" Value="False" />
+                      </Window>
+                      <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_BasicDisableMark">
+                        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,224.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="Image" Value="set:Freshman_GamePass01 image:Reward_Unfinished" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value=""/>
+                      </Window>
+                      <Window Type="TLBB_ActionButton" Name="FreshMan_GamePass_Reward_EliteItem1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,296.000000},{0.50000,-19.000000}}"/>
+                        <Window Type="TLBB_Animate" Name="FreshMan_GamePass_Reward_EliteItem1_Animate">
+                          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                          <Property Name="RiseOnClick" Value="False"/>
+                          <Property Name="AlwaysOnTop" Value="True"/>
+                          <Property Name="MouseRButtonHollow" Value="True"/>
+                          <Property Name="MouseMoveHollow" Value="True"/>
+                          <Property Name="MouseLButtonHollow" Value="True"/>
+                          <Property Name="MouseHollow" Value="True"/>
+                          <Property Name="Animate" Value="JunXian_Flash3"/>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_EliteItem1_LockImg">
+                          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                          <Property Name="MouseRButtonHollow" Value="True"/>
+                          <Property Name="MouseMoveHollow" Value="True"/>
+                          <Property Name="MouseLButtonHollow" Value="True"/>
+                          <Property Name="MouseHollow" Value="True"/>
+                          <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+                        </Window>
+                      </Window>
+                      <Window Type="TLBB_ActionButton" Name="FreshMan_GamePass_Reward_EliteItem2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,336.000000},{0.50000,-19.000000}}"/>
+                        <Window Type="TLBB_Animate" Name="FreshMan_GamePass_Reward_EliteItem2_Animate">
+                          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                          <Property Name="RiseOnClick" Value="False"/>
+                          <Property Name="AlwaysOnTop" Value="True"/>
+                          <Property Name="MouseRButtonHollow" Value="True"/>
+                          <Property Name="MouseMoveHollow" Value="True"/>
+                          <Property Name="MouseLButtonHollow" Value="True"/>
+                          <Property Name="MouseHollow" Value="True"/>
+                          <Property Name="Animate" Value="JunXian_Flash3"/>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_EliteItem2_LockImg">
+                          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                          <Property Name="MouseRButtonHollow" Value="True"/>
+                          <Property Name="MouseMoveHollow" Value="True"/>
+                          <Property Name="MouseLButtonHollow" Value="True"/>
+                          <Property Name="MouseHollow" Value="True"/>
+                          <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+                        </Window>
+                      </Window>
+                      <Window Type="TLBB_ButtonNULL" Name="FreshMan_GamePass_Reward_AdvancedGetButton">
+                        <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,25.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,446.000000},{0.500000,-12.000000}}"/>
+                        <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Pushed"/>
+                        <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Normal"/>
+                        <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Hover"/>
+                        <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Disabled"/>
+                        <Event Name="Clicked" Function=""/>
+                        <Property Name="Tooltip" Value=""/>
+                      </Window>
+                      <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_AdvancedGetMark">
+                        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,448.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="Image" Value="set:Freshman_GamePass01 image:Reward_Received"/>
+                      </Window>
+                      <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Reward_AdvancedDisableMark">
+                        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,448.000000},{0.50000,-10.000000}}"/>
+                        <Property Name="Image" Value="set:Freshman_GamePass01 image:Reward_Unfinished"/>
+                        <Property Name="RiseOnClick" Value="False" />
+                      </Window>
+                    </Window>
+                  </Window>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="FreshMan_GamePass_MissionClient">
+          <Property Name="UnifiedSize" Value="{{1.000000,-230.000000},{1.000000,-115.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,190.000000},{0.000000,110.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Window Type="DefaultWindow" Name="FreshMan_GamePass_Mission_BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_MissionList_Info">
+              <Property Name="UnifiedSize" Value="{{0.000000,605.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,432.000000}}"/>
+              <Property Name="Text" Value="#{XSZL_220511_81}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Mission_LeftFrame">
+              <Property Name="UnifiedSize" Value="{{0.000000,211.000000},{0.000000,376.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,33.000000},{0.000000,46.000000}}"/>
+              <Property Name="Image" Value="set:Freshman_GamePass01 image:Mission_BK_Left"/>
+              <Window Type="TLBB_ButtonCheckNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnL1">
+                <Property Name="UnifiedSize" Value="{{0.000000,188.000000},{0.000000,52.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+                <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Mission_Weekly_Hover"/>
+                <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Mission_Weekly_Normal"/>
+                <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Mission_Weekly_Hover"/>
+                <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Mission_Weekly_Normal"/>
+                <Property Name="CheckMode" Value="1"/>
+                <Event Name="MouseLButtonDown" Function="FreshMan_GamePass_Mission_OnWeekClicked()"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnL1_Tips">
+                <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,15.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="TLBB_ButtonCheckNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnL2">
+                <Property Name="UnifiedSize" Value="{{0.000000,188.000000},{0.000000,52.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,62.000000}}"/>
+                <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Mission_AccumulatedBtn_UP_Hover"/>
+                <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Mission_AccumulatedBtn_Down_Normal"/>
+                <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Mission_AccumulatedBtn_Down_Hover"/>
+                <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Mission_AccumulatedBtn_UP_Hover"/>
+                <Property Name="CheckMode" Value="1"/>
+                <Event Name="MouseLButtonDown" Function="FreshMan_GamePass_Mission_OnLeiJiClicked()"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnL2_Tips">
+                <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,65.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+              <Window Type="DefaultWindow" Name="FreshMan_GamePass_Mission_LeftFrame_BtnS">
+                <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,140.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,112.000000}}"/>
+                <Window Type="TLBB_ButtonCheckNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnS1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,40.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Hover"/>
+                  <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Normal"/>
+                  <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Hover"/>
+                  <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Normal"/>
+                  <Property Name="Text" Value="#{XSZL_220511_72}"/>
+                  <Property Name="CheckMode" Value="1"/>
+                  <Event Name="MouseLButtonDown" Function="FreshMan_GamePass_Mission_OnMisClicked(1)"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnS1_Tips">
+                  <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,146.000000},{0.000000,0.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_ButtonCheckNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnS2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,40.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,33.000000}}"/>
+                  <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Hover"/>
+                  <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Normal"/>
+                  <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Hover"/>
+                  <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Normal"/>
+                  <Property Name="Text" Value="#{XSZL_220511_73}"/>
+                  <Property Name="CheckMode" Value="1"/>
+                  <Event Name="MouseLButtonDown" Function="FreshMan_GamePass_Mission_OnMisClicked(2)"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnS2_Tips">
+                  <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,146.000000},{0.000000,34.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_ButtonCheckNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnS3">
+                  <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,40.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,66.000000}}"/>
+                  <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Hover"/>
+                  <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Normal"/>
+                  <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Hover"/>
+                  <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Normal"/>
+                  <Property Name="Text" Value="#{XSZL_220511_74}"/>
+                  <Property Name="CheckMode" Value="1"/>
+                  <Event Name="MouseLButtonDown" Function="FreshMan_GamePass_Mission_OnMisClicked(3)"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnS3_Tips">
+                  <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,146.000000},{0.000000,67.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+                <Window Type="TLBB_ButtonCheckNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnS4">
+                  <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,40.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,99.000000}}"/>
+                  <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Hover"/>
+                  <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Normal"/>
+                  <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Hover"/>
+                  <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Mission_SeconaryBtn_Normal"/>
+                  <Property Name="Text" Value="#{XSZL_220511_90}"/>
+                  <Property Name="CheckMode" Value="1"/>
+                  <Event Name="MouseLButtonDown" Function="FreshMan_GamePass_Mission_OnMisClicked(4)"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Mission_LeftFrame_BtnS4_Tips">
+                  <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,146.000000},{0.000000,100.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="FreshMan_GamePass_Mission_RightFrame">
+              <Property Name="UnifiedSize" Value="{{0.000000,540.000000},{0.000000,376.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,247.000000},{0.000000,46.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Window Type="DefaultWindow" Name="FreshMan_GamePass_MissionFrame">
+                <Property Name="UnifiedSize" Value="{{0.000000,540.000000},{0.000000,376.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_MissionTitleBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,516.000000},{0.000000,32.000000}}"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                  <Property Name="Image" Value="set:Freshman_GamePass01 image:Mission_List_Title"/>
+                </Window>
+                <Window Type="DefaultWindow" Name="FreshMan_GamePass_MissionListBK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,540.000000},{0.000000,376.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Window Type="TLBB_NotSuperList" Name="FreshMan_GamePass_MissionList">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{1.000000,-32.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,32.000000}}"/>
+                    <Property Name="SelectMode" Value="Single" />
+                    <Window Type="TLBB_NotSuperListItemCommon3" Name="FreshMan_GamePass_MissionList_RewardContent">
+                      <Property Name="UnifiedSize" Value="{{0.000000,516.000000},{0.000000,60.000000}}"/>
+                      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                      <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_UpFrame_MissionRequest">
+                        <Property Name="UnifiedSize" Value="{{0.000000,175.000000},{0.000000,60.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.500000,-30.000000}}"/>
+                        <Property Name="Text" Value="0000000000000000000" />
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                      </Window>
+                      <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Mission_Line">
+                        <Property Name="UnifiedSize" Value="{{0.000000,516.000000},{0.000000,60.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="Image" Value="set:Freshman_GamePass02 image:Mission_List_BK"/>
+                      </Window>
+                      <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Mission_EXPImage">
+                        <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,32.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,333.000000},{0.500000,-16.000000}}"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="Image" Value="set:Freshman_GamePass01 image:Mission_Icon"/>
+                      </Window>
+                      <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_Mission_EXPText">
+                        <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,40.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,360.000000},{0.500000,-21.000000}}"/>
+                        <Property Name="Text" Value="50"/>
+                        <Property Name="TextColor" Value="FF800000"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                      </Window>
+                      <Window Type="TLBB_SimpleText" Name="FreshMan_GamePass_MissionLimit">
+                        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,40.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.500000,-20.000000}}"/>
+                        <Property Name="Text" Value="4000/4000"/>
+                        <Property Name="TextColor" Value="FF800000"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                      </Window>
+                      <Window Type="TLBB_ButtonNULL" Name="FreshMan_GamePass_Mission_GetButton">
+                        <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,25.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,434.000000},{0.500000,-13.000000}}"/>
+                        <Property Name="PushedImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Pushed"/>
+                        <Property Name="NormalImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Normal"/>
+                        <Property Name="HoverImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Hover"/>
+                        <Property Name="DisabledImage" Value="set:Freshman_GamePass01 image:Reward_List_GetBtn_Disabled"/>
+                        <Property Name="Tooltip" Value=""/>
+                      </Window>
+                      <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Mission_GetMark">
+                        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,437.000000},{0.500000,-12.000000}}"/>
+                        <Property Name="Image" Value="set:Freshman_GamePass01 image:Reward_Received"/>
+                        <Property Name="RiseOnClick" Value="False" />
+                      </Window>
+                      <Window Type="TLBB_StaticImageNULL" Name="FreshMan_GamePass_Mission_DisableMark">
+                        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,437.000000},{0.500000,-12.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="Image" Value="set:Freshman_GamePass01 image:Mission_Unfinished"/>
+                      </Window>
+                    </Window>
+                  </Window>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

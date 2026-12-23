@@ -1,0 +1,824 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="DefaultWindow" Name="PartyFrame">
+    <Property Name="UnifiedSize" Value="{{0,172},{0.0,270}}" />
+    <Property Name="UnifiedXPosition" Value="{0.0,0}" />
+    <Property Name="UnifiedYPosition" Value="{0.0,183}" />
+    <Property Name="MouseLButtonHollow" Value="True" />
+    <Property Name="MouseRButtonHollow" Value="True" />
+    <Window Type="DefaultWindow" Name="PartyFrame1">
+      <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+      <Property Name="AbsoluteSize" Value="w:172.000000 h:50.000000" />
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame1_BK">
+        <Property Name="AbsolutePosition" Value="x:0.000000 y:4.000000" />
+        <Property Name="AbsoluteSize" Value="w:152.000000 h:48.000000" />
+        <Property Name="Image" Value="set:CommonFrame17 image:TeamerFrame_BK"/>
+        <Property Name="MouseHollow" Value="true" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame1_Head_2D">
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+        <Property Name="Image" Value="set:ManProtagonist image:ManProtagonist_1" />
+        <Property Name="Visible" Value="False" />
+        <Event Name="MouseRClick" Function="Show_Team_Func(1);" />
+        <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(1);" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame1_SelectCharHeadFrame">
+        <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,41.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Property Name="MouseHollow" Value="True" />
+        <Property Name="MouseLButtonHollow" Value="True" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseRButtonHollow" Value="True" />
+
+      </Window>
+      <Window Type="TLBB_MeshWindow_ParentWindow" Name="PartyFrame1_Head_3D_Parent">
+        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RoundEnabled" Value="True" />
+        <Property Name="MaskImage" Value="HeadRoundRegionParty" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Window Type="TLBB_MeshWindowNBG" Name="PartyFrame1_Head_3D">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Alpha" Value="1.000"/>
+          <Event Name="MouseRClick" Function="Show_Team_Func(1);" />
+          <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(1);" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_Animate" Name="PartyFrame1_Head_Animate">
+        <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,41.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Animate" Value=""/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader_Flag">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_Captain_1" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader_Flag2">
+        <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,31.000000},{0.000000,31.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_DownLine" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader_Flag3">
+        <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:Union1 image:Union_LeaderIcon_S" />
+      </Window>
+
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Pet_Button">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_Pet_Normal" />
+        <Property Name="Tooltip" Value="#{ZSAN_90311_1}" />
+        <Event Name="MouseLClick" Function="PetButton_SetFightPetAsTarget(1);" />
+        <Event Name="MouseRClick" Function="PetButton_ToggleTargetPetPage(1);" />
+      </Window>
+
+      <Window Type="TLBB_ProgressPropertyRed" Name="PartyFrame_HP1">
+        <Property Name="UnifiedSize" Value="{{0.000000,99.000000},{0.000000,6.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,16.000000}}"/>
+        <Property Name="CurrentProgress" Value="1.0" />
+        <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="MoveSpeed" Value="1000" />
+        <Event Name="MouseEnter" Function="PartyFrame_HP_Text_MouseEnter(1);" />
+        <Event Name="MouseLeave" Function="PartyFrame_HP_Text_MouseLeave(1);" />
+      </Window>
+      <Window Type="TLBB_ProgressPropertyBK" Name="PartyFrame_HP1_HDSandBoxHPBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,99.000000},{0.000000,6.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,16.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+      <Window Type="TLBB_ProgressPropertyRed" Name="PartyFrame_HP1_HDSandBoxHP">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="CurrentProgress" Value="1.0" />
+        <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="MoveSpeed" Value="1000" />
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseEnter" Function="PartyFrame_HP_Text_MouseEnter(1);" />
+        <Event Name="MouseLeave" Function="PartyFrame_HP_Text_MouseLeave(1);" />
+      </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PartyFrame_1_Buff_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,27.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_1_Buff1">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_1_Buff2">
+          <Property Name="AbsolutePosition" Value="x:16.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_1_Buff3">
+          <Property Name="AbsolutePosition" Value="x:32.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_1_Buff4">
+          <Property Name="AbsolutePosition" Value="x:48.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_1_Buff5">
+          <Property Name="AbsolutePosition" Value="x:64.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_1_Buff6">
+          <Property Name="AbsolutePosition" Value="x:80.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Portrait_Icon1">
+        <Property Name="Visible" Value="False" />
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+        <Event Name="MouseRClick" Function="Show_Team_Func(1);" />
+        <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(1);" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Image" Value="set:ManProtagonist image:ManProtagonist_1" />
+        <Window Type="TLBB_StaticImageNULL" Name="Portrait_Icon1_Mask">
+          <Property Name="Position" Value="x:0.0 y:0.0" />
+          <Property Name="Size" Value="w:1.0 h:1.0" />
+          <Property Name="MouseLButtonHollow" Value="True" />
+          <Property Name="MouseRButtonHollow" Value="True" />
+        </Window>
+      </Window>
+    </Window>
+
+    <Window Type="DefaultWindow" Name="PartyFrame2">
+      <Property Name="AbsolutePosition" Value="x:0.000000 y:54.000000" />
+      <Property Name="AbsoluteSize" Value="w:172.000000 h:50.000000" />
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame2_BK">
+        <Property Name="Visible" Value="True" />
+        <Property Name="AbsolutePosition" Value="x:0.000000 y:4.000000" />
+        <Property Name="AbsoluteSize" Value="w:152.000000 h:48.000000" />
+        <Property Name="Image" Value="set:CommonFrame17 image:TeamerFrame_BK"/>
+        <Property Name="MouseHollow" Value="true" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame2_Head_2D">
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+        <Property Name="Image" Value="set:ManProtagonist image:ManProtagonist_1" />
+        <Property Name="Visible" Value="False" />
+        <Event Name="MouseRClick" Function="Show_Team_Func(2);" />
+        <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(2);" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame2_SelectCharHeadFrame">
+        <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,41.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Property Name="MouseHollow" Value="True" />
+        <Property Name="MouseLButtonHollow" Value="True" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseRButtonHollow" Value="True" />
+
+      </Window>
+      <Window Type="TLBB_MeshWindow_ParentWindow" Name="PartyFrame2_Head_3D_Parent">
+        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RoundEnabled" Value="True" />
+        <Property Name="MaskImage" Value="HeadRoundRegionParty" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Window Type="TLBB_MeshWindowNBG" Name="PartyFrame2_Head_3D">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Alpha" Value="1.000"/>
+          <Event Name="MouseRClick" Function="Show_Team_Func(2);" />
+          <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(2);" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_Animate" Name="PartyFrame2_Head_Animate">
+        <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,41.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Animate" Value=""/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader2_Flag">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_Captain_1" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader2_Flag2">
+        <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,31.000000},{0.000000,31.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_DownLine" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader2_Flag3">
+        <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:Union1 image:Union_LeaderIcon_S" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Pet2_Button">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_Pet_Normal" />
+        <Property Name="Tooltip" Value="#{ZSAN_90311_1}" />
+        <Event Name="MouseLClick" Function="PetButton_SetFightPetAsTarget(2);" />
+        <Event Name="MouseRClick" Function="PetButton_ToggleTargetPetPage(2);" />
+      </Window>
+      <Window Type="TLBB_ProgressPropertyRed" Name="PartyFrame_HP2">
+        <Property Name="UnifiedSize" Value="{{0.000000,99.000000},{0.000000,6.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,16.000000}}"/>
+        <Property Name="CurrentProgress" Value="1.0" />
+        <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="MoveSpeed" Value="1000" />
+        <Event Name="MouseEnter" Function="PartyFrame_HP_Text_MouseEnter(2);" />
+        <Event Name="MouseLeave" Function="PartyFrame_HP_Text_MouseLeave(2);" />
+      </Window>
+      <Window Type="TLBB_ProgressPropertyBK" Name="PartyFrame_HP2_HDSandBoxHPBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,99.000000},{0.000000,6.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,16.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+      <Window Type="TLBB_ProgressPropertyRed" Name="PartyFrame_HP2_HDSandBoxHP">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="CurrentProgress" Value="1.0" />
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="MoveSpeed" Value="1000" />
+        <Event Name="MouseEnter" Function="PartyFrame_HP_Text_MouseEnter(1);" />
+        <Event Name="MouseLeave" Function="PartyFrame_HP_Text_MouseLeave(1);" />
+      </Window>
+      </Window> 
+      <Window Type="DefaultWindow" Name="PartyFrame_2_Buff_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,27.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_2_Buff1">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_2_Buff2">
+          <Property Name="AbsolutePosition" Value="x:16.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_2_Buff3">
+          <Property Name="AbsolutePosition" Value="x:32.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_2_Buff4">
+          <Property Name="AbsolutePosition" Value="x:48.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_2_Buff5">
+          <Property Name="AbsolutePosition" Value="x:64.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_2_Buff6">
+          <Property Name="AbsolutePosition" Value="x:80.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Portrait_Icon2">
+        <Property Name="Visible" Value="False" />
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+        <Event Name="MouseRClick" Function="Show_Team_Func(2);" />
+        <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(2);" />
+        <Window Type="TLBB_StaticImageNULL" Name="Portrait_Icon2_Mask">
+          <Property Name="Position" Value="x:0.0 y:0.0" />
+          <Property Name="Size" Value="w:1.0 h:1.0" />
+          <Property Name="MouseLButtonHollow" Value="True" />
+          <Property Name="MouseRButtonHollow" Value="True" />
+        </Window>
+      </Window>
+    </Window>
+
+    <Window Type="DefaultWindow" Name="PartyFrame3">
+      <Property Name="AbsolutePosition" Value="x:0.000000 y:108.000000" />
+      <Property Name="AbsoluteSize" Value="w:172.000000 h:50.000000" />
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame3_BK">
+        <Property Name="AbsolutePosition" Value="x:0.000000 y:4.000000" />
+        <Property Name="AbsoluteSize" Value="w:152.000000 h:48.000000" />
+        <Property Name="Image" Value="set:CommonFrame17 image:TeamerFrame_BK"/>
+        <Property Name="MouseHollow" Value="true" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame3_Head_2D">
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+        <Property Name="Image" Value="set:ManProtagonist image:ManProtagonist_1" />
+        <Property Name="Visible" Value="False" />
+        <Event Name="MouseRClick" Function="Show_Team_Func(3);" />
+        <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(3);" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame3_SelectCharHeadFrame">
+        <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,41.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Property Name="MouseHollow" Value="True" />
+        <Property Name="MouseLButtonHollow" Value="True" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseRButtonHollow" Value="True" />
+
+      </Window>
+      <Window Type="TLBB_MeshWindow_ParentWindow" Name="PartyFrame3_Head_3D_Parent">
+        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RoundEnabled" Value="True" />
+        <Property Name="MaskImage" Value="HeadRoundRegionParty" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Window Type="TLBB_MeshWindowNBG" Name="PartyFrame3_Head_3D">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Alpha" Value="1.000"/>
+          <Event Name="MouseRClick" Function="Show_Team_Func(3);" />
+          <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(3);" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_Animate" Name="PartyFrame3_Head_Animate">
+        <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,41.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Animate" Value=""/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader3_Flag">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_Captain_1" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader3_Flag2">
+        <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,31.000000},{0.000000,31.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_DownLine" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader3_Flag3">
+        <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:Union1 image:Union_LeaderIcon_S" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Pet3_Button">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_Pet_Normal" />
+        <Property Name="Tooltip" Value="#{ZSAN_90311_1}" />
+        <Event Name="MouseLClick" Function="PetButton_SetFightPetAsTarget(3);" />
+        <Event Name="MouseRClick" Function="PetButton_ToggleTargetPetPage(3);" />
+      </Window>
+      <Window Type="TLBB_ProgressPropertyRed" Name="PartyFrame_HP3">
+        <Property Name="UnifiedSize" Value="{{0.000000,99.000000},{0.000000,6.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,16.000000}}"/>
+        <Property Name="CurrentProgress" Value="1.0" />
+        <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="MoveSpeed" Value="1000" />
+        <Event Name="MouseEnter" Function="PartyFrame_HP_Text_MouseEnter(3);" />
+        <Event Name="MouseLeave" Function="PartyFrame_HP_Text_MouseLeave(3);" />
+      </Window>
+      <Window Type="TLBB_ProgressPropertyBK" Name="PartyFrame_HP3_HDSandBoxHPBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,99.000000},{0.000000,6.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,16.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+      <Window Type="TLBB_ProgressPropertyRed" Name="PartyFrame_HP3_HDSandBoxHP">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="CurrentProgress" Value="1.0" />
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="MoveSpeed" Value="1000" />
+        <Event Name="MouseEnter" Function="PartyFrame_HP_Text_MouseEnter(1);" />
+        <Event Name="MouseLeave" Function="PartyFrame_HP_Text_MouseLeave(1);" />
+      </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PartyFrame_3_Buff_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,27.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_3_Buff1">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_3_Buff2">
+          <Property Name="AbsolutePosition" Value="x:16.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_3_Buff3">
+          <Property Name="AbsolutePosition" Value="x:32.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_3_Buff4">
+          <Property Name="AbsolutePosition" Value="x:48.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_3_Buff5">
+          <Property Name="AbsolutePosition" Value="x:64.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_3_Buff6">
+          <Property Name="AbsolutePosition" Value="x:80.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Portrait_Icon3">
+        <Property Name="Visible" Value="False" />
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+        <Event Name="MouseRClick" Function="Show_Team_Func(3);" />
+        <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(3);" />
+        <Window Type="TLBB_StaticImageNULL" Name="Portrait_Icon3_Mask">
+          <Property Name="Position" Value="x:0.0 y:0.0" />
+          <Property Name="Size" Value="w:1.0 h:1.0" />
+          <Property Name="MouseLButtonHollow" Value="True" />
+          <Property Name="MouseRButtonHollow" Value="True" />
+        </Window>
+      </Window>
+    </Window>
+
+
+    <Window Type="DefaultWindow" Name="PartyFrame4">
+      <Property Name="AbsolutePosition" Value="x:0.000000 y:162.000000" />
+      <Property Name="AbsoluteSize" Value="w:172.000000 h:50.000000" />
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame4_BK">
+        <Property Name="AbsolutePosition" Value="x:0.000000 y:4.000000" />
+        <Property Name="AbsoluteSize" Value="w:152.000000 h:48.000000" />
+        <Property Name="Image" Value="set:CommonFrame17 image:TeamerFrame_BK"/>
+        <Property Name="MouseHollow" Value="true" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame4_Head_2D">
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+        <Property Name="Image" Value="set:ManProtagonist image:ManProtagonist_1" />
+        <Property Name="Visible" Value="False" />
+        <Event Name="MouseRClick" Function="Show_Team_Func(4);" />
+        <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(4);" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame4_SelectCharHeadFrame">
+        <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,41.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Property Name="MouseHollow" Value="True" />
+        <Property Name="MouseLButtonHollow" Value="True" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseRButtonHollow" Value="True" />
+
+      </Window>
+      <Window Type="TLBB_MeshWindow_ParentWindow" Name="PartyFrame4_Head_3D_Parent">
+        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RoundEnabled" Value="True" />
+        <Property Name="MaskImage" Value="HeadRoundRegionParty" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Window Type="TLBB_MeshWindowNBG" Name="PartyFrame4_Head_3D">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Alpha" Value="1.000"/>
+          <Event Name="MouseRClick" Function="Show_Team_Func(4);" />
+          <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(4);" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_Animate" Name="PartyFrame4_Head_Animate">
+        <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,41.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Animate" Value=""/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader4_Flag">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_Captain_1" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader4_Flag2">
+        <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,31.000000},{0.000000,31.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_DownLine" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader4_Flag3">
+        <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:Union1 image:Union_LeaderIcon_S" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Pet4_Button">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_Pet_Normal" />
+        <Property Name="Tooltip" Value="#{ZSAN_90311_1}" />
+        <Event Name="MouseLClick" Function="PetButton_SetFightPetAsTarget(4);" />
+        <Event Name="MouseRClick" Function="PetButton_ToggleTargetPetPage(4);" />
+      </Window>
+      <Window Type="TLBB_ProgressPropertyRed" Name="PartyFrame_HP4">
+        <Property Name="UnifiedSize" Value="{{0.000000,99.000000},{0.000000,6.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,16.000000}}"/>
+        <Property Name="CurrentProgress" Value="1.0" />
+        <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="MoveSpeed" Value="1000" />
+        <Event Name="MouseEnter" Function="PartyFrame_HP_Text_MouseEnter(4);" />
+        <Event Name="MouseLeave" Function="PartyFrame_HP_Text_MouseLeave(4);" />
+      </Window>
+      <Window Type="TLBB_ProgressPropertyBK" Name="PartyFrame_HP4_HDSandBoxHPBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,99.000000},{0.000000,6.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,16.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+      <Window Type="TLBB_ProgressPropertyRed" Name="PartyFrame_HP4_HDSandBoxHP">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="CurrentProgress" Value="1.0" />
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="MoveSpeed" Value="1000" />
+        <Event Name="MouseEnter" Function="PartyFrame_HP_Text_MouseEnter(1);" />
+        <Event Name="MouseLeave" Function="PartyFrame_HP_Text_MouseLeave(1);" />
+      </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PartyFrame_4_Buff_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,27.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_4_Buff1">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_4_Buff2">
+          <Property Name="AbsolutePosition" Value="x:16.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_4_Buff3">
+          <Property Name="AbsolutePosition" Value="x:32.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_4_Buff4">
+          <Property Name="AbsolutePosition" Value="x:48.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_4_Buff5">
+          <Property Name="AbsolutePosition" Value="x:64.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_4_Buff6">
+          <Property Name="AbsolutePosition" Value="x:80.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Portrait_Icon4">
+        <Property Name="Visible" Value="False" />
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+        <Event Name="MouseRClick" Function="Show_Team_Func(4);" />
+        <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(4);" />
+        <Window Type="TLBB_StaticImageNULL" Name="Portrait_Icon4_Mask">
+          <Property Name="Position" Value="x:0.0 y:0.0" />
+          <Property Name="Size" Value="w:1.0 h:1.0" />
+          <Property Name="MouseLButtonHollow" Value="True" />
+          <Property Name="MouseRButtonHollow" Value="True" />
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="PartyFrame5">
+      <Property Name="AbsolutePosition" Value="x:0.000000 y:216.000000" />
+      <Property Name="AbsoluteSize" Value="w:172.000000 h:50.000000" />
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame5_BK">
+        <Property Name="AbsolutePosition" Value="x:0.000000 y:4.000000" />
+        <Property Name="AbsoluteSize" Value="w:152.000000 h:48.000000" />
+        <Property Name="Image" Value="set:CommonFrame17 image:TeamerFrame_BK"/>
+        <Property Name="MouseHollow" Value="true" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame5_Head_2D">
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+        <Property Name="Image" Value="set:ManProtagonist image:ManProtagonist_1" />
+        <Property Name="Visible" Value="False" />
+        <Event Name="MouseRClick" Function="Show_Team_Func(5);" />
+        <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(5);" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PartyFrame5_SelectCharHeadFrame">
+        <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,41.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Property Name="MouseHollow" Value="True" />
+        <Property Name="MouseLButtonHollow" Value="True" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseRButtonHollow" Value="True" />
+
+      </Window>
+      <Window Type="TLBB_MeshWindow_ParentWindow" Name="PartyFrame5_Head_3D_Parent">
+        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RoundEnabled" Value="True" />
+        <Property Name="MaskImage" Value="HeadRoundRegionParty" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Window Type="TLBB_MeshWindowNBG" Name="PartyFrame5_Head_3D">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Alpha" Value="1.000"/>
+          <Event Name="MouseRClick" Function="Show_Team_Func(5);" />
+          <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(5);" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_Animate" Name="PartyFrame5_Head_Animate">
+        <Property Name="UnifiedSize" Value="{{0.000000,41.000000},{0.000000,41.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Animate" Value=""/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader5_Flag">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_Captain_1" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader5_Flag2">
+        <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,31.000000},{0.000000,31.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_DownLine" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Leader5_Flag3">
+        <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:Union1 image:Union_LeaderIcon_S" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Team_Pet5_Button">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,36.000000}}"/>
+        <Property Name="Visible" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:Icon_Pet_Normal" />
+        <Property Name="Tooltip" Value="#{ZSAN_90311_1}" />
+        <Event Name="MouseLClick" Function="PetButton_SetFightPetAsTarget(5);" />
+        <Event Name="MouseRClick" Function="PetButton_ToggleTargetPetPage(5);" />
+      </Window>
+      <Window Type="TLBB_ProgressPropertyRed" Name="PartyFrame_HP5">
+        <Property Name="UnifiedSize" Value="{{0.000000,99.000000},{0.000000,6.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,16.000000}}"/>
+        <Property Name="CurrentProgress" Value="1.0" />
+        <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="MoveSpeed" Value="1000" />
+        <Event Name="MouseEnter" Function="PartyFrame_HP_Text_MouseEnter(5);" />
+        <Event Name="MouseLeave" Function="PartyFrame_HP_Text_MouseLeave(5);" />
+      </Window>
+      <Window Type="TLBB_ProgressPropertyBK" Name="PartyFrame_HP5_HDSandBoxHPBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,99.000000},{0.000000,6.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,16.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+      <Window Type="TLBB_ProgressPropertyRed" Name="PartyFrame_HP5_HDSandBoxHP">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="CurrentProgress" Value="1.0" />
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+        <Property Name="MoveSpeed" Value="1000" />
+        <Event Name="MouseEnter" Function="PartyFrame_HP_Text_MouseEnter(1);" />
+        <Event Name="MouseLeave" Function="PartyFrame_HP_Text_MouseLeave(1);" />
+      </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PartyFrame_5_Buff_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,27.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_5_Buff1">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_5_Buff2">
+          <Property Name="AbsolutePosition" Value="x:16.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_5_Buff3">
+          <Property Name="AbsolutePosition" Value="x:32.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_5_Buff4">
+          <Property Name="AbsolutePosition" Value="x:48.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_5_Buff5">
+          <Property Name="AbsolutePosition" Value="x:64.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PartyFrame_5_Buff6">
+          <Property Name="AbsolutePosition" Value="x:80.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:16.000000 h:16.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Portrait_Icon5">
+        <Property Name="Visible" Value="False" />
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+        <Event Name="MouseRClick" Function="Show_Team_Func(5);" />
+        <Event Name="MouseLClick" Function="PartyFrame_SelectAsTarget(5);" />
+        <Window Type="TLBB_StaticImageNULL" Name="Portrait_Icon5_Mask">
+          <Property Name="Position" Value="x:0.0 y:0.0" />
+          <Property Name="Size" Value="w:1.0 h:1.0" />
+          <Property Name="MouseLButtonHollow" Value="True" />
+          <Property Name="MouseRButtonHollow" Value="True" />
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

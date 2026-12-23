@@ -1,0 +1,309 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="FjqhGmTool_Frame">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-630.000000},{1.000000,-775.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,410.000000},{0.000000,612.000000}}" />
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Event Name="Hidden" Function="FjqhGmTool_FrameClose();" />
+        <Window Type="TLBB_DragTitle" Name="FjqhGmTool_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:45.000000 y:1.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-90.000000},{0.000000,30.000000}}" />
+            <Property Name="DragTarget" Value="FjqhGmTool_Frame" />
+            <Property Name="Font" Value="YouYuan11.25" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="Text" Value="GM_TOOL" />
+            <Property Name="TextColor" Value="FFFF00FF" />
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="FjqhGmTool_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,4.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="FjqhGmTool_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,4.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="this:Hide();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="FjqhGmTool_Frame_Client">
+            <Property Name="AbsolutePosition" Value="x:7.000000 y:36.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-35.000000}}" />
+            <Window Type="TLBB_Frame_Lace1" Name="FjqhGmTool_SelectTipBk">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,24.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                <Window Type="TLBB_SimpleText" Name="FjqhGmTool_SelectTip">
+                    <Property Name="UnifiedPosition" Value="{{0.050000,-6.000000},{0.000000,2.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.900000,11.000000},{0.000000,20.000000}}" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="Text" Value="Mục tiêu: Mục tiêu|FFFFFFFF(Quan trọng)" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="FjqhGmTool_SelectSelf">
+                <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                <Event Name="MouseButtonUp" Function="FjqhGmTool_Select_Clicked(1);" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="FjqhGmTool_SelectSelfText">
+                <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,26.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.250000,-21.000000},{0.000000,20.000000}}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="Text" Value="#W&lt;&lt;#BChính mình" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="FjqhGmTool_SelectTar">
+                <Property Name="UnifiedPosition" Value="{{0.250000,1.000000},{0.000000,30.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                <Event Name="MouseButtonUp" Function="FjqhGmTool_Select_Clicked(2);" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="FjqhGmTool_SelectTarText">
+                <Property Name="UnifiedPosition" Value="{{0.250000,13.000000},{0.000000,26.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.250000,-21.000000},{0.000000,20.000000}}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="Text" Value="#W&lt;&lt;#B tha nhân" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="FjqhGmTool_SelectAll">
+                <Property Name="UnifiedPosition" Value="{{0.500000,-8.000000},{0.000000,30.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                <Event Name="MouseButtonUp" Function="FjqhGmTool_Select_Clicked(3);" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="FjqhGmTool_SelectAllText">
+                <Property Name="UnifiedPosition" Value="{{0.500000,4.000000},{0.000000,26.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.250000,-21.000000},{0.000000,20.000000}}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="Text" Value="#W&lt;&lt;#B đa nhân" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="FjqhGmTool_SelectShowServer">
+                <Property Name="UnifiedPosition" Value="{{0.750000,-15.000000},{0.000000,30.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                <Event Name="MouseButtonUp" Function="FjqhGmTool_SelectShowServer_Clicked();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="FjqhGmTool_SelectShowServerText">
+                <Property Name="UnifiedPosition" Value="{{0.750000,-3.000000},{0.000000,26.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.250000,-21.000000},{0.000000,20.000000}}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="Text" Value="#W&lt;&lt;#RCALL   " />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="FjqhGmTool_SelectListText">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,48.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="#R[hạng mục lựa chọn]" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_ComboList" Name="FjqhGmTool_SelectBox">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,70.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                <Property Name="Text" Value="Chọn hạng mục cần thao tác" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Event Name="ListSelectionAccepted" Function="FjqhGmTool_SelectBox_Clicked()" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="FjqhGmTool_ParamText">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,92.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="#R[tham số hạng mục yêu cầu nhập]" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="DefaultWindow" Name="FjqhGmTool_WBoxBk">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,114.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,54.000000}}" />
+                <Window Type="TLBB_SimpleText" Name="FjqhGmTool_BoxPar1Text">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,18.000000}}" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                    <Property Name="Text" Value="#cFF0000P1:" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FjqhGmTool_BoxPar2Text">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,18.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,18.000000}}" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                    <Property Name="Text" Value="#cFF0000P2:" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FjqhGmTool_BoxPar3Text">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,36.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,18.000000}}" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                    <Property Name="Text" Value="#cFF0000P3:" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_EditBoxInput" Name="FjqhGmTool_BoxPar1">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,18.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,0.000000}}" />
+                    <Property Name="Font" Value="SongTiBmp12" />
+                    <Window Type="TLBB_StaticImageNULL" Name="FjqhGmTool_BoxPar1_Background">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                        <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_EditBoxInput" Name="FjqhGmTool_BoxPar2">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,18.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,18.000000}}" />
+                    <Property Name="Font" Value="SongTiBmp12" />
+                    <Window Type="TLBB_StaticImageNULL" Name="FjqhGmTool_BoxPar2_Background">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                        <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_EditBoxInput" Name="FjqhGmTool_BoxPar3">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,18.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,36.000000}}" />
+                    <Property Name="Font" Value="SongTiBmp12" />
+                    <Window Type="TLBB_StaticImageNULL" Name="FjqhGmTool_BoxPar3_Background">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                        <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="FjqhGmTool_AddTar">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,170.000000}}" />
+                <Property Name="Text" Value="Thêm mục tiêu #G(Cần chọn mục tiêu trước khi thao tác lên người khác)" />
+                <Event Name="Clicked" Function="FjqhGmTool_AddTar_Clicked();" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace1" Name="FjqhGmTool_CallBk">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,66.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,192.000000}}" />
+                <Property Name="Visible" Value="False" />
+                <Window Type="TLBB_SimpleText" Name="FjqhGmTool_CallText">
+                    <Property Name="UnifiedPosition" Value="{{0.050000,-10.000000},{0.000000,1.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.900000,21.000000},{0.000000,20.000000}}" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="Text" Value="#R↓↓CALL↓↓" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="DefaultWindow" Name="FjqhGmTool_CallCheckBk">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,-18.000000},{0.000000,40.000000}}" />
+                    <Window Type="TLBB_ButtonCommon" Name="FjqhGmTool_Server1">
+                        <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                        <Property Name="Text" Value="ServerCallOne" />
+                        <Event Name="Clicked" Function="FjqhGmTool_ServerCallOne();" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="FjqhGmTool_Server2">
+                        <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}" />
+                        <Property Name="Text" Value="ServerCallTwo" />
+                        <Event Name="Clicked" Function="FjqhGmTool_ServerCallTwo();" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="FjqhGmTool_Client1">
+                        <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="ClientCallOne" />
+                        <Event Name="Clicked" Function="FjqhGmTool_ClientCallOne();" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="FjqhGmTool_Client2">
+                        <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="Text" Value="ClientCallTwo" />
+                        <Event Name="Clicked" Function="FjqhGmTool_ClientCallTwo();" />
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="FjqhGmTool_SelectOrOverText">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-385.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="#R[nhắc nhở hạng mục hoặc kết quả thao tác]" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_StaticText" Name="FjqhGmTool_TipBox">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-363.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,321.000000}}" />
+                <Property Name="Text" Value="" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="BackgroundEnabled" Value="True" />
+                <Property Name="VertScrollbar" Value="true" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="InheritsAlpha" value="false" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="FjqhGmTool_Blank">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-31.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-100.000000},{0.000000,20.000000}}" />
+                <Window Type="TLBB_SimpleText" Name="FjqhGmTool_OpenSoSoText1">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,0.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                    <Property Name="Text" Value="[Vật phẩm" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="FjqhGmTool_OpenSoSoText2">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,116.000000},{0.000000,0.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                    <Property Name="Text" Value="Tìm kiếm]" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="FjqhGmTool_OpenSoSo">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,0.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000" />
+                    <Property Name="NormalImage" Value="set:Button4 image:BtnQ_Normal" />
+                    <Property Name="HoverImage" Value="set:Button4 image:BtnQ_Hover" />
+                    <Property Name="PushedImage" Value="set:Button4 image:BtnQ_Pushed" />
+                    <Property Name="Tooltip" Value="Tìm kiếm vật phẩm" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Event Name="Clicked" Function="FjqhGmTool_Loadini_Clicked();" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="FjqhGmTool_Use">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-100.000000},{1.000000,-31.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:60.000000 h:20.000000" />
+                <Property Name="Text" Value="Xác nhận" />
+                <Event Name="Clicked" Function="FjqhGmTool_Use_Clicked();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="FjqhGmTool_Cancel_Button">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{1.000000,-31.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="Hủy" />
+                <Event Name="Clicked" Function="this:Hide();" />
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="FjqhGmTool_Oncd">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+            <Property Name="AlwaysOnTop" Value="True" />
+            <Property Name="Visible" Value="False" />
+            <Event Name="Shown" Function="FjqhGmTool_CD:SetProperty('Timer','3');" />
+            <Window Type="TLBB_SimpleText" Name="FjqhGmTool_CDText">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-15.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,30.000000}}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="Text" Value="【CD】" />
+                <Property Name="TextColor" Value="FFCC99FF" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Font" Value="YouYuan18" />
+            </Window>
+            <Window Type="TLBB_StopWatch" Name="FjqhGmTool_CD">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,15.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Event Name="ReachedZero" Function="FjqhGmTool_Oncd:Hide();" />
+                <Property Name="TextColor" Value="FFCC99FF" />
+                <Property Name="Font" Value="YouYuan18" />
+            </Window>
+            <Property Name="Position" Value="x:0.000000 y:0.000000" />
+        </Window>
+    </Window>
+</GUILayout>

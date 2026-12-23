@@ -1,0 +1,701 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame0" Name="T3DaibiShop_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,918.000000},{0.000000,466.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-454.000000},{0.120000,0.000000}}"/>
+    <Event Name="Hidden" Function="T3DaibiShop_OnHidden();" />
+    <Window Type="TLBB_DragTitle" Name="T3DaibiShop_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:4.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}" />
+      <Property Name="DragTarget" Value="T3DaibiShop_Frame" />
+      <Window Type="TLBB_SimpleText" Name="T3DaibiShop_Text">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,3.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-4.000000}}"/>
+        <Property Name="Text" Value="#{LDSD_200805_17}" />
+        <Property Name="Font" Value="YouYuan9.75" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="T3DaibiShop_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*T3DaibiShop&quot;);' />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="T3DaibiShop_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="T3DaibiShop_OnCloseClicked();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="T3DaibiShop_Frame1">
+      <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-48.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,29.000000}}"/>
+      <Window Type="TLBB_SimpleTextLace" Name="T3DaibiShop_Text1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{0.000000,58.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,5.000000}}"/>
+        <Property Name="VertFormatting" Value="VertCentred"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        <Property Name="Text" Value="#{LDSD_200805_18}" />
+      </Window>
+      <Window Type="TLBB_HLine" Name="T3DaibiShop_HLine">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,2.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,85.000000}}"/>
+        <Property Name="Visible" Value="False"/>
+      </Window>
+      <Window Type="TLBB_ButtonCheckForRMBShop" Name="T3DaibiShop_But1">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>        
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.050000,-23.750000},{0.000000,64.000000}}"/>
+        <Property Name="Tooltip" Value=""/>
+        <Property Name="Text" Value="#{LDSD_200805_19}"/>
+        <Property Name="CheckMode" Value="1"/>
+		    <Event Name="MouseLButtonDown" Function="T3DaibiShop_ChangeShowTab(1);"/>
+      </Window>
+      <Window Type="TLBB_ButtonCheckForRMBShop" Name="T3DaibiShop_But2">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/> 
+        <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.050000,60.000000},{0.000000,64.000000}}"/>
+        <Property Name="Tooltip" Value=""/>
+        <Property Name="Text" Value="#{LDSD_200805_20}"/>
+        <Property Name="CheckMode" Value="1"/>
+		    <Event Name="MouseLButtonDown" Function="T3DaibiShop_ChangeShowTab(2);"/>
+      </Window>      
+      <Window Type="DefaultWindow" Name="T3DaibiShop_Action_Set">
+        <Property Name="UnifiedSize" Value="{{0.000000,902.000000},{0.000000,290.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,95.000000}}"/>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item1">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,1.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(1);"/>
+        </Window>       
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item2">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,49.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(2);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item3">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,97.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(3);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item4">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,145.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(4);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item5">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,193.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(5);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item6">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,240.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(6);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item7">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,302.000000},{0.000000,1.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(7);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item8">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,302.000000},{0.000000,49.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(8);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item9">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,302.000000},{0.000000,97.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(9);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item10">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,302.000000},{0.000000,145.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(10);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item11">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,302.000000},{0.000000,193.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(11);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item12">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,302.000000},{0.000000,240.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(12);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item13">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,599.000000},{0.000000,1.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(13);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item14">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,599.000000},{0.000000,49.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(14);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item15">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,599.000000},{0.000000,97.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(15);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item16">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,599.000000},{0.000000,145.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(16);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item17">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,599.000000},{0.000000,193.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(17);"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3DaibiShop_Item18">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,599.000000},{0.000000,240.000000}}"/>
+		  <Event Name="Clicked" Function="T3DaibiShop_GoodButton_Clicked(18);"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo1">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo1_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo1_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo1_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo1_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo2">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,49.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo2_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo2_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo2_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo2_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo3">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,96.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo3_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo3_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo3_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo3_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo4">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,144.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo4_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo4_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo4_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo4_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo5">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,192.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo5_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo5_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo5_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo5_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo6">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,239.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo6_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo6_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo6_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo6_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo7">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,347.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo7_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo7_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo7_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo7_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo8">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,347.000000},{0.000000,49.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo8_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo8_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo8_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo8_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo9">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,347.000000},{0.000000,96.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo9_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo9_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo9_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo9_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo10">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,347.000000},{0.000000,144.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo10_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo10_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo10_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo10_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo11">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,347.000000},{0.000000,192.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo11_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo11_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo11_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo11_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo12">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,347.000000},{0.000000,239.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo12_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo12_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo12_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo12_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo13">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,644.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo13_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo13_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo13_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo13_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo14">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,644.000000},{0.000000,49.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo14_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo14_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo14_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo14_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo15">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,644.000000},{0.000000,96.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo15_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo15_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo15_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo15_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo16">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,644.000000},{0.000000,144.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo16_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo16_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo16_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo16_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo17">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,644.000000},{0.000000,192.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo17_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo17_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo17_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo17_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_ItemInfo18">
+          <Property Name="UnifiedSize" Value="{{0.000000,245.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,644.000000},{0.000000,239.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo18_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="道具名字六字"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3DaibiShop_ItemInfo18_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,19.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:T3Shop image:Quanbang"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo18_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="全帮剩余：0"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3DaibiShop_ItemInfo18_GB">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,25.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="999元宝"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon2" Name="T3DaibiShop_UpPage">
+        <Property Name="UnifiedSize" Value="{{0.000000,84.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,335.000000},{0.000000,390.000000}}"/>
+        <Property Name="Text" Value="#{LDSD_200805_31}" />
+        <Property Name="Visible" Value="False"/>
+		    <Event Name="Clicked" Function="T3DaibiShop_PageUp();"/>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="T3DaibiShop_CurrentlyPage">
+        <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,421.000000},{0.000000,390.000000}}"/>
+        <Property Name="Text" Value="999/999" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Visible" Value="False"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon2" Name="T3DaibiShop_DownPage">
+        <Property Name="UnifiedSize" Value="{{0.000000,71.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,493.000000},{0.000000,390.000000}}"/>
+        <Property Name="Text" Value="#{LDSD_200805_32}" />
+        <Event Name="Clicked" Function="T3DaibiShop_PageDown();"/>
+        <Property Name="Visible" Value="False"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="T3DaibiShop_Text2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-612.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,390.000000}}"/>
+        <Property Name="VertFormatting" Value="VertCentred"/>
+        <Property Name="HorzFormatting" Value="LeftAligned"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="Text" Value="#{LDSD_200805_29}" />
+        <Property Name="Tooltip" Value=""/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="T3DaibiShop_Text3">
+        <Property Name="UnifiedSize" Value="{{1.000000,-695.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.000000,390.000000}}"/>
+        <Property Name="VertFormatting" Value="VertCentred"/>
+        <Property Name="HorzFormatting" Value="LeftAligned"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="Text" Value="#{LDSD_200805_30}" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="T3DaibiShop_But">
+        <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-84.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{LDSD_200805_34}"/>
+		<Event Name="Clicked" Function="T3DaibiShop_BatchBuy();"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

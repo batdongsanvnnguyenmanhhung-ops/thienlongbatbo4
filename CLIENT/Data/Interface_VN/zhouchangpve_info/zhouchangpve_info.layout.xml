@@ -1,0 +1,169 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame_FB" Name="ZhouchangPVE_Info_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,420.000000},{0.000000,280.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{1.000000,-460.000000},{1.000000,-380.000000}}"/>
+    <Property Name="AttachEnabled" Value="true"/>
+    <Window Type="DefaultWindow" Name="ZhouchangPVE_Info_Frame_BK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="TLBB_DragTitle" Name="ZhouchangPVE_Info_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-120.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{FHCL_240708_435}"/>
+        <Property Name="Font" Value="YouYuan11.25"/>
+        <Property Name="DragTarget" Value="ZhouchangPVE_Info_Frame"/>
+      </Window>
+      <Window Type="TLBB_ButtonFB_Help" Name="ZhouchangPVE_Info_Help">
+        <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="ZhouchangPVE_Info_Help_Clicked()"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZhouchangPVE_Info_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_StaticImageNULL" Name="ZhouchangPVE_Info_Text1BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,22.000000}}"/>
+          <Property Name="Image" Value="set:RouGe1 image:TitleBK"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,38.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Text1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{FHCL_240708_221}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Font" Value="YouYuan13"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="ZhouchangPVE_Info_Text2BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,26.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{0.000000,32.000000}}"/>
+          <Property Name="Image" Value="set:ZhouchangPVE2 image:ZhouchangPVE_TimeBK"/>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhouchangPVE_Info_CountdownIcon">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,8.000000}}"/>
+            <Property Name="Image" Value="set:CommonFrame38 image:FB_Time"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Text4">
+            <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,4.000000}}"/>
+            <Property Name="Text" Value="#{FHCL_240708_233}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+          <Window Type="TLBB_StopWatch" Name="ZhouchangPVE_Info_Time">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{0.000000,4.000000}}"/>
+            <Property Name="TextColor" Value="FF00FF00"/>
+            <Property Name="Text" Value="00:00"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Event Name="ReachedZero" Function="ThreeCity_SYFL_TimeToZero();"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Text7">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,4.000000}}"/>
+            <Property Name="Text" Value="#{}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_FB_Other" Name="ZhouchangPVE_Info_ClientInfoBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,150.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,62.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Text2">
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{0.000000,80.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,26.000000}}"/>
+            <Property Name="Text" Value="#{FHCL_240708_223}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhouchangPVE_Info_Text6BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-172.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:ZhouchangPVE1 image:ZhouchangPVE_Text_BK"/>
+            <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Text6">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-122.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{FHCL_240708_412}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_FB_Own" Name="ZhouchangPVE_Info_Text3BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-40.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Text3">
+              <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,10.000000}}"/>
+              <Property Name="Text" Value="#{FHCL_240708_230}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Text5">
+              <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.000000,10.000000}}"/>
+              <Property Name="Text" Value="#{FHCL_240708_234}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Client_BOSS_Text1">
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{1.000000,-30.000000}}"/>
+          <Property Name="Text" Value="#{FHCL_240708_216}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Client_BOSS_Text2">
+          <Property Name="UnifiedSize" Value="{{0.000000,168.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-262.000000},{1.000000,-30.000000}}"/>
+          <Property Name="Text" Value="#{FHCL_240708_219}"/>
+          <Property Name="Tooltip" Value="#{FHCL_240708_411}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Client_BOSS_Text3">
+          <Property Name="UnifiedSize" Value="{{1.000000,-200.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,100.000000},{1.000000,-30.000000}}"/>
+          <Property Name="Text" Value=""/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_WorldBoss_Button" Name="ZhouchangPVE_Info_Client_BOSS_Btn">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-88.000000},{0.000000,220.000000}}"/>
+          <Property Name="Text" Value="#{FHCL_240708_222}"/>
+          <Event Name="Clicked" Function="ZhouchangPVE_Info_Frame_OpenMap();"/>
+        </Window>
+        <Window Type="TLBB_FB_TimeBK" Name="ZhouchangPVE_Info_Client2BK">
+          <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,5.000000}}"/>
+          <Window Type="DefaultWindow" Name="ZhouchangPVE_Info_Client2">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,28.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Client2_Team">
+              <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value="#{FHCL_240708_213}"/>
+              <Property Name="Tooltip" Value="#{FHCL_240708_515}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Client2_Num1">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value="#{FHCL_240708_492}"/>
+              <Property Name="Tooltip" Value="#{}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_Info_Client2_Num2">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,80.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value="#{FHCL_240708_490}"/>
+              <Property Name="Tooltip" Value="#{}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_WorldBoss_Button" Name="ZhouchangPVE_Info_Client_Watch_Btn">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-82.000000},{0.000000,7.000000}}"/>
+              <Property Name="Text" Value="#{FHCL_240708_493}"/>
+              <Event Name="Clicked" Function="ZhouchangPVE_Info_Frame_OpenAward();"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

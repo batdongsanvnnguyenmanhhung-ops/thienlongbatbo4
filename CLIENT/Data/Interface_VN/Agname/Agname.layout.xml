@@ -1,0 +1,397 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="Agname_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,740.000000},{0.000000,455.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-370.000000},{0.500000,-277.000000}}"/>
+    <Window Type="TLBB_DragTitle" Name="Agname_Frame_Title">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{CHYH_180523_1}" />
+      <Property Name="DragTarget" Value="Agname_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="Agname_Frame_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonHelp" />
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*Agname&quot;);' />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="Agname_Frame_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonClose" />
+			<Event Name="Clicked" Function="this:Hide()"/>      
+    </Window>
+    <Window Type="DefaultWindow" Name="Agname_Frame_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-40.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,33.000000}}"/>
+      <Window Type="TLBB_ButtonFenYe2" Name="Agname_Chenghao">
+        <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+        <Property Name="Text" Value="#{CHYH_180523_2}" />
+        <Property Name="Tooltip" Value="#{CHYH_180523_3}"/>
+        <Property Name="CheckMode" Value="1" />
+        <Event Name="Clicked" Function="Agname_OnChoice(1)"/>
+      </Window>
+      <Window Type="TLBB_ButtonFenYe2" Name="Agname_Yueli">
+        <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,101.000000},{0.000000,1.000000}}"/>
+        <Property Name="Text" Value="#{CHYH_180523_21}" />
+        <Property Name="Tooltip" Value="#{CHYH_180523_22}"/>
+        <Property Name="CheckMode" Value="1" />
+    	<Event Name="Clicked" Function="Agname_OnChoice(2)"/>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="Agname_Frame_MainLace">
+        <Property Name="UnifiedSize" Value="{{0.000000,723.000000},{0.000000,370.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,20.000000}}"/>
+        <!--分页窗口1-->
+        <Window Type="DefaultWindow" Name="Agname_Frame_FenYeWindow1">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,366.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_StaticText2" Name="Agname_Prize_Image">
+            <Property Name="UnifiedSize" Value="{{1.000000,-289.000000},{1.000000,-271.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,5.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="Agname_List_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{0.000000,40.000000}}"/>
+              <Property Name="Text" Value="" />
+              <Property Name="HorzFormatting" Value="HorzCentred" />
+              <Property Name="VertFormatting" Value="VertCentred" />
+            </Window>
+            <Window Type="TLBB_SelfWindow" Name="Agname_PlayerTitle">
+              <Property Name="UnifiedSize" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-20.000000},{0.000000,40.000000}}"/>
+              <Property Name="Text" Value="" />
+              <Property Name="HorzFormatting" Value="HorzCentred" />
+              <Property Name="Font" Value="TLNA__" />
+              <Property Name="MaxWidth" Value="500" />
+      				<Property Name="MinHeight" Value="40" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="Agname_LeftTitleAnimate">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-20.000000},{0.000000,40.000000}}"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="Agname_RightTitleAnimate">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-20.000000},{0.000000,40.000000}}"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="Agname_TopTitleAnimate">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-20.000000},{0.000000,40.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="Agname_Yulanxianshi">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-120.000000},{0.000000,3.000000}}"/>
+              <Property Name="Tooltip" Value="#{CHYH_180523_58}"/>
+              <Property Name="Text" Value="#{CHYH_180523_8}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="Agname_SetCheck()"/>
+            </Window>
+          </Window>     
+          <Window Type="TLBB_StaticText2" Name="Agname_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,435.000000},{0.000000,145.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,221.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Window Type="TLBB_SimpleText" Name="Agname_Currently_Title1">
+              <Property Name="UnifiedSize" Value="{{0.000000,63.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,6.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{CHYH_180523_59}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Agname_Info1_Youxiaoqi">
+              <Property Name="UnifiedSize" Value="{{1.000000,-178.000000},{1.000000,-125.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,74.000000},{0.000000,6.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>        
+            <Window Type="TLBB_SimpleText" Name="Agname_Info1_Youxiaoqi1">
+              <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{1.000000,-125.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,74.000000},{0.000000,26.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Agname_Currently_Title2">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,41.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{CHYH_180523_60}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Agname_Info1_Yueli">
+              <Property Name="UnifiedSize" Value="{{1.000000,-88.000000},{1.000000,-125.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,74.000000},{0.000000,41.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Agname_Currently_Title3">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,75.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{CHYH_180523_61}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Agname_FinishCondition">
+              <Property Name="VertFormatting" Value="TopAligned"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{1.000000,-111.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,74.000000},{0.000000,75.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Agname_Currently_Title5">
+              <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,108.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{CHYH_180523_62}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Agname_Dachengtiaojian">
+              <Property Name="VertFormatting" Value="TopAligned"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{1.000000,-110.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,74.000000},{0.000000,108.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="Agname_ListContent_Lace">
+            <Property Name="UnifiedSize" Value="{{0.000000,280.000000},{0.000000,360.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,5.000000}}"/>
+            <Window Type="TLBB_AchievementWindow" Name="Agname_ListContent">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Event Name="ElementLClick" Function="AgnameFrame_ListContentItemClick()"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="Agname_ListContent_Lace1">
+            <Property Name="UnifiedSize" Value="{{0.000000,280.000000},{0.000000,360.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,5.000000}}"/>
+            <Window Type="TLBB_AchievementWindow" Name="Agname_ListContent1">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Event Name="ElementLClick" Function="AgnameFrame_ListContentItemClick()"/>
+            </Window>
+          </Window>
+            <Window Type="TLBB_StaticText2" Name="Agname_Chenhaoshuxing">
+            <Property Name="UnifiedSize" Value="{{0.000000,434.000000},{0.000000,115.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,103.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+              <Property Name="RiseOnClick" Value="False" />
+              <Property Name="VertFormatting" Value="TopAligned" />
+              <Property Name="VertScrollbar" Value="true" />
+              <Window Type="TLBB_ButtonCommon" Name="Agname_Shuxingshiyong">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-120.000000},{0.000000,3.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Tooltip" Value="#{CHYH_180523_14}"/>
+                <Property Name="Text" Value="#{CHYH_180523_13}"/>
+                <Event Name="Clicked" Function="Agname_Effect_SetCheck()"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="Agname_Currently_Title4">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="Text" Value="#{CHYH_180523_12}"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>             
+            </Window>           
+          <Window Type="TLBB_SimpleText" Name="Agname_Chenhaoshuxing_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,301.000000},{0.000000,125.000000}}"/>
+            <Property Name="Tooltip" Value=""/>
+            <Property Name="Text" Value=""/>
+            <Property Name="VertFormatting" Value="TopAligned"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="HorizontalAlignment" Value="Left"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Agname_Chenhaoshuxing_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,451.000000},{0.000000,125.000000}}"/>
+            <Property Name="Tooltip" Value=""/>
+            <Property Name="Text" Value=""/>
+            <Property Name="VertFormatting" Value="TopAligned"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="HorizontalAlignment" Value="Left"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Agname_Chenhaoshuxing_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,402.000000},{0.000000,89.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,127.000000}}"/>
+            <Property Name="Tooltip" Value=""/>
+            <Property Name="Text" Value="#{CHYH_180523_54}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Agname_Chenhaoshuxing_Text3">
+            <Property Name="UnifiedSize" Value="{{0.000000,400.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,301.000000},{0.000000,173.000000}}"/>
+            <Property Name="Tooltip" Value=""/>
+            <Property Name="Text" Value="获得称号：鬼谷泰斗"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>              
+        <!--分页窗口-->
+        <!--分页窗口2-->
+        <Window Type="DefaultWindow" Name="Agname_Frame_FenYeWindow2">
+          <Property Name="UnifiedSize" Value="{{1.000000,2.000000},{0.000000,366.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_Frame_Lace2" Name="Agname_Currently_Title6">
+            <Property Name="UnifiedSize" Value="{{0.000000,278.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,3.000000}}"/>
+            <Property Name="Text" Value="#{CHYH_180523_44}"/>
+            <Window Type="TLBB_SimpleText" Name="Agname_Currently_Title1_1">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{CHYH_180523_44}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Agname_Currently_Title7">
+            <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,325.000000},{0.000000,5.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="#{CHYH_180523_29}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="Agname_Bk4">
+            <Property Name="UnifiedSize" Value="{{0.000000,435.000000},{0.000000,175.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,26.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_SimpleText" Name="Agname_Currently_Title8">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,25.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{CHYH_180523_45}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Agname_Currently_Title9">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,44.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,251.000000},{0.000000,10.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="#{CHYH_180523_46}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="Agname_LeftPage">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,24.000000}}"/>
+              <Property Name="PushedImage" Value="set:Button13 image:Btn_Left_Pushed"/>
+              <Property Name="NormalImage" Value="set:Button13 image:Btn_Left_Normal"/>
+              <Property Name="HoverImage" Value="set:Button13 image:Btn_Left_Hover"/>
+              <Property Name="DisabledImage" Value="set:Button13 image:Btn_Left_Disable"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="Agname_PageDown()"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="Agname_RightPage">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,374.000000},{0.000000,24.000000}}"/>
+              <Property Name="PushedImage" Value="set:Button13 image:Btn_Right_Pushed"/>
+              <Property Name="NormalImage" Value="set:Button13 image:Btn_Right_Normal"/>
+              <Property Name="HoverImage" Value="set:Button13 image:Btn_Right_Hover"/>
+              <Property Name="DisabledImage" Value="set:Button13 image:Btn_Right_Disable"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="Agname_PageUp()"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Agname_Yueli1">
+              <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,98.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{1.000000,-118.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="Agname_Yueli1_1">
+                <Property Name="UnifiedSize" Value="{{1.000000,-9.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,0.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="Text" Value="#{CHYH_180523_30}#r#{CHYH_180523_31}#r#{CHYH_180523_32}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Agname_Yueli2">
+              <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,98.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{1.000000,-118.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="Agname_Yueli2_1">
+                <Property Name="UnifiedSize" Value="{{1.000000,-9.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,0.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="Text" Value="#{CHYH_180523_34}#r#{CHYH_180523_35}#r#{CHYH_180523_36}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Agname_Icon">
+              <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,37.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-10.000000},{1.000000,-90.000000}}"/>
+              <Property Name="Image" Value="set:ModifyMenPai image:MPRightButton_Normal"/>
+            </Window>            
+          </Window>       
+          <Window Type="TLBB_Frame_Lace2" Name="Agname_YueliAgname_Lace">
+            <Property Name="UnifiedSize" Value="{{0.000000,280.000000},{0.000000,341.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_AchievementWindow" Name="Agname_YueliAgname">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Event Name="ElementLClick" Function="AgnameFrame_ListContentItemClick()"/>
+          </Window>
+          </Window>        
+          <Window Type="TLBB_Frame_Lace2" Name="Agname_Yuelidian_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,435.000000},{0.000000,160.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,205.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_SimpleText" Name="Agname_Info2_Title">
+              <Property Name="UnifiedSize" Value="{{0.000000,250.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-150.000000}}"/>
+              <Property Name="Text" Value="#{CHYH_180523_26}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Agname_Info2_Title1">
+              <Property Name="UnifiedSize" Value="{{0.000000,386.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-132.000000}}"/>
+              <Property Name="VertFormatting" Value="TopAligned"/>
+              <Property Name="Text" Value="#{CHYH_180523_27}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Agname_Info2_Title2">
+              <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-95.000000}}"/>
+              <Property Name="Text" Value="#{CHYH_180523_28}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Agname_Info2_Title3">
+              <Property Name="UnifiedSize" Value="{{0.000000,386.000000},{0.000000,40.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-75.000000}}"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              <Property Name="VertFormatting" Value="TopAligned"/>
+            </Window>
+          </Window>         
+        </Window>
+        </Window>
+        <!--分页窗口-->
+      </Window>
+    <Window Type="TLBB_SimpleText" Name="Agname_Xianshishuxingchenghao">
+      <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-30.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Window Type="TLBB_ButtonCheck" Name="Agname_Shuxingchenghaoxianshi">
+        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-16.000000}}"/>
+        <Property Name="Tooltip" Value=""/>
+      	<Event Name="Clicked" Function="Agname_OnlyShowEffect_SetCheck()"/>
+        </Window>
+      <Window Type="TLBB_SimpleText" Name="Agname_Shuxingchenghaoxianshi_Text">
+        <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,17.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-180.000000},{1.000000,-17.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="Text" Value="#{CHYH_180523_6}"/>
+        <Property Name="Tooltip" Value="#{CHYH_180523_7}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        <Property Name="HorizontalAlignment" Value="Left"/>
+      </Window>
+    </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Agname_Button_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-61.000000},{1.000000,-29.000000}}"/>
+        <Property Name="Text" Value="#{CHYH_180523_4}" />
+        <Event Name="Clicked" Function="this:Hide()"/> 
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+    </Window>
+
+</GUILayout>

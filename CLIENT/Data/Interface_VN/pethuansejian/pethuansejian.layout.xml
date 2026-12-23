@@ -1,0 +1,83 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame0" Name="PetHuanSeJian_Frame">
+      <Property Name="UnifiedSize" Value="{{0.000000,406.000000},{0.000000,363.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,343.000000},{0.120000,40.840004}}"/>
+      <Event Name="Hidden" Function="PetHuanSeJian_OnHiden();" />
+        <Window Type="TLBB_DragTitle" Name="PetHuanSeJian_DragTitle">
+	    <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+	    <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragTarget" Value="PetHuanSeJian_Frame" />
+            <Window Type="TLBB_SimpleText" Name="PetHuanSeJian_PageHeader">
+	      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+	      <Property Name="Text" Value="#{FTHS_120719_41}"/>
+	      <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="HorzFormatting" Value="HorzCentred" />
+	      <Property Name="Font" Value="YouYuan9.75"/>
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="PetHuanSeJian_Help"> 
+	  <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+	  <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+	  <Event Name="Clicked" Function="Helper:GotoHelper('*PetJian');"/>
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="PetHuanSeJian_Close">
+	  <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+	  <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+          <Event Name="Clicked" Function="PetHuanSeJian_OnHiden();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="PetHuanSeJian_Frame_Client">
+          <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-60.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,35.000000}}"/>
+          <Window Type="TLBB_FramePet" Name="PetHuanSeJian_FakeObject_Frame" >
+            <Property Name="UnifiedSize" Value="{{0.000000,209.000000},{0.000000,301.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+            <Property Name="RiseOnClick" Value="False" />
+            <Window Type="DefaultWindow" Name="PetHuanSeJian_FakeObject_Frame1">
+              <Property Name="UnifiedSize" Value="{{0.000000,209.000000},{0.000000,296.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_MeshWindow" Name="PetHuanSeJian_FakeObject" >
+                  <Property Name="UnifiedSize" Value="{{0.800000,36.800003},{0.850000,55.149994}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.100000,-18.300001},{0.100000,-16.439999}}"/>
+                  <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="PetHuanSeJian_FakeObject_Frame_PetJianHead" >
+                  <Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,26.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.000000,0.160004}}"/>
+		  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="Image" Value="set:CommonItem image:PetFrame_Head" />
+                </Window>
+              <Window Type="TLBB_ButtonTurnLeft" Name="PetHuanSeJiann_Model_TurnLeft" >
+                <Property Name="UnifiedSize" Value="{{0.000000,24.999998},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.100000,13.100000},{1.000000,-27.839996}}"/>
+		<Event Name="MouseButtonUp" Function="PetHuanSeJian_Modle_TurnLeft(0);"/>
+                    <Event Name="MouseButtonDown" Function="PetHuanSeJian_Modle_TurnLeft(1);" />
+		    <Event Name="CaptureLost" Function="PetHuanSeJian_Modle_TurnLeft(0);"/>
+                </Window>
+                <Window Type="TLBB_ButtonTurnRight" Name="PetHuanSeJian_Model_TurnRight" >
+                  <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.790000,-5.110001},{1.000000,-27.839996}}"/>
+                  <Event Name="CaptureLost" Function="PetHuanSeJian_Modle_TurnRight(0);" />
+                    <Event Name="MouseButtonDown" Function="PetHuanSeJian_Modle_TurnRight(1);" />
+                    <Event Name="MouseButtonUp" Function="PetHuanSeJian_Modle_TurnRight(0);" />
+                </Window>
+              </Window>
+            </Window>    
+			<Window Type="TLBB_SimpleText" Name="PetHuanSeJian_List_Text" >
+        <Property Name="UnifiedSize" Value="{{0.000000,182.000000},{0.000000,16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,207.000000},{0.000000,3.160004}}"/>
+	<Property Name="TextColor" Value="FFFFF263"/>
+	<Property Name="Text" Value="#{FTHS_120719_42}" />
+	<Property Name="HorzFormatting" Value="HorzCentred"/>
+			</Window>
+			<Window Type="TLBB_ListBoxCommon" Name="PetHuanSeJian_List" >
+			<Property Name="UnifiedSize" Value="{{0.000000,174.000000},{0.000000,279.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,23.160004}}"/>
+        <Event Name="ItemSelectionChanged" Function="PetHuanSeJian_List_Click();" />
+			</Window>
+        </Window>
+
+      </Window>
+    </GUILayout>
+    

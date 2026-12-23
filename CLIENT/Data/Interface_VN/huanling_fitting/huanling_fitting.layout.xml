@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="HuanLing_Fitting_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,420.000000},{0.000000,385.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-210.000000},{0.500000,-193.000000}}"/>
+    <Property Name="AlwaysOnTop" Value="true" />
+    <Event Name="Hidden" Function="HuanLing_Fitting_OnHiden();" />
+    <Window Type="TLBB_DragTitle" Name="HuanLing_Fitting_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="HuanLing_Fitting_Frame" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="Text" Value="#{HLYL_181229_01}" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="HuanLing_Fitting_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="HuanLing_Fitting_Close_Clicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="HuanLing_Fitting_Function_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-36.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,29.000000}}"/>
+      <Window Type="TLBB_FramePet" Name="HuanLing_Fitting_Client_Frame">
+        <Property Name="UnifiedSize" Value="{{0.600000,-12.000000},{1.000000,-9.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,5.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="HuanLing_Fitting_Frame_PetHead">
+          <Property Name="UnifiedPosition" Value="{{0.500000,-34.000000},{0.000000,0.000000}" />
+          <Property Name="AbsoluteSize" Value="w:68.000000 h:26.000000" />
+          <Property Name="Image" Value="set:CommonItem image:PetFrame_Head" />
+        </Window>
+        <Window Type="TLBB_MeshWindow" Name="HuanLing_Fitting_FakeObject">
+          <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.850000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.050000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_Style">
+          <Property Name="UnifiedSize" Value="{{1.000000,-50.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.00000,25.000000},{1.00000,-100.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value=""/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="HuanLing_Fitting_Model_TurnLeft">
+          <Property Name="UnifiedPosition" Value="{{0.500000,-107.000000},{0.950000,-26.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+          <Event Name="MouseButtonDown" Function="HuanLing_Fitting_Model_TurnLeft(1);" />
+          <Event Name="MouseButtonUp" Function="HuanLing_Fitting_Model_TurnLeft(0);" />
+          <Event Name="CaptureLost" Function="HuanLing_Fitting_Model_TurnLeft(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="HuanLing_Fitting_Model_TurnRight">
+          <Property Name="UnifiedPosition" Value="{{0.500000,82.000000},{0.950000,-26.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+          <Event Name="MouseButtonDown" Function="HuanLing_Fitting_Model_TurnRight(1);" />
+          <Event Name="MouseButtonUp" Function="HuanLing_Fitting_Model_TurnRight(0);" />
+          <Event Name="CaptureLost" Function="HuanLing_Fitting_Model_TurnRight(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="HuanLing_Fitting_Model_ZoomIn">
+          <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,-35.000000}}"/>
+          <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Add_P"/>
+          <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Add_N"/>
+          <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Add_H"/>
+          <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Add_D"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="HuanLing_Fitting_ClickedCameraCloser()"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="HuanLing_Fitting_Model_ZoomOut">
+          <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,6.000000}}"/>
+          <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Sub_P"/>
+          <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Sub_N"/>
+          <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Sub_H"/>
+          <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Sub_D"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="HuanLing_Fitting_ClickedCameraFar()"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="HuanLing_Fitting_ActionButton_Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,64.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{1.000000,-70.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonNULL" Name="HuanLing_Fitting_ActionButton_1">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="Tooltip" Value="#{ANWZ_141030_1}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Relax1_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Relax1_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Relax1_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Relax1_D"/>
+            <Event Name="Clicked" Function="HuanLing_Fitting_Action_Change(1)"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="HuanLing_Fitting_ActionButton_2">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="Tooltip" Value="#{ANWZ_141030_2}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Relax2_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Relax2_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Relax2_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Relax2_D"/>
+            <Event Name="Clicked" Function="HuanLing_Fitting_Action_Change(2)"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="HuanLing_Fitting_ActionButton_3">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+            <Property Name="Tooltip" Value="#{ANWZ_141030_3}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Run_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Run_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Run_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Run_D"/>
+            <Event Name="Clicked" Function="HuanLing_Fitting_Action_Change(3)"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="HuanLing_Fitting_ActionButton_4">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,32.000000}}"/>
+            <Property Name="Tooltip" Value="#{ANWZ_141030_4}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Attack1_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Attack1_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Attack1_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Attack1_D"/>
+            <Event Name="Clicked" Function="HuanLing_Fitting_Action_Change(4)"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="HuanLing_Fitting_ActionButton_5">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-25.000000},{0.000000,32.000000}}"/>
+            <Property Name="Tooltip" Value="#{ANWZ_141030_5}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Attack2_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Attack2_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Attack2_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Attack2_D"/>
+            <Event Name="Clicked" Function="HuanLing_Fitting_Action_Change(5)"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="HuanLing_Fitting_ActionButton_6">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,32.000000}}"/>
+            <Property Name="Tooltip" Value="#{ANWZ_141030_6}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_RangedAttack_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_RangedAttack_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_RangedAttack_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_RangedAttack_D"/>
+            <Event Name="Clicked" Function="HuanLing_Fitting_Action_Change(6)"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="HuanLing_Fitting_Action_Frame">
+        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{1.000000,-10.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.600000,-3.000000},{0.000000,5.000000}}"/>
+        <Window Type="TLBB_Frame_Lace16" Name="HuanLing_Fitting_Pet">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,99.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,18.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_Title">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+            <Property Name="Text" Value="#{HLYL_181229_02}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="HuanLing_Fitting_Item">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,31.000000}}"/>
+            <Event Name="Clicked" Function="HuanLing_Fitting_Buy_Clicked();"/>
+            <Window Type="TLBB_StaticImageNULL" Name="HuanLing_Fitting_ItemIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="HuanLing_Fitting_Info">
+            <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,39.000000},{0.000000,30.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_Info_Name">
+              <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="幻玉：兔纸妖妖"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_Info_YuanBao">
+              <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="Text" Value="#{HLYL_181229_03}"/>
+              <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="HuanLing_Fitting_BuyBK">
+            <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,28.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-32.000000}}"/>
+            <Window Type="TLBB_ButtonCommon" Name="HuanLing_Fitting_BuyButton">
+              <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.500000,-9.000000}}"/>
+              <Property Name="Text" Value="#{HLYL_181229_23}"/>
+              <Event Name="Clicked" Function="HuanLing_Fitting_Buy_Clicked()"/>
+            </Window>
+          </Window>
+
+        </Window>
+        <Window Type="TLBB_Frame_Lace16" Name="HuanLing_Fitting_Demand">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,135.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,130.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_DemandTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+            <Property Name="Text" Value="#{HLYL_181229_04}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+
+          <Window Type="TLBB_Frame_Lace3" Name="HuanLing_Fitting_DemandWuxing_BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,30.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_DemandWuxing">
+              <Property Name="UnifiedSize" Value="{{0.00000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{HLYL_181229_06}"/>
+              <Property Name="HorzFormatting" Value="WordWrapleftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_DemandWuxingNum">
+              <Property Name="UnifiedSize" Value="{{1.00000,-70.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,65.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{HLYL_181229_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="HuanLing_Fitting_DemandLingXing_BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,55.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_DemandLingXing">
+              <Property Name="UnifiedSize" Value="{{0.00000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{HLYL_181229_07}"/>
+              <Property Name="HorzFormatting" Value="WordWrapleftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_DemandLingXingNum">
+              <Property Name="UnifiedSize" Value="{{1.00000,-70.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,65.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{HLYL_181229_11}"/>
+              <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="HuanLing_Fitting_DemandBianYi_BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,80.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_DemandBianYi">
+              <Property Name="UnifiedSize" Value="{{0.00000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{HLYL_181229_08}"/>
+              <Property Name="HorzFormatting" Value="WordWrapleftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_DemandBianYiNum">
+              <Property Name="UnifiedSize" Value="{{1.00000,-70.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,65.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{HLYL_181229_12}"/>
+              <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="HuanLing_Fitting_DemandQuality_BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,105.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_DemandQuality">
+              <Property Name="UnifiedSize" Value="{{0.00000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{HLYL_181229_09}"/>
+              <Property Name="HorzFormatting" Value="WordWrapleftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="HuanLing_Fitting_DemandQualityNum">
+              <Property Name="UnifiedSize" Value="{{1.00000,-70.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,65.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{HLYL_181229_13}"/>
+              <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+            </Window>
+          </Window>
+        </Window>
+
+        <Window Type="TLBB_StaticImageNULL" Name="HuanLing_Fitting_Action_Frame_Bk">
+          <Property Name="UnifiedSize" Value="{{0.000000,133.000000},{0.000000,62.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-133.000000},{1.000000,-62.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:XSHLY03 image:XSHLY_LSR"/>
+        </Window>
+
+
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

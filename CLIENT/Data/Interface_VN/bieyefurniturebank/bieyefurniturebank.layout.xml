@@ -1,0 +1,853 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="BieYeFurnitureBank_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,900.000000},{0.000000,280.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{1.000000,-933.000000},{1.000000,-388.000000}}"/>
+    <Event Name="Moved" Function="BieYeFurnitureBank_OnMoved();" />
+    <Event Name="Hidden" Function="BieYeFurnitureBank_OnHiden()" />
+    <Window Type="TLBB_ButtonClose" Name="BieYeFurnitureBank_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+      <Event Name="Clicked" Function="BieYeFurnitureBank_Close_Clicked()" />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="BieYeFurnitureBank_DragTitle">
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}" />
+      <Property Name="DragTarget" Value="BieYeFurnitureBank_Frame" />
+      <Property Name="Font" Value="YouYuan9.75" />
+      <Property Name="Text" Value="#{BYFUR_160531_66}"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="BieYeFurnitureBank_Client">
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}" />
+      <Window Type="DefaultWindow" Name="BieYeFurnitureBank_FenYe">
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,3.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,22.000000}" />
+        <Window Type="TLBB_ButtonFenYe2" Name="BieYeFurnitureBank_FenYe1">
+          <Property Name="UnifiedSize" Value="{{0.000000,167.000000},{0.000000,22.000000}}"/>
+          <Property Name="Text" Value="#{BFYH_170209_09}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="BieYeFurnitureBank_ChangeFurnitureIn()" />          
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="BieYeFurnitureBank_FenYe2">
+          <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{BFYH_170209_10}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="BieYeFurnitureBank_ChangeFurnitureOut()" />
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeFurnitureBank_HavedCheck">
+          <Property Name="UnifiedSize" Value="{{0.000000,243.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,620.000000},{0.000000,2.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheck" Name="BieYeFurnitureBank_HavedCheckButton">
+            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Selected" Value="True"/>
+            <Property Name="Tooltip" Value="#{BYFUR_170410_316}"/>
+						<Event Name="Clicked" Function="BieYeFurnitureBank_OnChoice();" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BieYeFurnitureBank_HavedCheckText">
+            <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{BYFUR_170410_315}"/>
+            <Property Name="Tooltip" Value="#{BYFUR_170410_316}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        
+      </Window>
+      <Window Type="DefaultWindow" Name="BieYeFurnitureBank_YeQian">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,55.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,25.000000}}"/>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianA">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_4}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(1);"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianAtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,119.000000},{0.000000,4.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianB">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,138.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_5}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(2);"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianBtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{0.000000,4.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianC">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,261.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_6}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(3);"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianCtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,365.000000},{0.000000,4.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianD">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,384.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_7}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(4);"/>          
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianDtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,488.000000},{0.000000,4.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianE">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,507.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_8}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(5);"/>          
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianEtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,611.000000},{0.000000,4.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianF">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,630.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_9}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(6);"/>          
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianFtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,734.000000},{0.000000,4.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianG">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,30.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_10}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(7);"/>          
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianGtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,119.000000},{0.000000,29.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianH">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,138.000000},{0.000000,30.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_11}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(8);"/>          
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianHtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{0.000000,29.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianI">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,261.000000},{0.000000,30.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_12}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(9);"/>          	
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianItips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,365.000000},{0.000000,29.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianJ">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,384.000000},{0.000000,30.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_13}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(10);"/>          
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianJtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,488.000000},{0.000000,29.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianK">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,507.000000},{0.000000,30.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_14}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(11);"/>          
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianKtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,611.000000},{0.000000,29.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianL">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,630.000000},{0.000000,30.000000}}"/>
+          <Property Name="Text" Value="#{}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(12)"/>          
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianLtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,734.000000},{0.000000,29.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureBank_YeQianM">
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,753.000000},{0.000000,5.000000}}"/>
+          <Property Name="Text" Value="#{}"/>
+          <Property Name="Tooltip" Value="" />
+          <Event Name="Clicked" Function="BieYeFurnitureBank_patulousBox_Clicked(13)"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_YeQianMtips">
+          <Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,857.000000},{0.000000,4.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:JYCK_Enable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace6" Name="BieYeFurnitureBank_ItemBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,110.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,00.000000},{0.000000,80.000000}}"/>
+        <Window Type="DefaultWindow" Name="BieYeFurnitureBank_Item">
+          <Property Name="UnifiedPosition" Value="{{0.500000,-160.000000},{0.000000,10.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,320.000000},{0.000000,80.000000}}" />
+          <Window Type="DefaultWindow" Name="BieYeFurnitureBank_Item_LineOne">
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,5.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,280.000000},{0.000000,40.000000}}" />
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineOneA">
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(1,1)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneA_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneA_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineOneB">
+              <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(1,2)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneB_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneB_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineOneC">
+              <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(1,3)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneC_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneC_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineOneD">
+              <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(1,4)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneD_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneD_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineOneE">
+              <Property Name="UnifiedPosition" Value="{{0.000000,160.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(1,5)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneE_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneE_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineOneF">
+              <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(1,6)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneF_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneF_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineOneG">
+              <Property Name="UnifiedPosition" Value="{{0.000000,240.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(1,7)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneG_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneG_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineOneH">
+              <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(1,8)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneH_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineOneH_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="BieYeFurnitureBank_Item_LineTwo">
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,45.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,280.000000},{0.000000,40.000000}" />
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineTwoA">
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(2,1)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoA_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoA_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineTwoB">
+              <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(2,2)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoB_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoB_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineTwoC">
+              <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(2,3)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoC_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoC_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineTwoD">
+              <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(2,4)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoD_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoD_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineTwoE">
+              <Property Name="UnifiedPosition" Value="{{0.000000,160.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(2,5)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoE_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoE_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineTwoF">
+              <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(2,6)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoF_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoF_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineTwoG">
+              <Property Name="UnifiedPosition" Value="{{0.000000,240.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(2,7)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoG_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoG_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeFurnitureBank_Item_LineTwoH">
+              <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="Clicked" Function="BieYeFurnitureBank_ItemBtnSubClicked(2,8)" />
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoH_Mask">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureBank_Item_LineTwoH_Icon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:Item_New"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeFurnitureBank_Item_Page">
+          <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{0.000000,5.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,100.000000}}" />
+          <Window Type="TLBB_ButtonNULL" Name="BieYeFurnitureBank_Item_PageUp">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-36.000000}}"/>
+            <Property Name="PushedImage" Value="set:Button6 image:PageUp_Btn_Pushed"/>
+            <Property Name="NormalImage" Value="set:Button6 image:PageUp_Btn_Normal"/>
+            <Property Name="HoverImage" Value="set:Button6 image:PageUp_Btn_Hover"/>
+            <Property Name="DisabledImage" Value="set:Button6 image:PageUp_Btn_Disabled"/>
+            <Event Name="Clicked" Function="BieYeFurnitureBank_UpPage_Clicked()"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="BieYeFurnitureBank_Item_PageDown">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,10.000000}}"/>
+            <Property Name="PushedImage" Value="set:Button6 image:PageDown_Btn_Pushed"/>
+            <Property Name="NormalImage" Value="set:Button6 image:PageDown_Btn_Normal"/>
+            <Property Name="HoverImage" Value="set:Button6 image:PageDown_Btn_Hover"/>
+            <Property Name="DisabledImage" Value="set:Button6 image:PageDown_Btn_Disabled"/>
+            <Event Name="Clicked" Function="BieYeFurnitureBank_DownPage_Clicked()"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="BieYeFurnitureBank_Control">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,50.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-50.000000}}"/>
+        <Window Type="TLBB_Frame_Lace2" Name="BieYeFurnitureBank_Text">
+          <Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,26.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="BieYeFurnitureBank_Allnumber">
+            <Property Name="UnifiedSize" Value="{{0.000000,146.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{BYFUR_160531_191}"/>
+            <Property Name="Tooltip" Value="#{BYFUR_160531_198}"/>
+          </Window>
+          
+          <Window Type="TLBB_ButtonHelp" Name="BieYeFurnitureBank_Allnumberhelp">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,212.000000},{0.500000,-7.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="BieYeFurnitureBank_OpenAllHelp(1)"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureBank_Show">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-243.000000},{0.000000,3.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value="#{MCJC_170727_49}"/>
+            <Property Name="Tooltip" Value="#{BYFUR_160531_76}"/>
+            <Event Name="Clicked" Function="Lua_ShowBieYeFurniture()" />
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureBank_Delete">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-183.000000},{0.000000,3.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value="#{BYFUR_160531_71}"/>
+            <Property Name="Tooltip" Value="#{BYFUR_160531_72}"/>
+            <Event Name="Clicked" Function="Lua_RemoveBieYeFurniture()" />
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureBank_Put">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-123.000000},{0.000000,3.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value="#{BYFUR_160531_78}"/>
+            <Property Name="Tooltip" Value="#{BYFUR_160531_79}"/>
+            <Event Name="Clicked" Function="BieYeFurnitureBank_PutFurniture()" />
+            <Window Type="TLBB_Animate" Name="BieYeFurnitureBank_Put_Animate">
+
+              <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+              <Property Name="Animate" Value="YBNotice_65" />
+              <Property Name="Tooltip" Value="" />
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureBank_PutAll">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{0.000000,3.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value="#{BFYH_170413_52}"/>
+            <Property Name="Tooltip" Value=""/>
+			<Event Name="Clicked" Function="BieYeFurnitureBank_PutFurnitureBatch()" />
+            
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureBank_Compose">
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,112.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{JJHC_160620_8}"/>
+          <Property Name="Tooltip" Value="#{JJHC_160620_9}"/>
+          <Event Name="Clicked" Function="BieYeFurnitureBank_HCBieYeFurniture()" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureBank_Decorate">
+          <Property Name="UnifiedPosition" Value="{{0.000000,121.000000},{1.000000,-20.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,115.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{JJHC_160620_10}"/>
+          <Property Name="Tooltip" Value="#{JJHC_160620_11}"/>
+          <Event Name="Clicked" Function="BieYeFurnitureBank_ZHBieYeFurniture()" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureBank_Transfer">
+          <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{1.000000,-20.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,93.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{XYJJ_170216_01}"/>
+          <Property Name="Tooltip" Value="#{}"/>
+        <Event Name="Clicked" Function="BieYeFurnitureBank_OnTransferClick()" />
+        </Window>
+        <Window Type="TLBB_Frame_Lace5" Name="BieYeFurnitureBank_Blank">
+        <Property Name="UnifiedSize" Value="{{1.000000,-425.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,339.000000},{1.000000,-20.000000}}"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureBank_Buy">
+          <Property Name="UnifiedPosition" Value="{{1.000000,-85.000000},{1.000000,-20.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_73}"/>
+          <Property Name="Tooltip" Value="#{BYFUR_160531_74}"/>
+          <Event Name="Clicked" Function="BieYeFurnitureBank_Buy_Clicked()" />
+          <Window Type="TLBB_Animate" Name="BieYeFurnitureBank_Buy_Animate">
+            <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+            <Property Name="Animate" Value="YBNotice_65" />
+            <Property Name="Tooltip" Value="" />
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="BieYeFurnitureBank_Control1">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,50.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-50.000000}}"/>
+        <Window Type="TLBB_Frame_Lace2" Name="BieYeFurnitureBank_Text1">
+          <Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,26.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="BieYeFurnitureBank_Text1_number">
+            <Property Name="UnifiedSize" Value="{{0.000000,235.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{BFYH_170209_13}"/>
+            <Property Name="Tooltip" Value="#{}"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureBank_Show1">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-123.000000},{0.000000,3.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value="#{MCJC_170727_49}"/>
+            <Property Name="Tooltip" Value="#{BYFUR_160531_76}"/>
+            <Event Name="Clicked" Function="Lua_ShowBieYeFurniture_InBank()" />
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureBank_Reserve1">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{0.000000,3.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value="#{BFYH_170209_24}"/>
+            <Property Name="Tooltip" Value="#{BFYH_170209_25}"/>
+            <Event Name="Clicked" Function="Lua_RCBieYeFurniture()" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BieYeFurnitureBank_Allnumber1">
+          <Property Name="UnifiedSize" Value="{{0.000000,408.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+          <Property Name="Text" Value="#{BFYH_170209_16}"/>
+          <Property Name="Tooltip" Value="#{BYFUR_160531_198}"/>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="BieYeFurnitureBank_Allnumberhelp1">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,298.000000},{1.000000,-17.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Tooltip" Value="#{BFYH_170209_20}"/>
+          <Event Name="Clicked" Function="BieYeFurnitureBank_OpenAllHelp(3)"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

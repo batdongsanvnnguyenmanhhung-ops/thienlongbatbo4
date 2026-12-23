@@ -1,0 +1,159 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="CampaignTrack_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000,230.000},{0.000,173.000}}" />
+        <Property Name="UnifiedPosition" Value="{{1.000,-266.000},{0.000,435.000}}" />
+
+        <Window Type="TLBB_DragTitle" Name="CampaignTrack_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:80.000000 y:0.000000" />
+            <Property Name="AbsoluteSize" Value="w:100.000000 h:20.000000" />
+            <Property Name="DragTarget" Value="CampaignTrack_Frame" />
+
+            <Window Type="TLBB_StaticImageNULL" Name="CampaignTrack_Name">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                <Property Name="AbsoluteSize" Value="w:100.000000 h:18.000000" />
+                <Property Name="Image" Value="set:MissionAtrack image:MK_Huodong" />
+            </Window>
+        </Window>
+
+        <Window Type="TLBB_ButtonNULL" Name="CampaignTrack_UnLock">
+            <Property Name="AbsolutePosition" Value="x:185.000000 y:7.000000" />
+            <Property Name="AbsoluteSize" Value="w:11.000000 h:11.000000" />
+            <Property Name="NormalImage" Value="set:MissionAtrack image:MKUnlock_Normal" />
+            <Property Name="HoverImage" Value="set:MissionAtrack image:MKUnlock_Hover" />
+            <Property Name="PushedImage" Value="set:MissionAtrack image:MKUnlock_Pushed" />
+            <Property Name="DisabledImage" Value="set:MissionAtrack image:MKUnlock_Disable" />
+            <Property Name="Tooltip" Value="#{RWZZ_090601_05}" />
+            <Event Name="Clicked" Function="CampaignTrack_Lock_Func();" />
+        </Window>
+
+        <Window Type="TLBB_ButtonNULL" Name="CampaignTrack_Lock">
+            <Property Name="AbsolutePosition" Value="x:185.000000 y:7.000000" />
+            <Property Name="AbsoluteSize" Value="w:11.000000 h:11.000000" />
+            <Property Name="NormalImage" Value="set:MissionAtrack image:MKlock_Normal" />
+            <Property Name="HoverImage" Value="set:MissionAtrack image:MKlock_Hover" />
+            <Property Name="PushedImage" Value="set:MissionAtrack image:MKlock_Pushed" />
+            <Property Name="DisabledImage" Value="set:MissionAtrack image:MKlock_Disable" />
+            <Property Name="Tooltip" Value="#{RWZZ_090601_04}" />
+            <Event Name="Clicked" Function="CampaignTrack_Lock_Func();" />
+        </Window>
+
+        <Window Type="TLBB_ButtonNULL" Name="CampaignTrack_Close">
+            <Property Name="AbsolutePosition" Value="x:201.000000 y:7.000000" />
+            <Property Name="AbsoluteSize" Value="w:11.000000 h:11.000000" />
+            <Property Name="NormalImage" Value="set:MissionAtrack image:MKClose_Normal" />
+            <Property Name="HoverImage" Value="set:MissionAtrack image:MKClose_Hover" />
+            <Property Name="PushedImage" Value="set:MissionAtrack image:MKClose_Pushed" />
+            <Property Name="DisabledImage" Value="set:MissionAtrack image:MKClose_Disable" />
+            <Event Name="Clicked" Function="CampaignTrack_CloseFunc();" />
+        </Window>
+
+        <Window Type="DefaultWindow" Name="CampaignTrack__Frame">
+            <Property Name="UnifiedPosition" Value="{{0.000,0.000},{0.000,17.000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000,212.000},{0.000,145.000}}" />
+
+            <Window Type="DefaultWindow" Name="CampaignTrack__CheckBox_Frame">
+            </Window>
+
+            <Window Type="DefaultWindow" Name="CampaignTrack_Frame_Context">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.0000000}" />
+                <Property Name="RiseOnClick" Value="False" />
+
+                <Window Type="TLBB_ChatFrame" Name="CampaignTrack_ListBox">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.0000000}" />
+
+                    <Window Type="TLBB_ComplexWindow" Name="CampaignTrack_ListBoxTransparent">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.0000000}" />
+                        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                        <Property Name="VertFormatting" Value="TopAligned" />
+                        <Property Name="Text" Value="" />
+                        <Event Name="MouseEnter" Function="CampaignTrackFrame_MouseEnter();" />
+                        <Event Name="MouseLeave" Function="CampaignTrackFrame_MouseLeave();" />
+                    </Window>
+                </Window>
+            </Window>
+        </Window>
+
+        <Window Type="DefaultWindow" Name="CampaignTrack_Function_Frame">
+            <Property Name="AbsolutePosition" Value="x:213.0 y:17.0" />
+            <Property Name="AbsoluteSize" Value="w:11.000000 h:75.000000" />
+            <Event Name="MouseEnter" Function="CampaignTrack_Func_MouseEnter();" />
+            <Event Name="MouseLeave" Function="CampaignTrack_Func_MouseLeave();" />
+
+            <Window Type="TLBB_StaticImageNULL" Name="CampaignTrack_Function_FrameBK">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.0000000}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Image" Value="set:MissionAtrack image:MKScrollBar_Bar" />
+            </Window>
+
+            <Window Type="TLBB_ButtonNULL" Name="CampaignTrack_Extend">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                <Property Name="AbsoluteSize" Value="w:11.000000 h:11.000000" />
+                <Property Name="NormalImage" Value="set:MissionAtrack image:MKupadd_Normal" />
+                <Property Name="HoverImage" Value="set:MissionAtrack image:MKupadd_Hover" />
+                <Property Name="PushedImage" Value="set:MissionAtrack image:MKupadd_Pushed" />
+                <Property Name="DisabledImage" Value="set:MissionAtrack image:MKupadd_Disable" />
+                <Property Name="Tooltip" Value="#{RWZZ_090601_10}" />
+                <Event Name="Clicked" Function="CampaignTrack_Height_Add();" />
+                <Event Name="MouseEnter" Function="CampaignTrack_Func_MouseEnter();" />
+                <Event Name="MouseLeave" Function="CampaignTrack_Func_MouseLeave();" />
+            </Window>
+
+            <Window Type="TLBB_ButtonNULL" Name="CampaignTrack_Reduce">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:16.000000" />
+                <Property Name="AbsoluteSize" Value="w:11.000000 h:11.000000" />
+                <Property Name="NormalImage" Value="set:MissionAtrack image:MKupsub_Normal" />
+                <Property Name="HoverImage" Value="set:MissionAtrack image:MKupsub_Hover" />
+                <Property Name="PushedImage" Value="set:MissionAtrack image:MKupsub_Pushed" />
+                <Property Name="DisabledImage" Value="set:MissionAtrack image:MKupsub_Disable" />
+                <Property Name="Tooltip" Value="#{RWZZ_090601_11}" />
+                <Event Name="Clicked" Function="CampaignTrack_Height_Reduce();" />
+                <Event Name="MouseEnter" Function="CampaignTrack_Func_MouseEnter();" />
+                <Event Name="MouseLeave" Function="CampaignTrack_Func_MouseLeave();" />
+            </Window>
+
+            <Window Type="TLBB_ButtonNULL" Name="CampaignTrack_Add">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:32.000000" />
+                <Property Name="AbsoluteSize" Value="w:11.000000 h:11.000000" />
+                <Property Name="NormalImage" Value="set:MissionAtrack image:MKleftadd_Normal" />
+                <Property Name="HoverImage" Value="set:MissionAtrack image:MKleftadd_Hover" />
+                <Property Name="PushedImage" Value="set:MissionAtrack image:MKleftadd_Pushed" />
+                <Property Name="DisabledImage" Value="set:MissionAtrack image:MKleftadd_Disable" />
+                <Property Name="Tooltip" Value="#{RWZZ_090601_12}" />
+                <Event Name="Clicked" Function="CampaignTrack_Width_Add();" />
+                <Event Name="MouseEnter" Function="CampaignTrack_Func_MouseEnter();" />
+                <Event Name="MouseLeave" Function="CampaignTrack_Func_MouseLeave();" />
+            </Window>
+
+            <Window Type="TLBB_ButtonNULL" Name="CampaignTrack_Sub">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:48.000000" />
+                <Property Name="AbsoluteSize" Value="w:11.000000 h:11.000000" />
+                <Property Name="NormalImage" Value="set:MissionAtrack image:MKleftsub_Normal" />
+                <Property Name="HoverImage" Value="set:MissionAtrack image:MKleftsub_Hover" />
+                <Property Name="PushedImage" Value="set:MissionAtrack image:MKleftsub_Pushed" />
+                <Property Name="DisabledImage" Value="set:MissionAtrack image:MKleftsub_Disable" />
+                <Property Name="Tooltip" Value="#{RWZZ_090601_13}" />
+                <Event Name="Clicked" Function="CampaignTrack_Width_Reduce();" />
+                <Event Name="MouseEnter" Function="CampaignTrack_Func_MouseEnter();" />
+                <Event Name="MouseLeave" Function="CampaignTrack_Func_MouseLeave();" />
+            </Window>
+
+            <Window Type="TLBB_ButtonNULL" Name="CampaignTrack_Reset">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:64.000000" />
+                <Property Name="AbsoluteSize" Value="w:11.000000 h:11.000000" />
+                <Property Name="NormalImage" Value="set:MissionAtrack image:MKreset_Normal" />
+                <Property Name="HoverImage" Value="set:MissionAtrack image:MKreset_Hover" />
+                <Property Name="PushedImage" Value="set:MissionAtrack image:MKreset_Pushed" />
+                <Property Name="DisabledImage" Value="set:MissionAtrack image:MKreset_Disable" />
+                <Property Name="Tooltip" Value="#{RWZZ_090601_03}" />
+                <Event Name="Clicked" Function="CampaignTrack_Reset_Func();" />
+                <Event Name="MouseEnter" Function="CampaignTrack_Func_MouseEnter();" />
+                <Event Name="MouseLeave" Function="CampaignTrack_Func_MouseLeave();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

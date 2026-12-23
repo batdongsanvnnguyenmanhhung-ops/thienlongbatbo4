@@ -1,0 +1,439 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="ZhenYuanNingLian_Frame">
+        <Property Name="UnifiedPosition" Value="{{0.500000,-255.000000},{0.200000,-32.600006}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,654.000000},{0.000000,500.000000}}" />
+        <Event Name="Moved" Function="ZhenYuanNingLian_OnMoved();" />
+        <Event Name="Hidden" Function="ZhenYuanNingLian_OnHidden();" />
+        <Window Type="TLBB_ButtonHelp" Name="ZhenYuanNingLian_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,23.000000},{0.000000,6.600006}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="ZhenYuanNingLian_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-36.000000},{0.000000,5.600006}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+            <Event Name="Clicked" Function="ZhenYuanNingLian_Exit_Click();" />
+        </Window>
+        <Window Type="TLBB_DragTitle" Name="ZhenYuanNingLian_DragTitle">
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.600006}}" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}" />
+            <Property Name="DragTarget" Value="ZhenYuanNingLian_Frame" />
+            <Property Name="Font" Value="YouYuan11.25" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="Text" Value="#{ZYXT_120528_155}" />
+        </Window>
+        <Window Type="DefaultWindow" Name="ZhenYuanNingLian_Client">
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}" />
+            <Window Type="TLBB_StaticText" Name="ZhenYuanNingLian_Info">
+                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,106.000000}}" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Text" Value="#{ZYXT_120528_72}" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="VertScrollbar" Value="true" />
+                <Property Name="VertFormatting" Value="TopAligned" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="ZhenYuanNingLian_JvYuanQueRen">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-300.000000},{0.000000,144.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}" />
+                <Property Name="CheckMode" Value="0" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZhenYuanNingLian_JvYuanQueRen_Text">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-280.000000},{0.000000,140.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,123.000000},{0.000000,20.000000}}" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{ZYXT_120528_176}" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="ZhenYuanNingLian_LianHuaQueRen">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-130.000000},{0.000000,144.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}" />
+                <Property Name="CheckMode" Value="0" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZhenYuanNingLian_LianHuaQueRen_Text">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-110.000000},{0.000000,140.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,20.000000}}" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{ZYXT_120528_50}" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="DefaultWindow" Name="ZhenYuanNingLian_BK">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-238.000000},{0.000000,175.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,150.000000}}" />
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item1">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(1);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(1);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item2">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,0.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(2);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(2);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item3">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,0.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(3);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(3);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item4">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,114.000000},{0.000000,0.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(4);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(4);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item5">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,152.000000},{0.000000,0.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(5);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(5);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item6">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,188.000000},{0.000000,0.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(6);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(6);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item7">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,38.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(7);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(7);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item8">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,38.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(8);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(8);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item9">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,38.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(9);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(9);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item10">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,114.000000},{0.000000,38.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(10);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(10);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item11">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,152.000000},{0.000000,38.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(11);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(11);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item12">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,188.000000},{0.000000,38.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(12);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(12);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item13">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,76.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(13);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(13);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item14">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,76.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(14);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(14);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item15">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,76.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(15);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(15);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item16">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,114.000000},{0.000000,76.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(16);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(16);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item17">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,152.000000},{0.000000,76.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(17);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(17);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item18">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,188.000000},{0.000000,76.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(18);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(18);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item19">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,114.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(19);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(19);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item20">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,114.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(20);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(20);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item21">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,114.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(21);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(21);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item22">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,114.000000},{0.000000,114.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(22);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(22);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item23">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,152.000000},{0.000000,114.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(23);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(23);" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="ZhenYuanNingLian_Item24">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,188.000000},{0.000000,114.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+                    <Property Name="DraggingEnabled" Value="False" />
+                    <Property Name="Empty" Value="True" />
+                    <Event Name="Clicked" Function="ZYNL_ActionButton_Clicked(24);" />
+                    <Event Name="RBClicked" Function="ZYNL_PickUpToBag(24);" />
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="ZhenYuanNingLian_BK2">
+                <Property Name="UnifiedPosition" Value="{{0.880000,-229.000000},{0.000000,330.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,298.000000},{0.000000,95.000000}}" />
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZhenYuanNingLian_ZhenYuanSuiPian_Lace">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,290.000000},{0.000000,20.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{ZYXT_120528_25}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_SimpleText" Name="ZhenYuanNingLian_ZhenYuanSuiPian_Text2">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-138.000000},{0.000000,1.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:134.000000 h:18.000000" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="999999" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Property Name="Tooltip" Value="#{ZYXT_120528_170}" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZhenYuanNingLian_ZhenYuanYuanJing_Lace">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,290.000000},{0.000000,20.000000}}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="Text" Value="#{ZYXT_120528_24}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_SimpleText" Name="ZhenYuanNingLian_ZhenYuanYuanJing_Text2">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-138.000000},{0.000000,1.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:134.000000 h:18.000000" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="999999" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Property Name="Tooltip" Value="#{ZYXT_120528_169}" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="ZhenYuanNingLian_PickUp_Button">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,48.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,145.000000},{0.000000,20.000000}}" />
+                    <Property Name="Text" Value="#{ZYXT_120528_51}" />
+                    <Property Name="Tooltip" Value="#{ZYXT_120528_168}" />
+                    <Event Name="Clicked" Function="ZYNL_PickUpToBag_Click();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="ZhenYuanNingLian_OpenBag_Button">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,147.000000},{0.000000,48.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,145.000000},{0.000000,20.000000}}" />
+                    <Property Name="Text" Value="#{ZYXT_120528_231}" />
+                    <Property Name="Tooltip" Value="#{ZYXT_120528_230}" />
+                    <Event Name="Clicked" Function="ZYNL_OpenZYP_Click();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="ZhenYuanNingLian_LianHua_Button">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,70.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,145.000000},{0.000000,25.000000}}" />
+                    <Property Name="Text" Value="#{ZYXT_120528_49}" />
+                    <Property Name="Tooltip" Value="#{ZYXT_120528_171}" />
+                    <Event Name="Clicked" Function="ZYNL_CuiJie_Click();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="ZhenYuanNingLian_LianHuaAll_Button">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,147.000000},{0.000000,70.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,145.000000},{0.000000,25.000000}}" />
+                    <Property Name="Text" Value="#{ZYXT_120528_53}" />
+                    <Property Name="Tooltip" Value="#{ZYXT_120528_172}" />
+                    <Event Name="Clicked" Function="ZYNL_CuiJie_All_Click();" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="ZhenYuanNingLian_BK3">
+                <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,150.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,248.000000},{0.000000,236.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Image" Value="set:ZhenYuanUI3 image:ZhenYuan_NingLian" />
+                <Window Type="TLBB_ButtonNULL" Name="ZhenYuanNingLian_NingYuan_Button">
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-45.000000},{0.500000,-34.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:74.000000 h:74.000000" />
+                    <Property Name="PushedImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_NingYuan_Pushed" />
+                    <Property Name="NormalImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_NingYuan_Normal" />
+                    <Property Name="HoverImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_NingYuan_Hover" />
+                    <Property Name="DisabledImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_NingYuan_Disabled" />
+                    <Property Name="Tooltip" Value="#{ZYXT_120528_137}" />
+                    <Event Name="Clicked" Function="ZYNL_NingLian_Click();" />
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="ZhenYuanNingLian_Level1_Button">
+                    <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,36.000000},{0.000000,112.000000}}" />
+                    <Property Name="Image" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JingJie1" />
+                    <Property Name="Tooltip" Value="#{ZYXT_120528_132}" />
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="ZhenYuanNingLian_Level2_Button">
+                    <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,41.000000},{0.000000,59.000000}}" />
+                    <Property Name="Image" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JingJie2" />
+                    <Property Name="Tooltip" Value="#{ZYXT_120528_133}" />
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="ZhenYuanNingLian_Level3_Button">
+                    <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,34.000000}}" />
+                    <Property Name="Image" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JingJie3" />
+                    <Property Name="Tooltip" Value="#{ZYXT_120528_134}" />
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="ZhenYuanNingLian_Level4_Button">
+                    <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,137.000000},{0.000000,58.000000}}" />
+                    <Property Name="Image" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JingJie4" />
+                    <Property Name="Tooltip" Value="#{ZYXT_120528_135}" />
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="ZhenYuanNingLian_Level5_Button">
+                    <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,141.000000},{0.000000,113.000000}}" />
+                    <Property Name="Image" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JingJie5" />
+                    <Property Name="Tooltip" Value="#{ZYXT_120528_136}" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="ZhenYuanNingLian_JuYuan_Button">
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-68.000000},{0.000000,26.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:58.000000 h:58.000000" />
+                    <Property Name="PushedImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JuYuan_Pushed" />
+                    <Property Name="NormalImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JuYuan_Normal" />
+                    <Property Name="HoverImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JuYuan_Hover" />
+                    <Property Name="DisabledImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JuYuan_Disabled" />
+                    <Property Name="Tooltip" Value="#{ZYXT_120528_138}" />
+                    <Event Name="Clicked" Function="ZYNL_ActivationBtn_Click();" />
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="ZhenYuanNingLian_JuYuanDisabled_Button">
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-68.000000},{0.000000,26.000000}}" />
+                    <Property Name="AbsoluteSize" Value="w:58.000000 h:58.000000" />
+                    <Property Name="PushedImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JuYuan_Disabled" />
+                    <Property Name="NormalImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JuYuan_Disabled" />
+                    <Property Name="HoverImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JuYuan_Disabled" />
+                    <Property Name="DisabledImage" Value="set:ZhenYuanUI1 image:ZhenYuanNingLian_JuYuan_Disabled" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="ZhenYuanNingLian_NingLianAll_Button">
+                <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,400.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,25.000000}}" />
+                <Property Name="Text" Value="#{ZYXT_120528_52}" />
+                <Property Name="Tooltip" Value="" />
+                <Window Type="TLBB_Animate" Name="ZhenYuanNingLian_NingLianAll_Button_Animate">
+                    <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,25.000000}}" />
+                    <Property Name="Animate" Value="YBNotice_100" />
+                    <Event Name="Clicked" Function="ZYNL_AllNingLian_Click();" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="ZhenYuanNingLian_KJNingLian_Button">
+                <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,370.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,25.000000}}" />
+                <Property Name="Text" Value="#{YJNY_170602_02}" />
+                <Property Name="Tooltip" Value="#{YJNY_170602_03}" />
+                <Event Name="Clicked" Function="ZhenYuanNingLian_QuickNingYuan(0);" />
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="ZhenYuanNingLian_KJNingLian_Config">
+                <Property Name="UnifiedPosition" Value="{{0.000000,240.000000},{0.000000,370.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,24.000000}}" />
+                <Property Name="Tooltip" Value="#{YJNY_170613_02}" />
+                <Property Name="PushedImage" Value="set:Button24 image:KJZYNLconfig_Pushed" />
+                <Property Name="NormalImage" Value="set:Button24 image:KJZYNLconfig_Normal" />
+                <Property Name="HoverImage" Value="set:Button24 image:KJZYNLconfig_Hover" />
+                <Property Name="DisabledImage" Value="set:Button24 image:KJZYNLconfig_Disable" />
+                <Event Name="Clicked" Function="ZhenYuanNingLian_KJL_ConfigClk();" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="ZhenYuanNingLian_Blank">
+                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.399994}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,20.000000}}" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="ZhenYuanNingLian_Cancel_Button">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-55.000000},{1.000000,-20.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,20.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_702}" />
+                <Event Name="Clicked" Function="ZhenYuanNingLian_Exit_Click();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ZhenYuanNingLian_NinglianALLText">
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-20.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,370.000000},{0.000000,20.000000}}" />
+                <Property Name="Text" Value="#{ZYXT_120528_216}" />
+            </Window>
+            <Window Type="TLBB_ComboList" Name="ZhenYuanNingLian_NinglianALLChoice">
+                <Property Name="UnifiedPosition" Value="{{0.000000,380.000000},{1.000000,-20.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}" />
+                <Property Name="AlwaysOnTop" Value="True" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

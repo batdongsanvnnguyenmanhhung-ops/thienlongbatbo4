@@ -1,0 +1,2379 @@
+<?xml version="1.0" ?>
+<Falagard>
+  <!--
+	  ***************************************************
+                  TLBB_Look_ChatWindow
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ChatWindow">
+    <Property name="ClippedByParent" value="False" />
+    <Property name="FrameEnabled" value="True" />
+    <Property name="BackgroundEnabled" value="True" />
+    <Property name="UnifiedPositionDefault" value="{{0.5,-253},{0.5,-273}}" />
+    <Property name="AbsoluteSizeDefault" value="w:498 h:531" />
+    <Property name="HiddenSizeDefault" value="w:368 h:531" />
+    <!--<Property name="Visible" value="False" />-->
+    <!--用于界面右下角的遮挡，界面资源替换时需要注意这部分内容-->
+    <ImagerySection name="FrameBackground">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <UnifiedDim scale="1.0" type="Width" offset="-139" />
+          </Dim>
+          <Dim type="TopEdge">
+            <UnifiedDim scale="1.0" type="Height" offset="-42" />
+          </Dim>
+          <Dim type="Width">
+            <AbsoluteDim value="132" />
+          </Dim>
+          <Dim type="Height">
+            <AbsoluteDim value="34" />
+          </Dim>
+        </Area>
+        <Image imageset="Background" image="View" />
+        <VertFormat type="Tiled" />
+        <HorzFormat type="Tiled" />
+      </ImageryComponent>
+    </ImagerySection>
+    <ImagerySection name="IM_BKLine">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="220" />
+          </Dim>
+          <Dim type="TopEdge">
+            <UnifiedDim scale="1.0" type="Height" offset="-48" />
+          </Dim>
+          <Dim type="Width">
+            <AbsoluteDim value="139" />
+          </Dim>
+          <Dim type="Height">
+            <AbsoluteDim value="3" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage3" image="IM_BKLine" />
+        <VertFormat type="Tiled" />
+        <HorzFormat type="Tiled" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="Enabled" />
+    <StateImagery name="Disabled" />
+    <StateImagery name="EnabledFrame">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Main_Frame_Type1" />
+        <Section section="FrameBackground" />
+        <Section section="IM_BKLine" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DisabledFrame">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Main_Frame_Type1" />
+        <Section section="FrameBackground" />
+        <Section section="IM_BKLine" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="EnabledBackground">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Type1" />
+        <Section look="TLBB_Look_Common" section="Main_Frame_Back_Type1" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DisabledBackground">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Type1" />
+        <Section look="TLBB_Look_Common" section="Main_Frame_Back_Type1" />
+      </Layer>
+    </StateImagery>
+    <Child type="TLBB_DragTitle" nameSuffix="__auto_Dragtitle__">
+      <Property name="HorzFormatting" value="HorzCentred" />
+      <Property name="VertFormatting" value="VertCentred" />
+      <Property name="Text" value="#{LTQH_XML_89}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="40" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="4" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-116" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ButtonHelp" nameSuffix="__auto_Help__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="25" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="14" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="14" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Mini__">
+      <Property name="NormalImage" value="set:Button8 image:Minibtn_Normal" />
+      <Property name="HoverImage" value="set:Button8 image:Minibtn_Hover" />
+      <Property name="PushedImage" value="set:Button8 image:Minibtn_Pushed" />
+      <Property name="DisabledImage" value="set:Button8 image:Minibtn_Disabled" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-75" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="18" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="18" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Change__">
+      <Property name="NormalImage" value="set:Button8 image:Changebtn_Normal" />
+      <Property name="HoverImage" value="set:Button8 image:Changebtn_Hover" />
+      <Property name="PushedImage" value="set:Button8 image:Changebtn_Pushed" />
+      <Property name="DisabledImage" value="set:Button8 image:Changebtn_Disabled" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-57" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="18" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="18" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonClose" nameSuffix="__auto_Close__">
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-39" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="14" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="14" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_StaticImageFrame" nameSuffix="__auto_Icon__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="44" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="48" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="48" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_StaticImageFrame" nameSuffix="__auto_HeadFrame__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="9" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="36" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="64" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="64" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_HeadFrame_Animate__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="9" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="36" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="64" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="64" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_SimpleMulitiTextFrame" nameSuffix="__auto_Name__">
+      <Property name="HorzFormatting" value="LeftAligned"/>
+      <Property name="VertFormatting" value="VertCentred"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="72" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="34" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="247" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_SimpleMulitiTextFrame" nameSuffix="__auto_Feeling__">
+      <Property name="HorzFormatting" value="LeftAligned"/>
+      <Property name="VertFormatting" value="VertCentred"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="72" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="56" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="247" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Present__">
+      <Property name="NormalImage" value="set:CommonFrame14 image:PresentBtn_Nor" />
+      <Property name="HoverImage" value="set:CommonFrame14 image:PresentBtn_Hov" />
+      <Property name="PushedImage" value="set:CommonFrame14 image:PresentBtn_Psh" />
+      <Property name="DisabledImage" value="set:CommonFrame14 image:PresentBtn_Dis" />
+      <Property name="Tooltip" value="#{ZSGN_101129_02}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="320" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="36" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="39" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="39" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_JuBao__">
+      <!--<Property name="TextColor" value="#cff0000"/>-->
+      <Property name="Text" value="#{LTQH_XML_28}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="72" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="79" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="55" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_View__">
+      <Property name="Text" value="#{LTQH_XML_29}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="146" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="79" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="68" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_History__">
+      <Property name="Text" value="#{LTQH_XML_30}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="219" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="79" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="68" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_ShowBtn__">
+      <Property name="Text" value="#{IMXZ_20100813_61}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="292" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="79" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="68" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Frame_Lace1" nameSuffix="__auto_ContentBK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="101" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="352" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1.0" type="Height" offset="-260" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_IMChatHistory" nameSuffix="__auto_Content__">
+      <Property name="ChatBoardNumber" value="60" />
+      <Property name="BoardKillTimer" value="5" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="12" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="102" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="347" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1.0" type="Height" offset="-262" />
+        </Dim>
+      </Area>
+    </Child>
+
+
+    <Child type="TLBB_MultiIMEEditBox" nameSuffix="__auto_EditArea__">
+      <Property name="VertScrollbar" value="True"/>
+      <Property name="MaxTextLength" value="200"/>
+      <Property name="DisableCopyPaste" value="True"/>
+      <Property name="SelectedTextColour" value="FFFFFFFF"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-159" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="352" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="128" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_Clean__">
+      <Property name="Text" value="#{LTQH_XML_31}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="231" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="64" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_Send__">
+      <Property name="Text" value="#{LTQH_XML_32}" />
+      <Property name="Tooltip" value="#{LTQH_XML_106}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="297" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="63" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Colour__">
+      <Property name="NormalImage" value="set:Button2 image:BtnA_Normal" />
+      <Property name="HoverImage" value="set:Button2 image:BtnA_Hover" />
+      <Property name="PushedImage" value="set:Button2 image:BtnA_Pushed" />
+      <Property name="DisabledImage" value="set:Button2 image:BtnA_Disable" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="10" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-28" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="17" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Face__">
+      <Property name="NormalImage" value="set:Button2 image:BtnFace_Normal" />
+      <Property name="HoverImage" value="set:Button2 image:BtnFace_Hover" />
+      <Property name="PushedImage" value="set:Button2 image:BtnFace_Pushed" />
+      <Property name="DisabledImage" value="set:Button2 image:BtnFace_Disable" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="30" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-28" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="17" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Frame_Lace5" nameSuffix="__auto_LaceBK__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="50" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="180" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowBK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="361" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="31" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="128" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="240" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowDownBody__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="361" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="111" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="128" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="160" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowUpBody__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="361" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="63" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="128" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="128" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowHead__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="393" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="31" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="64" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="80" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowFK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="361" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="31" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="128" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="240" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowSuit__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="361" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="31" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="128" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="240" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_TargetShowReLoad_">
+      <Property name="AlwaysOnTop" value="True"/>
+      <Property name="NormalImage" value="set:CommonFrame11 image:Shua_Nor"/>
+      <Property name="HoverImage" value="set:CommonFrame11 image:Shua_Hov"/>
+      <Property name="PushedImage" value="set:CommonFrame11 image:Shua_Push"/>
+      <Property name="DisabledImage" value="set:CommonFrame11 image:Shua_Dis"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="469" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="32" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="20" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_StaticImageNULL" nameSuffix="__auto_Line__">
+      <Property name="Image" value="set:CommonFrame11 image:IMLine"/>
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="360" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="272" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="130" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="10" />
+        </Dim>
+      </Area>
+    </Child>
+
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowBK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="361" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="282" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="128" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="240" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowDownBody__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="361" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="362" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="128" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="160" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowUpBody__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="361" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="314" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="128" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="128" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowHead__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="393" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="282" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="64" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="80" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowFK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="361" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="282" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="128" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="240" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowSuit__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="361" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="282" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="128" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="240" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_SelfShowReLoad_">
+      <Property name="AlwaysOnTop" value="True"/>
+      <Property name="NormalImage" value="set:CommonFrame11 image:Shua_Nor"/>
+      <Property name="HoverImage" value="set:CommonFrame11 image:Shua_Hov"/>
+      <Property name="PushedImage" value="set:CommonFrame11 image:Shua_Push"/>
+      <Property name="DisabledImage" value="set:CommonFrame11 image:Shua_Dis"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="469" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="284" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="20" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_SelfShowShop_">
+      <Property name="AlwaysOnTop" value="True"/>
+      <Property name="NormalImage" value="set:CommonFrame11 image:Shang_Nor"/>
+      <Property name="HoverImage" value="set:CommonFrame11 image:Shang_Hov"/>
+      <Property name="PushedImage" value="set:CommonFrame11 image:Shang_Push"/>
+      <Property name="DisabledImage" value="set:CommonFrame11 image:Shang_Dis"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="469" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="306" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="20" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_SelfShowFitting_">
+      <Property name="AlwaysOnTop" value="True"/>
+      <Property name="NormalImage" value="set:CommonFrame11 image:Xuan_Nor"/>
+      <Property name="HoverImage" value="set:CommonFrame11 image:Xuan_Hov"/>
+      <Property name="PushedImage" value="set:CommonFrame11 image:Xuan_Push"/>
+      <Property name="DisabledImage" value="set:CommonFrame11 image:Xuan_Dis"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="469" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="328" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="20" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+  </WidgetLook>
+
+  <!--
+  ***************************************************
+                   TLBB_Look_MultiChatWindow
+  ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_MultiChatWindow">
+    <Property name="ClippedByParent" value="False" />
+    <Property name="FrameEnabled" value="True" />
+    <Property name="BackgroundEnabled" value="True" />
+    <!--<Property name="Visible" value="False" />-->
+    <StateImagery name="Enabled" />
+    <StateImagery name="Disabled" />
+    <StateImagery name="EnabledFrame">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Main_Frame_Type1" />
+      </Layer>
+    </StateImagery>
+
+    <StateImagery name="DisabledFrame">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Main_Frame_Type1" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="EnabledBackground">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Type1" />
+        <Section look="TLBB_Look_Common" section="Main_Frame_Back_Type1" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DisabledBackground">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Type1" />
+        <Section look="TLBB_Look_Common" section="Main_Frame_Back_Type1" />
+      </Layer>
+    </StateImagery>
+    <Child type="TLBB_DragTitle" nameSuffix="__auto_Dragtitle__">
+      <Property name="HorzFormatting" value="HorzCentred" />
+      <Property name="VertFormatting" value="VertCentred" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="40" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="4" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-116" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ButtonHelp" nameSuffix="__auto_Help__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="15" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="14" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="14" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Mini__">
+      <Property name="NormalImage" value="set:Button8 image:Minibtn_Normal" />
+      <Property name="HoverImage" value="set:Button8 image:Minibtn_Hover" />
+      <Property name="PushedImage" value="set:Button8 image:Minibtn_Pushed" />
+      <Property name="DisabledImage" value="set:Button8 image:Minibtn_Disabled" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-60" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="18" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="18" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonClose" nameSuffix="__auto_Close__">
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-39" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="14" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="14" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_Frame_Lace1" nameSuffix="__auto_ContentBK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="30" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-188" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1.0" type="Height" offset="-207" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_IMChatHistory" nameSuffix="__auto_Content__">
+      <Property name="ChatBoardNumber" value="60" />
+      <Property name="BoardKillTimer" value="5" />
+      <Property name="MouseLButtonHollow" value="True" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="12" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="31" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-193" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1.0" type="Height" offset="-209" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_SimpleMulitiTextFrame" nameSuffix="__auto_BK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-181" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="30" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="176" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1.0" type="Height" offset="-63" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_History__">
+      <Property name="Text" value="#{LTQH_XML_30}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="9" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-176" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="68" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_Refuse__">
+      <Property name="Text" value="#{LTQH_XML_33}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-321" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-176" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="68" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_Invite__">
+      <Property name="Text" value="#{LTQH_XML_34}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-249" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-176" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="68" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_MultiIMEEditBox" nameSuffix="__auto_EditArea__">
+      <Property name="VertScrollbar" value="True"/>
+      <Property name="MaxTextLength" value="200"/>
+      <Property name="DisableCopyPaste" value="True"/>
+      <Property name="SelectedTextColour" value="FFFFFFFF"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-154" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-188" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="122" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_Clean__">
+      <Property name="Text" value="#{LTQH_XML_31}"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-319" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="68" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_Send__">
+      <Property name="Text" value="#{LTQH_XML_32}" />
+      <Property name="Tooltip" value="#{LTQH_XML_106}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-249" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="68" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Colour__">
+      <Property name="NormalImage" value="set:Button2 image:BtnA_Normal" />
+      <Property name="HoverImage" value="set:Button2 image:BtnA_Hover" />
+      <Property name="PushedImage" value="set:Button2 image:BtnA_Pushed" />
+      <Property name="DisabledImage" value="set:Button2 image:BtnA_Disable" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="10" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-28" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="17" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Face__">
+      <Property name="NormalImage" value="set:Button2 image:BtnFace_Normal" />
+      <Property name="HoverImage" value="set:Button2 image:BtnFace_Hover" />
+      <Property name="PushedImage" value="set:Button2 image:BtnFace_Pushed" />
+      <Property name="DisabledImage" value="set:Button2 image:BtnFace_Disable" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="30" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-28" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="17" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Frame_Lace5" nameSuffix="__auto_LaceBK__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="50" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-371" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_SimpleText" nameSuffix="__auto_Explain__">
+      <Property name="HorzFormatting" value="LeftAligned" />
+      <Property name="VertFormatting" value="VertCentred" />
+      <Property name="Text" value="#{LTQH_XML_35}" />
+      <Property name="TextColor" value="FFFFF263" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-172" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="35" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="80" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_JuBao__">
+      <!--<Property name="TextColor" value="#cff0000"/>-->
+      <Property name="Disabled" value="True" />
+      <Property name="Text" value="#{LTQH_XML_28}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-82" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="35" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="68" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Frame_Lace1" nameSuffix="__auto_BK2__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-172" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="61" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="160" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="100" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ComplexWindow" nameSuffix="__auto_Notice__">
+      <Property name="HorzFormatting" value="WordWrapLeftAligned" />
+      <Property name="VertFormatting" value="TopAligned" />
+      <Property name="TextColor" value="FFFFF263" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-166" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="67" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="148" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="88" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_SimpleText" nameSuffix="__auto_Explain2__">
+      <Property name="HorzFormatting" value="LeftAligned" />
+      <Property name="VertFormatting" value="VertCentred" />
+      <Property name="TextColor" value="FFFFF263" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-172" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="163" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="80" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ListBoxCommon" nameSuffix="__auto_Members__">
+      <Property name="VertScrollbar" value="True"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-172" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="185" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="160" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1.0" type="Height" offset="-222" />
+        </Dim>
+      </Area>
+    </Child>
+
+  </WidgetLook>
+  <!--
+	  ***************************************************
+                  TLBB_Look_ChatWindowMini
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ChatWindowMini">
+    <Property name="ClippedByParent" value="False" />
+    <Property name="FrameEnabled" value="True" />
+    <Property name="BackgroundEnabled" value="True" />
+    <Property name="UnifiedPositionDefault" value="{{0.5,-216},{0.5,-213}}" />
+    <Property name="AbsoluteSizeDefault" value="w:432 h:411" />
+    <Property name="HiddenSizeDefault" value="w:335 h:411" />
+    <!--<Property name="Visible" value="False" />-->
+    <!--用于界面右下角的遮挡，界面资源替换时需要注意这部分内容-->
+    <ImagerySection name="FrameBackground">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <UnifiedDim scale="1.0" type="Width" offset="-106" />
+          </Dim>
+          <Dim type="TopEdge">
+            <UnifiedDim scale="1.0" type="Height" offset="-42" />
+          </Dim>
+          <Dim type="Width">
+            <AbsoluteDim value="99" />
+          </Dim>
+          <Dim type="Height">
+            <AbsoluteDim value="34" />
+          </Dim>
+        </Area>
+        <Image imageset="Background" image="View" />
+        <VertFormat type="Tiled" />
+        <HorzFormat type="Tiled" />
+      </ImageryComponent>
+    </ImagerySection>
+    <ImagerySection name="IM_BKLine">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="187" />
+          </Dim>
+          <Dim type="TopEdge">
+            <UnifiedDim scale="1.0" type="Height" offset="-48" />
+          </Dim>
+          <Dim type="Width">
+            <AbsoluteDim value="139" />
+          </Dim>
+          <Dim type="Height">
+            <AbsoluteDim value="3" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage3" image="IM_BKLine" />
+        <VertFormat type="Tiled" />
+        <HorzFormat type="Tiled" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="Enabled" />
+    <StateImagery name="Disabled" />
+    <StateImagery name="EnabledFrame">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Main_Frame_Type1" />
+        <Section section="FrameBackground" />
+        <Section section="IM_BKLine" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DisabledFrame">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Main_Frame_Type1" />
+        <Section section="FrameBackground" />
+        <Section section="IM_BKLine" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="EnabledBackground">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Type1" />
+        <Section look="TLBB_Look_Common" section="Main_Frame_Back_Type1" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DisabledBackground">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Type1" />
+        <Section look="TLBB_Look_Common" section="Main_Frame_Back_Type1" />
+      </Layer>
+    </StateImagery>
+    <Child type="TLBB_DragTitle" nameSuffix="__auto_Dragtitle__">
+      <Property name="HorzFormatting" value="HorzCentred" />
+      <Property name="VertFormatting" value="VertCentred" />
+      <Property name="Text" value="#{LTQH_XML_89}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="40" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="4" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-116" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ButtonHelp" nameSuffix="__auto_Help__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="25" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="14" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="14" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Mini__">
+      <Property name="NormalImage" value="set:Button8 image:Minibtn_Normal" />
+      <Property name="HoverImage" value="set:Button8 image:Minibtn_Hover" />
+      <Property name="PushedImage" value="set:Button8 image:Minibtn_Pushed" />
+      <Property name="DisabledImage" value="set:Button8 image:Minibtn_Disabled" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-75" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="18" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="18" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Change__">
+      <Property name="NormalImage" value="set:Button8 image:Changebtn_Normal" />
+      <Property name="HoverImage" value="set:Button8 image:Changebtn_Hover" />
+      <Property name="PushedImage" value="set:Button8 image:Changebtn_Pushed" />
+      <Property name="DisabledImage" value="set:Button8 image:Changebtn_Disabled" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-57" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="18" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="18" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonClose" nameSuffix="__auto_Close__">
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-39" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="14" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="14" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_StaticImageFrame" nameSuffix="__auto_Icon__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="44" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="48" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="48" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_StaticImageFrame" nameSuffix="__auto_HeadFrame__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="9" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="36" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="64" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="64" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_Animate" nameSuffix="__auto_HeadFrame_Animate__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="9" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="36" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="64" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="64" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_SimpleMulitiTextFrame" nameSuffix="__auto_Name__">
+      <Property name="HorzFormatting" value="LeftAligned"/>
+      <Property name="VertFormatting" value="VertCentred"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="72" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="34" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="214" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_SimpleMulitiTextFrame" nameSuffix="__auto_Feeling__">
+      <Property name="HorzFormatting" value="LeftAligned"/>
+      <Property name="VertFormatting" value="VertCentred"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="72" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="56" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="214" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Present__">
+      <Property name="NormalImage" value="set:CommonFrame14 image:PresentBtn_Nor" />
+      <Property name="HoverImage" value="set:CommonFrame14 image:PresentBtn_Hov" />
+      <Property name="PushedImage" value="set:CommonFrame14 image:PresentBtn_Psh" />
+      <Property name="DisabledImage" value="set:CommonFrame14 image:PresentBtn_Dis" />
+      <Property name="Tooltip" value="#{ZSGN_101129_02}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="287" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="36" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="39" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="39" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_JuBao__">
+      <!--<Property name="TextColor" value="#cff0000"/>-->
+      <Property name="Text" value="#{LTQH_XML_28}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="72" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="79" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="55" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_View__">
+      <Property name="Text" value="#{LTQH_XML_29}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="130" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="79" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="63" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_History__">
+      <Property name="Text" value="#{LTQH_XML_30}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="198" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="79" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="63" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_ShowBtn__">
+      <Property name="Text" value="#{IMXZ_20100813_61}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="264" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="79" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="63" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Frame_Lace1" nameSuffix="__auto_ContentBK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="101" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="319" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1.0" type="Height" offset="-225" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_IMChatHistory" nameSuffix="__auto_Content__">
+      <Property name="ChatBoardNumber" value="60" />
+      <Property name="BoardKillTimer" value="5" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="12" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="102" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="314" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1.0" type="Height" offset="-227" />
+        </Dim>
+      </Area>
+    </Child>
+
+
+    <Child type="TLBB_MultiIMEEditBox" nameSuffix="__auto_EditArea__">
+      <Property name="VertScrollbar" value="True"/>
+      <Property name="MaxTextLength" value="200"/>
+      <Property name="DisableCopyPaste" value="True"/>
+      <Property name="SelectedTextColour" value="FFFFFFFF"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-124" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="319" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="92" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_Clean__">
+      <Property name="Text" value="#{LTQH_XML_31}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="231" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="47" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_Send__">
+      <Property name="Text" value="#{LTQH_XML_32}" />
+      <Property name="Tooltip" value="#{LTQH_XML_106}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="280" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="47" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Colour__">
+      <Property name="NormalImage" value="set:Button2 image:BtnA_Normal" />
+      <Property name="HoverImage" value="set:Button2 image:BtnA_Hover" />
+      <Property name="PushedImage" value="set:Button2 image:BtnA_Pushed" />
+      <Property name="DisabledImage" value="set:Button2 image:BtnA_Disable" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="10" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-28" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="17" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Face__">
+      <Property name="NormalImage" value="set:Button2 image:BtnFace_Normal" />
+      <Property name="HoverImage" value="set:Button2 image:BtnFace_Hover" />
+      <Property name="PushedImage" value="set:Button2 image:BtnFace_Pushed" />
+      <Property name="DisabledImage" value="set:Button2 image:BtnFace_Disable" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="30" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-28" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="17" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Frame_Lace5" nameSuffix="__auto_LaceBK__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="50" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="180" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowBK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="328" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="31" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="96" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="180" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowDownBody__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="328" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="91" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="96" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="120" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowUpBody__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="328" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="55" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="96" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="96" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowHead__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="352" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="31" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="48" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="60" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowFK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="328" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="31" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="96" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="180" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_TargetShowSuit__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="328" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="31" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="96" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="180" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_TargetShowReLoad_">
+      <Property name="AlwaysOnTop" value="True"/>
+      <Property name="NormalImage" value="set:CommonFrame11 image:Shua_Nor"/>
+      <Property name="HoverImage" value="set:CommonFrame11 image:Shua_Hov"/>
+      <Property name="PushedImage" value="set:CommonFrame11 image:Shua_Push"/>
+      <Property name="DisabledImage" value="set:CommonFrame11 image:Shua_Dis"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="404" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="32" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="20" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_StaticImageNULL" nameSuffix="__auto_Line__">
+      <Property name="Image" value="set:CommonFrame11 image:IMLine_Mini"/>
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="327" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="212" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="98" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="10" />
+        </Dim>
+      </Area>
+    </Child>
+
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowBK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="328" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="222" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="96" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="180" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowDownBody__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="328" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="282" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="96" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="120" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowUpBody__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="328" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="246" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="96" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="96" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowHead__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="352" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="222" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="48" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="60" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowFK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="328" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="222" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="96" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="180" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Animate" nameSuffix="__auto_SelfShowSuit__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="328" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="222" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="96" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="180" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_SelfShowReLoad_">
+      <Property name="AlwaysOnTop" value="True"/>
+      <Property name="NormalImage" value="set:CommonFrame11 image:Shua_Nor"/>
+      <Property name="HoverImage" value="set:CommonFrame11 image:Shua_Hov"/>
+      <Property name="PushedImage" value="set:CommonFrame11 image:Shua_Push"/>
+      <Property name="DisabledImage" value="set:CommonFrame11 image:Shua_Dis"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="404" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="224" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="20" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_SelfShowShop_">
+      <Property name="AlwaysOnTop" value="True"/>
+      <Property name="NormalImage" value="set:CommonFrame11 image:Shang_Nor"/>
+      <Property name="HoverImage" value="set:CommonFrame11 image:Shang_Hov"/>
+      <Property name="PushedImage" value="set:CommonFrame11 image:Shang_Push"/>
+      <Property name="DisabledImage" value="set:CommonFrame11 image:Shang_Dis"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="404" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="246" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="20" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_SelfShowFitting_">
+      <Property name="AlwaysOnTop" value="True"/>
+      <Property name="NormalImage" value="set:CommonFrame11 image:Xuan_Nor"/>
+      <Property name="HoverImage" value="set:CommonFrame11 image:Xuan_Hov"/>
+      <Property name="PushedImage" value="set:CommonFrame11 image:Xuan_Push"/>
+      <Property name="DisabledImage" value="set:CommonFrame11 image:Xuan_Dis"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="404" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="268" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="20" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+  </WidgetLook>
+  <!--
+	  ***************************************************
+                  TLBB_Look_ChatWindowFeiXin
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ChatWindowFeiXin">
+    <Property name="ClippedByParent" value="False" />
+    <Property name="FrameEnabled" value="True" />
+    <Property name="BackgroundEnabled" value="True" />
+    <Property name="UnifiedPositionDefault" value="{{0.5,-216},{0.5,-213}}" />
+    <Property name="AbsoluteSizeDefault" value="w:432 h:369" />
+    <Property name="HiddenSizeDefault" value="w:335 h:369" />
+    <StateImagery name="Enabled" />
+    <StateImagery name="Disabled" />
+    <StateImagery name="EnabledFrame">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Main_Frame_Type1" />
+        <Section section="FrameBackground" />
+        <Section section="IM_BKLine" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DisabledFrame">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Main_Frame_Type1" />
+        <Section section="FrameBackground" />
+        <Section section="IM_BKLine" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="EnabledBackground">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Type1" />
+        <Section look="TLBB_Look_Common" section="Main_Frame_Back_Type1" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DisabledBackground">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Type1" />
+        <Section look="TLBB_Look_Common" section="Main_Frame_Back_Type1" />
+      </Layer>
+    </StateImagery>
+    <Child type="TLBB_DragTitle" nameSuffix="__auto_Dragtitle__">
+      <Property name="HorzFormatting" value="HorzCentred" />
+      <Property name="VertFormatting" value="VertCentred" />
+      <Property name="Text" value="#{LTQH_XML_89}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="40" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="4" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-116" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ButtonHelp" nameSuffix="__auto_Help__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="25" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="14" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="14" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_Mini__">
+      <Property name="NormalImage" value="set:Button8 image:Minibtn_Normal" />
+      <Property name="HoverImage" value="set:Button8 image:Minibtn_Hover" />
+      <Property name="PushedImage" value="set:Button8 image:Minibtn_Pushed" />
+      <Property name="DisabledImage" value="set:Button8 image:Minibtn_Disabled" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-75" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="18" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="18" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ButtonClose" nameSuffix="__auto_Close__">
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-39" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="14" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="14" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_SimpleText" nameSuffix="__auto_Name__">
+      <Property name="HorzFormatting" value="HorzCentred"/>
+      <Property name="VertFormatting" value="VertCentred"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="35" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-14" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_Frame_Lace1" nameSuffix="__auto_ContentBK__">
+      <Property name="RiseOnClick" value="False"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="58" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-14" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1.0" type="Height" offset="-183" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_IMChatHistory2" nameSuffix="__auto_Content__">
+      <Property name="ChatBoardNumber" value="60" />
+      <Property name="BoardKillTimer" value="5" />
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="12" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="59" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-24" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1.0" type="Height" offset="-185" />
+        </Dim>
+      </Area>
+    </Child>
+
+
+    <Child type="TLBB_MultiIMEEditBox2" nameSuffix="__auto_EditArea__">
+      <Property name="VertScrollbar" value="True"/>
+      <Property name="MaxTextLength" value="200"/>
+      <Property name="DisableCopyPaste" value="True"/>
+      <Property name="SelectedTextColour" value="FFFFFFFF"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="7" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-124" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-14" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="92" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_Clean__">
+      <Property name="Text" value="#{LTQH_XML_31}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-109" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="40" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ButtonCommon" nameSuffix="__auto_Send__">
+      <Property name="Text" value="#{LTQH_XML_32}" />
+      <Area>
+        <Dim type="LeftEdge">
+          <UnifiedDim scale="1.0" type="Width" offset="-69" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="60" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+
+    <Child type="TLBB_Frame_Lace5" nameSuffix="__auto_LaceBK__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="9" />
+        </Dim>
+        <Dim type="TopEdge">
+          <UnifiedDim scale="1.0" type="Height" offset="-29" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1.0" type="Width" offset="-118" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="20" />
+        </Dim>
+      </Area>
+    </Child>
+  </WidgetLook>
+</Falagard>

@@ -1,0 +1,2302 @@
+<?xml version="1.0" ?>
+<Falagard>
+
+  <!--  
+    ***************************************************
+        WoWLook/Listbox
+    ***************************************************
+    
+  -->
+  <WidgetLook name="TLBB_Look_ListBoxCommon">
+    <Property name="SelectColour" value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+    <Property name="SelectBrush" value="set:CommonFrame image:CommonEditBoxBK" />
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <Child type="TLBB_Scrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="1" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="16" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" offset="-2" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common1" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace1" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common1" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace1" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_ListBoxCommonNew">
+    <Property name="SelectColour" value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+    <Property name="SelectBrush" value="set:CommonFrame image:CommonEditBoxBK" />
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <Child type="TLBB_RedScrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="1" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="16" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" offset="-2" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common8" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace14" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common8" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace14" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <!--
+  ***************************************************
+  WoWLook/Listbox下拉列表
+  ***************************************************
+  -->
+  <WidgetLook name="TLBB_Look_Combobox">
+    <Property name="RiseOnClick" value="False" />
+    <Property name="SelectColour" value="tl:FFC8B88E tr:FFC8B88E bl:FFC8B88E br:FFC8B88E" />
+    <Property name="SelectBrush" value="set:CommonFrame image:CommonEditBoxBK" />
+    <Child type="TLBB_EditBoxDropList" nameSuffix="__auto_editbox__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <UnifiedDim scale="1" type="Height" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="Height" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ComboDropList" nameSuffix="__auto_droplist__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_editbox__" dimension="Height" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_button__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+      <Property name="UseStandardImagery" value="False" />
+      <Property name="NormalImage" value="set:Button3 image:ComboListButton_Normal" />
+      <Property name="HoverImage" value="set:Button3 image:ComboListButton_Hover" />
+      <Property name="PushedImage" value="set:Button3 image:ComboListButton_Pushed" />
+    </Child>
+    <StateImagery name="Enabled">
+
+    </StateImagery>
+    <StateImagery name="Disabled">
+
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+    ***************************************************
+  WoWLook/ListboxRed
+  ***************************************************
+  -->
+  <WidgetLook name="TLBB_Look_ComboboxRed">
+    <Property name="RiseOnClick" value="False" />
+    <Property name="SelectColour" value="tl:FFC8B88E tr:FFC8B88E bl:FFC8B88E br:FFC8B88E" />
+    <Property name="SelectBrush" value="set:Button24 image:EditBoxRedBK" />
+    <Child type="TLBB_EditBoxDropListRed" nameSuffix="__auto_editbox__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <UnifiedDim scale="1" type="Height" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="Height" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ComboDropListRed" nameSuffix="__auto_droplist__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_editbox__" dimension="Height" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_button__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+      <Property name="UseStandardImagery" value="False" />
+      <Property name="NormalImage" value="set:Button24 image:ComboListRedButton_Normal" />
+      <Property name="HoverImage" value="set:Button24 image:ComboListRedButton_Hover" />
+      <Property name="PushedImage" value="set:Button24 image:ComboListRedButton_Pushed" />
+    </Child>
+    <StateImagery name="Enabled">
+
+    </StateImagery>
+    <StateImagery name="Disabled">
+
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+  ***************************************************
+  WoWLook/Listbox2
+  ***************************************************
+  -->
+  <WidgetLook name="TLBB_Look_Combobox2">
+    <Property name="RiseOnClick" value="False" />
+    <Property name="SelectColour" value="tl:FFC8B88E tr:FFC8B88E bl:FFC8B88E br:FFC8B88E" />
+    <Property name="SelectBrush" value="set:GuanShanHai13 image:Q1_DownPush" />
+    <Child type="TLBB_EditBoxDropList2" nameSuffix="__auto_editbox__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <UnifiedDim scale="1" type="Height" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="Height" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ComboDropList2" nameSuffix="__auto_droplist__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_editbox__" dimension="Height" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_button__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+      <Property name="UseStandardImagery" value="False" />
+      <Property name="NormalImage" value="set:GuanShanHai13 image:Q1_BtnDown01" />
+      <Property name="HoverImage" value="set:GuanShanHai13 image:Q1_BtnDown02" />
+      <Property name="PushedImage" value="set:GuanShanHai13 image:Q1_BtnDown03" />
+    </Child>
+    <StateImagery name="Enabled">
+
+    </StateImagery>
+    <StateImagery name="Disabled">
+
+    </StateImagery>
+  </WidgetLook>
+  <!--
+  ***************************************************
+  WoWLook/Listbox3
+  ***************************************************
+  -->
+  <WidgetLook name="TLBB_Look_Combobox3">
+    <Property name="RiseOnClick" value="False" />
+    <Property name="SelectColour" value="tl:FFC8B88E tr:FFC8B88E bl:FFC8B88E br:FFC8B88E" />
+    <Property name="SelectBrush" value="set:Rune_Star01 image:RDownDownBK2" />
+    <Child type="TLBB_EditBoxDropList3" nameSuffix="__auto_editbox__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <UnifiedDim scale="1" type="Height" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="Height" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ComboDropList3" nameSuffix="__auto_droplist__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_editbox__" dimension="Height" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </Child>
+    <Child type="TLBB_ButtonNULL" nameSuffix="__auto_button__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+      <Property name="UseStandardImagery" value="False" />
+      <Property name="NormalImage" value="set:GuanShanHai13 image:Q1_BtnDown01" />
+      <Property name="HoverImage" value="set:GuanShanHai13 image:Q1_BtnDown02" />
+      <Property name="PushedImage" value="set:GuanShanHai13 image:Q1_BtnDown03" />
+      <Property name="DisabledImage" value="set:GuanShanHai13 image:Q1_BtnDown03" />
+    </Child>
+    <StateImagery name="Enabled">
+
+    </StateImagery>
+    <StateImagery name="Disabled">
+
+    </StateImagery>
+  </WidgetLook>
+  <!--
+    ***************************************************
+        下拉列表框的下拉列表
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ComboDropList">
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaHScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_hscrollbar__" dimension="Height">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaHVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_hscrollbar__" dimension="Height">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <Child type="TLBB_Scrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="2" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" offset="-4" type="Height" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Frame_Type2" />
+        <Section look="TLBB_Look_Common" section="Background_Frame_Type2" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Frame_Type2" />
+        <Section look="TLBB_Look_Common" section="Background_Frame_Type2" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_ComboDropList2">
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaHScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_hscrollbar__" dimension="Height">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaHVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_hscrollbar__" dimension="Height">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <Child type="TLBB_Scrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="2" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" offset="-4" type="Height" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Frame_Type5" />
+        <Section look="TLBB_Look_Common" section="Background_Frame_Type5" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Frame_Type5" />
+        <Section look="TLBB_Look_Common" section="Background_Frame_Type5" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_ComboDropList3">
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaHScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_hscrollbar__" dimension="Height">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaHVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_hscrollbar__" dimension="Height">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <Child type="TLBB_Scrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="2" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" offset="-4" type="Height" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Frame_Type6" />
+        <Section look="TLBB_Look_Common" section="Background_Frame_Type6" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Frame_Type6" />
+        <Section look="TLBB_Look_Common" section="Background_Frame_Type6" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <!--
+      ***************************************************
+        下拉列表框的下拉列表红色
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ComboDropListRed">
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaHScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_hscrollbar__" dimension="Height">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="3" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaHVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_hscrollbar__" dimension="Height">
+                <DimOperator op="Add">
+                  <AbsoluteDim value="3" />
+                </DimOperator>
+              </WidgetDim>
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <Child type="TLBB_RedScrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="2" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" offset="-4" type="Height" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Frame_Type4" />
+        <Section look="TLBB_Look_Common" section="Background_Frame_Type4" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Frame_Type4" />
+        <Section look="TLBB_Look_Common" section="Background_Frame_Type4" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+
+  <!--
+    ***************************************************
+        WoWLook/ListHeaderSegment
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ListHeaderSegment">
+
+    <ImagerySection name="segment_normal">
+      <Colours topLeft="FFDDDDDD" topRight="FFDDDDDD" bottomLeft="FFDDDDDD" bottomRight="FFDDDDDD" />
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <Image type="TopLeftCorner" imageset="Button1" image="BtnCommon_1_Normal" />
+        <Image type="TopRightCorner" imageset="Button1" image="BtnCommon_3_Normal" />
+        <Image type="BottomLeftCorner" imageset="Button1" image="BtnCommon_7_Normal" />
+        <Image type="BottomRightCorner" imageset="Button1" image="BtnCommon_9_Normal" />
+        <Image type="LeftEdge" imageset="Button1" image="BtnCommon_4_Normal" />
+        <Image type="RightEdge" imageset="Button1" image="BtnCommon_6_Normal" />
+        <Image type="TopEdge" imageset="Button1" image="BtnCommon_2_Normal" />
+        <Image type="BottomEdge" imageset="Button1" image="BtnCommon_8_Normal" />
+        <Image type="Background" imageset="Button1" image="BtnCommon_5_Normal" />
+      </FrameComponent>
+    </ImagerySection>
+    <ImagerySection name="segment_hover">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <Image type="TopLeftCorner" imageset="Button1" image="BtnCommon_1_Hover" />
+        <Image type="TopRightCorner" imageset="Button1" image="BtnCommon_3_Hover" />
+        <Image type="BottomLeftCorner" imageset="Button1" image="BtnCommon_7_Hover" />
+        <Image type="BottomRightCorner" imageset="Button1" image="BtnCommon_9_Hover" />
+        <Image type="LeftEdge" imageset="Button1" image="BtnCommon_4_Hover" />
+        <Image type="RightEdge" imageset="Button1" image="BtnCommon_6_Hover" />
+        <Image type="TopEdge" imageset="Button1" image="BtnCommon_2_Hover" />
+        <Image type="BottomEdge" imageset="Button1" image="BtnCommon_8_Hover" />
+        <Image type="Background" imageset="Button1" image="BtnCommon_5_Hover" />
+      </FrameComponent>
+    </ImagerySection>
+
+    <ImagerySection name="label">
+      <TextComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="8" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <VertFormat type="CentreAligned" />
+      </TextComponent>
+    </ImagerySection>
+    <StateImagery name="Normal">
+      <Layer>
+        <Section section="segment_normal" />
+        <Section section="label" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Hover">
+      <Layer>
+        <Section section="segment_hover" />
+        <Section section="label" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="SplitterHover">
+      <Layer>
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DragGhost" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="AscendingSortIcon">
+
+    </StateImagery>
+    <StateImagery name="DescendingSortIcon">
+
+    </StateImagery>
+    <StateImagery name="GhostAscendingSortIcon" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="GhostDescendingSortIcon" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="Disabled">
+
+    </StateImagery>
+  </WidgetLook>
+  <WidgetLook name="TLBB_Look_ListHeaderSegment2">
+
+    <ImagerySection name="segment_normal">
+      <Colours topLeft="FFDDDDDD" topRight="FFDDDDDD" bottomLeft="FFDDDDDD" bottomRight="FFDDDDDD" />
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <Image type="TopLeftCorner" imageset="Button1" image="BtnCommon_1_Normal" />
+        <Image type="TopRightCorner" imageset="Button1" image="BtnCommon_3_Normal" />
+        <Image type="BottomLeftCorner" imageset="Button1" image="BtnCommon_7_Normal" />
+        <Image type="BottomRightCorner" imageset="Button1" image="BtnCommon_9_Normal" />
+        <Image type="LeftEdge" imageset="Button1" image="BtnCommon_4_Normal" />
+        <Image type="RightEdge" imageset="Button1" image="BtnCommon_6_Normal" />
+        <Image type="TopEdge" imageset="Button1" image="BtnCommon_2_Normal" />
+        <Image type="BottomEdge" imageset="Button1" image="BtnCommon_8_Normal" />
+        <Image type="Background" imageset="Button1" image="BtnCommon_5_Normal" />
+      </FrameComponent>
+    </ImagerySection>
+    <ImagerySection name="segment_hover">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <Image type="TopLeftCorner" imageset="Button1" image="BtnCommon_1_Hover" />
+        <Image type="TopRightCorner" imageset="Button1" image="BtnCommon_3_Hover" />
+        <Image type="BottomLeftCorner" imageset="Button1" image="BtnCommon_7_Hover" />
+        <Image type="BottomRightCorner" imageset="Button1" image="BtnCommon_9_Hover" />
+        <Image type="LeftEdge" imageset="Button1" image="BtnCommon_4_Hover" />
+        <Image type="RightEdge" imageset="Button1" image="BtnCommon_6_Hover" />
+        <Image type="TopEdge" imageset="Button1" image="BtnCommon_2_Hover" />
+        <Image type="BottomEdge" imageset="Button1" image="BtnCommon_8_Hover" />
+        <Image type="Background" imageset="Button1" image="BtnCommon_5_Hover" />
+      </FrameComponent>
+    </ImagerySection>
+
+    <ImagerySection name="label">
+      <TextComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <VertFormat type="CentreAligned" />
+        <HorzFormat type="CentreAligned" />
+      </TextComponent>
+    </ImagerySection>
+    <StateImagery name="Normal">
+      <Layer>
+        <Section section="segment_normal" />
+        <Section section="label" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Hover">
+      <Layer>
+        <Section section="segment_hover" />
+        <Section section="label" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="SplitterHover">
+      <Layer>
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DragGhost" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="AscendingSortIcon">
+
+    </StateImagery>
+    <StateImagery name="DescendingSortIcon">
+
+    </StateImagery>
+    <StateImagery name="GhostAscendingSortIcon" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="GhostDescendingSortIcon" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="Disabled">
+
+    </StateImagery>
+  </WidgetLook>
+  <WidgetLook name="TLBB_Look_ListHeaderSegment3">
+
+    <ImagerySection name="segment_normal">
+      <Colours topLeft="FFDDDDDD" topRight="FFDDDDDD" bottomLeft="FFDDDDDD" bottomRight="FFDDDDDD" />
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="hdrc_image" image="hdrc_Background_Left" />
+        <Image type="RightEdge" imageset="hdrc_image" image="hdrc_Background_Right" />
+        <Image type="Background" imageset="hdrc_image" image="hdrc_Background_Mid" />
+
+      </FrameComponent>
+    </ImagerySection>
+    <ImagerySection name="segment_hover">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="hdrc_image" image="hdrc_Background_Left" />
+        <Image type="RightEdge" imageset="hdrc_image" image="hdrc_Background_Right" />
+        <Image type="Background" imageset="hdrc_image" image="hdrc_Background_Mid" />
+      </FrameComponent>
+    </ImagerySection>
+
+    <ImagerySection name="label">
+      <TextComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="8" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <VertFormat type="CentreAligned" />
+      </TextComponent>
+    </ImagerySection>
+    <StateImagery name="Normal">
+      <Layer>
+        <Section section="segment_normal" />
+        <Section section="label" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Hover">
+      <Layer>
+        <Section section="segment_hover" />
+        <Section section="label" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="SplitterHover">
+      <Layer>
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DragGhost" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="AscendingSortIcon">
+
+    </StateImagery>
+    <StateImagery name="DescendingSortIcon">
+
+    </StateImagery>
+    <StateImagery name="GhostAscendingSortIcon" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="GhostDescendingSortIcon" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="Disabled">
+
+    </StateImagery>
+  </WidgetLook>
+  <WidgetLook name="TLBB_Look_ListHeaderSegment4">
+
+    <ImagerySection name="segment_normal">
+      <Colours topLeft="FFDDDDDD" topRight="FFDDDDDD" bottomLeft="FFDDDDDD" bottomRight="FFDDDDDD" />
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="Spring15" image="JingPai_BK_L" />
+        <Image type="RightEdge" imageset="Spring15" image="JingPai_BK_R" />
+        <Image type="Background" imageset="Spring15" image="JingPai_BK_M" />
+
+      </FrameComponent>
+    </ImagerySection>
+    <ImagerySection name="segment_hover">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="Spring15" image="JingPai_BK_L" />
+        <Image type="RightEdge" imageset="Spring15" image="JingPai_BK_R" />
+        <Image type="Background" imageset="Spring15" image="JingPai_BK_M" />
+      </FrameComponent>
+    </ImagerySection>
+
+    <ImagerySection name="label">
+      <TextComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="8" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+        <VertFormat type="CentreAligned" />
+      </TextComponent>
+    </ImagerySection>
+    <StateImagery name="Normal">
+      <Layer>
+        <Section section="segment_normal" />
+        <Section section="label" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Hover">
+      <Layer>
+        <Section section="segment_hover" />
+        <Section section="label" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="SplitterHover">
+      <Layer>
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DragGhost" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="AscendingSortIcon">
+
+    </StateImagery>
+    <StateImagery name="DescendingSortIcon">
+
+    </StateImagery>
+    <StateImagery name="GhostAscendingSortIcon" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="GhostDescendingSortIcon" clipped="false">
+
+    </StateImagery>
+    <StateImagery name="Disabled">
+
+    </StateImagery>
+  </WidgetLook>
+  <!--
+    ***************************************************
+        WoWLook/ListHeader
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ListHeader">
+    <Property name="SegmentWidgetType" value="TLBB_ListHeaderSegment" />
+    <StateImagery name="Enabled" />
+    <StateImagery name="Disabled" />
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_ListHeader2">
+    <Property name="SegmentWidgetType" value="TLBB_ListHeaderSegment2" />
+    <StateImagery name="Enabled" />
+    <StateImagery name="Disabled" />
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_ListHeader3">
+    <Property name="SegmentWidgetType" value="TLBB_ListHeaderSegment3" />
+    <StateImagery name="Enabled" />
+    <StateImagery name="Disabled" />
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_ListHeader4">
+    <Property name="SegmentWidgetType" value="TLBB_ListHeaderSegment4" />
+    <StateImagery name="Enabled" />
+    <StateImagery name="Disabled" />
+  </WidgetLook>
+  <!--
+    ***************************************************
+        WoWLook/MultiColumnList
+          表头标题设置    <Property Name="Property Name="ColumnHeader" Value="text:#{CHGZ_XML_13} width:0.215 id:0 sort:1" />写在最上方sort:1为可排列sort:0为不可排序
+          水平滚动条      <Property Name="ForceHorzScrollbar" Value="False" />
+          垂直滚动条      <Property Name="ForceVertScrollbar" Value="True"/>
+          被父窗口剪辑    <Property Name="ClippedByParent" Value="False"/>
+          设置模式        <Property Name="SelectionMode" Value="RowSingle" />单列
+          适应设置表头    <Property Name="ColumnsSizable" Value="True" />
+          自适应表头      <Property Name="ColumnsAdjust" Value="False" />
+          移动表头位置    <Property Name="ColumnsMovable" Value="False" /> 
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_MultiColumnList">
+    <Property name="SelectColour" value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+    <Property name="SelectBrush" value="set:CommonFrame image:CommonEditBoxBK" />
+    <Property name="DrawOffset" value="1" />
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_listheader__" dimension="BottomEdge" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge">
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-8" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_listheader__" dimension="BottomEdge" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-16" type="RightEdge">
+
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-5" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <Child type="TLBB_ListHeader" nameSuffix="__auto_listheader__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width" />
+        </Dim>
+        <Dim type="Height">
+          <FontDim type="LineSpacing">
+            <DimOperator op="Multiply">
+              <AbsoluteDim value="1.5" />
+            </DimOperator>
+          </FontDim>
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <Child type="TLBB_Scrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_listheader__" dimension="Height" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-1" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common1" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace1" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common1" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace1" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_MultiColumnList3">
+    <Property name="SelectColour" value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+    <Property name="SelectBrush" value="set:CommonFrame image:CommonEditBoxBK" />
+    <Property name="DrawOffset" value="1" />
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_listheader__" dimension="BottomEdge" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge">
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-8" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_listheader__" dimension="BottomEdge" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-16" type="RightEdge">
+
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-5" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <Child type="TLBB_ListHeader3" nameSuffix="__auto_listheader__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width" />
+        </Dim>
+        <Dim type="Height">
+          <FontDim type="LineSpacing">
+            <DimOperator op="Multiply">
+              <AbsoluteDim value="1.35" />
+            </DimOperator>
+          </FontDim>
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <Child type="TLBB_Scrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_listheader__" dimension="Height" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-1" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common1" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace1" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common1" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace1" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_MultiColumnListNoScroll">
+    <Property name="SelectColour" value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+    <Property name="SelectBrush" value="set:CommonFrame image:CommonEditBoxBK" />
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_listheader__" dimension="BottomEdge" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge">
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-8" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_listheader__" dimension="BottomEdge" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-16" type="RightEdge">
+
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-5" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <Child type="TLBB_ListHeader2" nameSuffix="__auto_listheader__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width" />
+        </Dim>
+        <Dim type="Height">
+          <FontDim type="LineSpacing">
+            <DimOperator op="Multiply">
+              <AbsoluteDim value="1.5" />
+            </DimOperator>
+          </FontDim>
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common1" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace1" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common1" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace1" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+
+  <!--  
+    ***************************************************
+        WoWLook/InfoList 醒目提示列表唯一使用
+    ***************************************************
+  -->
+  <WidgetLook name="TLBB_Look_Listbox_Debug">
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <Child type="TLBB_Scrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-18" type="RightEdge" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <ImagerySection name="main">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width" />
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height" />
+          </Dim>
+        </Area>
+      </FrameComponent>
+    </ImagerySection>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="main" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="main">
+          <Colours topLeft="FF7F7F7F" topRight="FF7F7F7F" bottomLeft="FF7F7F7F" bottomRight="FF7F7F7F" />
+        </Section>
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+
+  <!--  
+    ***************************************************
+        WoWLook/ListBoxEx 任务追踪列表
+    ***************************************************
+  -->
+  <WidgetLook name="TLBB_Look_ListBoxTransparent">
+    <Property name="SelectColour" value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+    <Property name="SelectBrush" value="set:CommonFrame image:CommonEditBoxBK" />
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <Child type="TLBB_Scrollbar_Track" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="1" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="11" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" offset="-2" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Frame_ListBoxTransparent" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Frame_ListBoxTransparent" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+
+
+  <WidgetLook name="TLBB_Look_IMListBoxCommon">
+    <Property name="SelectColour" value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+    <Property name="SelectBrush" value="set:CommonFrame image:CommonEditBoxBK" />
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <Child type="TLBB_Scrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="1" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="16" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" offset="-2" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+    </StateImagery>
+    <StateImagery name="Disabled">
+    </StateImagery>
+  </WidgetLook>
+  <WidgetLook name="TLBB_Look_ListBox_Handbook">
+    <Property name="SelectColour" value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+    <Property name="SelectBrush" value="set:Handbook10 image:CommonEditBoxTJ" />
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="3" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge">
+            <DimOperator op="Subtract">
+              <WidgetDim widget="__auto_vscrollbar__" dimension="Width" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-3" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <Child type="TLBB_Scrollbar_Handbook" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="1" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="25" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" offset="-2" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+    </StateImagery>
+    <StateImagery name="Disabled">
+    </StateImagery>
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_MultiColumnList2">
+    <Property name="DrawOffset" value="1" />
+    <Property name="ChildItem" value="key:Image name:TLBB_StaticImageNULL" />
+    <Property name="ChildItem" value="key:ChatBoard name:TLBB_ChatBoard" />
+    <Property name="SnsButtonImage" value="index:0 set:CommonFrame8 image:Sns_GetChest" />
+    <Property name="SnsButtonImage" value="index:1 set:CommonFrame8 image:Sns_PersonalStatus" />
+    <Property name="SnsButtonImage" value="index:2 set:CommonFrame8 image:Sns_CommunityDynamic" />
+    <Property name="SnsButtonImage" value="index:3 set:CommonFrame8 image:Sns_SpecialAchievement" />
+    <Property name="SnsButtonImage" value="index:4 set:CommonFrame8 image:Sns_SpecialShow" />
+    <Property name="SnsButtonImage" value="index:5 set:CommonFrame8 image:Sns_GameAchievement" />
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-18" type="RightEdge">
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-8" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-18" type="RightEdge">
+
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-5" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <Child type="TLBB_ListHeader" nameSuffix="__auto_listheader__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="0" type="Height" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <Child type="TLBB_Scrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-1" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+    </StateImagery>
+    <StateImagery name="Disabled">
+    </StateImagery>
+  </WidgetLook>
+  <WidgetLook name="TLBB_Look_MultiColumnListNew">
+    <Property name="SelectColour" value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+    <Property name="SelectBrush" value="set:CommonFrame image:CommonEditBoxBK" />
+    <Property name="ChildItem" value="key:Image name:TLBB_StaticImageNULL" />
+    <Property name="ChildItem" value="key:ChatBoard name:TLBB_ChatBoard" />
+    <Property name="ShowImageType" value="index:0 set:CommonFrame8 image:Sns_GetChest" />
+    <Property name="ShowImageType" value="index:1 set:CommonFrame8 image:Sns_PersonalStatus" />
+    <Property name="ShowImageType" value="index:2 set:CommonFrame8 image:Sns_CommunityDynamic" />
+    <Property name="ShowImageType" value="index:3 set:CommonFrame8 image:Sns_SpecialAchievement" />
+    <Property name="ShowImageType" value="index:4 set:CommonFrame8 image:Sns_SpecialShow" />
+    <Property name="ShowImageType" value="index:5 set:CommonFrame8 image:Sns_GameAchievement" />
+    <Property name="ShowImageType" value="index:6 set:CommonFrame11 image:TodayCampaignList_Icons" />
+    <Property name="ShowImageType" value="index:7 set:Union1 image:Union_LeaderIcon_L" />
+    <Property name="ShowImageType" value="index:8 set:Union1 image:Union_MemberIcon_L" />
+    <Property name="ShowImageType" value="index:9 set:Button2 image:Icon_GoldCoin" />
+    <Property name="ShowImageType" value="index:10 set:UIIcons image:Icon_Captain_2" />
+    <Property name="ShowImageType" value="index:11 set:CommonFrame11 image:DecorateWeapon_Action" />
+    <Property name="ShowImageType" value="index:12 set:CommonFrame11 image:DecorateWeapon_music" />
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-18" type="RightEdge">
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-8" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="5" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-18" type="RightEdge">
+
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-5" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <Child type="TLBB_ListHeader" nameSuffix="__auto_listheader__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width" />
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="0" type="Height" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <Child type="TLBB_Scrollbar_Common" nameSuffix="__auto_vscrollbar__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-1" type="BottomEdge" />
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+    </StateImagery>
+    <StateImagery name="Disabled">
+    </StateImagery>
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_MultiColumnList4">
+    <Property name="SelectColour" value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+    <Property name="SelectBrush" value="set:CommonFrame image:CommonEditBoxBK" />
+    <NamedArea name="ItemRenderingArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_listheader__" dimension="BottomEdge" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-3" type="RightEdge">
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-8" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <NamedArea name="ItemRenderingAreaVScroll">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <WidgetDim widget="__auto_listheader__" dimension="BottomEdge" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-16" type="RightEdge">
+
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-5" type="BottomEdge">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+
+    <Child type="TLBB_ListHeader4" nameSuffix="__auto_listheader__">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width" />
+        </Dim>
+        <Dim type="Height">
+          <FontDim type="LineSpacing">
+            <DimOperator op="Multiply">
+              <AbsoluteDim value="1.5" />
+            </DimOperator>
+          </FontDim>
+        </Dim>
+      </Area>
+      <HorzAlignment type="RightAligned" />
+    </Child>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common1" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace1" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section look="TLBB_Look_Common" section="Background_Common1" />
+        <Section look="TLBB_Look_Common" section="Frame_Type_Lace1" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+</Falagard>

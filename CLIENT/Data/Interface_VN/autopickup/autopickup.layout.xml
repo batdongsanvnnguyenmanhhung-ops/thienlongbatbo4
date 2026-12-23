@@ -1,0 +1,163 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrameNULL" Name="AutoPickUp_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,480.000000},{0.000000,480.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-240.000000}}"/>
+		<Event Name="Hidden" Function="AutoPickUp_OnHide();" />
+		<Window Type="TLBB_MainFrame3" Name="AutoPickUp_Clinet">
+			<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-30.000000}}"/>
+			<Window Type="TLBB_DragTitle" Name="AutoPickUp_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-154.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{QKH_20220802_20}"/>
+				<Property Name="Font" Value="YouYuan9.75"/>
+				<Property Name="DragTarget" Value="AutoPickUp_Frame"/>
+				<Property Name="HorzFormatting" Value="HorzCentred" />
+				<Property Name="VertFormatting" Value="VertCentred" />
+			</Window>
+			<Window Type="TLBB_ButtonHelp" Name="AutoPickUp_Help">
+				<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,91.000000},{0.000000,7.000000}}"/>
+			</Window>
+			<Window Type="TLBB_ButtonClose" Name="AutoPickUp_Close">
+				<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+				<Event Name="Clicked" Function="AutoPickUp_OnConfirmClose()"/>
+			</Window>
+			<Window Type="DefaultWindow" Name="AutoPickUp_CheckBox">
+				<Property Name="UnifiedSize" Value="{{1.000000,-19.000000},{0.000000,21.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,29.000000}}"/>
+				<Window Type="TLBB_ButtonFenYe2" Name="AutoPickUp_Index1">
+          <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,21.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+					<Property Name="Text" Value="#{QKH_20220802_21}"/>
+					<Property Name="Tooltip" Value="#{}"/>
+					<Property Name="CheckMode" Value="1"/>
+					<Event Name="MouseLButtonDown" Function="AutoPickUp_ChildPage_Switch(1,0)" />
+				</Window>
+				<Window Type="TLBB_ButtonFenYe2" Name="AutoPickUp_Index2">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,21.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,0.000000}}"/>
+					<Property Name="Text" Value="#{QKH_20220802_22}"/>
+					<Property Name="Tooltip" Value="#{}"/>
+					<Property Name="CheckMode" Value="1"/>
+					<Event Name="MouseLButtonDown" Function="AutoPickUp_ChildPage_Switch(2,0)" />
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace1" Name="AutoPickUp_Text_Bk">
+        <Property Name="UnifiedSize" Value="{{1.000000,-28.000000},{0.000000,70.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{1.000000,-100.000000}}"/>
+				<Window Type="TLBB_SimpleText" Name="AutoPickUp_Frame_Text">
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-4.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+					<Property Name="Text" Value="#{QKH_20220802_03}"/>
+					<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_ButtonCommon" Name="AutoPickUp_Uninstall">
+				<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-185.000000},{1.000000,-27.000000}}"/>
+				<Property Name="Text" Value="#{QKH_20220802_04}"/>
+				<Property Name="Tooltip" Value="#{QKH_20220802_05}"/>
+				<Event Name="Clicked" Function="AutoPickUp_Uninstall_Click()"/>
+			</Window>
+			<Window Type="TLBB_ButtonCommon" Name="AutoPickUp_Define">
+        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-106.000000},{1.000000,-27.000000}}"/>
+				<Property Name="Text" Value="#{QKH_20220802_07}"/>
+				<Property Name="Tooltip" Value="#{QKH_20220802_08}"/>
+				<Event Name="Clicked" Function="AutoPickUp_GiveUp_Click()"/>
+			</Window>
+			<!-- <Window Type="TLBB_ButtonCommon" Name="AutoPickUp_No">
+				<Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-335.000000},{1.000000,-395.000000}}"/>
+				<Property Name="Text" Value="#{QKH_20220802_25}"/>
+				<Event Name="Clicked" Function="AutoPickUp_TypePage_Switch(0,0)"/>
+			</Window> -->
+			<!-- <Window Type="TLBB_ButtonCommon" Name="AutoPickUp_Yes">
+				<Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-250.000000},{1.000000,-395.000000}}"/>
+				<Property Name="Text" Value="#{放入天机锦囊}"/>
+				<Event Name="Clicked" Function="AutoPickUp_TypePage_Switch(1,0)"/>
+			</Window> -->
+			<Window Type="DefaultWindow" Name="AutoPickUp_Function_Frame">
+				<Property Name="UnifiedSize" Value="{{1.000000,-24.000000},{1.000000,-160.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,75.000000}}"/>
+				<Window Type="TLBB_NotSuperList" Name="AutoPickUp__Lace">
+					<Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{1.000000,-15.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,-20.000000}}"/>
+					<Property Name="MultiColumn" Value="1" />
+					<Property Name="VScrollMode" Value="Hide" />
+					<Property Name="AlwaysOnTop" Value="True"/>
+					<Window Type="TLBB_ActionButton" Name="AutoPickUp_icon">
+						<Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,35.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+						<Event Name="Clicked" Function="AutoPickUp_9:DoAutoPickUp();"/>
+					</Window>
+				</Window>
+			</Window>
+		</Window>
+		<Window Type="DefaultWindow" Name="AutoPickUp_Checkbox_Frame">
+			<Property Name="UnifiedPosition" Value="{{0.0,8.000000},{1.000000,-32.000000}" />
+			<Property Name="UnifiedSize" Value="{{0.9,0.000000},{0.000000,24.000000}" />
+			<Property Name="RiseOnClick" Value="False" />
+			<Window Type="TLBB_ButtonPageDown" Name="AutoPickUp_CommonlySkill">
+				<Property Name="AbsolutePosition" Value="x:0.0 y:0.0" />
+        <Property Name="AbsoluteSize" Value="w:40.000000 h:18.000000" />
+				<Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+				<Property Name="CheckMode" Value="1" />
+				<Event Name="Clicked" Function="AutoPickUp_Page_Switch(1,0);" />
+				<Property Name="Text" Value="#{INTERFACE_XML_494}" />
+			</Window>
+			<Window Type="TLBB_ButtonPageDown" Name="AutoPickUp_ActionSkill">
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+				<Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+				<Property Name="CheckMode" Value="1" />
+				<Event Name="Clicked" Function="AutoPickUp_Page_Switch(2,0);" />
+				<Property Name="Text" Value="#{INTERFACE_XML_448}" />
+			</Window>
+			<Window Type="TLBB_ButtonPageDown" Name="AutoPickUp_ZhenfaSkill">
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,0.000000}}"/>
+				<Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+				<Property Name="CheckMode" Value="1" />
+				<Event Name="Clicked" Function="AutoPickUp_Page_Switch(3,0);" />
+				<Property Name="Text" Value="#{JBGXW_150526_215}" />
+			</Window>
+			<Window Type="TLBB_ButtonPageDown" Name="AutoPickUp_LifeSkill">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.000000,0.000000}}"/>
+				<Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+				<Property Name="CheckMode" Value="1" />
+				<Property Name="Text" Value="#{INTERFACE_XML_635}" />
+				<Event Name="Clicked" Function="AutoPickUp_Page_Switch(4,0);" />
+			</Window>
+			<Window Type="TLBB_ButtonPageDown" Name="AutoPickUp_AutoAttack">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,150.000000},{0.000000,0.000000}}"/>
+				<Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+				<Property Name="CheckMode" Value="1"/>
+				<Property Name="Text" Value="#{ZDZD_200724_08}"/>
+			</Window>
+			<Window Type="TLBB_ButtonPageDown" Name="AutoPickUp_ZongMenSkill">
+				<Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{ZMTF_230628_20}"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="Clicked" Function="AutoPickUp_Page_Switch(5,0);" />
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="AutoPickUp_ZongMenSkill_Tips">
+				<Property Name="UnifiedSize" Value="{{0.000000,11.000000},{0.000000,11.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,258.000000},{0.000000,0.000000}}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

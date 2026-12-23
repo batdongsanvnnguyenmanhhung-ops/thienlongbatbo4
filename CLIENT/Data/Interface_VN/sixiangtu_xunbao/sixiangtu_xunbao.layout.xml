@@ -1,0 +1,857 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="SiXiangTu_XunBao_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,368.000000},{0.000000,287.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-184.000000},{0.500000,-131.000000}}"/>
+        <Event Name="Hidden" Function="SiXiangTu_XunBao_OnHiden();" />
+        <Window Type="TLBB_DragTitle" Name="SiXiangTu_XunBao_DragTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="Text" Value="#"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="DragTarget" Value="SiXiangTu_XunBao_Frame"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="SiXiangTu_XunBao_Close">
+            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,14.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="PushedImage" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_CloseBtn_Pushed"/>
+            <Property Name="NormalImage" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_CloseBtn_Normal"/>
+            <Property Name="HoverImage" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_CloseBtn_Hover"/>
+            <Event Name="Clicked" Function="SiXiangTu_XunBao_OnClose();"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="SiXiangTu_XunBao_ViewButton">
+            <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,28.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,16.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="PushedImage" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_DetailBtn_Pushed"/>
+            <Property Name="NormalImage" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_DetailBtn_Normal"/>
+            <Property Name="HoverImage" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_DetailBtn_Hover"/>
+            <Event Name="Clicked" Function="SiXiangTu_XunBao_ViewClick();"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_ClientBK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_BK"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client1_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client1_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu5 image:SiXiangTu_Jiange_163_101L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client1_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu5 image:SiXiangTu_Jiange_163_101R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client1_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,112.000000},{0.000000,100.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client1_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client1_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_51}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client2">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client2_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client2_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu4 image:SiXiangTu_Dunhuang_245_178L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client2_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu4 image:SiXiangTu_Dunhuang_245_178R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client2_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,154.000000},{0.000000,62.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client2_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client2_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_52}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client3">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client3_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client3_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu7 image:SiXiangTu_Songshan_156_94L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client3_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu7 image:SiXiangTu_Songshan_156_94R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client3_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,82.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client3_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client3_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_53}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client4">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client4_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client4_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                  <!-- <Property Name="Image" Value="set:SiXiangTu6 image:SiXiangTu_Luoyang_314_356L"/> -->
+                    <Property Name="Image" Value="set:SiXiangTu6 image:SiXiangTu_Luoyang_Snow_314_356L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client4_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                  <!-- <Property Name="Image" Value="set:SiXiangTu6 image:SiXiangTu_Luoyang_314_356R"/> -->
+                    <Property Name="Image" Value="set:SiXiangTu6 image:SiXiangTu_Luoyang_Snow_314_356R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client4_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,142.000000},{0.000000,70.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client4_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client4_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_54}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client5">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client5_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client5_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu10 image:SiXiangTu_Yannan_184_164L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client5_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu10 image:SiXiangTu_Yannan_184_164R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client5_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,164.000000},{0.000000,46.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client5_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client5_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_55}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client6">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client6_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client6_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                  <!-- <Property Name="Image" Value="set:SiXiangTu5 image:SiXiangTu_Luoyang_201_171L"/> -->
+                    <Property Name="Image" Value="set:SiXiangTu6 image:SiXiangTu_Luoyang_Snow_201_171L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client6_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                  <!-- <Property Name="Image" Value="set:SiXiangTu5 image:SiXiangTu_Luoyang_201_171R"/> -->
+                    <Property Name="Image" Value="set:SiXiangTu6 image:SiXiangTu_Luoyang_Snow_201_171R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client6_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.000000,64.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client6_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client6_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_56}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client7">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client7_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client7_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu2 image:SiXiangTu_Dali_173_209L"/>
+                    <!-- <Property Name="Image" Value="set:SiXiangTu3 image:SiXiangTu_Dali_SP_173_209L"/> -->
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client7_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu2 image:SiXiangTu_Dali_173_209R"/>
+                    <!-- <Property Name="Image" Value="set:SiXiangTu3 image:SiXiangTu_Dali_SP_173_209R"/> -->
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client7_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,84.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client7_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client7_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_57}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client8">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client8_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client8_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu2 image:SiXiangTu_Dali_257_201L"/>
+                    <!-- <Property Name="Image" Value="set:SiXiangTu4 image:SiXiangTu_Dali_SP_257_201L"/> -->
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client8_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu2 image:SiXiangTu_Dali_257_201R"/>
+                    <!-- <Property Name="Image" Value="set:SiXiangTu4 image:SiXiangTu_Dali_SP_257_201R"/> -->
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client8_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,158.000000},{0.000000,66.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client8_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client8_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_58}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client9">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client9_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client9_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu9 image:SiXiangTu_Wuliangshan_188_143L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client9_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu9 image:SiXiangTu_Wuliangshan_188_143R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client9_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,162.000000},{0.000000,90.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client9_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client9_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_59}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client10">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client10_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client10_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_Dali_78_183L"/>
+                    <!-- <Property Name="Image" Value="set:SiXiangTu3 image:SiXiangTu_Dali_SP_78_183L"/> -->
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client10_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_Dali_78_183R"/>
+                    <!-- <Property Name="Image" Value="set:SiXiangTu3 image:SiXiangTu_Dali_SP_78_183R"/> -->
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client10_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,154.000000},{0.000000,66.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client10_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client10_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_60}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client11">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client11_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client11_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu4 image:SiXiangTu_Erhai_235_136L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client11_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu4 image:SiXiangTu_Erhai_235_136R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client11_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,138.000000},{0.000000,72.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client11_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client11_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_61}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client12">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client12_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client12_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu5 image:SiXiangTu_Jiange_140_197L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client12_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu5 image:SiXiangTu_Jiange_140_197R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client12_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,60.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client12_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client12_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_62}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client13">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client13_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client13_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu2 image:SiXiangTu_Dali_131_246L"/>
+                    <!-- <Property Name="Image" Value="set:SiXiangTu3 image:SiXiangTu_Dali_SP_131_246L"/> -->
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client13_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu2 image:SiXiangTu_Dali_131_246R"/>
+                    <!-- <Property Name="Image" Value="set:SiXiangTu3 image:SiXiangTu_Dali_SP_131_246R"/> -->
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client13_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,134.000000},{0.000000,66.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client13_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client13_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_63}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client14">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client14_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client14_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu8 image:SiXiangTu_Suzhou_364_155L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client14_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu8 image:SiXiangTu_Suzhou_364_155R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client14_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,152.000000},{0.000000,80.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client14_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client14_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_64}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client15">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client15_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client15_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu7 image:SiXiangTu_Suzhou_200_152L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client15_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu7 image:SiXiangTu_Suzhou_200_152R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client15_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,150.000000},{0.000000,60.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client15_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client15_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_65}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client16">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client16_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client16_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu8 image:SiXiangTu_Suzhou_213_184L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client16_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu8 image:SiXiangTu_Suzhou_213_184R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client16_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,70.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client16_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client16_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_66}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client17">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client17_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client17_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu7 image:SiXiangTu_Suzhou_210_347L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client17_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu7 image:SiXiangTu_Suzhou_210_347R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client17_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,172.000000},{0.000000,94.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client17_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client17_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_67}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client18">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client18_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client18_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu8 image:SiXiangTu_Taihu_197_160L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client18_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu8 image:SiXiangTu_Taihu_197_160R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client18_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,124.000000},{0.000000,102.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client18_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client18_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_68}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client19">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client19_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client19_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu9 image:SiXiangTu_Xihu_57_126L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client19_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu9 image:SiXiangTu_Xihu_57_126R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client19_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,78.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client19_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client19_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_69}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client20">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,40.000000}}"/>
+            <Property Name="Visible" Value="False"/>
+            <Window Type="DefaultWindow" Name="SiXiangTu_XunBao_Client20_Image">
+                <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,176.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client20_ImageL">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu9 image:SiXiangTu_Xihu_91_191L"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client20_ImageR">
+                    <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,176.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:SiXiangTu9 image:SiXiangTu_Xihu_91_191R"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="SiXiangTu_XunBao_Client20_ImageTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,82.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Animate" Value="SiXiangTu_XunBao_Point"/>
+                </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SiXiangTu_XunBao_Client20_CoordinateBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,328.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-164.000000},{1.000000,-60.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SiXiangTu1 image:SiXiangTu_XunBao_TextBK"/>
+                <Window Type="TLBB_SimpleText" Name="SiXiangTu_XunBao_Client20_Coordinate">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SXTZ_200731_70}" />
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

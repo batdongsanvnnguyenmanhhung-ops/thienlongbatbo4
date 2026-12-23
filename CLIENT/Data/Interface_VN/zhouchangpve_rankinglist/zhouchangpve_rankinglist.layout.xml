@@ -1,0 +1,225 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame_FB" Name="ZhouchangPVE_RankingList_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,640.000000},{0.000000,556.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-307.000000},{0.500000,-278.000000}}"/>
+    <Window Type="TLBB_DragTitle" Name="ZhouchangPVE_RankingList_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,2.000000}}"/>
+      <Property Name="DragTarget" Value="ZhouchangPVE_RankingList_Frame"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="Text" Value="#{FHCL_240708_122}" />
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="ZhouchangPVE_RankingList_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,29.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,2.000000}}"/>
+      <Property Name="PushedImage" Value="set:CommonFrame38 image:WorldBoss_Close_Pushed"/>
+      <Property Name="NormalImage" Value="set:CommonFrame38 image:WorldBoss_Close_Normal"/>
+      <Property Name="HoverImage" Value="set:CommonFrame38 image:WorldBoss_Close_Hover"/>
+      <Property Name="DisabledImage" Value="set:CommonFrame38 image:WorldBoss_Close_Disable"/>
+      <Event Name="Clicked" Function="ZhouchangPVE_RankingList_CloseClicked()"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="ZhouchangPVE_RankingList_InfoFrame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-76.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,32.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_FB_Other" Name="ZhouchangPVE_RankingList_Explain">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.00000,76.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,4.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_ExplainText">
+          <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,9.000000},{0.000000,12.000000}}"/>
+          <Property Name="Text" Value="#{FHCL_240708_123}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_RefreshText">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,54.000000}}"/>
+          <Property Name="Text" Value="#{FHCL_240708_124}"/>
+          <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_FBCheckButton" Name="ZhouchangPVE_RankingList_Check1">
+        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,86.000000}}"/>
+        <Property Name="Text" Value="#{FHCL_240708_251}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="Clicked" Function="ZhouchangPVE_RankingList_Fenye(1);"/>
+      </Window>
+      <Window Type="TLBB_FBCheckButton" Name="ZhouchangPVE_RankingList_Check2">
+        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,100.000000},{0.000000,86.000000}}"/>
+        <Property Name="Text" Value="#{FHCL_240708_252}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="Clicked" Function="ZhouchangPVE_RankingList_Fenye(2);"/>
+        <Window Type="TLBB_StaticImageNULL" Name="ZhouchangPVE_RankingList_Check2_ButtonTip">
+          <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_FB_Other" Name="ZhouchangPVE_RankingList_ListFrameBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-166.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,112.000000}}"/>
+        <Window Type="TLBB_FB_ListTitle" Name="ZhouchangPVE_RankingList_TitleFrame">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,26.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+          <Property Name="ColumnsSizable" Value="False"/>
+          <Property Name="ColumnsMovable" Value="False"/>
+          <Property Name="ForceHorzScrollbar" Value="False" />
+          <Property Name="SortSettingEnabled" Value="False" />
+          <Property Name="SelectionMode" Value="RowSingle" />
+          <Property Name="ColumnHeader" Value="text: width:0.25 id:0" />
+          <Property Name="ColumnHeader" Value="text: width:0.25 id:1" />
+          <Property Name="ColumnHeader" Value="text: width:0.25 id:2" />
+          <Property Name="ColumnHeader" Value="text: width:0.25 id:3" />
+          <Property Name="ColumnsSizable" Value="False" />
+          <Property Name="ColumnsMovable" Value="False" />
+          <Property Name="ColumnsAdjust" Value="True" />
+          <Window Type="DefaultWindow" Name="ZhouchangPVE_RankingList_Title1">
+            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_Title1Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{FHCL_240708_126}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="ZhouchangPVE_RankingList_Title2">
+            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.2500000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_Title2Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{FHCL_240708_127}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="ZhouchangPVE_RankingList_Title3">
+            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.5000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_Title3Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{FHCL_240708_128}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="ZhouchangPVE_RankingList_Title4">
+            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.7500000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_Title4Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{FHCL_240708_129}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZhouchangPVE_RankingList_ListFrame">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,30.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_AItem_NotListed">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,50.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+            <Property Name="Text" Value="#{FHCL_240708_130}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_NotSuperList4" Name="ZhouchangPVE_RankingList_ListInfo">
+            <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{1.000000,-4.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,2.000000}}"/>
+            <Property Name="VScrollMode" Value="Hide"/>
+            <Window Type="TLBB_NotSuperListItemCommon12" Name="ZhouchangPVE_RankingList_AItem">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,50.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-0.399994}}"/>
+              <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_AItem_Rank">
+                <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{FHCL_240708_131}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_AItem_Name">
+                <Property Name="UnifiedSize" Value="{{0.2500000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.250000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{FHCL_240708_131}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_Score">
+                <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.50000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{FHCL_240708_132}"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              </Window>
+              <Window Type="TLBB_ActionButton" Name="ZhouchangPVE_RankingList_AItem_Giftimage">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,520.000000},{0.000000,5.000000}}"/>
+                <Property Name="Tooltip" Value=""/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZhouchangPVE_RankingList_ButtonFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,50.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-52.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_FB_Own" Name="ZhouchangPVE_RankingList_AItem_MyClient">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_AItem_MyRank">
+            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="Text" Value="#{FHCL_240708_133}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_AItem_MyName">
+            <Property Name="UnifiedSize" Value="{{0.2500000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.250000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="Text" Value="#{}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ZhouchangPVE_RankingList_MyScore">
+            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.50000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ZhouchangPVE_RankingList_AItem_MyGiftimage">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,520.000000},{0.000000,5.000000}}"/>
+            <Property Name="Tooltip" Value=""/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+
+
+      </Window>
+    </Window>
+    <Window Type="TLBB_WorldBoss_Button" Name="ZhouchangPVE_RankingList_GetRewards">
+      <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,21.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.5000000,-50.000000},{1.000000,-35.000000}}"/>
+      <Property Name="Text" Value="#{RGPT_231130_405}"/>
+      <Property Name="Tooltip" Value="#{FHCL_240708_134}"/>
+      <Event Name="Clicked" Function="ZhouchangPVE_RankingList_GetRewards_Clicked()"/>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="ZhouchangPVE_RankingList_GetRewards_ButtonTip">
+      <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,360.000000},{0.000000,514.000000}}"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+  </Window>
+</GUILayout>

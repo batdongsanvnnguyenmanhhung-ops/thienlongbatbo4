@@ -1,0 +1,1162 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="InfantSelectHairColor_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,540.000000},{0.000000,410.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-270.000000},{0.150000,0.000000}}"/>
+    <Event Name="Hidden" Function="InfantSelectHairColor_OnHiden_Internel();" />
+    <Window Type="TLBB_ButtonHelp" Name="InfantSelectHairColor_Help">
+      <Property Name="Visible" Value="False"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,29.000000},{0.000000,6.000000}}"/>
+      <Event Name="Clicked" Function="Helper:GotoHelper('*InfantSelectHairColor');"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="InfantSelectHairColor_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,0.000000}}"/>
+      <Property Name="Text" Value="#{ZNSZ_140718_57}" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="InfantSelectHairColor_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="InfantSelectHairColor_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,6.000000}}"/>
+      <Event Name="Clicked" Function="this:Hide();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="InfantSelectHairColor_Function_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-36.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Window Type="TLBB_FramePlayerOther" Name="InfantSelectHairColor_Model_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,335.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.600006},{0.000000,3.200005}}"/>
+        <Window Type="TLBB_MeshWindow" Name="InfantSelectHairColor_Model">
+          <Property Name="UnifiedSize" Value="{{0.800000,27.000000},{0.800000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-109.400000},{0.100000,-23.700012}}"/>
+          <Property Name="ShowControl" Value="InfantSelectHairColor_Frame" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="InfantSelectHairColor_TurnLeft">
+          <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.150000,0.000000},{1.000000,-25.000000}}"/>
+          <Event Name="MouseButtonUp" Function="InfantSelectHairColor_Model_OnLeft(0);"/>
+          <Event Name="MouseButtonDown" Function="InfantSelectHairColor_Model_OnLeft(1);"/>
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="InfantSelectHairColor_TurnRight">
+          <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.850000,-22.000000},{1.000000,-25.000000}}"/>
+          <Event Name="MouseButtonUp" Function="InfantSelectHairColor_Model_OnRight(0);"/>
+          <Event Name="MouseButtonDown" Function="InfantSelectHairColor_Model_OnRight(1);"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="InfantSelectHairColor_Plus">
+          <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,19.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.650000,49.000000},{1.000000,-122.000000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="PushedImage" Value="set:CreateRole1 image:BtnAdd_Pushed"/>
+          <Property Name="NormalImage" Value="set:CreateRole1 image:BtnAdd_Normal"/>
+          <Property Name="HoverImage" Value="set:CreateRole1 image:BtnAdd_Hover"/>
+          <Property Name="HoverImage" Value="set:CreateRole1 image:BtnAdd_Hover"/>
+          <Event Name="Clicked" Function="InfantSelectHairColor_ZoomIn();"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="InfantSelectHairColor_Subtract">
+          <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,19.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.350000,122.000000},{1.000000,-77.000000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="PushedImage" Value="set:CreateRole1 image:BtnSub_Pushed"/>
+          <Property Name="NormalImage" Value="set:CreateRole1 image:BtnSub_Normal"/>
+          <Property Name="HoverImage" Value="set:CreateRole1 image:BtnSub_Hover"/>
+          <Event Name="Clicked" Function="InfantSelectHairColor_ZoomOut();"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="InfantSelectHairColor_ColorList">
+        <Property Name="UnifiedSize" Value="{{1.000000,-259.000000},{0.000000,81.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,252.000000},{0.000000,184.000000}}"/>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="InfantSelectHairColor_Red_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,21.000000}}"/>
+          <Property Name="Text" Value="#{ZNSZ_140718_61}"/>
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+        </Window>
+        <Window Type="TLBB_Slider" Name="InfantSelectHairColor_Red">
+          <Property Name="UnifiedSize" Value="{{1.000000,-131.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,85.000000},{0.000000,3.000000}}"/>
+          <Event Name="ScrollPosChanged" Function="InfantSelectHairColor_Slider_Changed(0);"/>
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="InfantSelectHairColor_Red_Num">
+          <Property Name="ValidationString" Value="[0-9]*" />
+          <Property Name="UnifiedSize" Value="{{0.000000,45.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,2.000000}}"/>
+          <Property Name="Text" Value="244" />
+          <Property Name="MaxTextLength" Value="3" />
+          <Event Name="TextChanged" Function="InfantSelectHairColor_Text_Changed(0);" />
+          <Event Name="CaptureLost" Function="InfantSelectHairColor_Text_Lost(0);" />
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="InfantSelectHairColor_Green_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,21.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{ZNSZ_140718_62}"/>
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+        </Window>
+        <Window Type="TLBB_Slider" Name="InfantSelectHairColor_Green">
+          <Property Name="UnifiedSize" Value="{{1.000000,-131.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,85.000000},{0.000000,23.000000}}"/>
+          <Event Name="ScrollPosChanged" Function="InfantSelectHairColor_Slider_Changed(0);"/>
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="InfantSelectHairColor_Green_Num">
+          <Property Name="ValidationString" Value="[0-9]*"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,45.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,22.000000}}"/>
+          <Property Name="Text" Value="244" />
+          <Property Name="MaxTextLength" Value="3" />
+          <Event Name="TextChanged" Function="InfantSelectHairColor_Text_Changed(0);" />
+          <Event Name="CaptureLost" Function="InfantSelectHairColor_Text_Lost(0);" />
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="InfantSelectHairColor_Blue_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,21.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,40.000000}}"/>
+          <Property Name="Text" Value="#{ZNSZ_140718_63}"/>
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+        </Window>
+        <Window Type="TLBB_Slider" Name="InfantSelectHairColor_Blue">
+          <Property Name="UnifiedSize" Value="{{1.000000,-131.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,85.000000},{0.000000,43.000000}}"/>
+          <Event Name="ScrollPosChanged" Function="InfantSelectHairColor_Slider_Changed(0);"/>
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="InfantSelectHairColor_Blue_Num">
+          <Property Name="ValidationString" Value="[0-9]*"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,45.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,42.000000}}"/>
+          <Property Name="Text" Value="244" />
+          <Property Name="MaxTextLength" Value="3" />
+          <Event Name="TextChanged" Function="InfantSelectHairColor_Text_Changed(0);" />
+          <Event Name="CaptureLost" Function="InfantSelectHairColor_Text_Lost(0);" />
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="InfantSelectHairColor_Brightness_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,21.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,60.000000}}"/>
+          <Property Name="Text" Value="#{INTERFACE_XML_434}" />
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+        </Window>
+        <Window Type="TLBB_Slider" Name="InfantSelectHairColor_Bright">
+          <Property Name="UnifiedSize" Value="{{1.000000,-131.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,85.000000},{0.000000,63.000000}}"/>
+          <Event Name="ScrollPosChanged" Function="InfantSelectHairColor_Slider_Changed(1);"/>
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="InfantSelectHairColor_Bright_Num">
+          <Property Name="ValidationString" Value="[0-9]*"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,45.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-45.000000},{0.000000,62.000000}}"/>
+          <Property Name="Text" Value="244" />
+          <Property Name="MaxTextLength" Value="3" />
+          <Event Name="TextChanged" Function="InfantSelectHairColor_Text_Changed(1);" />
+          <Event Name="CaptureLost" Function="InfantSelectHairColor_Text_Lost(1);" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="InfantSelectHairColor_AlreadyList">
+        <Property Name="UnifiedSize" Value="{{1.000000,-320.000000},{0.000000,161.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{0.000000,0.000000}}"/>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_One">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_One">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(1);" />
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_OneIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock1">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef1">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry1">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Two">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Two">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(2);" />
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_TwoIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock2">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef2">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry2">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Three">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,79.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Three">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(3);" />
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_ThreeIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock3">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef3">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry3">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Four">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Four">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(4);" />
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_FourIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock4">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef4">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry4">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Five">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Five">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(5);" />
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_FiveIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock5">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef5">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry5">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Six">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,40.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Six">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(6);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_SixIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock6">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef6">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry6">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Seven">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Seven">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(7);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_SevenIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock7">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef7">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry7">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Eight">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,79.000000},{0.000000,40.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Eight">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(8);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_EightIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock8">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef8">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry8">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Nine">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,40.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Nine">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(9);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_NineIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock9">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef9">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry9">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Ten">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,40.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Ten">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(10);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_TenIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock10">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef10">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry10">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Eleven">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,79.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Eleven">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(11);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_ElevenIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock11">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef11">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry11">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Twelve">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,79.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Twelve">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(12);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_TwelveIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock12">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef12">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry12">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Thirteen">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,79.000000},{0.000000,79.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Thirteen">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(13);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_ThirteenIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock13">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef13">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry13">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Fourteen">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,79.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Fourteen">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(14);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_FourteenIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock14">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef14">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry14">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Fifteen">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,79.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Fifteen">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(15);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_FifteenIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock15">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef15">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry15">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Sixteen">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,118.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Sixteen">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(16);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_SixteenIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock16">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef16">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry16">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Seventeen">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,118.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Seventeen">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(17);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_SeventeenIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock17">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef17">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry17">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Eighteen">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,79.000000},{0.000000,118.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Eighteen">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(18);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_EighteenIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock18">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef18">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry18">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Nineteen">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,118.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Nineteen">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(19);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_NineteenIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock19">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef19">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry19">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="InfantSelectHairColor_Twenty">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,118.000000}}"/>
+          <Window Type="TLBB_ActionButtonNULL" Name="InfantSelectHairColor_Item_Twenty">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Empty" Value="False"/>
+            <Event Name="MouseLButtonDown" Function="InfantSelectHairColor_GXHClicked(20);"/>
+            <Window Type="TLBB_StaticImageTextColor" Name="InfantSelectHairColor_TwentyIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="ImageColours" Value="tl:00FFFFFF tr:00FFFFFF bl:00FFFFFF br:00FFFFFF"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_ItemLock20">
+              <Property Name="UnifiedSize" Value="{{0.850000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_suo_di"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionDef20">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_zhuangebi"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="InfantSelectHairColor_SuperListItemActionTry20">
+              <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:NewExterior3 image:NewExterior_jiaobiao_shichuan"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="InfantSelectHairColor_WarningText">
+        <Property Name="UnifiedSize" Value="{{1.000000,-250.000000},{1.000000,-298.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,248.000000},{0.000000,269.000000}}"/>
+        <Property Name="Text" Value="#{GXHDZ_141121_41}" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+      </Window>
+      <Window Type="TLBB_Frame_Lace3" Name="InfantSelectHairColor_Blank">
+        <Property Name="UnifiedSize" Value="{{1.000000,-280.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,349.000000}}"/>
+        <Window Type="TLBB_ButtonCheck" Name="InfantSelectHairColor_Blank_Queren">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,4.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="InfantSelectHairColor_Blank_Queren_Clicked();" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="InfantSelectHairColor_Blank_Queren_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,1.000000}}"/>
+          <Property Name="Text" Value="#{KJXF_161121_01}"/>
+          <Property Name="Tooltip" Value="#{KJXF_161121_10}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="InfantSelectHairColor_Accept">
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,344.000000},{0.000000,350.000000}}"/>
+        <Property Name="Text" Value="#{GXHDZ_141121_33}" />
+        <Event Name="Clicked" Function="InfantSelectHairColor_OnOk();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="InfantSelectHairColor_ChangeButton">
+        <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,378.000000},{0.000000,160.000000}}"/>
+        <Property Name="Text" Value="#{GXHDZ_141121_04}"/>
+        <Event Name="Clicked" Function="InfantSelectHairColor_GXHChange()" />
+      </Window>
+      <Window Type="TLBB_Frame_Lace3" Name="InfantSelectHairColor_Blankbox">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-254.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,251.000000},{0.000000,186.000000}}"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

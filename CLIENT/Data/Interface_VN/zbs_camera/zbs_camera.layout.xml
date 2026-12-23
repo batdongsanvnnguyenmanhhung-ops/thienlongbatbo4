@@ -1,0 +1,82 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="ZBS_Camera_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,430.000000},{0.000000,55.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.0,250.000000},{0.0,98.000000}}"/>
+    <Property Name="AttachEnabled" Value="true" />
+    <Window Type="TLBB_DragTitle" Name="ZBS_Camera_DragTitle">
+      <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,3.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{1.0,-30.000000},{0.000000,20.000000}}"/>
+      <Property Name="DragTarget" Value="ZBS_Camera_Frame" />
+      <Property Name="AlwaysOnTop" Value="True" />
+      <Window Type="TLBB_SimpleText" Name="ZBS_Camera_PageHeader">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{1.0,0.000000},{1.000000,0.000000}" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="Text" Value="#{ZBS_ZJS_120331_01}" />
+        <Property Name="Font" Value="YouYuan9.75" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_Frame2" Name="ZBS_Camera_Client">
+      <Property Name="UnifiedSize" Value="{{1.0,0.000000},{1.0,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.0,0.000000}}"/>
+      <Window Type="TLBB_ButtonNULL" Name="ZBS_Camera_Small">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-23.000000},{0.000000,5.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,18.000000}}"/>
+        <Property Name="NormalImage" Value="set:Button8 image:Changebtn_Normal" />
+        <Property Name="HoverImage" Value="set:Button8 image:Changebtn_Hover" />
+        <Property Name="PushedImage" Value="set:Button8 image:Changebtn_Pushed" />
+        <Property Name="DisabledImage" Value="set:Button8 image:Changebtn_Disabled" />
+		<Event Name="Clicked" Function="ZBS_Camera_OnShowTinyUI()"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZBS_Camera_ButtonFrame">
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-30.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_ButtonCommon" Name="ZBS_Camera_East">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,70.000000},{1.000000,0.000000}" />
+          <Property Name="Text" Value="#{ZBS_ZJS_120331_02}" />
+          <Property Name="Tooltip" Value="#{ZBS_ZJS_120706_77}"/>
+		  <Event Name="Clicked" Function="ZBS_Camera_East_Clicked();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ZBS_Camera_West">
+          <Property Name="UnifiedPosition" Value="{{0.0,70.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,70.000000},{1.000000,0.000000}" />
+          <Property Name="Text" Value="#{ZBS_ZJS_120331_03}" />
+          <Property Name="Tooltip" Value="#{ZBS_ZJS_120706_77}"/>
+		  <Event Name="Clicked" Function="ZBS_Camera_West_Clicked();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ZBS_Camera_South">
+          <Property Name="UnifiedPosition" Value="{{0.0,140.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,70.000000},{1.000000,0.000000}" />
+          <Property Name="Text" Value="#{ZBS_ZJS_120331_04}" />
+          <Property Name="Tooltip" Value="#{ZBS_ZJS_120706_77}"/>
+		  <Event Name="Clicked" Function="ZBS_Camera_South_Clicked();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ZBS_Camera_North">
+          <Property Name="UnifiedPosition" Value="{{0.0,210.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,70.000000},{1.000000,0.000000}" />
+          <Property Name="Text" Value="#{ZBS_ZJS_120331_05}" />
+          <Property Name="Tooltip" Value="#{ZBS_ZJS_120706_77}"/>
+          <Event Name="Clicked" Function="ZBS_Camera_North_Clicked();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ZBS_Camera_Center">
+          <Property Name="UnifiedPosition" Value="{{0.0,280.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,70.000000},{1.000000,0.000000}" />
+          <Property Name="Text" Value="#{ZBS_ZJS_120331_06}" />
+          <Property Name="Tooltip" Value="#{ZBS_ZJS_120706_77}"/>
+          <Event Name="Clicked" Function="ZBS_Camera_Center_Clicked();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="ZBS_Camera_Player">
+          <Property Name="UnifiedPosition" Value="{{0.0,350.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,70.000000},{1.000000,0.000000}" />
+          <Property Name="Text" Value="#{ZBS_ZJS_120331_07}" />
+          <Property Name="Tooltip" Value="#{ZBS_ZJS_120706_77}"/>
+          <Event Name="Clicked" Function="ZBS_Camera_Player_Clicked();" />
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

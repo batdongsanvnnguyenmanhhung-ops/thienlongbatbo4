@@ -1,0 +1,1229 @@
+local YbMarket_UICommand_Id = 701900
+local YbMarket_UICommand_SubId = 1
+local objCared = -1;
+
+local YbMarket_nSelectTable = 2		--2 is item, 1 is pet, 3 is equip
+local YbMarket_nSelectSubType = 1 --×ÓÀà°´Å¥Ñ¡Ôñ£¬ ÒÀ´Î´Ó1µ½8
+local YbMarket_nSearch = 1         --ÅÅÐò·½Ê½
+
+local YbMarket_Page_Total = 0		-- ±¾´Î²éÑ¯×ÜÒ³Êý
+local YbMarket_Page_Cur	= 0			-- ±¾´Î²éÑ¯µÄÒ³Êý   Èç£º  1/10   Ò»¹²10Ò³£¬ µ±Ç°µÚÒ»Ò³£¬ ÏÂ´ÎÔò·¢ËÍÒ³ÃæÎª2µÄÇëÇó
+
+local YbMarket_Cur_Select = 0  		--µ±Ç°Ñ¡ÖÐµÄÉÌÆ·
+	
+local YbMarket_ctrlAllSubBtns = {}
+local YbMarket_ctrlItemSubBtns = {}
+local YbMarket_ctrlPetSubBtns = {}
+local YbMarket_ctrlItemTexts = {}
+local YbMarket_ctrlPetTexts = {}
+local YbMarket_ctrlEquipTexts = {}
+local YbMarket_ctrlItemActions = {}
+local YbMarket_ctrlPetActions = {}
+local YbMarket_ctrlEquipActions = {}
+
+local YbMarket_ctrlItemChecks = {}
+local YbMarket_ItemCount_Show = 0 		-- µ±Ç°ÏÔÊ¾µÄÎïÆ·Êý
+local YbMarket_ItemIndex_Show = {}		-- ÏÔÊ¾µÄÎïÆ·ÏÂ±ê
+local YbMarket_ItemCount_Select = 0 	-- µ±Ç°Ñ¡ÖÐµÄÎïÆ·Êý
+local YbMarket_ItemIndex_Select = {} 	-- Ñ¡ÖÐµÄÎïÆ·ÏÂ±ê
+
+local YbMarket_PetViewBtn = {}
+local YbMarket_CboSearchItem = {}
+
+local YbMarket_EquipTypeTrans = {}
+local YbMarket_ctrlItemFlash = {}
+local YbMarket_ctrlPetFlash = {}
+local YbMarket_ctrlEquipFlash = {}
+
+-----------------------------------------------------------------------
+-- OnGameEvent
+-----------------------------------------------------------------------
+
+function YbMarket_PreLoad()
+	this:RegisterEvent("UI_COMMAND");
+	this:RegisterEvent("UPDATE_YBMARKET")
+	this:RegisterEvent("YBMARKET_NEED_RESEARCH")
+	this:RegisterEvent("UPDATE_YUANBAO");
+	
+	this:RegisterEvent("HIDE_ON_SCENE_TRANSED",false);
+	this:RegisterEvent("YBMARKET_CLEAR_MULTIBUY");	
+	-- ´ò¿ªÔª±¦½»Ò×ÊÐ³¡
+end
+
+function YbMarket_OnLoad()
+
+	YbMarket_PetViewBtn = 
+	{
+		[1] = YbMarket_Pet1_btnDetail,
+		[2] = YbMarket_Pet2_btnDetail,
+		[3] = YbMarket_Pet3_btnDetail,
+		[4] = YbMarket_Pet4_btnDetail,
+		[5] = YbMarket_Pet5_btnDetail,
+		[6] = YbMarket_Pet6_btnDetail,
+		[7] = YbMarket_Pet7_btnDetail,
+		[8] = YbMarket_Pet8_btnDetail,
+		[9] = YbMarket_Pet9_btnDetail,
+		[10] = YbMarket_Pet10_btnDetail,
+	}
+	YbMarket_ctrlAllSubBtns =
+	{
+		[1] = YbMarket_btnSubType1,
+		[2] = YbMarket_btnSubType2,
+		[3] = YbMarket_btnSubType3,
+		[4] = YbMarket_btnSubType4,
+		[5] = YbMarket_btnSubType5,
+		[6] = YbMarket_btnSubType6,
+		[7] = YbMarket_btnSubType7,
+		[8] = YbMarket_btnSubType8,
+	}
+	
+	--realIdx¶ÔÓ¦·þÎñ¶ËµÄÃ¶¾ÙºÅ£¬¼ÓÕâ¸ö¶«Î÷ÊÇÎªÁË¼æÈÝÒÔÇ°´úÂë£¬ÏòºóÀ©Õ¹
+	YbMarket_ctrlItemSubBtns = 
+	{
+	    --[1] = { ctrl = YbMarket_btnSubType1, text = "#{YBSC_100111_83}", realIdx = 6, },  --ÊÖ¹¤×°±¸
+		[1] = { ctrl = YbMarket_btnSubType1, text = "#{YBSC_XML_13}", realIdx = 2, },  --×°±¸´òÔì
+		[2] = { ctrl = YbMarket_btnSubType2, text = "#{YBSC_XML_14}", realIdx = 3, },  --ÕäÊÞ´òÔì
+		[3] = { ctrl = YbMarket_btnSubType3, text = "#{YBSC_XML_15}", realIdx = 4, },  --Îä»ê´òÔì
+		[4] = { ctrl = YbMarket_btnSubType4, text = "#{YBSC_XML_16}", realIdx = 5, },  --ÆäËû
+	}	
+	
+	YbMarket_ctrlPetSubBtns = 
+	{
+		[1] = { ctrl = YbMarket_btnSubType1, text = "#{YBSC_XML_23}", realIdx = 2, }, --5¼¶¿ÉÐ¯´ø 
+		[2] = { ctrl = YbMarket_btnSubType2, text = "#{YBSC_XML_24}", realIdx = 3, }, --45¼¶¿ÉÐ¯´ø
+		[3] = { ctrl = YbMarket_btnSubType3, text = "#{YBSC_XML_25}", realIdx = 4, }, --55¼¶¿ÉÐ¯´ø
+		[4] = { ctrl = YbMarket_btnSubType4, text = "#{YBSC_XML_26}", realIdx = 5, }, --65¼¶¿ÉÐ¯´ø
+		[5] = { ctrl = YbMarket_btnSubType5, text = "#{YBSC_XML_27}", realIdx = 6, }, --75¼¶¿ÉÐ¯´ø
+		[6] = { ctrl = YbMarket_btnSubType6, text = "#{YBSC_XML_28}", realIdx = 7, }, --85¼¶¿ÉÐ¯´ø
+		[7] = { ctrl = YbMarket_btnSubType7, text = "#{YBSC_XML_29}", realIdx = 8, }, --95¼¶¿ÉÐ¯´ø
+	}
+	
+	YbMarket_ctrlItemTexts = 
+	{
+		[1]  = {YbMarket_Item1_Text_1,  YbMarket_Item1_Text_2,  YbMarket_Item1_Text_3,  YbMarket_Item1_Text_4,  YbMarket_Item1_Text_5, },
+		[2]  = {YbMarket_Item2_Text_1,  YbMarket_Item2_Text_2,  YbMarket_Item2_Text_3,  YbMarket_Item2_Text_4,  YbMarket_Item2_Text_5, },
+		[3]  = {YbMarket_Item3_Text_1,  YbMarket_Item3_Text_2,  YbMarket_Item3_Text_3,  YbMarket_Item3_Text_4,  YbMarket_Item3_Text_5, },
+		[4]  = {YbMarket_Item4_Text_1,  YbMarket_Item4_Text_2,  YbMarket_Item4_Text_3,  YbMarket_Item4_Text_4,  YbMarket_Item4_Text_5, },
+		[5]  = {YbMarket_Item5_Text_1,  YbMarket_Item5_Text_2,  YbMarket_Item5_Text_3,  YbMarket_Item5_Text_4,  YbMarket_Item5_Text_5, },
+		[6]  = {YbMarket_Item6_Text_1,  YbMarket_Item6_Text_2,  YbMarket_Item6_Text_3,  YbMarket_Item6_Text_4,  YbMarket_Item6_Text_5, },
+		[7]  = {YbMarket_Item7_Text_1,  YbMarket_Item7_Text_2,  YbMarket_Item7_Text_3,  YbMarket_Item7_Text_4,  YbMarket_Item7_Text_5, },
+		[8]  = {YbMarket_Item8_Text_1,  YbMarket_Item8_Text_2,  YbMarket_Item8_Text_3,  YbMarket_Item8_Text_4,  YbMarket_Item8_Text_5, },
+		[9]  = {YbMarket_Item9_Text_1,  YbMarket_Item9_Text_2,  YbMarket_Item9_Text_3,  YbMarket_Item9_Text_4,  YbMarket_Item9_Text_5, },
+		[10] = {YbMarket_Item10_Text_1, YbMarket_Item10_Text_2, YbMarket_Item10_Text_3, YbMarket_Item10_Text_4, YbMarket_Item10_Text_5,},
+	}
+	
+	YbMarket_ctrlPetTexts = 
+	{
+		[1]  = {YbMarket_Pet1_Text_1,   YbMarket_Pet1_Text_2,   YbMarket_Pet1_Text_3, },
+		[2]  = {YbMarket_Pet2_Text_1,   YbMarket_Pet2_Text_2,   YbMarket_Pet2_Text_3, },
+		[3]  = {YbMarket_Pet3_Text_1,   YbMarket_Pet3_Text_2,   YbMarket_Pet3_Text_3, },
+		[4]  = {YbMarket_Pet4_Text_1,   YbMarket_Pet4_Text_2,   YbMarket_Pet4_Text_3, },
+		[5]  = {YbMarket_Pet5_Text_1,   YbMarket_Pet5_Text_2,   YbMarket_Pet5_Text_3, },
+		[6]  = {YbMarket_Pet6_Text_1,   YbMarket_Pet6_Text_2,   YbMarket_Pet6_Text_3, },
+		[7]  = {YbMarket_Pet7_Text_1,   YbMarket_Pet7_Text_2,   YbMarket_Pet7_Text_3, },
+		[8]  = {YbMarket_Pet8_Text_1,   YbMarket_Pet8_Text_2,   YbMarket_Pet8_Text_3, },
+		[9]  = {YbMarket_Pet9_Text_1,   YbMarket_Pet9_Text_2,   YbMarket_Pet9_Text_3, },
+		[10] = {YbMarket_Pet10_Text_1,  YbMarket_Pet10_Text_2,  YbMarket_Pet10_Text_3,},
+	}
+	
+	YbMarket_ctrlEquipTexts = 
+	{
+		[1]  = {YbMarket_Equip1_Text_1,  YbMarket_Equip1_Text_2,  YbMarket_Equip1_Text_3, },
+		[2]  = {YbMarket_Equip2_Text_1,  YbMarket_Equip2_Text_2,  YbMarket_Equip2_Text_3, },
+		[3]  = {YbMarket_Equip3_Text_1,  YbMarket_Equip3_Text_2,  YbMarket_Equip3_Text_3, },
+		[4]  = {YbMarket_Equip4_Text_1,  YbMarket_Equip4_Text_2,  YbMarket_Equip4_Text_3, },
+		[5]  = {YbMarket_Equip5_Text_1,  YbMarket_Equip5_Text_2,  YbMarket_Equip5_Text_3, },
+		[6]  = {YbMarket_Equip6_Text_1,  YbMarket_Equip6_Text_2,  YbMarket_Equip6_Text_3, },
+		[7]  = {YbMarket_Equip7_Text_1,  YbMarket_Equip7_Text_2,  YbMarket_Equip7_Text_3, },
+		[8]  = {YbMarket_Equip8_Text_1,  YbMarket_Equip8_Text_2,  YbMarket_Equip8_Text_3, },
+		[9]  = {YbMarket_Equip9_Text_1,  YbMarket_Equip9_Text_2,  YbMarket_Equip9_Text_3, },
+		[10] = {YbMarket_Equip10_Text_1, YbMarket_Equip10_Text_2, YbMarket_Equip10_Text_3,},
+	}
+	
+	YbMarket_ctrlItemActions = 
+	{
+		YbMarket_Item1, YbMarket_Item2, YbMarket_Item3, YbMarket_Item4, YbMarket_Item5,
+		YbMarket_Item6, YbMarket_Item7, YbMarket_Item8, YbMarket_Item9, YbMarket_Item10,
+	}
+	
+	YbMarket_ctrlItemChecks = 
+	{
+		YbMarket_Item1_DX, YbMarket_Item2_DX, YbMarket_Item3_DX, YbMarket_Item4_DX, YbMarket_Item5_DX,
+		YbMarket_Item6_DX, YbMarket_Item7_DX, YbMarket_Item8_DX, YbMarket_Item9_DX, YbMarket_Item10_DX,
+	}	
+	
+	YbMarket_ctrlPetActions =
+	{
+		YbMarket_Pet1, YbMarket_Pet2, YbMarket_Pet3, YbMarket_Pet4, YbMarket_Pet5,
+		YbMarket_Pet6, YbMarket_Pet7, YbMarket_Pet8, YbMarket_Pet9, YbMarket_Pet10,
+	}
+	
+	YbMarket_ctrlEquipActions = 
+	{
+		YbMarket_Equip1, YbMarket_Equip2, YbMarket_Equip3, YbMarket_Equip4, YbMarket_Equip5,
+		YbMarket_Equip6, YbMarket_Equip7, YbMarket_Equip8, YbMarket_Equip9, YbMarket_Equip10,
+	}
+	
+	YbMarket_ctrlItemFlash = 
+	{
+		YbMarket_Item1_Flash, YbMarket_Item2_Flash, YbMarket_Item3_Flash, YbMarket_Item4_Flash, YbMarket_Item5_Flash,
+		YbMarket_Item6_Flash, YbMarket_Item7_Flash, YbMarket_Item8_Flash, YbMarket_Item9_Flash, YbMarket_Item10_Flash,
+	}
+	
+	YbMarket_ctrlPetFlash = 
+	{
+		YbMarket_Pet1_Flash, YbMarket_Pet2_Flash, YbMarket_Pet3_Flash, YbMarket_Pet4_Flash, YbMarket_Pet5_Flash,
+		YbMarket_Pet6_Flash, YbMarket_Pet7_Flash, YbMarket_Pet8_Flash, YbMarket_Pet9_Flash, YbMarket_Pet10_Flash,
+	}
+	
+	YbMarket_ctrlEquipFlash = 
+	{
+		YbMarket_Equip1_Flash, YbMarket_Equip2_Flash, YbMarket_Equip3_Flash, YbMarket_Equip4_Flash, YbMarket_Equip5_Flash,
+		YbMarket_Equip6_Flash, YbMarket_Equip7_Flash, YbMarket_Equip8_Flash, YbMarket_Equip9_Flash, YbMarket_Equip10_Flash,
+	}
+	
+	YbMarket_CboSearchItem = 
+	{
+		[1] = "#{YBSC_100111_69}",		--°´µ¥¼Û´ÓµÍÖÁ¸ßÅÅÁÐ
+		[2] = "#{YBSC_100111_68}",		--°´µ¥¼Û´Ó¸ßÖÁµÍÅÅÁÐ
+		[3] = "#{YBSC_100111_70}",		--°´ÉÌÆ·Ãû³Æ½µÐòÅÅÁÐ
+		[4] = "#{YBSC_100111_71}",		--°´ÉÌÆ·Ãû³ÆÉýÐòÅÅÁÐ
+		[5] = "#{YBSC_XML_111}",		--°´×°±¸ÐÇ¼¶½µÐòÅÅÁÐ
+		[6] = "#{YBSC_XML_112}",		--°´×°±¸ÐÇ¼¶ÉýÐòÅÅÁÐ
+	}
+	
+	--°´ÎÄµµÀïµÄË³Ðò£¬×¢ÒâÐèÒªÓëHUMAN_EQUIP¶ÔÓ¦ÆðÀ´
+	YbMarket_EquipTypeTrans = 
+	{
+		[1] = 1, [2] = 3, [3] = 17, [4] = 16, [5] = 5,
+		[6] = 7, [7] = 6, [8] = 8, [9] = 14, [10] = 2,
+		[11] = 4, [12] = 9, [13] = 21,
+	}
+	
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_86}", 1)	--È«²¿
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_87}", 2)	--Ã±×Ó
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_88}", 3)	--»¤¼ç
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_89}", 4)	--»¤Íó
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_90}", 5)	--ÊÖÌ×
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_91}", 6)	--Ñü´ø
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_92}", 7)	--Ð¬×Ó
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_93}", 8)	--½äÖ¸
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_94}", 9)	--»¤·û
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_95}", 10)	--ÎäÆ÷
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_96}", 11)	--ÒÂ·þ
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_97}", 12)	--ÏîÁ´
+	YbMarket_EquipType1:AddTextItem("#{YBSC_XML_98}", 13)	--ÁúÎÆ
+	
+	YbMarket_EquipType2:AddTextItem("#{YBSC_XML_86}", 1)	--È«²¿
+	YbMarket_EquipType2:AddTextItem("#{YBSC_XML_99}", 2)	--1¼¶~9¼¶
+	YbMarket_EquipType2:AddTextItem("#{YBSC_XML_114}", 3)	--10¼¶~19¼¶
+	YbMarket_EquipType2:AddTextItem("#{YBSC_XML_115}", 4)	--20¼¶~29¼¶
+	YbMarket_EquipType2:AddTextItem("#{YBSC_XML_116}", 5)	--30¼¶~39¼¶
+	YbMarket_EquipType2:AddTextItem("#{YBSC_XML_117}", 6)	--40¼¶~49¼¶
+	YbMarket_EquipType2:AddTextItem("#{YBSC_XML_118}", 7)	--50¼¶~59¼¶
+	YbMarket_EquipType2:AddTextItem("#{YBSC_XML_119}", 8)	--60¼¶~69¼¶
+	YbMarket_EquipType2:AddTextItem("#{YBSC_XML_100}", 9)	--70¼¶~79¼¶
+	YbMarket_EquipType2:AddTextItem("#{YBSC_XML_101}", 10)	--80¼¶~89¼¶
+	YbMarket_EquipType2:AddTextItem("#{YBSC_XML_102}", 11)	--90¼¶~100¼¶
+	
+	YbMarket_EquipType3:AddTextItem("#{YBSC_XML_86}", 1)	--È«²¿
+	YbMarket_EquipType3:AddTextItem("#{YBSC_XML_113}", 2)	--Î´¼ø¶¨
+	YbMarket_EquipType3:AddTextItem("#{YBSC_XML_103}", 3)	--1ÐÇÒÔÉÏ
+	YbMarket_EquipType3:AddTextItem("#{YBSC_XML_104}", 4)	--2ÐÇÒÔÉÏ
+	YbMarket_EquipType3:AddTextItem("#{YBSC_XML_105}", 5)	--3ÐÇÒÔÉÏ
+	YbMarket_EquipType3:AddTextItem("#{YBSC_XML_106}", 6)	--4ÐÇÒÔÉÏ
+	YbMarket_EquipType3:AddTextItem("#{YBSC_XML_107}", 7)	--5ÐÇÒÔÉÏ
+	YbMarket_EquipType3:AddTextItem("#{YBSC_XML_108}", 8)	--6ÐÇÒÔÉÏ
+	YbMarket_EquipType3:AddTextItem("#{YBSC_XML_109}", 9)	--7ÐÇÒÔÉÏ
+	YbMarket_EquipType3:AddTextItem("#{YBSC_XML_110}", 10)	--8ÐÇÒÔÉÏ
+	YbMarket_EquipType3:AddTextItem("#{YBSC_XML_120}", 11)	--9ÐÇ
+	
+	--YbMarket_btnWeb:SetToolTip("#{YBSC_XML_81}")
+	YbMarket_btnUsage:SetToolTip("#{YBSC_XML_80}")
+end
+
+function YbMarket_OnEvent(event)
+	if ( event == "HIDE_ON_SCENE_TRANSED" ) then
+		this:Hide()
+	end
+	
+	if event == "UI_COMMAND" and tonumber(arg0) == YbMarket_UICommand_Id then
+		if this:IsVisible() == true then --·ÀÖ¹ÖØÈë?
+			return
+		end
+		
+		if Get_XParam_INT_Count() ~= 2 then
+			return		
+		end
+		
+		if Get_XParam_INT(1) ~= 1 then
+			return
+		end		
+		
+		local obj_Server_id = Get_XParam_INT(0)
+		local obj_id = DataPool : GetNPCIDByServerID(obj_Server_id);
+		this:CareObject(obj_id, 1);
+		
+		_YbMarket_InitData()
+		YbMarket_lblOwnerYBCount:SetText (tostring(Player:GetData("YUANBAO")))
+		if (IsWindowShow("YuanbaoShop")) then
+			CloseWindow("YuanbaoShop", true);
+		end
+		this:Show()
+		return
+	elseif event == "UPDATE_YBMARKET" then
+		if this:IsVisible() == true then
+			YbMarket_Update(tonumber(arg0) , tonumber(arg1))
+		end
+		return
+	elseif event == "YBMARKET_NEED_RESEARCH" and this:IsVisible() then
+		
+		local isCanDo = Auction:IsYBMarketCanSwitchPage()
+		if isCanDo == 0 then
+			PushDebugMessage("#{YBSC_100111_40}")
+			return
+		end
+		
+		local strKey = YbMarket_txtSearchItemName:GetText()
+		if YbMarket_nSelectTable == 2 then
+			_YbMarket_ClearItemList()
+			_YbMarket_ChangeToItemList( 0 )
+			if YbMarket_Page_Cur > 0 then
+				Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , tostring(strKey) , YbMarket_Page_Cur)
+			else
+				Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , tostring(strKey) , 1)
+			end
+		elseif YbMarket_nSelectTable == 1 then
+			_YbMarket_ClearPetList()
+			_YbMarket_ChangeToPetList( 0 )
+			if YbMarket_Page_Cur > 0 then
+				Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , tostring(strKey) , YbMarket_Page_Cur)
+			else
+				Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , tostring(strKey) , 1)
+			end
+		elseif YbMarket_nSelectTable == 3 then
+			_YbMarket_ClearEquipList()
+			_YbMarket_ChangeToEquipList( 0 )
+			if YbMarket_Page_Cur > 0 then
+				Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , tostring(strKey) , YbMarket_Page_Cur)
+			else
+				Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , tostring(strKey) , 1)
+			end
+		end
+		
+	elseif event == "UPDATE_YUANBAO" and this:IsVisible() then
+		YbMarket_lblOwnerYBCount:SetText (tostring(Player:GetData("YUANBAO")))
+	elseif event == "YBMARKET_CLEAR_MULTIBUY" then
+		if this:IsVisible() and YbMarket_nSelectTable == 2 then
+			YbMarket_ItemCheckClear()
+		end		
+	end
+	
+end
+
+-----------------------------------------------------------------------
+-- on events
+-----------------------------------------------------------------------
+function YbMarket_OnHidden()
+	YbMarket_txtSearchItemName:SetText("")
+	Auction:CloseUpItemWindow()
+	Auction:CloseUpPetWindow()
+	
+	if(IsWindowShow("YbMarketUpItem")) then
+		CloseWindow("YbMarketUpItem", true);
+	end
+	
+	if (IsWindowShow("YbMarketUpPet")) then
+		CloseWindow("YbMarketUpPet", true);
+	end
+	
+	if(IsWindowShow("YbMarketSale")) then
+		CloseWindow("YbMarketSale", true);
+	end
+	
+	PushEvent("CLOSE_CONFIRM_MULTIBUY", "YbMarket_Frame")
+
+end
+
+-----------------------------------------------------------------------
+-- table
+-----------------------------------------------------------------------
+function YbMarket_Update(curPage , totalPage)
+	YbMarket_Cur_Select = 0
+	
+	if YbMarket_nSelectTable == 3 then
+		YbMarket_DX_Text:Hide()
+		YbMarket_DX:Hide()
+		for i = 1 ,10 do 
+			local theAction = EnumAction( i - 1 , "ybmarket_cur_page")
+			if theAction:GetID() ~= 0 then
+				local pName , pSeller ,pCount ,pYB = Auction:GetItemAuctionInfo( i - 1 )
+				if pName ~= nil and pSeller ~= nil and pCount ~= nil and pYB ~= nil and pCount > 0 then
+					_YbMarket_InsertEquipList(i, pName, pSeller, pCount, pYB)
+					YbMarket_ctrlEquipActions[i]:SetActionItem(theAction:GetID())
+				end
+			end
+		end
+	end
+	
+	if YbMarket_nSelectTable == 2 then
+		YbMarket_DX_Text:Show()
+		YbMarket_DX:Show()
+		YbMarket_DX:SetCheck(0)
+		YbMarket_ItemCount_Select = 0
+		for i = 1,10 do
+			YbMarket_ItemIndex_Select[i] = 0
+		end		
+		for i = 1 ,10 do 
+			local theAction = EnumAction( i - 1 , "ybmarket_cur_page")
+			if theAction:GetID() ~= 0 then
+				local pName , pSeller ,pCount ,pYB = Auction:GetItemAuctionInfo( i - 1 )
+				if pName ~= nil and pSeller ~= nil and pCount ~= nil and pYB ~= nil and pCount > 0 then
+					_YbMarket_InsertItemList(i, pName, pSeller, pCount, pYB)
+					YbMarket_ctrlItemActions[i]:SetActionItem(theAction:GetID())
+					YbMarket_ItemIndex_Show[i] = 1
+					YbMarket_ItemCount_Show = YbMarket_ItemCount_Show + 1
+				end
+			end
+		end
+	end
+	
+	if YbMarket_nSelectTable == 1 then
+		YbMarket_DX_Text:Hide()
+		YbMarket_DX:Hide()
+		for i = 1 ,10 do 
+			local pName , pSeller ,pYB = Auction:GetPetAuctionInfo( i - 1 )
+			if pName ~= nil then
+				local strHead = Auction:GetPetPortraitByIndex(i - 1 , 0)
+				local nEra = Auction:GetPetEraCount(i - 1 , 0)
+				if nEra == 1 then
+					pName = "Ð¶i thÑ 2 "..pName
+				end
+				_YbMarket_InsertPetList(i, pName, pSeller, pYB , strHead)
+			end
+		end
+	end
+	
+	YbMarket_lblSplitPage:SetText(tostring(curPage).."/"..tostring(totalPage) )
+	
+	if curPage <= 1 then
+		YbMarket_btnUpPage:Disable();
+	else
+		YbMarket_btnUpPage:Enable();
+	end
+	
+	if curPage >= totalPage then
+		YbMarket_btnDownPage:Disable()
+	else
+		YbMarket_btnDownPage:Enable()
+	end
+	
+	if totalPage <= 1 then
+		YbMarket_btnGotoPage:Disable()
+	else
+		YbMarket_btnGotoPage:Enable()
+	end
+	YbMarket_Page_Total = totalPage
+	YbMarket_Page_Cur	= curPage
+	
+end
+
+-- ÇÐ»»ÎïÆ·ºÍÕäÊÞ£¬ 0ÎïÆ·£¬ 1ÕäÊÞ
+function OnYbMarket_ChangeTabIndex(index)
+	if index == YbMarket_nSelectTable then
+		return
+	end
+	
+	local isCanDo = Auction:IsYBMarketCanSwitchPage()
+	if isCanDo == 0 then
+		if YbMarket_nSelectTable == 1 then
+			YbMarket_tblPetMarket:SetCheck(1)
+			YbMarket_tblItemMarket:SetCheck(0)
+			YbMarket_tblEquipMarket:SetCheck(0)
+		elseif YbMarket_nSelectTable == 2 then
+			YbMarket_tblPetMarket:SetCheck(0)
+			YbMarket_tblItemMarket:SetCheck(1)
+			YbMarket_tblEquipMarket:SetCheck(0)
+		elseif YbMarket_nSelectTable == 3 then
+			YbMarket_tblPetMarket:SetCheck(0)
+			YbMarket_tblItemMarket:SetCheck(0)
+			YbMarket_tblEquipMarket:SetCheck(1)
+		end
+		PushDebugMessage("#{YBSC_100111_40}")
+		return
+	end
+	
+	YbMarket_nSelectTable = index
+	if index == 2 then
+		YbMarket_nSelectSubType = 1
+		_YbMarket_ClearItemList()
+		_YbMarket_ChangeToItemList( 1 )
+	elseif index == 1 then
+		YbMarket_nSelectSubType = 1
+		_YbMarket_ClearPetList()
+		_YbMarket_ChangeToPetList( 1 )
+	else
+		YbMarket_nSelectSubType = 10101	--×éºÏ×Ö¶Î£º×°±¸²¿Î»Ñ¡Ïî*10000+×°±¸µÈ¼¶Ñ¡Ïî*100+×°±¸ÐÇ¼¶Ñ¡Ïî
+		_YbMarket_ClearEquipList()
+		_YbMarket_ChangeToEquipList( 1 )
+	end
+	
+	YbMarket_txtSearchItemName:SetText("")
+	--__TestOutPutMsg(YbMarket_nSelectTable , YbMarket_nSelectSubType,nIndex , tostring(strKey) , 1)
+	Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , "" , 1)
+end
+
+-----------------------------------------------------------------------
+--btn clicked
+-----------------------------------------------------------------------
+-- title
+
+function OnYbMarket_CloseClicked()
+	this:Hide()
+end
+
+
+-- ËÑË÷ÉÌÆ·
+function OnYbMarket_btnSearchClicked()
+	local isCanDo = Auction:IsYBMarketCanSwitchPage()
+	if isCanDo == 0 then
+		PushDebugMessage("#{YBSC_100111_40}")
+		return
+	end
+	_YbMarket_ClearItemList()
+	_YbMarket_ClearPetList()
+	_YbMarket_ClearEquipList()
+
+	local strKey = YbMarket_txtSearchItemName:GetText()
+	Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , strKey , 1)
+	--__TestOutPutMsg(YbMarket_nSelectTable , YbMarket_nSelectSubType,nIndex , strKey , 1)
+end
+
+-- ×ó±ßÁÐ±íÖÐµÄ·ÖÀà°´Å¥µã»÷ÊÂ¼þ£¬ °´Ë³ÐòÀ´£¬1£¬2£¬3£¬4£¬5£¬6£¬7£¬8...
+function OnYbMarket_btnSubTypeClicked(index)
+    local realIdx = 0
+    if YbMarket_nSelectTable == 2 then
+        realIdx = YbMarket_ctrlItemSubBtns[index].realIdx
+    elseif YbMarket_nSelectTable == 1 then
+        realIdx = YbMarket_ctrlPetSubBtns[index].realIdx
+	else
+		return
+    end
+	if realIdx == YbMarket_nSelectSubType then
+		return
+	end
+	local isCanDo = Auction:IsYBMarketCanSwitchPage()
+	if isCanDo == 0 then
+		if YbMarket_nSelectSubType > 1 and YbMarket_nSelectSubType < 10 then
+			YbMarket_ctrlAllSubBtns[YbMarket_nSelectSubType - 1]:SetCheck(1)
+		end
+		PushDebugMessage("#{YBSC_100111_40}")
+		return
+	end
+	YbMarket_nSelectSubType = realIdx
+	_YbMarket_ClearItemList()
+	_YbMarket_ClearPetList()
+	_YbMarket_ClearEquipList()
+
+	YbMarket_txtSearchItemName:SetText("")
+	Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , "" , 1)
+	--__TestOutPutMsg(YbMarket_nSelectTable , YbMarket_nSelectSubType,nIndex , strKey , 1)
+end
+
+-- ÉÏ¼ÜÕäÊÞ
+function OnYbMarket_btnUpPetClieked()
+	if IsWindowShow("YbMarketUpPet") then
+		Auction:CloseUpPetWindow()
+	else
+		Auction:OpenUpPetWindow()
+	end
+end
+
+-- ÉÏ¼ÜÎïÆ·
+function OnYbMarket_btnUpItemClicked()
+	if IsWindowShow("YbMarketUpItem") then
+		Auction:CloseUpItemWindow()
+	else
+		Auction:OpenUpItemWindow()
+	end
+end
+
+--ÎÒ³öÊÛµÄ
+function YbMarket_OnSale_Clicked()
+	if IsWindowShow("YbMarketSale") then
+		Auction:CloseOnSaleWindow()
+	else
+		
+		local isCanDo = Auction:IsYBMarketCanSwitchPage()
+		if isCanDo == 0 then
+			PushDebugMessage("#{YBSC_100111_40}")
+			return
+		end
+		
+		Auction:OpenOnSaleWindow()
+	end
+end		
+
+
+-- ÎïÆ·ÁÐ±íÖÐ£¬ actionµã»÷,  ´Ó1¿ªÊ¼Ë÷Òý£¬ µ½10
+function OnYbMarket_ActionItemClicked(index)
+	for i = 1 , 10 do
+		YbMarket_ctrlItemActions[i]:SetPushed(0)
+	end
+	YbMarket_ctrlItemActions[index]:SetPushed(1)
+	
+	YbMarket_Cur_Select = index
+end
+
+-- ÕäÊÞÁÐ±íÖÐ£¬ actionµã»÷£¬ ´Ó1¿ªÊ¼Ë÷Òý£¬ µ½10
+function OnYbMarket_ActionPetClicked(index)
+	for i = 1 , 10 do
+		YbMarket_ctrlPetActions[i]:SetPushed(0)
+	end
+	YbMarket_ctrlPetActions[index]:SetPushed(1)
+	
+	YbMarket_Cur_Select = index
+end
+
+
+-- ÕäÊÞÁÐ±íÖÐ£¬ ²é¿´°´Å¥£¬ ´Ó1¿ªÊ¼Ë÷Òý£¬ µ½10
+function OnYbMarket_btnDetailClicked(index)
+	if index > 0 and index <= 10 then
+		Auction:ShowYBMarketCurPage_PetInfo(index - 1)
+		--for i = 1 , 10 do
+		--	YbMarket_ctrlPetActions[i]:SetPushed(0)
+		--end
+		--YbMarket_ctrlPetActions[index]:SetPushed(1)
+		--YbMarket_Cur_Select = index
+		
+		OnYbMarket_AllBKClicked(index)
+	end
+end
+
+--Ñ¡ÖÐÉÌÆ·
+function OnYbMarket_AllBKClicked(index)
+	--²»ÔÊÐíÑ¡ÖÐ¿ÕµÄ
+	if YbMarket_nSelectTable == 1 then
+		local pName, pSeller, pYB = Auction:GetPetAuctionInfo(index - 1)
+		if pSeller == nil or pYB == nil then
+			return
+		end
+	else
+		local pName, pSeller, pCount, pYB = Auction:GetItemAuctionInfo(index - 1)
+		if pSeller == nil or pCount == nil or pYB == nil then
+			return
+		end
+	end
+	
+	if YbMarket_nSelectTable == 2 then--ÎïÆ·ÌØÐ´£¬ºóÐø´úÂë²»Ö´ÐÐ
+		YbMarket_ItemCheck(index)	
+		return
+	end
+	
+	if YbMarket_Cur_Select > 0 and YbMarket_Cur_Select <= 10 then
+		YbMarket_ctrlItemFlash[YbMarket_Cur_Select]:Hide()
+		YbMarket_ctrlPetFlash[YbMarket_Cur_Select]:Hide()
+		YbMarket_ctrlEquipFlash[YbMarket_Cur_Select]:Hide()
+	end
+	
+	YbMarket_Cur_Select = index
+	
+	if YbMarket_nSelectTable == 2 then
+		YbMarket_ctrlItemFlash[index]:Show()
+	elseif YbMarket_nSelectTable == 1 then
+		YbMarket_ctrlPetFlash[index]:Show()
+	else
+		YbMarket_ctrlEquipFlash[index]:Show()
+	end
+end
+
+-- ×ªµ½
+function OnYbMarket_btnGotoPageClicked()
+	local isCanDo = Auction:IsYBMarketCanSwitchPage()
+	if isCanDo == 0 then
+		PushDebugMessage("#{YBSC_100111_40}")
+		return
+	end
+	
+	_YbMarket_ClearItemList()
+	_YbMarket_ClearPetList()
+	_YbMarket_ClearEquipList()
+
+	local strKey = YbMarket_txtSearchItemName:GetText()
+	local pageNum = YbMarket_txtPage:GetText()
+	if pageNum == nil or pageNum == "" then
+		pageNum = 1
+	end
+	Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , strKey , tonumber(pageNum))
+	--__TestOutPutMsg(YbMarket_nSelectTable , YbMarket_nSelectSubType,nIndex , strKey , tonumber(pageNum))
+end
+
+-- ÉÏÒ»Ò³
+function OnYbMarket_btnUpPageClicked()
+	local isCanDo = Auction:IsYBMarketCanSwitchPage()
+	if isCanDo == 0 then
+		PushDebugMessage("#{YBSC_100111_40}")
+		return
+	end
+	
+	if YbMarket_Page_Cur > 1 then
+		_YbMarket_ClearItemList()
+		_YbMarket_ClearPetList()
+		_YbMarket_ClearEquipList()
+
+		local strKey = YbMarket_txtSearchItemName:GetText()
+		Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , strKey , YbMarket_Page_Cur - 1)
+		--__TestOutPutMsg(YbMarket_nSelectTable , YbMarket_nSelectSubType,nIndex , strKey , YbMarket_Page_Cur - 1)
+	end
+end
+
+-- ÏÂÒ»Ò³
+function OnYbMarket_btnDownPageClicked()
+	local isCanDo = Auction:IsYBMarketCanSwitchPage()
+	if isCanDo == 0 then
+		PushDebugMessage("#{YBSC_100111_40}")
+		return
+	end
+	if YbMarket_Page_Cur < YbMarket_Page_Total then
+		_YbMarket_ClearItemList()
+		_YbMarket_ClearPetList()
+		_YbMarket_ClearEquipList()
+
+		local strKey = YbMarket_txtSearchItemName:GetText()
+		Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , strKey , YbMarket_Page_Cur + 1)
+		--__TestOutPutMsg(YbMarket_nSelectTable , YbMarket_nSelectSubType,nIndex , strKey , YbMarket_Page_Cur + 1)
+	end
+end
+
+-- ¹ºÂò
+function OnYbMarket_btnBuyClicked()
+	--°²È«Ê±¼ä
+	if tonumber(DataPool:GetLeftProtectTime()) > 0 then
+		PushDebugMessage("#{OR_PILFER_LOCK_FLAG}")
+		return
+	end
+
+	if YbMarket_nSelectTable == 2 then--ÎïÆ·ÌØÐ´£¬ºóÐø´úÂë²»Ö´ÐÐ
+		--ÎïÆ·Ñ¡ÖÐ
+		if YbMarket_ItemCount_Select <= 0 then
+			PushDebugMessage("#{SHPLGM_150428_05}")--ÇëÑ¡ÔñÄúÒª¹ºÂòµÄÎïÆ·
+			return
+		end		
+		--°²È«Ê±¼ä
+		if ( tonumber( DataPool:GetLeftProtectTime() ) > 0 ) then
+			PushDebugMessage( "#{SHPLGM_150428_06}" )
+			return
+		end
+		--ÃÜ±£ÑéÖ¤
+		if ( CheckPhoneMibaoAndMinorPasswordForCYJ() ~= 1 ) then
+			return
+		end
+		--¸öÊýÅÐ¶Ï
+		if YbMarket_ItemCount_Select > 10 then
+			PushDebugMessage("#{SHPLGM_150428_11}")--ÎÞ·¨¹ºÂò£¬Ã¿´Î×î¶àÖ»ÄÜ¹ºÂò10ÏîÎïÆ·
+			return
+		end	
+		--Ö»¹ºÂòÒ»¼þÎïÆ·
+		--if YbMarket_ItemCount_Select == 1 then
+			--local curSelect = 0
+			--for i=1,10 do
+				--if YbMarket_ItemIndex_Select[i] == 1 then
+					--curSelect = i
+					--break
+				--end
+			--end
+			--if curSelect <= 0 or curSelect > 10 then
+				--YbMarket_ItemCount_Select = 0
+				--YbMarket_ItemIndex_Select[curSelect] = 0
+				--PushDebugMessage("#{YBSC_100111_33}")
+				--return
+			--end
+			--local pName , pSeller ,pCount ,pYB = Auction:GetItemAuctionInfo( curSelect - 1 )
+			--local myYB = Player:GetData("YUANBAO")
+			--if myYB < tonumber( pYB ) then
+				--PushDebugMessage("#{YBSC_100111_17}")
+				--return
+			--end
+			--Auction:PacketSend_Buy(YbMarket_nSelectTable , curSelect - 1 , 0)
+			--return
+		--end	
+		--¹ºÂò¶à¼þÎïÆ·
+		for i=1,10 do
+			Auction:SetPageItemSelect(i-1, YbMarket_ItemIndex_Select[i])
+		end
+		Auction:PacketSend_MultiBuy(0)
+		return
+	end
+		
+	if YbMarket_Cur_Select > 0 and YbMarket_Cur_Select <= 10 then
+		local myYB = Player:GetData("YUANBAO");
+		if YbMarket_nSelectTable == 1 then
+			local pName , pSeller ,pYB = Auction:GetPetAuctionInfo( YbMarket_Cur_Select - 1 )
+			if myYB < tonumber(pYB)  then
+				PushDebugMessage("#{YBSC_100111_17}")
+				return
+			end
+			Auction:PacketSend_Buy(YbMarket_nSelectTable , YbMarket_Cur_Select - 1 , 0)	
+		elseif YbMarket_nSelectTable == 2 or YbMarket_nSelectTable == 3 then
+			local pName , pSeller ,pCount ,pYB = Auction:GetItemAuctionInfo( YbMarket_Cur_Select - 1 )
+			if myYB < tonumber( pYB ) then
+				PushDebugMessage("#{YBSC_100111_17}")
+				return
+			end
+			Auction:PacketSend_Buy(YbMarket_nSelectTable , YbMarket_Cur_Select - 1 , 0)
+		end
+	else
+		PushDebugMessage("#{YBSC_100111_33}")
+	end
+end
+
+-- ¿ìËÙ³äÖµ
+function OnYbMarket_btnWebClicked()
+	GameProduceLogin:OpenURL("https://pay.gate.vn/Business/GateCard/")
+end
+
+-- ÊÐ³¡Ê¹ÓÃËµÃ÷
+function OnYbMarket_btnUsageClicked()
+	OpenYBShopReference("#{YBSC_100111_39}")
+end
+
+
+-----------------------------------------------------------------------
+--private function
+-----------------------------------------------------------------------
+
+
+function _YbMarket_InitData()
+	_YbMarket_ChangeToItemList( 1 )
+	_YbMarket_ClearItemList()
+	
+	YbMarket_tblItemMarket:SetCheck(1)
+	YbMarket_tblPetMarket:SetCheck(0)
+	YbMarket_tblEquipMarket:SetCheck(0)
+	YbMarket_nSelectTable = 2
+	YbMarket_nSelectSubType = 1
+	YbMarket_nSearch = 1
+	
+	YbMarket_CboSearchMode:SetCurrentSelect(0)
+	
+	YbMarket_btnUpPage:Disable();
+	YbMarket_btnDownPage:Disable()
+	YbMarket_btnGotoPage:Disable()
+	
+	YbMarket_txtSearchItemName:SetText("")
+	Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType , YbMarket_nSearch , "" , 1)
+end
+
+function _YbMarket_HideAndInitAllSubButton()
+	local i
+	for i = 1, table.getn(YbMarket_ctrlAllSubBtns) do
+		YbMarket_ctrlAllSubBtns[i] : Hide()
+		YbMarket_ctrlAllSubBtns[i] : SetCheck(0)
+	end
+	YbMarket_Btn_Frame:Hide()
+	YbMarket_Btn_Frame2:Hide()
+	
+	for i = 1, table.getn(YbMarket_ctrlItemFlash) do
+		YbMarket_ctrlItemFlash[i]:Hide()
+	end
+	for i = 1, table.getn(YbMarket_ctrlPetFlash) do
+		YbMarket_ctrlPetFlash[i]:Hide()
+	end
+	for i = 1, table.getn(YbMarket_ctrlEquipFlash) do
+		YbMarket_ctrlEquipFlash[i]:Hide()
+	end
+end
+
+function _YbMarket_ShowItemSubButton( isNeedResetSortMode )
+	local i
+	for i=1, table.getn(YbMarket_ctrlItemSubBtns) do
+			YbMarket_ctrlItemSubBtns[i].ctrl : SetText( YbMarket_ctrlItemSubBtns[i].text );
+			YbMarket_ctrlItemSubBtns[i].ctrl : Show();
+	end
+	YbMarket_Btn_Frame:Show()
+	
+    if isNeedResetSortMode == 0 then
+        return
+    end
+
+	--¸üÐÂÅÅÐò·½Ê½
+	YbMarket_CboSearchMode:ResetList()
+	for i = 1, table.getn(YbMarket_CboSearchItem)-2 do
+		YbMarket_CboSearchMode:AddTextItem(YbMarket_CboSearchItem[i], i)
+	end
+	YbMarket_nSearch = 1
+	YbMarket_CboSearchMode:SetCurrentSelect(0)
+end
+
+function _YbMarket_ShowPetSubButton( isNeedResetSortMode )
+	local i
+	for i=1, table.getn(YbMarket_ctrlPetSubBtns) do
+			YbMarket_ctrlPetSubBtns[i].ctrl : SetText( YbMarket_ctrlPetSubBtns[i].text );
+			YbMarket_ctrlPetSubBtns[i].ctrl : Show();
+	end
+	YbMarket_Btn_Frame:Show()
+	
+    if isNeedResetSortMode == 0 then
+        return
+    end
+
+	--¸üÐÂÅÅÐò·½Ê½
+	YbMarket_CboSearchMode:ResetList()
+	for i = 1, table.getn(YbMarket_CboSearchItem)-2 do
+		YbMarket_CboSearchMode:AddTextItem(YbMarket_CboSearchItem[i], i)
+	end
+	YbMarket_nSearch = 1
+	YbMarket_CboSearchMode:SetCurrentSelect(0)
+end
+
+function _YbMarket_ShowEquipSubButton( isNeedResetSortMode )
+	YbMarket_EquipType1:SetCurrentSelect(0)
+	YbMarket_EquipType2:SetCurrentSelect(0)
+	YbMarket_EquipType3:SetCurrentSelect(0)
+	
+	YbMarket_Btn_Frame2:Show()
+	
+    if isNeedResetSortMode == 0 then
+        return
+    end
+
+	--¸üÐÂÅÅÐò·½Ê½
+	YbMarket_CboSearchMode:ResetList()
+	for i = 1, table.getn(YbMarket_CboSearchItem) do
+		YbMarket_CboSearchMode:AddTextItem(YbMarket_CboSearchItem[i], i)
+	end
+	YbMarket_nSearch = 1
+	YbMarket_CboSearchMode:SetCurrentSelect(0)
+end
+
+
+function _YbMarket_ChangeToItemList( isNeedResetSortMode )
+	YbMarket_lvwItemTitle:Show()
+	YbMarket_ItemInfoBk:Show()
+	YbMarket_DX_Text:Show()
+	YbMarket_DX:Show()
+	YbMarket_DX:SetCheck(0)
+	YbMarket_ItemCount_Select = 0
+	for i = 1,10 do
+		YbMarket_ItemIndex_Select[i] = 0
+	end
+	
+	YbMarket_lvwPetTitle:Hide()
+	YbMarket_PetInfoBk:Hide()
+	
+	YbMarket_lvwEquipTitle:Hide()
+	YbMarket_EquipInfoBk:Hide()
+	
+	_YbMarket_HideAndInitAllSubButton()
+	_YbMarket_ShowItemSubButton( isNeedResetSortMode )
+end
+
+function _YbMarket_ChangeToPetList( isNeedResetSortMode )
+	YbMarket_lvwPetTitle:Show()
+	YbMarket_PetInfoBk:Show()
+	
+	YbMarket_lvwItemTitle:Hide()
+	YbMarket_ItemInfoBk:Hide()
+	YbMarket_DX_Text:Hide()
+	YbMarket_DX:Hide()
+	
+	YbMarket_lvwEquipTitle:Hide()
+	YbMarket_EquipInfoBk:Hide()
+	
+	_YbMarket_HideAndInitAllSubButton()
+	_YbMarket_ShowPetSubButton( isNeedResetSortMode )
+end
+
+--- isNeedResetSortMode : 0 - ²»ÐèÒªÖØÖÃÅÅÐò£»1 - ÐèÒªÖØÖÃÅÅÐò
+function _YbMarket_ChangeToEquipList( isNeedResetSortMode )
+	YbMarket_lvwEquipTitle:Show()
+	YbMarket_EquipInfoBk:Show()
+	
+	YbMarket_lvwItemTitle:Hide()
+	YbMarket_ItemInfoBk:Hide()
+	YbMarket_DX_Text:Hide()
+	YbMarket_DX:Hide()
+	
+	YbMarket_lvwPetTitle:Hide()
+	YbMarket_PetInfoBk:Hide()
+	
+	_YbMarket_HideAndInitAllSubButton()
+	_YbMarket_ShowEquipSubButton( isNeedResetSortMode )
+end
+
+function _YbMarket_ClearItemList()
+	local i, j
+	for i =1, 10 do
+		for j = 1, 5 do
+			YbMarket_ctrlItemTexts[i][j] : SetText("")
+		end
+		YbMarket_ctrlItemActions[i] : Hide()
+		YbMarket_ctrlItemChecks[i] : Hide()
+	end
+	
+	YbMarket_ItemCount_Show = 0
+	for i = 1,10 do
+		YbMarket_ItemIndex_Show[i] = 0
+	end
+
+	for i = 1, table.getn(YbMarket_ctrlItemFlash) do
+		YbMarket_ctrlItemFlash[i]:Hide()
+	end
+end
+
+function _YbMarket_ClearPetList()
+	local i, j
+	for i =1, 10 do
+		for j = 1, 3 do
+			YbMarket_ctrlPetTexts[i][j] : SetText("")
+		end
+		YbMarket_ctrlPetActions[i] : Hide()
+		YbMarket_ctrlPetActions[i] : SetPushed(0)
+		YbMarket_PetViewBtn[i]:Hide()
+	end	
+	
+	for i = 1, table.getn(YbMarket_ctrlPetFlash) do
+		YbMarket_ctrlPetFlash[i]:Hide()
+	end
+end
+
+function _YbMarket_ClearEquipList()
+	local i, j
+	for i = 1, 10 do
+		for j = 1, 3 do
+			YbMarket_ctrlEquipTexts[i][j]:SetText("")
+		end
+		YbMarket_ctrlEquipActions[i]:Hide()
+	end
+	
+	for i = 1, table.getn(YbMarket_ctrlEquipFlash) do
+		YbMarket_ctrlEquipFlash[i]:Hide()
+	end
+end
+
+-- insert item record
+function _YbMarket_InsertEquipList(line, equipname, equipplayer, equipcount, equipYB)
+	local i = line
+	YbMarket_ctrlEquipTexts[i][1]:SetText(equipname)
+	YbMarket_ctrlEquipTexts[i][2]:SetText(equipplayer)
+	YbMarket_ctrlEquipTexts[i][3]:SetText(equipYB)
+	YbMarket_ctrlEquipActions[i]:Show()
+end
+
+function _YbMarket_InsertItemList(line, itemname, itemplayer, itemcount, itemYB)
+	if itemcount <= 0 then
+		return
+	end
+	local i = line
+	--local itemPerYB = string.format("%.1f" , itemYB / itemcount)
+	--min perPrice is 0.1
+	local perPrice = itemYB / itemcount
+	if perPrice < 0.1 then
+		perPrice = 0.1
+	end
+	local itemPerYB = string.format("%.1f" , perPrice)
+
+	YbMarket_ctrlItemTexts[i][1] : SetText(itemname)
+	YbMarket_ctrlItemTexts[i][2] : SetText(itemplayer)
+	YbMarket_ctrlItemTexts[i][3] : SetText(itemcount)
+	YbMarket_ctrlItemTexts[i][4] : SetText(itemPerYB)
+	YbMarket_ctrlItemTexts[i][5] : SetText(itemYB)
+	YbMarket_ctrlItemActions[i] : Show()
+	YbMarket_ctrlItemChecks[i] : Show()
+	YbMarket_ctrlItemChecks[i] : SetCheck(0)
+end
+
+function _YbMarket_InsertPetList(line, petname, petplayer, petYB , headStr)
+	local i = line
+	YbMarket_ctrlPetTexts[i][1] : SetText(petname)
+	YbMarket_ctrlPetTexts[i][2] : SetText(petplayer)
+	YbMarket_ctrlPetTexts[i][3] : SetText(petYB)
+	YbMarket_PetViewBtn[i]:Show()
+	YbMarket_ctrlPetActions[i] : Show()
+	YbMarket_ctrlPetActions[i] : SetProperty("NormalImage", headStr)
+end
+
+
+function __TestOutPutMsg(Type , SubType , Order ,strKey ,Page)
+
+	PushDebugMessage("Type{"..Type.."}:SubType{"..SubType.."}:Order{"..Order.."}:page{"..Page.."}")
+	PushDebugMessage("Key:"..strKey)
+
+end
+
+function YbMarket_SearchMode_Changed()
+	local str , nIndex = YbMarket_CboSearchMode:GetCurrentSelect()
+	if YbMarket_nSearch == nIndex then
+		return
+	end
+	
+
+	local isCanDo = Auction:IsYBMarketCanSwitchPage()
+	if isCanDo == 0 then
+		PushDebugMessage("#{YBSC_100111_40}")
+		return
+	end
+	
+	YbMarket_nSearch = nIndex
+	_YbMarket_ClearItemList()
+	_YbMarket_ClearPetList()
+	_YbMarket_ClearEquipList()
+
+	local strKey = YbMarket_txtSearchItemName:GetText()
+	Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , strKey , YbMarket_Page_Cur)
+
+end
+
+function YbMarket_EquipType_Changed()
+	local _, nEquipType1 = YbMarket_EquipType1:GetCurrentSelect()
+	local _, nEquipType2 = YbMarket_EquipType2:GetCurrentSelect()
+	local _, nEquipType3 = YbMarket_EquipType3:GetCurrentSelect()
+	
+	if YbMarket_EquipTypeTrans[nEquipType1] == nil then
+		return
+	end
+	nEquipType1 = YbMarket_EquipTypeTrans[nEquipType1]
+	
+	local nTempSubType = nEquipType1 * 10000 + nEquipType2 * 100 + nEquipType3
+	if nTempSubType == YbMarket_nSelectSubType then
+		return
+	end
+	
+	local isCanDo = Auction:IsYBMarketCanSwitchPage()
+	if isCanDo == 0 then
+		nEquipType1 = math.floor(YbMarket_nSelectSubType / 10000)
+		nEquipType2 = math.mod(math.floor(YbMarket_nSelectSubType/100), 100)
+		nEquipType3 = math.mod(YbMarket_nSelectSubType, 100)
+		
+		--ÕâÀïnEquipType1ÊÇ×ª»»¹ýµÄ£¬Ðè×ª»ØÀ´
+		local idx
+		for i = 1, table.getn(YbMarket_EquipTypeTrans) do
+			if YbMarket_EquipTypeTrans[i] == nEquipType1 then
+				idx = i
+				break
+			end
+		end
+		YbMarket_EquipType1:SetCurrentSelect(idx-1)
+		YbMarket_EquipType2:SetCurrentSelect(nEquipType2-1)
+		YbMarket_EquipType3:SetCurrentSelect(nEquipType3-1)
+		PushDebugMessage("#{YBSC_100111_40}")
+		return
+	end
+	
+	YbMarket_nSelectSubType = nTempSubType
+	_YbMarket_ClearEquipList()
+	
+	YbMarket_txtSearchItemName:SetText("")
+	Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , "" , 1)
+end
+
+
+function YbMarket_ResetBn_Clicked()
+	local isCanDo = Auction:IsYBMarketCanSwitchPage()
+	if isCanDo == 0 then
+		PushDebugMessage("#{YBSC_100111_40}")
+		return
+	end
+	
+	YbMarket_nSearch = 1
+	YbMarket_CboSearchMode:SetCurrentSelect(0)
+	YbMarket_txtSearchItemName:SetText("")
+	
+	if YbMarket_nSelectTable == 2 then
+		YbMarket_nSelectSubType = 1
+		_YbMarket_ClearItemList()
+		_YbMarket_ChangeToItemList( 1 )
+	elseif YbMarket_nSelectTable == 1 then
+		YbMarket_nSelectSubType = 1
+		_YbMarket_ClearPetList()
+		_YbMarket_ChangeToPetList( 1 )
+	else
+		YbMarket_nSelectSubType = 10101
+		_YbMarket_ClearEquipList()
+		_YbMarket_ChangeToEquipList( 1 )
+	end
+	
+	Auction:PacketSend_Search(YbMarket_nSelectTable , YbMarket_nSelectSubType,YbMarket_nSearch , "" , 1)
+end
+
+function YbMarket_ItemCheck(index)
+	if index < 1 or index > 10 then
+		return
+	end
+	
+	--ÅÐ¶Ïµ±Ç°Ñ¡ÖÐ×´Ì¬
+	local bCheck = YbMarket_ItemIndex_Select[index]
+	if bCheck == 1 then--ÒÑ¾­Ñ¡ÖÐµÄÈ¡ÏûÑ¡ÖÐ
+		YbMarket_ctrlItemFlash[index]:Hide()
+		YbMarket_ctrlItemChecks[index] : SetCheck(0)--È¡ÏûÑ¡ÖÐ
+		YbMarket_ItemIndex_Select[index] = 0
+		YbMarket_ItemCount_Select = YbMarket_ItemCount_Select - 1--ÊýÁ¿×Ô¼õ
+		if YbMarket_ItemCount_Select ~= YbMarket_ItemCount_Show then--²»Âú×ã¹´Ñ¡ÉÏÏÞ
+			YbMarket_DX:SetCheck(0)--È¡ÏûÈ«Ñ¡
+		end
+	else	--Î´Ñ¡ÖÐµÄ½øÈë¹´Ñ¡Âß¼­
+		if YbMarket_ItemCount_Select >= 10 then--³¬¹ý¹´Ñ¡ÉÏÏÞ
+			PushDebugMessage("#{SHPLGM_150428_01}")--¹´Ñ¡ÒÑ´ïÉÏÏÞ£¬Ã¿´Î×î¶à¿É¹´Ñ¡10ÏîÎïÆ·¡£
+			return
+		else--¿ÉÒÔÑ¡ÖÐ
+			YbMarket_ctrlItemFlash[index]:Show()
+			YbMarket_ctrlItemChecks[index] : SetCheck(1)--Ñ¡ÖÐ
+			YbMarket_ItemIndex_Select[index] = 1
+			YbMarket_ItemCount_Select = YbMarket_ItemCount_Select + 1--ÊýÁ¿×ÔÔö
+			if YbMarket_ItemCount_Select == YbMarket_ItemCount_Show then--´ïµ½¹´Ñ¡ÉÏÏÞ
+				YbMarket_DX:SetCheck(1)--Ñ¡ÖÐÈ«Ñ¡
+			end
+		end
+	end
+end
+
+function OnYbMarket_ItemCheckAll()
+
+	local bCheck = YbMarket_DX : GetCheck()
+	if bCheck == 1 then--ÒÑ¾­Ñ¡ÖÐµÄÈ¡ÏûÑ¡ÖÐ
+		--YbMarket_DX : SetCheck(0)--È¡ÏûÑ¡ÖÐ
+		YbMarket_ItemCount_Select = 0--ÊýÁ¿Çå¿Õ		
+		for i=1,10 do--È«²¿È¡ÏûÑ¡ÖÐ
+			if YbMarket_ItemIndex_Show[i] == 1 and YbMarket_ItemIndex_Select[i] == 1 then
+				YbMarket_ctrlItemFlash[i] : Hide()
+				YbMarket_ctrlItemChecks[i] : SetCheck(0)--Ñ¡ÖÐ
+				YbMarket_ItemIndex_Select[i] = 0
+			end
+		end
+	else	--Î´Ñ¡ÖÐµÄ½øÈë¹´Ñ¡Âß¼­
+		if YbMarket_ItemCount_Show > 10 then--³¬¹ý¹´Ñ¡ÉÏÏÞ
+			PushDebugMessage("#{SHPLGM_150428_01}")--¹´Ñ¡ÒÑ´ïÉÏÏÞ£¬Ã¿´Î×î¶à¿É¹´Ñ¡10ÏîÎïÆ·¡£
+			return
+		else--¿ÉÒÔÑ¡ÖÐ
+			--YbMarket_DX : SetCheck(1)--Ñ¡ÖÐÈ«Ñ¡
+			YbMarket_ItemCount_Select = YbMarket_ItemCount_Show--ÊýÁ¿ÉèÖÃ
+			for i=1,10 do--È«²¿Ñ¡ÖÐ
+				if YbMarket_ItemIndex_Show[i] == 1 and YbMarket_ItemIndex_Select[i] ~= 1 then
+					YbMarket_ctrlItemFlash[i] : Show()
+					YbMarket_ctrlItemChecks[i] : SetCheck(1)--Ñ¡ÖÐ
+					YbMarket_ItemIndex_Select[i] = 1
+				end
+			end
+		end
+	end
+	
+end
+
+function YbMarket_ItemCheckClear()
+	YbMarket_DX:SetCheck(0)--È¡ÏûÈ«Ñ¡
+		
+	YbMarket_ItemCount_Select = 0--ÊýÁ¿Çå¿Õ		
+	for i=1,10 do--È«²¿È¡ÏûÑ¡ÖÐ
+		if YbMarket_ItemIndex_Show[i] == 1 and YbMarket_ItemIndex_Select[i] == 1 then
+			YbMarket_ctrlItemFlash[i] : Hide()
+			YbMarket_ctrlItemChecks[i] : SetCheck(0)--Ñ¡ÖÐ
+			YbMarket_ItemIndex_Select[i] = 0
+		end
+	end
+	
+	for i=1,10 do
+		Auction:SetPageItemSelect(i-1, 0)
+	end
+end
+
+

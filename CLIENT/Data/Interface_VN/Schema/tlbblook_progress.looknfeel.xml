@@ -1,0 +1,4160 @@
+<?xml version="1.0" ?>
+<Falagard>
+  <!--
+	  ***************************************************
+        用在血，魔，能量的进度条
+
+       <Property Name="CurrentProgress" Value="1" />
+       <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" /> 未达到被部分颜色
+       <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />进度条颜色。（上左，上右，下左，下右）
+       <Property Name="MoveSpeed" Value="1" />
+       <Property Name="ProgressImage" Value=""/>
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressPropertyRed">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressRedM" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_ProgressPropertyBlue">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressBuleM" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <WidgetLook name="TLBB_Look_ProgressPropertyGreen">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressGreenM" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <WidgetLook name="TLBB_Look_ProgressPropertyCyan">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressCyanM" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <WidgetLook name="TLBB_Look_ProgressPropertyYellow">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressYellowM" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <WidgetLook name="TLBB_Look_ProgressPropertyPure">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressPureM" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <WidgetLook name="TLBB_Look_ProgressPropertyWhite">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge" />
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="Buttons" image="Cursor" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer></Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <!--
+	  ***************************************************
+        鬼市青楼进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressPropertyClue">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="GuiShi_Clue_1" image="GuiShi_Clue_Progress_Mid" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <!--
+	  ***************************************************
+        桃花岛共情进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressPropertyTHD">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressTHDM" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+	  ***************************************************
+        观山海桃花岛进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressPropertyGSH">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="GuanShanHai11" image="TaoHuaRed_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <!--
+  
+  	  ***************************************************
+        西瓜节进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressXiGua">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="XiGuaJie1" image="ProgressBar_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <!--
+  
+  	  ***************************************************
+        七夕节进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressQiXi">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="Qixi_19" image="QiXi_ProgressBar_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!-- 
+    ***************************************************
+  金枫季进度条
+
+  *************************************************** 
+  -->
+  <WidgetLook name="TLBB_Look_ProgressJinFengJi">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="JinFeng7" image="JinFengJi_ProgressBar_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+  ***************************************************
+        游会赏趣进度条
+
+  ***************************************************
+    -->
+
+  <WidgetLook name="TLBB_Look_ProgressYouHuiShangQu">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="Springnew28" image="YouHui_Progress_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+  ***************************************************
+        外观成就进度条
+
+  ***************************************************
+    -->
+
+  <WidgetLook name="TLBB_Look_ProgressPretty">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="Pretty01" image="Pretty_EXP1_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+  	  ***************************************************
+        2022Q3新天外预热进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressThreeCity_WarmUp">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="ThreeCity_WarmUp" image="ThreeCity_WarmUp_Progress_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+	  ***************************************************
+        用在技能使用的进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressSkill">
+    <Property name="LightEnable" value="true" />
+    <NamedArea name="TextArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-17" type="RightEdge"></UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-6" type="BottomEdge"></UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="20" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="24" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="17" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="6" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-17" type="RightEdge"></UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-6" type="BottomEdge"></UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge"></UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge"></UnifiedDim>
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="CommonStaticImage" image="ProgressSkillL" />
+        <Image type="RightEdge" imageset="CommonStaticImage" image="ProgressSkillR" />
+        <Image type="Background" imageset="CommonStaticImage" image="ProgressSkillM" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <ImagerySection name="background">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="RightEdge"></UnifiedDim>
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="BottomEdge"></UnifiedDim>
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="CommonStaticImage" image="ProgressBarL" />
+        <Image type="RightEdge" imageset="CommonStaticImage" image="ProgressBarR" />
+        <Image type="Background" imageset="CommonStaticImage" image="ProgressBarM" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <AbsoluteDim value="20" />
+          </Dim>
+          <Dim type="Height">
+            <AbsoluteDim value="24" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Background">
+      <Layer>
+        <Section section="background" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+	  ***************************************************
+        用在读取进度的进度条，高度比较高，可以显示已行文字
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_AchievementPro">
+    <Property name="LightEnable" value="false" />
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width">
+          </UnifiedDim>
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" type="Height">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <ImagerySection name="progressbar">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width">
+            </UnifiedDim>
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height">
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="Ach" image="Ach_AchLine_Left" />
+        <Image type="RightEdge" imageset="Ach" image="Ach_AchLine_Right" />
+        <Image type="Background" imageset="Ach" image="Ach_AchLine_Mid" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="EnabledProgress">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DisabledProgress">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled"/>
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_ProgressPropertyEXP">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="CommonStaticImage" image="ProgressEXPL" />
+        <Image type="RightEdge" imageset="CommonStaticImage" image="ProgressEXPR" />
+        <Image type="Background" imageset="CommonStaticImage" image="ProgressEXPM" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_ProgressPropertyEXP2">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="CommonStaticImage" image="ProgressEXPL2" />
+        <Image type="RightEdge" imageset="CommonStaticImage" image="ProgressEXPR2" />
+        <Image type="Background" imageset="CommonStaticImage" image="ProgressEXPM2" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <WidgetLook name="TLBB_Look_ProgressPropertyEXP3">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="CommonStaticImage" image="ProgressEXPL3" />
+        <Image type="RightEdge" imageset="CommonStaticImage" image="ProgressEXPR3" />
+        <Image type="Background" imageset="CommonStaticImage" image="ProgressEXPM3" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+******************************************************
+组队争霸赛新增半透血条  wangxiao-2012-2-8
+******************************************************
+-->
+  <WidgetLook name="TLBB_Look_ProgressCorpsMatch">
+    <Property name="LightEnable" value="false" />
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width">
+          </UnifiedDim>
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" type="Height">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <ImagerySection name="progressbar">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width">
+            </UnifiedDim>
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height">
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="Ach" image="CorpsMatch_Left" />
+        <Image type="RightEdge" imageset="Ach" image="CorpsMatch_Right" />
+        <Image type="Background" imageset="Ach" image="CorpsMatch_Mid" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="EnabledProgress">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DisabledProgress">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled"/>
+  </WidgetLook>
+  <!--
+******************************************************
+比武大会半透血条  tuzi-2018-9-15
+******************************************************
+-->
+  <WidgetLook name="TLBB_Look_ProgressCorpsMatch1">
+    <Property name="LightEnable" value="false" />
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width">
+          </UnifiedDim>
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" type="Height">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <ImagerySection name="progressbar">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width">
+            </UnifiedDim>
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height">
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="CommonFrame37" image="ProgressRedan_L" />
+        <Image type="RightEdge" imageset="CommonFrame37" image="ProgressRedan_R" />
+        <Image type="Background" imageset="CommonFrame37" image="ProgressRedan_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="EnabledProgress">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DisabledProgress">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled"/>
+  </WidgetLook>
+
+  <!--
+******************************************************
+比武大会深红色血条  tuzi-2018-9-20
+******************************************************
+-->
+  <WidgetLook name="TLBB_Look_ProgressPropertyDeepRed">
+    <Property name="LightEnable" value="false" />
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <UnifiedDim scale="1" type="Width">
+          </UnifiedDim>
+        </Dim>
+        <Dim type="Height">
+          <UnifiedDim scale="1" type="Height">
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <ImagerySection name="progressbar">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="Width">
+            </UnifiedDim>
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="Height">
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="CommonFrame36" image="Progress_L" />
+        <Image type="RightEdge" imageset="CommonFrame36" image="Progress_R" />
+        <Image type="Background" imageset="CommonFrame36" image="Progress_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="EnabledProgress">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="DisabledProgress">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled"/>
+  </WidgetLook>
+  <!--
+******************************************************
+帮会战场积分面板条  fanli-2014-3-5
+******************************************************
+-->
+  <WidgetLook name="TLBB_Look_BanghuiScorePro">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonFrame20" image="Blood_Arrow" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonFrame20" image="Blood_Arrow" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image type="LeftEdge" imageset="CommonFrame20" image="Blood_Left" />
+        <Image type="RightEdge" imageset="CommonFrame20" image="Blood_Right" />
+        <Image type="Background" imageset="CommonFrame20" image="Blood_Mid" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonFrame20" image="Blood_Arrow" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonFrame20" image="Blood_Arrow" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonFrame20" image="Blood_Arrow" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+***************************************************
+  圆形进度条 详情参考模板
+***************************************************
+-->
+
+  <WidgetLook name="TLBB_Look_ProgressCircle">
+    <Property name="ProgressImage" value="set:Progress01 image:Progress02_color"/>
+    <Property name="MoveSpeed" value="0.5"/>
+    <Property name="LightEnable" value="true" />
+    <Property name="Radius" value="39"/>
+    <Property name="ClockWise" value="true"/>
+    <Property name="DownDir" value="false"/>
+    <Property name="FillDirection" value="3"/>
+    <Property name="bAutoMove" value="false"/>
+    <Child type="TLBB_StaticImageNULL" nameSuffix="__progress_LightImage__">
+      <Property name="Image" value="set:Progress01 image:Progress02_Light"/>
+      <Property name="Visible" value="True"/>
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <AbsoluteDim value="16" />
+        </Dim>
+        <Dim type="Height">
+          <AbsoluteDim value="16" />
+        </Dim>
+      </Area>
+    </Child>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="8" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="8" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" offset="-8" type="RightEdge"></UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" offset="-8" type="BottomEdge"></UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <ImagerySection name="background">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <UnifiedDim scale="1" type="RightEdge"></UnifiedDim>
+          </Dim>
+          <Dim type="Height">
+            <UnifiedDim scale="1" type="BottomEdge"></UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="Progress01" image="Progress02_lace" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="Disabled" />
+    <StateImagery name="EnabledFrame" />
+    <StateImagery name="DisabledFrame" />
+    <StateImagery name="EnabledBackground" />
+    <StateImagery name="DisabledBackground" />
+    <StateImagery name="Background">
+      <Layer>
+        <Section section="background" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+  
+  	  ***************************************************
+        2021Q3活动日程新增进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressActivitySchedule">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="ActivitySchedule" image="ActivitySchedule_Progress_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+  
+    ***************************************************
+        繁光会宴进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressCRWarmUpShop">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="CRWarmUp" image="CRWarmUpProgress_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+
+  <!--
+	  ***************************************************
+    宋辽跨服战斗界面血条   2022Q1
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressSongLiaoRed">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="SongliaoKuafu" image="SongliaoKuafu_ProgressRed" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <WidgetLook name="TLBB_Look_ProgressSongLiaoBlue">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="SongliaoKuafu" image="SongliaoKuafu_ProgressBlue" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+  <!-- ***************************************************
+                回流活动进度条
+    *************************************************** -->
+  <WidgetLook name="TLBB_Look_ProgressHuiLiu">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="JieBan6" image="JB_Tit_Yellow" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="JieBan6" image="JB_Tit_BK" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+  
+  	  ***************************************************
+        2022Q4情人节与子同游纪念册活动进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ValentineAlbum_Progress">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="ValentineAlbum2" image="ValentineAlbum_Progress_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+  	  ***************************************************
+        2023Q3宗门天赋界面进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ZongMenSkill_Progress">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="ZongMenSkill" image="ZongMenSkill_Progress_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+<!--
+  	  ***************************************************
+        2024Q3吃鸡装备界面进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_CJ_Backpack_Progress">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="CJ_Image_1" image="CJ_JinDu_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+  	  ***************************************************
+        2024Q2大话预热界面进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressDaHuaYureBlue">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="DaHua_Yure" image="ProgressDaHuaYureBlue_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+  <!--
+  
+    ***************************************************
+       冰雪节泡温泉进度条
+
+    ***************************************************
+    -->
+  <WidgetLook name="TLBB_Look_ProgressFrozen_HotSpring">
+    <Property name="LightEnable" value="false" />
+    <!-- 光头的显示大小 -->
+    <NamedArea name="LightArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="Width">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+        </Dim>
+        <Dim type="Height">
+          <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示范围 -->
+    <NamedArea name="ProgressArea">
+      <Area>
+        <Dim type="LeftEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="TopEdge">
+          <AbsoluteDim value="0" />
+        </Dim>
+        <Dim type="RightEdge">
+          <UnifiedDim scale="1" type="RightEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+        <Dim type="BottomEdge">
+          <UnifiedDim scale="1" type="BottomEdge">
+            <DimOperator op="Subtract">
+              <AbsoluteDim value="0" />
+            </DimOperator>
+          </UnifiedDim>
+        </Dim>
+      </Area>
+    </NamedArea>
+    <!-- 进度栏的显示图片 -->
+    <ImagerySection name="progressbar">
+      <FrameComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="RightEdge">
+            <UnifiedDim scale="1" type="RightEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+          <Dim type="BottomEdge">
+            <UnifiedDim scale="1" type="BottomEdge">
+              <DimOperator op="Subtract">
+                <AbsoluteDim value="0" />
+              </DimOperator>
+            </UnifiedDim>
+          </Dim>
+        </Area>
+        <Image imageset="Frozen_HotSpring" image="Frozen_HotSpring_JDT_M" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </FrameComponent>
+    </ImagerySection>
+    <!-- 光图的显示图片 -->
+    <ImagerySection name="Light">
+      <ImageryComponent>
+        <Area>
+          <Dim type="LeftEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="TopEdge">
+            <AbsoluteDim value="0" />
+          </Dim>
+          <Dim type="Width">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Width" />
+          </Dim>
+          <Dim type="Height">
+            <ImageDim imageset="CommonStaticImage" image="ProgressLight" dimension="Height" />
+          </Dim>
+        </Area>
+        <Image imageset="CommonStaticImage" image="ProgressLight" />
+        <VertFormat type="Stretched" />
+        <HorzFormat type="Stretched" />
+      </ImageryComponent>
+    </ImagerySection>
+    <StateImagery name="LightEnable">
+      <Layer>
+        <Section section="Light" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="LightDisable" />
+    <StateImagery name="Enabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Disabled">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+    <StateImagery name="Effect">
+      <Layer>
+        <Section section="progressbar" />
+      </Layer>
+    </StateImagery>
+  </WidgetLook>
+
+</Falagard>

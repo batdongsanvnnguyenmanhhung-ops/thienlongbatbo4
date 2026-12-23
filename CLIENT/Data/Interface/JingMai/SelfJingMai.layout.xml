@@ -1,0 +1,880 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="SelfJingMai_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,750.000000},{0.000000,413.000000}}" />
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.120000,0.000000}}" />
+        <Event Name="Hidden" Function="SelfJingMai_CloseUI();" />
+        <Event Name="Moved" Function="SelfJingMai_OnMoved();" />
+        <Window Type="TLBB_MainFrame3" Name="SelfJingMai_MainFrame">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-18.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+            <Window Type="TLBB_DragTitle" Name="SelfJingMai_DragTitle">
+                <Property Name="UnifiedSize" Value="{{1.000000,-152.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,109.000000},{0.000000,2.000000}}" />
+                <Property Name="DragTarget" Value="SelfJingMai_Frame" />
+                <Window Type="TLBB_SimpleText" Name="SelfJingMai_PageHeader">
+                    <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                    <Property Name="Size" Value="w:1.000000 h:1.000000" />
+                    <Property Name="Font" Value="YouYuan11.25" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Text" Value="#{MPJJ_XT_XML_03}" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonHelp" Name="SelfJingMai_Help">
+                <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,5.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+                <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*SelfJingMai&quot;);" />
+            </Window>
+            <Window Type="TLBB_ButtonClose" Name="SelfJingMai_Close">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,5.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+                <Event Name="Clicked" Function="this:Hide();" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="SelfJingMai_Info_Text">
+                <Property Name="UnifiedSize" Value="{{0.000000,275.000000},{0.000000,356.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,31.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_NAN_Head">
+                    <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,350.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,3.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_NAN_BEIJING1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,175.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:JingMaiUI4 image:JingMai_NAN" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_NAN_BEIJING2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,175.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,136.000000},{0.000000,0.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:JingMaiUI5 image:JingMai_NAN1" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_NAN_BEIJING3">
+                        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,175.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,175.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:JingMaiUI6 image:JingMai_NAN2" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_NAN_BEIJING4">
+                        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,175.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,136.000000},{0.000000,175.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:JingMaiUI7 image:JingMai_NAN3" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_NAN_JingMaiXian">
+                        <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,220.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,22.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Property Name="Image" Value="set:JingMaiUI8 image:JingMai_NAN_Xian" />
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Yangchi">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,36.000000},{0.000000,57.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Yangchi" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Tianjing">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,102.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Tianjing" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Shenting">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,85.000000},{0.000000,18.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Shenting" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Zhiyang">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,84.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Zhiyang" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Qihai">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,123.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Qihai" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Qimen">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,82.000000},{0.000000,160.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Qimen" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Xuehai">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,188.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Xuehai" />
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_NAN_ShenTing">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,65.000000},{0.000000,12.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(5);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_ShenTingAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_ShenTingAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Lv" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_NAN_YangChi">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,49.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(1);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_YangChiAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_YangChiAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Huang" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_Man_YangChi_Mask">
+                                <Property Name="UnifiedPosition" Value="{{0.500000,-8.000000},{0.500000,-6.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.500000,0.000000}}" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                                <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                <Property Name="AlwaysOnTop" Value="True" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_NAN_QiMen">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,63.000000},{0.000000,144.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(3);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_QiMenAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_QiMenAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Lan" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_NAN_XueHai">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,179.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(2);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_XueHaiAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_XueHaiAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Lan" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_NAN_TanZhong">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,82.000000},{0.000000,128.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(4);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_TanZhongAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_TanZhongAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Hong" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_Man_TanZhong_Mask">
+                                <Property Name="UnifiedPosition" Value="{{0.500000,-8.000000},{0.500000,-8.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.500000,0.000000}}" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                                <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                <Property Name="AlwaysOnTop" Value="True" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_NAN_TianJing">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,82.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(0);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_TianJingAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_TianJingAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Huang" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_Man_TianJing_Mask">
+                                <Property Name="UnifiedPosition" Value="{{0.500000,-6.000000},{0.500000,-8.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.500000,0.000000}}" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                                <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                <Property Name="AlwaysOnTop" Value="True" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_NAN_RenZhong">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,83.000000},{0.000000,64.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_RenZhongAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_NAN_RenZhongAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Lv" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(6);" />
+                        </Window>
+                    </Window>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_NV_Head">
+                    <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,350.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,3.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_BEIJING1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,175.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:JingMaiUI image:JingMai_NV" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_BEIJING2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,175.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,136.000000},{0.000000,0.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:JingMaiUI1 image:JingMai_NV1" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_BEIJING3">
+                        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,175.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,175.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:JingMaiUI2 image:JingMai_NV2" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_BEIJING4">
+                        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,175.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,136.000000},{0.000000,175.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Image" Value="set:JingMaiUI3 image:JingMai_NV3" />
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_NV_JingMaiXian">
+                        <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,220.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,25.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Property Name="Image" Value="set:JingMaiUI8 image:JingMai_NV_Xian" />
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Yangchi1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,75.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Yangchi" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Tianjing1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,110.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Tianjing" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Shenting1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,67.000000},{0.000000,0.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Shenting" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Zhiyang1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,62.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Zhiyang" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Qihai1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,33.000000},{0.000000,115.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Qihai" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Qimen1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,152.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Qimen" />
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_XuWeiMing_Xuehai1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,16.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,53.000000},{0.000000,194.000000}}" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Image" Value="set:JingMaiUI image:JingMai_WenZi_Xuehai" />
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_ShenTing">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.000000,7.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(5);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_ShenTingAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_ShenTingAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Lv" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_RenZhong">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,36.000000},{0.000000,40.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(6);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_RenZhongAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_RenZhongAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Lv" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_XueHai">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,189.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(2);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_XueHaiAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_XueHaiAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Lan" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_QiMen">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,26.000000},{0.000000,147.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(3);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_QiMenAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_QiMenAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Lan" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_TanZhong">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,109.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(4);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_TanZhongAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_TanZhongAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Hong" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_TanZhong_Mask">
+                                <Property Name="UnifiedPosition" Value="{{0.500000,-8.000000},{0.500000,-8.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.500000,0.000000}}" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                                <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                <Property Name="AlwaysOnTop" Value="True" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_YangChi">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,61.000000},{0.000000,85.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(1);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_YangChiAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_YangChiAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Huang" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_YangChi_Mask">
+                                <Property Name="UnifiedPosition" Value="{{0.500000,-8.000000},{0.500000,-8.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.500000,0.000000}}" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                                <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                <Property Name="AlwaysOnTop" Value="True" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_ButtonJingMai" Name="SelfJingMai_TianJing">
+                            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,27.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,91.000000},{0.000000,91.000000}}" />
+                            <Property Name="AlwaysOnTop" Value="True" />
+                            <Event Name="Clicked" Function="JingMai_XueWei_Clicked(0);" />
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_TianJingAnimate">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMaiSansuo" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_Animate" Name="SelfJingMai_TianJingAnimate1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                <Property Name="Animate" Value="JiangMai_Xuexiwancheng_Huang" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                            </Window>
+                            <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_TianJing_Mask">
+                                <Property Name="UnifiedPosition" Value="{{0.500000,-8.000000},{0.500000,-8.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.500000,0.000000}}" />
+                                <Property Name="MouseHollow" Value="true" />
+                                <Property Name="MouseMoveHollow" Value="true" />
+                                <Property Name="MouseLButtonHollow" Value="true" />
+                                <Property Name="MouseRButtonHollow" Value="true" />
+                                <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                <Property Name="AlwaysOnTop" Value="True" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="TLBB_Frame_Lace1" Name="SelfJingMai_Item">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,31.000000}}" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="SelfJingMai_MifaName">
+                <Property Name="UnifiedSize" Value="{{0.000000,419.000000},{0.000000,24.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,323.000000},{0.000000,40.000000}}" />
+                <Property Name="Text" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="SelfJingMai_Jinjiexiaoguo">
+                <Property Name="VertFormatting" Value="TopAligned" />
+                <Property Name="UnifiedSize" Value="{{0.000000,457.000000},{0.000000,105.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,65.000000}}" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="Text" Value="" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="SelfJingMai_dis">
+                <Property Name="UnifiedSize" Value="{{0.000000,457.000000},{0.000000,73.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,171.000000}}" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="VertFormatting" Value="TopAligned" />
+                <Property Name="Text" Value="#{MPJJ_XT_XML_02}" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="SelfJingMai_GemJinJiePingfen_Text">
+                <Property Name="UnifiedSize" Value="{{0.000000,447.000000},{0.000000,23.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,268.000000}}" />
+                <Property Name="Tooltip" Value="#{BSZJPF_130311_19}" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{BSZJPF_130311_16}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="TLBB_SimpleText" Name="SelfJingMai_ShuZhi">
+                    <Property Name="UnifiedSize" Value="{{0.000000,220.000000},{0.000000,18.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{0.000000,2.000000}}" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="Text" Value="" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="SelfJingMai_GemJinJieLevel_Text">
+                <Property Name="UnifiedSize" Value="{{0.000000,447.000000},{0.000000,23.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,292.000000}}" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{BSZJPF_130311_17}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="TLBB_SimpleText" Name="SelfJingMai_ShuZhi1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,220.000000},{0.000000,18.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{0.000000,2.000000}}" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="Text" Value="" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="SelfJingMai_Effect_Text">
+                <Property Name="UnifiedSize" Value="{{0.000000,457.000000},{0.000000,71.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,317.000000}}" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{BSZJPF_130311_18}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="SelfJingMai_Pingfen_Text">
+                <Property Name="UnifiedSize" Value="{{0.000000,447.000000},{0.000000,23.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,245.000000}}" />
+                <Property Name="HorzFormatting" Value="LeftAligned" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Text" Value="#{MPJJ_XT_XML_15}" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Tooltip" Value="#{MPJJ_XT_110705_17}" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Window Type="TLBB_SimpleText" Name="SelfJingMai_Vigor">
+                    <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{0.000000,2.000000}}" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="Text" Value="99999" />
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="SelfJingMai_Checkbox_Frame">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-18.000000}}" />
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_Equip">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,31.000000},{0.000000,18.000000}}" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{INTERFACE_XML_877}" />
+                <Event Name="MouseButtonUp" Function="JingMai_SelfEquip_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_SelfData">
+                <Property Name="UnifiedPosition" Value="{{0.000000,32.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,18.000000}}" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{INTERFACE_XML_882}" />
+                <Event Name="MouseButtonUp" Function="JingMai_SelfData_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_Pet">
+                <Property Name="UnifiedPosition" Value="{{0.000000,67.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,18.000000}}" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{INTERFACE_XML_854}" />
+                <Event Name="MouseButtonUp" Function="JingMai_Pet_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_Infant">
+                <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{ZNJCS_130825_7}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Event Name="MouseButtonUp" Function="JingMai_Infant_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SelfJingMai_Infant_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_01}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_Wuhun">
+                <Property Name="UnifiedPosition" Value="{{0.000000,123.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{WH_xml_XX(95)}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Event Name="MouseButtonUp" Function="JingMai_Wuhun_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SelfJingMai_Wuhun_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,123.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_02}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_Xiulian">
+                <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{XL_XML_35}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Event Name="MouseButtonUp" Function="JingMai_Xiulian_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SelfJingMai_Xiulian_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_03}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_Miji">
+                <Property Name="UnifiedPosition" Value="{{0.000000,209.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{WLMJ_130121_54}" />
+                <Event Name="MouseButtonUp" Function="JingMai_Miji_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SelfJingMai_Miji_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,209.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_04}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_ZhenYuan">
+                <Property Name="UnifiedPosition" Value="{{0.000000,250.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{ZYXT_120528_154}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="JingMai_ZhenYuan_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SelfJingMai_ZhenYuan_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,250.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_05}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_JingMaiInfo">
+                <Property Name="UnifiedPosition" Value="{{0.000000,329.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{MPJJ_XT_XML_01}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="JingMai_SelfJingMai_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SelfJingMai_JingMaiInfo_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,329.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_06}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_ShenDing">
+                <Property Name="UnifiedPosition" Value="{{0.000000,364.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{XLDL_140606_04}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="JingMai_ShenDing_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SelfJingMai_ShenDing_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,364.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_07}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_JueWei">
+                <Property Name="UnifiedPosition" Value="{{0.000000,427.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{JXJW_140822_22}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Event Name="MouseButtonUp" Function="SelfJingMai_JueWei_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SelfJingMai_JueWei_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,427.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_08}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_BaoJian">
+                <Property Name="UnifiedPosition" Value="{{0.000000,476.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,57.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{ZZZB_150811_113}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="SelfJingMai_OpenBaoJian();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SelfJingMai_BaoJian_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,476.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,57.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{ZZZB_150811_114}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_WuYi">
+                <Property Name="UnifiedPosition" Value="{{0.000000,534.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,47.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{WYXT_20170807_86}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="SelfJingMai_OpenWuYi();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SelfJingMai_WuYi_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,534.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,47.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{WYXT_20170907_302}" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="SelfJingMai_WuYi_Buttontips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,570.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="Image" Value="set:CommonFrame14 image:Tips" />
+                <Property Name="AlwaysOnTop" Value="True" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_ShenQi">
+                <Property Name="UnifiedPosition" Value="{{0.000000,582.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,54.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{JXSQ_170829_216}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="SelfJingMai_OpenShenQi();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="SelfJingMai_ShenQi_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,582.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,54.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{JXSQ_170829_217}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_Ride">
+                <Property Name="UnifiedPosition" Value="{{0.000000,637.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,54.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{NJBZ_220816_11}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="JingMai_Armor_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="SelfJingMai_OtherInfo">
+                <Property Name="UnifiedPosition" Value="{{0.000000,692.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_496}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="JingMai_OtherInfo_Page_Switch();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

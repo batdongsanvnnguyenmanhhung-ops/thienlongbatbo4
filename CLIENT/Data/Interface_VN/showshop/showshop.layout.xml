@@ -1,0 +1,888 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="ShowShop_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,800.000000},{0.000000,490.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-400.000000},{0.500000,-245.000000}}"/>
+    <Window Type="TLBB_MainFrame2" Name="ShowShop_ShopFrame">
+      <Property Name="UnifiedSize" Value="{{0.000000,634.000000},{0.000000,490.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-400.000000},{0.500000,-245.000000}}"/>
+      <Property Name="AttachEnabled" Value="False"/>
+      <Window Type="TLBB_DragTitle" Name="ShowShop_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+        <Property Name="DragTarget" Value="ShowShop_Frame"/>
+        <Property Name="Text" Value="#{XCZB_160105_26}"/>
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+        <Property Name="Font" Value="YouYuan9.75"/>
+      </Window>
+      <Window Type="TLBB_ButtonClose" Name="ShowShop_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+        <Event Name="Clicked" Function="ShowShop_Close();"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="ShowShop_Background_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-38.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,30.000000}}"/>
+        <Window Type="DefaultWindow" Name="ShowShop_CheckBox_Frame">
+          <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,1.000000}}"/>
+          <Window Type="TLBB_ButtonFenYe2" Name="ShowShop_Yuanbao">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+            <Property Name="AbsoluteSize" Value="w:85.000000 h:25.000000" />
+            <Property Name="Text" Value="#{BDYB_090714_16}" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="True" />
+            <Event Name="MouseLClick" Function="ShowShop_ChangeTabIndex(1);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="ShowShop_Gongzi">
+            <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,85.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{BDYB_090714_15}" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="Tooltip" Value="#{BDYB_XML_7}" />
+            <Event Name="MouseLClick" Function="ShowShop_ChangeTabIndex(2);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="ShowShop_XuanShop">
+            <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,185.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{IMXZ_20100813_07}" />
+            <Property Name="Tooltip" Value="#{IMXZ_20100813_08}" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+            <Event Name="MouseLClick" Function="ShowShop_ChangeTabIndex(4);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="ShowShop_Fanquan">
+            <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,270.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{YBFQ_XML_3}" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="Tooltip" Value="#{FQ_101210_05}" />
+            <Event Name="MouseLClick" Function="ShowShop_ChangeTabIndex(3);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="ShowShop_VIP">
+            <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,355.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_72}" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="Tooltip" Value="#{FFSDGZ_120615_123}"/>
+            <Event Name="MouseLClick" Function="ShowShop_ChangeTabIndex(5);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="ShowShop_Lijin">
+            <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,440.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{TBSD_130816_8}" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="Tooltip" Value="#{TBSD_130816_9}"/>
+            <Event Name="MouseLClick" Function="ShowShop_ChangeTabIndex(6);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="ShowShop_Xinyibi">
+            <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,525.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{XCZB_160105_78}" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="Tooltip" Value="#{XCZB_160105_79}"/>
+            <Event Name="MouseLClick" Function="ShowShop_ChangeTabIndex(7);"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="ShowShop_fbk_Frame">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{1.0000,-1.000000},{0.000000,83.000000}}" />
+          <Window Type="TLBB_SimpleText" Name="ShowShop_Bk1">
+            <Property Name="UnifiedPosition" Value="{{0.020000,-12.0},{0.000000,8.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{0.84000,-12.000000},{0.000000,47.000000}}" />
+            <Window Type="TLBB_ButtonCheckForRMBShop" Name="ShowShop_Button1">
+              <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.040000,0.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,21.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{XYBSD_161018_3}"/>
+              <Property Name="Tooltip" Value="#{XYBSD_161018_4}" />
+              <Event Name="MouseLButtonDown" Function="ShowShop_UpdateList(1);"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheckForRMBShop" Name="ShowShop_Button2">
+              <Property Name="UnifiedPosition" Value="{{0.30000,0.000000},{0.040000,0.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,21.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{XYBSD_161018_5}"/>
+              <Property Name="Tooltip" Value="#{XYBSD_161018_6}" />
+              <Event Name="MouseLButtonDown" Function="ShowShop_UpdateList(2);"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheckForRMBShop" Name="ShowShop_Button3">
+              <Property Name="UnifiedPosition" Value="{{0.55000,0.000000},{0.040000,0.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,21.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{XYBSD_161018_7}"/>
+              <Property Name="Tooltip" Value="#{XYBSD_161018_8}" />
+              <Event Name="MouseLButtonDown" Function="ShowShop_UpdateList(3);"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ShowShop_Bk2">
+            <Property Name="UnifiedSize" Value="{{0.177066,-0.000153},{0.000000,53.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.822934,0.000153},{0.000000,4.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheck" Name="ShowShop_BuyCheck">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+              <Property Name="Tooltip" Value="#{YBSD_081225_053}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="ShowShop_querengoumai_Clicked()"/>
+            </Window>
+          <Window Type="TLBB_SimpleText" Name="ShowShop_BuyCheck_Text">
+              <Property Name="UnifiedSize" Value="{{0.819000,0.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-87.000000},{0.000000,4.000000}}"/>
+              <Property Name="Text" Value="#{YBSD_081225_074}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ScrollInfoFixedFrame" Name="ShowShop_ScrollInfo">
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,57.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{1.000000,1.000000},{0.000000,25.000000}}"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Window Type="TLBB_ScrollInfoFixed" Name="ShowShop_ScrollInfo_Frame">
+              <Property Name="UnifiedPosition" Value="{{0.000000,26.000000},{0.000000,6.000000}}"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-52.000000},{1.000000,-10.000000}}"/>
+              <Property Name="CoolDown" Value="1.5"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MoveSpeed" Value="32"/>
+              <Property Name="ScrollTime" Value="0"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="ShowShop_Bk1_Bind">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,107.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{0.000000,225.000000}}"/>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="ShowShop_Button01_Bind">
+            <Property Name="UnifiedPosition" Value="{{0.50000,-37.000000},{0.040000,0.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="Text" Value=""/>
+            <Event Name="MouseLButtonDown" Function="ShowShop_Update_SubList(1);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="ShowShop_Button02_Bind">
+            <Property Name="UnifiedPosition" Value="{{0.50000,-37.000000},{0.160000,0.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="Text" Value=""/>
+            <Event Name="MouseLButtonDown" Function="ShowShop_Update_SubList(2);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="ShowShop_Button03_Bind">
+            <Property Name="UnifiedPosition" Value="{{0.50000,-37.000000},{0.280000,0.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="Text" Value=""/>
+            <Event Name="MouseLButtonDown" Function="ShowShop_Update_SubList(3);"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ShowShop_Item">
+          <Property Name="UnifiedPosition" Value="{{0.000000,88.000000},{0.000000,107.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,540.000000},{0.000000,226.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item1">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:1.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 1 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo1">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,35.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo1_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo1_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item2">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:39.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 2 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo2">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,35.000000},{0.000000,38.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo2_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo2_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item3">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:77.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 3 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo3">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,35.000000},{0.000000,76.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo3_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo3_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item4">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:115.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 4 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo4">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,35.000000},{0.000000,114.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo4_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo4_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item5">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:153.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 5 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo5">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,35.000000},{0.000000,152.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo5_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo5_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item6">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:191.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 6 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo6">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,35.000000},{0.000000,190.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo6_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo6_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item7">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,178.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 7 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo7">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo7_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo7_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item8">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,178.000000},{0.000000,39.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 8 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo8">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{0.000000,38.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo8_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo8_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item9">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,178.000000},{0.000000,77.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 9 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo9">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{0.000000,76.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo9_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo9_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item10">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,178.000000},{0.000000,115.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 10 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo10">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{0.000000,114.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo10_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo10_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item11">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,178.000000},{0.000000,153.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 11 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo11">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{0.000000,152.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo11_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo11_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item12">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,178.000000},{0.000000,191.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 12 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo12">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{0.000000,190.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo12_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo12_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item13">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,356.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 13 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo13">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,391.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo13_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo13_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item14">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,356.000000},{0.000000,39.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 14 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo14">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,391.000000},{0.000000,38.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo14_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo14_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item15">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,356.000000},{0.000000,77.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 15 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo15">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,391.000000},{0.000000,76.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo15_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo15_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item16">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,356.000000},{0.000000,115.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 16 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo16">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,391.000000},{0.000000,114.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo16_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo16_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item17">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,356.000000},{0.000000,153.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 17 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo17">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,391.000000},{0.000000,152.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo17_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo17_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_Item18">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,356.000000},{0.000000,191.000000}}"/>
+            <Event Name="Clicked" Function="ShowGoodButton_Clicked( 18 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ItemInfo18">
+            <Property Name="UnifiedSize" Value="{{0.000000,142.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,391.000000},{0.000000,190.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo18_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,137.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ItemInfo18_GB">
+              <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_Explain">
+          <Property Name="UnifiedSize" Value="{{1.000000,-1.000000},{0.000000,66.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-92.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ShowShop_ExplainText">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="Text" Value="#{XCZB_160105_27}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ShowShop_Bk3">
+          <Property Name="UnifiedSize" Value="{{0.840000,104.000000},{0.000000,48.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.020000,-18.000000},{0.000000,328.000000}}"/>
+          <Window Type="TLBB_ButtonCommon2" Name="ShowShop_Try">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{0.000000,6.000000}}"/>
+            <Property Name="Tooltip" Value="#{FFSDGZ_120615_130}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_01}"/>
+            <Event Name="Clicked" Function="ShowShop_OpenFitting();"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon2" Name="ShowShop_MBuy">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,53.000000},{0.000000,6.000000}}"/>
+            <Property Name="Tooltip" Value="#{SDSD_150514_14}"/>
+            <Property Name="Text" Value="#{SDSD_150514_13}"/>
+            <Event Name="Clicked" Function="ShowShop_BuyMult()"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon2" Name="ShowShop_Gift">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,125.000000},{0.000000,6.000000}}"/>
+            <Property Name="Tooltip" Value="#{FFSDGZ_120615_132}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_71}"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="ShowShop_Bk_New">
+            <Property Name="UnifiedSize" Value="{{0.000000,164.000000},{0.000000,33.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-165.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_ButtonCommon2" Name="ShowShop_UpPage">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:6.000000"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+              <Property Name="Text" Value="#{YBSD_081225_078}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="ShowShop_PageUp();"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_CurrentlyPage">
+              <Property Name="AbsolutePosition" Value="x:52.000000 y:6.000000"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,59.000000},{0.000000,22.000000}}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="VertFormatting" Value="VertCentred"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon2" Name="ShowShop_DownPage">
+              <Property Name="AbsolutePosition" Value="x:113.000000 y:6.000000"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+              <Property Name="Text" Value="#{YBSD_081225_079}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="ShowShop_PageDown();"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="ShowShop_Integrate">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-23.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_SimpleText" Name="ShowShop_Integrate_Now">
+            <Property Name="UnifiedSize" Value="{{0.500000,-5.000000},{1.000000,-4.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.000000}}"/>
+            <Property Name="Text" Value="#{XCZB_160105_33}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ShowShop_Integrate_History">
+            <Property Name="UnifiedSize" Value="{{0.500000,-5.000000},{1.000000,-4.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,4.000000}}"/>
+            <Property Name="Text" Value="#{XCZB_160105_34}"/>
+            <Property Name="Tooltip" Value="#{XCZB_160105_35}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="ShowShop_ExFrameClient">
+      <Property Name="UnifiedSize" Value="{{0.000000,167.000000},{1.000000,-69.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-167.000000},{0.000000,23.000000}}"/>
+      <Window Type="TLBB_MainFrame2" Name="ShowShop_ExFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,23.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-23.000000}}"/>
+        <Window Type="TLBB_ButtonNULL" Name="ShowShop_Image">
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,93.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}"/>
+          <Property Name="NormalImage" Value="" />
+          <Property Name="HoverImage" Value="" />
+          <Property Name="DisabledImage" Value="" />
+          <Property Name="PushedImage" Value="" />
+          <Event Name="Clicked" Function="ShowShop_ImageClicked();"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="ShowShop_ExButton">
+          <Property Name="UnifiedSize" Value="{{0.000000,77.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-85.000000},{0.000000,105.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheck" Name="ShowShop_ExButton1">
+            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="ShowShop_PlayCardChangePage(1);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheck" Name="ShowShop_ExButton2">
+            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,3.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="ShowShop_PlayCardChangePage(2);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheck" Name="ShowShop_ExButton3">
+            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,41.000000},{0.000000,3.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="ShowShop_PlayCardChangePage(3);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheck" Name="ShowShop_ExButton4">
+            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,3.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="Clicked" Function="ShowShop_PlayCardChangePage(4);"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="ShowShop_ExText">
+          <Property Name="UnifiedSize" Value="{{0.000000,152.000000},{0.000000,85.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,124.000000}}"/>
+          <Window Type="TLBB_Frame_FangchenmiLace" Name="ShowShop_ExText1Lace">
+            <Property Name="UnifiedSize" Value="{{1.000000,-1.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExText1">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{FFSDGZ_120615_90}"/>
+              <Property Name="Font" Value="YouYuan9.75"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ShowShop_ExText2">
+            <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,45.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,36.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_29}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ShowShop_ExAction_Set">
+          <Property Name="UnifiedSize" Value="{{0.000000,151.000000},{0.000000,225.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{1.000000,-232.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_ExItem1">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:1.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(1,0);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShowShop_ExItemIcon_1">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_ExItem2">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:39.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(2,0);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShowShop_ExItemIcon_2">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_ExItem3">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:77.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(3,0);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShowShop_ExItemIcon_3">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_ExItem4">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:115.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(4,0);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShowShop_ExItemIcon_4">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_ExItem5">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:153.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(5,0);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShowShop_ExItemIcon_5">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShowShop_ExItem6">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:191.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(6,0);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShowShop_ExItemIcon_6">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ExItemInfo1">
+            <Property Name="AbsolutePosition" Value="x:36.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo1_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo1_GB">
+              <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+              <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="ShowShop_ExItemInfo1_Buy">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+              <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+              <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(1,1);"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ExItemInfo2">
+            <Property Name="AbsolutePosition" Value="x:36.000000 y:38.000000"/>
+            <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo2_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo2_GB">
+              <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+              <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="ShowShop_ExItemInfo2_Buy">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+              <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+              <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(2,1);"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ExItemInfo3">
+            <Property Name="AbsolutePosition" Value="x:36.000000 y:76.000000"/>
+            <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo3_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo3_GB">
+              <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+              <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="ShowShop_ExItemInfo3_Buy">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+              <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+              <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(3,1);"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ExItemInfo4">
+            <Property Name="AbsolutePosition" Value="x:36.000000 y:114.000000"/>
+            <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo4_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo4_GB">
+              <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+              <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="ShowShop_ExItemInfo4_Buy">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+              <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+              <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(4,1);"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ExItemInfo5">
+            <Property Name="AbsolutePosition" Value="x:36.000000 y:152.000000"/>
+            <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo5_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo5_GB">
+              <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+              <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="ShowShop_ExItemInfo5_Buy">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+              <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+              <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(5,1);"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShowShop_ExItemInfo6">
+            <Property Name="AbsolutePosition" Value="x:36.000000 y:190.000000"/>
+            <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo6_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShowShop_ExItemInfo6_GB">
+              <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+              <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="ShowShop_ExItemInfo6_Buy">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+              <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+              <Event Name="Clicked" Function="ShowShop_JiYuanGood_Clicked(6,1);"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="ShowShop_ExPay" >
+      <Property Name="UnifiedPosition" Value="{{1.000000,-167.000000},{1.000000,-46.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{0.0,100},{0,45}}" />
+      <Property Name="NormalImage" Value="set:Button13 image:PayBtn_Normal" />
+      <Property Name="HoverImage" Value="set:Button13 image:PayBtn_Hover" />
+      <Property Name="DisabledImage" Value="set:Button13 image:PayBtn_Disable" />
+      <Property Name="PushedImage" Value="set:Button13 image:PayBtn_Pushed" />
+        <Event Name="Clicked" Function="ShowShop_web_Clicked();"/>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="ShowShop_ExHelp" >
+      <Property Name="UnifiedPosition" Value="{{1.0,-67},{1.0,-46.000000}" />
+      <Property Name="UnifiedSize" Value="{{0.0,67},{0,45}}" />
+      <Property Name="NormalImage" Value="set:Button13 image:HelpBtn_Normal" />
+      <Property Name="HoverImage" Value="set:Button13 image:HelpBtn_Hover" />
+      <Property Name="DisabledImage" Value="set:Button13 image:HelpBtn_Disable" />
+      <Property Name="PushedImage" Value="set:Button13 image:HelpBtn_Pushed" />
+        <Event Name="Clicked" Function="ShowShop_HelpBtn_Clicked();"/>
+    </Window>
+  </Window>
+</GUILayout>

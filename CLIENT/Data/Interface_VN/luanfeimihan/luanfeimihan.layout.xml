@@ -1,0 +1,61 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="LuanFeiMiHan_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,368.000000},{0.000000,192.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-220.000000},{0.500000,-120.000000}}"/>
+    <Window Type="TLBB_DragTitle" Name="LuanFeiMiHan_DragTitle">
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="LuanFeiMiHan_Frame" />
+      <Property Name="Text" Value="#{LFMH_240828_9}" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="LuanFeiMiHan_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Event Name="Clicked" Function="LuanFeiMiHan_Close_Clicked();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="LuanFeiMiHan_Function_Frame">
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}" />
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="LuanFeiMiHan_Info_Bk">
+        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{1.000000,-82.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,3.000000}}"/>
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_SimpleText" Name="LuanFeiMiHan_Info_Text">
+          <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="Text" Value="#{LFMH_240828_10}" />
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="LuanFeiMiHan_Input_Text">
+        <Property Name="UnifiedSize" Value="{{0.000000,214.000000},{0.000000,17.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{0.000000,94.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="Text" Value="#{LFMH_240828_11}"/>
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+      <Window Type="TLBB_EditBoxNormal" Name="LuanFeiMiHan_Input_Num">
+		    <Property Name="UnifiedSize" Value="{{0.000000,76.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,243.000000},{0.000000,92.000000}}"/>
+        <Property Name="ValidationString" Value="[0-9]*"/>
+        <Event Name="TextChanged" Function="LuanFeiMiHan_OnInputNumTextChange();"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="LuanFeiMiHan_Btn_OK">
+        <Property Name="UnifiedPosition" Value="{{0.500000,-84.000000},{1.000000,-24.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+        <Property Name="Text" Value="#{LFMH_240828_12}" />
+		    <Event Name="Clicked" Function="LuanFeiMiHan_Btn_OK_Clicked();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="LuanFeiMiHan_Btn_Cancel">
+        <Property Name="UnifiedPosition" Value="{{0.500000,4.000000},{1.000000,-24.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+        <Property Name="Text" Value="#{LFMH_240828_13}" />
+		    <Event Name="Clicked" Function="LuanFeiMiHan_Close_Clicked();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

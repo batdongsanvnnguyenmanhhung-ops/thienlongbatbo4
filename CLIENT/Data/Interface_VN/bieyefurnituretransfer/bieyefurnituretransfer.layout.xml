@@ -1,0 +1,216 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="BieYeFurnitureTransfer_FrameBK">
+    <Property Name="UnifiedSize" Value="{{0.000000,1014.000000},{0.000000,460.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-505.000000},{0.500000,-269.000000}}"/>
+  <Window Type="TLBB_MainFrame5" Name="BieYeFurnitureTransfer_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,856.000000},{0.000000,460.000000}}"/>
+    <Event Name="Moved" Function="BieYeFurnitureTransfer_OnMoved();" />
+    <Window Type="TLBB_DragTitle" Name="BieYeFurnitureTransfer_Title">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="DragTarget" Value="BieYeFurnitureTransfer_FrameBK" />
+      <Property Name="Font" Value="YouYuan9.75" />
+      <Property Name="Text" Value="#{XYJJ_170216_02}"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="BieYeFurnitureTransfer_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+      <Event Name="Clicked" Function="BieYeFurnitureTransfer_Close();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="BieYeFurnitureTransfer_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-38.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,31.000000}}"/>
+      <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureTransfer_Button01">
+        <Property Name="UnifiedSize" Value="{{0.000000,126.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Property Name="Text" Value="#{XYJJ_170216_03}"/>
+        <Event Name="Clicked" Function="BieYeFurnitureTransfer_OnChoice(0);" />
+      </Window>
+      <Window Type="TLBB_ButtonCheckForRMBShop" Name="BieYeFurnitureTransfer_Button02">
+        <Property Name="UnifiedSize" Value="{{0.000000,129.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,139.000000},{0.000000,5.000000}}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Property Name="Text" Value="#{XYJJ_170216_04}"/>
+        <Event Name="Clicked" Function="BieYeFurnitureTransfer_OnChoice(1);" />
+      </Window>
+      <Window Type="TLBB_HLine" Name="BieYeFurnitureTransfer_Line">
+        <Property Name="UnifiedSize" Value="{{1.000000,1.000000},{0.000000,4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,29.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="BieYeFurnitureTransfer_ListContent_Lace">
+        <Property Name="UnifiedSize" Value="{{0.000000,187.000000},{0.000000,387.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,33.000000}}"/>
+        <Window Type="TLBB_Frame_Lace1" Name="BieYeFurnitureTransfer_ListContent_title_Lace">
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,1.000000},{0.000000,30.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="BieYeFurnitureTransfer_ListContent_title">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+            <Property Name="Text" Value="#{XYJJ_170216_06}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_AchievementWindow" Name="BieYeFurnitureTransfer_ListContent">
+          <Property Name="UnifiedSize" Value="{{0.000000,185.000000},{0.000000,360.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-363.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="ElementLClick" Function="BieYeFurnitureTransfer_ListContentItemClick();"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeFurnitureTransfer_Explain">
+        <Property Name="UnifiedSize" Value="{{1.000000,-188.000000},{0.000000,120.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,188.000000},{0.000000,33.000000}}"/>
+        <Property Name="Text" Value="#{XYJJ_170216_05}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="BieYeFurnitureTransfer_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,-188.000000},{0.000000,240.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,188.000000},{0.000000,155.000000}}"/>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeFurnitureTransfer_Before">
+          <Property Name="UnifiedSize" Value="{{0.450000,0.000000},{1.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeFurnitureTransfer_Before_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,36.000000}}"/>
+            <Property Name="Text" Value="#{XYJJ_170216_10}" />
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="RiseOnClick" Value="False" />
+          </Window>
+          <Window Type="TLBB_MeshWindow" Name="BieYeFurnitureTransfer_Before_FakeObject">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-56.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,36.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonTurnLeft" Name="BieYeFurnitureTransfer_Before_Model_TurnLeft">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.120000,1.000000},{0.900000,-30.000000}}"/>
+            <Event Name="CaptureLost" Function="BieYeFurnitureTransfer_Before_TurnLeft(0);" />
+            <Event Name="MouseButtonDown" Function="BieYeFurnitureTransfer_Before_TurnLeft(1);" />
+            <Event Name="MouseButtonUp" Function="BieYeFurnitureTransfer_Before_TurnLeft(0);" />
+          </Window>
+          <Window Type="TLBB_ButtonTurnRight" Name="BieYeFurnitureTransfer_Before_TurnRight">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.880000,-26.000000},{0.900000,-30.000000}}"/>
+            <Event Name="CaptureLost" Function="BieYeFurnitureTransfer_Before_TurnRight(0);" />
+            <Event Name="MouseButtonDown" Function="BieYeFurnitureTransfer_Before_TurnRight(1);" />
+            <Event Name="MouseButtonUp" Function="BieYeFurnitureTransfer_Before_TurnRight(0);" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BieYeFurnitureTransfer_Before_Name">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-27.000000}}"/>
+            <Property Name="Text" Value="#{}" />
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="RiseOnClick" Value="False" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BieYeFurnitureTransfer_Icon">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-17.000000},{0.410000,0.000000}}"/>
+          <Property Name="Image" Value="set:Buttons image:SceneMap_Right_Normal"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeFurnitureTransfer_After">
+          <Property Name="UnifiedSize" Value="{{0.450000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.550000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeFurnitureTransfer_After_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,36.000000}}"/>
+            <Property Name="Text" Value="#{XYJJ_170216_11}" />
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="RiseOnClick" Value="False" />
+          </Window>
+          <Window Type="TLBB_MeshWindow" Name="BieYeFurnitureTransfer_After_FakeObject">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-56.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,36.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonTurnLeft" Name="BieYeFurnitureTransfer_After_Model_TurnLeft">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.120000,1.000000},{0.900000,-30.000000}}"/>
+            <Event Name="CaptureLost" Function="BieYeFurnitureTransfer_After_TurnLeft(0);" />
+            <Event Name="MouseButtonDown" Function="BieYeFurnitureTransfer_After_TurnLeft(1);" />
+            <Event Name="MouseButtonUp" Function="BieYeFurnitureTransfer_After_TurnLeft(0);" />
+          </Window>
+          <Window Type="TLBB_ButtonTurnRight" Name="BieYeFurnitureTransfer_After_TurnRight">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.880000,-26.000000},{0.900000,-30.000000}}"/>
+            <Event Name="CaptureLost" Function="BieYeFurnitureTransfer_After_TurnRight(0);" />
+            <Event Name="MouseButtonDown" Function="BieYeFurnitureTransfer_After_TurnRight(1);" />
+            <Event Name="MouseButtonUp" Function="BieYeFurnitureTransfer_After_TurnRight(0);" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BieYeFurnitureTransfer_After_Name">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-27.000000}}"/>
+            <Property Name="Text" Value="#{}" />
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="RiseOnClick" Value="False" />
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="BieYeFurnitureTransfer_Blank">
+        <Property Name="UnifiedSize" Value="{{1.000000,-188.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,188.000000},{1.000000,-25.000000}}"/>
+        <Window Type="DefaultWindow" Name="BieYeFurnitureTransfer_ZidongCheck">
+          <Property Name="UnifiedSize" Value="{{0.000000,191.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-20.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheck" Name="BieYeFurnitureTransfer_ZidongCheckButton">
+            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,4.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Tooltip" Value="#{XYJJ_170216_14}"/>
+            <Event Name="Clicked" Function="BieYeFurnitureTransfer_ZidongCheck_Clicked();"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BieYeFurnitureTransfer_ZidongCheckText">
+            <Property Name="UnifiedSize" Value="{{0.000000,152.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{XYJJ_170216_13}"/>
+            <Property Name="Tooltip" Value="#{XYJJ_170216_14}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureTransfer_OK">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-122.000000},{1.000000,-22.000000}}"/>
+          <Property Name="Text" Value="#{XYJJ_170216_15}" />
+          <Event Name="Clicked" Function="BieYeFurnitureTransfer_HeCheng();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureTransfer_Cancel">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{1.000000,-22.000000}}"/>
+          <Property Name="Text" Value="#{XYJJ_170216_16}" />
+          <Event Name="Clicked" Function="BieYeFurnitureTransfer_Close();" />
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+    <Window Type="DefaultWindow" Name="BieYeFurnitureTransfer_ExFrame">
+      <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{1.000000,-25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,854.000000},{0.000000,23.000000}}"/>
+    <Window Type="TLBB_MainFrame2" Name="BieYeFurnitureTransfer_ExFrameClient">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,23.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}"/>     
+      <Property Name="AttachEnabled" Value="True"/>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeFurnitureTransfer_ExFrame_title_Lace">
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,25.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="BieYeFurnitureTransfer_ExFrame_title">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+          <Property Name="Text" Value="#{XYJJ_170216_12}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ListBoxCommon" Name="BieYeFurnitureTransfer_ExFrame_List">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-57.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,55.000000}}"/>
+        <Event Name="ItemSelectionChanged" Function="BieYeFurnitureTransfer_RightListSelect()"/>
+      </Window>
+    </Window>
+  </Window>
+  </Window>
+</GUILayout>

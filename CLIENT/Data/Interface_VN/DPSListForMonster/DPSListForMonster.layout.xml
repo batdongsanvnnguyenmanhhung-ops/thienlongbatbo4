@@ -1,0 +1,62 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="DPSListForMonster_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,416.000000},{0.000000,383.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.000000,590.000000},{0.000000,370.000000}}"/>
+    <Event Name="Hidden" Function="DPSListForMonster_OnHidden();" />
+    <Window Type="TLBB_DragTitle" Name="DPSListForMonster_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-50.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,5.000000}}"/>
+      <Property Name="DragTarget" Value="DPSListForMonster_Frame" />
+      <Window Type="TLBB_SimpleText" Name="DPSListForMonster_Title">
+        <Property Name="Position" Value="x:0.0 y:0.0" />
+        <Property Name="Size" Value="w:1.0 h:1.0" />
+        <Property Name="Font" Value="YouYuan11.25" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="Text" Value="#gFF0FA0Trường Cảnh Quái vật DPSmặt bản (quái vật tên)" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="DPSListForMonster_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,14.000000}}"/>
+      <Property Name="Text" Value="TLBB_ButtonClose" />
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*DPSListForMonster&quot;);' />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="DPSListForMonster_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-19.000000},{0.000000,14.000000}}"/>
+      <Property Name="Text" Value="TLBB_ButtonHelp" />
+	  
+      <Event Name="Clicked" Function="DPSListForMonster_OnHidden()" />
+    </Window>
+    <Window Type="DefaultWindow" Name="DPSListForMonster_Frame_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-55.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,36.000000}}"/>
+	  <Window Type="TLBB_MultiColumnList" Name="DPSListForMonster_List">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,5.000000}" />
+        <Property Name="UnifiedSize" Value="{{0,400.000000},{0.000000,290.000000}" />
+        <Property Name="ForceHorzScrollbar" Value="False" />
+        <Property Name="ForceVertScrollbar" Value="True" />
+        <Property Name="SortSettingEnabled" Value="False" />
+        <Property Name="SelectionMode" Value="RowSingle" />
+		<Event Name="MouseDoubleClick" Function="DPSListForMonster_OnDoubleClick();" />
+      </Window>
+		<Window Type="TLBB_SimpleMulitiTextFrame" Name="DPSListForMonster_Info1">
+			<Property Name="UnifiedPosition" Value="{{0,0},{0,293}" />
+			<Property Name="UnifiedSize" Value="{{0,399},{0.000000,22.000000}" />
+			<Property Name="TextColor" Value="FFFFF263" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+			<Property Name="Text" Value="Phê nói 1" />
+		</Window>
+		<Window Type="TLBB_ButtonCommon" Name="DPSListForMonster_F5">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{1.000000,-32.000000}}"/>
+          <Property Name="Text" Value="Lĩnh thưởng cho" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="DPSListForMonster_UpdataInfo();" />
+        </Window>
+    </Window>
+  </Window>
+</GUILayout>

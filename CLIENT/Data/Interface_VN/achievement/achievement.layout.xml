@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+<GUILayout>
+<Window Type="TLBB_MainFrame5" Name="AchievementFrame">
+  <Property Name="UnifiedSize" Value="{{0.000000,593.000000},{0.000000,428.000000}}"/>
+  <Property Name="UnifiedPosition" Value="{{0.500000,-313.000000},{0.500000,-218.000000}}"/>
+<Window Type="TLBB_DragTitle" Name="AchievementFrame_Title">
+  <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+  <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,-4.000000}}"/>
+  <Property Name="DragTarget" Value="AchievementFrame" />
+  <Property Name="Font" Value="YouYuan9.75"/>
+	<Property Name="Text" Value="#{CJXT_100317_01}"/>
+	<Property Name="HorzFormatting" Value="HorzCentred"/>
+  <Property Name="VertFormatting" Value="VertCentred"/>
+</Window>
+<Window Type="TLBB_ButtonHelp" Name="AchievementFrame_Help">
+    <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+    <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+    <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*AchievementFrame&quot;);"/>
+ </Window>
+	<Window Type="TLBB_ButtonClose" Name="AchievementFrame_Close">
+		<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+		<Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+		<Event Name="Clicked" Function="AchievementFrame_Close();" />
+	</Window>
+    <Window Type="TLBB_AchievementWindow" Name="AchievementFrame_ListContent">
+      <Property Name="UnifiedSize" Value="{{0.000000,145.000000},{0.000000,361.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,57.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="ElementLClick" Function="AchievementFrame_ListContentItemClick();"/>
+    </Window>
+  <Window Type="TLBB_Frame_Lace1" Name="AchievementFrame_List">
+    <Property Name="UnifiedSize" Value="{{0.000000,424.000000},{0.000000,258.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.000000,159.000000},{0.000000,57.000000}}"/>
+    <Window Type="TLBB_AchievementWindow" Name="AchievementFrame_ChengJiu">
+      <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{1.000000,-9.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Event Name="ElementLClick" Function="AchievementFrame_ChengJiu_OnItemClick();"/>
+    </Window>
+  </Window>
+  <Window Type="TLBB_SimpleText" Name="AchievementFrame_FenShu">
+    <Property Name="UnifiedSize" Value="{{0.000000,163.000000},{0.000000,20.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.750000,-82.000000},{0.000000,33.000000}}"/>
+    <Property Name="Text" Value="9999/10000"/>
+    <Property Name="HorzFormatting" Value="HorzCentred"/>
+    <Property Name="AlwaysOnTop" Value="True"/>
+  </Window>
+  <Window Type="TLBB_SimpleText" Name="AchievementFrame_GetedAchNumber">
+    <Property Name="UnifiedSize" Value="{{0.000000,163.000000},{0.000000,20.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.250000,-82.000000},{0.000000,33.000000}}"/>
+    <Property Name="HorzFormatting" Value="HorzCentred"/>
+    <Property Name="AlwaysOnTop" Value="True"/>
+  </Window>
+    <Window Type="TLBB_AchievementText" Name="AchievementFrame_ContentListText">
+      <Property Name="VertScrollbar" Value="True"/>
+	  	<Property Name="VertFormatting" Value="TopAligned"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,424.000000},{0.000000,79.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,160.000000},{0.000000,341.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="VertFormatting" Value="TopAligned"/>
+      <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+    </Window>
+    <Window Type="TLBB_SimpleText" Name="AchievementFrame_ContentListName">
+      <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,162.000000},{0.000000,317.000000}}"/>
+      <Property Name="Text" Value="#{CJXT_100317_02}"/>
+      <Property Name="TextColor" Value="FFFFF263"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    </Window>
+</GUILayout>

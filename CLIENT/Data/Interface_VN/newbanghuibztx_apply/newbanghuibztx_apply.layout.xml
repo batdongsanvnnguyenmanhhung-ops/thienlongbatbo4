@@ -1,0 +1,103 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="DefaultWindow" Name="NewBangHuiBZTX_Apply_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="TLBB_MainFrame2" Name="NewBangHuiBZTX_Apply_FrameBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,720.000000},{0.000000,340.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-280.000000},{0.500000,-170.000000}}"/>
+        <Window Type="TLBB_DragTitle" Name="NewBangHuiBZTX_Apply_PageHeader_Name">
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+          <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>        
+          <Property Name="Text" Value="" />
+          <Property Name="Font" Value="YouYuan9.75" />
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="DragTarget" Value="NewBangHuiBZTX_Apply_FrameBK" />
+          <Property Name="Text" Value="#{GCQH_240429_206}" />
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="NewBangHuiBZTX_Apply_Help">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,29.000000},{0.000000,5.000000}}"/>
+          <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*NewBangHuiBZTX_Apply&quot;);'/>
+        </Window>        
+        <Window Type="TLBB_ButtonClose" Name="NewBangHuiBZTX_Apply_Close">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+          <Event Name="Clicked" Function="NewBangHuiBZTX_Apply_CloseClicked();"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="NewBangHuiBZTX_Apply_Client">
+          <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+          <Window Type="TLBB_Frame_Lace2" Name="NewBangHuiBZTX_Apply_ListFrameBK">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="DefaultWindow" Name="NewBangHuiBZTX_Apply_ListFrame">
+              <Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{1.000000,-2.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Window Type="TLBB_MultiColumnList" Name="NewBangHuiBZTX_Apply_List">
+                <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                <Property Name="SortSettingEnabled" Value="False" />
+                <Property Name="ColumnHeader" Value="text:#{GCQH_240429_207} width:0.25 id:0" />
+                <Property Name="ColumnHeader" Value="text:#{GCQH_240429_208} width:0.25 id:1" />
+                <Property Name="ColumnHeader" Value="text:#{GCQH_240429_209} width:0.15 id:2" />
+                <Property Name="ColumnHeader" Value="text:#{GCQH_240429_210} width:0.15 id:3" />
+                <Property Name="ColumnHeader" Value="text:#{GCQH_240429_256} width:0.2 id:4" />
+                <Property Name="ForceHorzScrollbar" Value="False" />
+                <Property Name="ForceVertScrollbar" Value="True" />
+                <Property Name="ColumnsSizable" Value="False" />
+                <Property Name="ColumnsAdjust" Value="True" />
+                <Property Name="ColumnsMovable" Value="False" />
+                <Event Name="SelectionChanged" Function="NewBangHuiBZTX_Apply_ListSelectChanged();" />
+                <Window Type="DefaultWindow" Name="NewBangHuiBZTX_Apply_TitleBK">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+
+          <Window Type="TLBB_Frame_Lace2" Name="NewBangHuiBZTX_Apply_Bottom">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-26.000000}}"/>
+            <Window Type="TLBB_ButtonCommon" Name="NewBangHuiBZTX_Apply_ReFresh">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-184.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{GCQH_240429_213}"/>
+              <Event Name="Clicked" Function="NewBangHuiBZTX_Apply_ReFresh_Clicked();"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="NewBangHuiBZTX_Apply_OK">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-124.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{GCQH_240429_214}"/>
+              <Event Name="Clicked" Function="NewBangHuiBZTX_Apply_OK_Clicked();"/>
+            </Window>   
+            <Window Type="TLBB_ButtonCommon" Name="NewBangHuiBZTX_Apply_NO">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-64.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{GCQH_240429_220}"/>
+              <Event Name="Clicked" Function="NewBangHuiBZTX_Apply_NO_Clicked();"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="NewBangHuiBZTX_Apply_ThreeCityNum">
+              <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{GCQH_240429_211}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="NewBangHuiBZTX_Apply_ApplyNum">
+              <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,246.000000},{0.500000,-10.000000}}"/>
+              <Property Name="Text" Value="#{GCQH_240429_212}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+
+
+        </Window>
+      </Window>
+
+    </Window>
+</GUILayout>

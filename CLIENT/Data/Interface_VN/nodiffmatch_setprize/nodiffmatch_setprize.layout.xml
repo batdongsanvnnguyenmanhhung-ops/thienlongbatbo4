@@ -1,0 +1,230 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame2" Name="NoDiffMatch_Setprize_Frame">
+      <Property Name="UnifiedSize" Value="{{0.000000,540.000000},{0.000000,400.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.250000,-50.000000},{0.120000,50.000000}}"/>
+        <Window Type="TLBB_DragTitle" Name="NoDiffMatch_Setprize_PageHeader_Name">
+            <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+            <Property Name="Text" Value="#{BYRACE_170214_132}" />
+            <Property Name="Font" Value="YouYuan9.75" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="DragTarget" Value="NoDiffMatch_Setprize_Frame" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="NoDiffMatch_Setprize_Button_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+			<Event Name="Clicked" Function="NoDiffMatch_Setprize_OnClose()" />
+        </Window>
+        <Window Type="TLBB_Frame_Lace24" Name="NoDiffMatch_Setprize_ClientJin">
+          <Property Name="UnifiedSize" Value="{{0.500000,-7.000000},{1.000000,-40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="NoDiffMatch_SetprizeJin_Desc_Title">
+            <Property Name="UnifiedSize" Value="{{1.00000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,8.000000}}"/>
+            <Property Name="Text" Value="#{WCTP_180211_75}"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_HLine1" Name="NoDiffMatch_SetprizeJin_Desc_HLine">
+            <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.000000,3.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,28.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+
+          <Window Type="DefaultWindow" Name="NoDiffMatch_SetprizeJin_Desc_Frame">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.90000,-180.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,38.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="NoDiffMatch_SetprizeJin_Desc_Text">
+                  <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="Text" Value="#{WCTP_180211_48}"/>
+                  <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="NoDiffMatch_SetprizeJin_MainBK">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,105.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-175.000000}}"/>
+              <Window Type="TLBB_StaticImageNULL" Name="NoDiffMatch_SetprizeJin_Item">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.00000,10.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:CircularTaskTool37 image:CircularTaskTool37_14"/>
+                <Property Name="Tooltip" Value="#{WCTP_180211_49}"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+                <Window Type="TLBB_SimpleText" Name="NoDiffMatch_SetprizeJin_OwnNum">
+                  <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.000000,18.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{1.000000,-20.000000}}"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_EditBoxNormal" Name="NoDiffMatch_SetprizeJin_Num">
+          <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,98.000000},{0.000000,80.000000}}"/>
+                <Property Name="MaxTextLength" Value="4" />
+				<Property Name="ValidationString" Value="[0-9]*"/>
+				<Property Name="DefaultEditBox" Value="True"/>
+				<Property Name="Text" Value="1" />
+				<Event Name="TextChanged" Function="NoDiffMatch_Setprize_OnNumChanged1();" />
+              </Window>
+              <Window Type="TLBB_ButtonAdd" Name="NoDiffMatch_SetprizeJin_Addition_Button">
+                <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.00000,82.000000}}"/>
+				<Event Name="Clicked" Function="NoDiffMatch_Setprize_OnAdd1()" />
+              </Window>
+              <Window Type="TLBB_ButtonSub" Name="NoDiffMatch_SetprizeJin_Decrease_Button">
+                <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,190.000000},{0.0000,82.000000}}"/>
+				<Event Name="Clicked" Function="NoDiffMatch_Setprize_OnDec1()" />
+              </Window>
+            </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="NoDiffMatch_SetprizeJin_Money_Text">
+            <Property Name="UnifiedPosition" Value="{{0.000,5.000000},{1.000000,-70.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.00000,-10.000000},{0.000000,22.000000}" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Property Name="Text" Value="#{WCTP_180211_50}" />
+            <Property Name="HorzFormatting" Value="LeftAligned" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Window Type="TLBB_SimpleText" Name="NoDiffMatch_SetprizeJin_DemandMoney">
+              <Property Name="UnifiedSize" Value="{{1.000000,-28.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="NoDiffMatch_SetprizeJin_Yuanbao0">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,-2.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Image" Value="set:UIIcons image:UI_Yuanbao"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="NoDiffMatch_SetprizeJin_SelfMoney_Text">
+            <Property Name="UnifiedPosition" Value="{{0.000,5.000000},{1.000000,-48.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.00000,-10.000000},{0.000000,22.000000}" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Property Name="Text" Value="#{WCTP_180211_51}" />
+            <Property Name="HorzFormatting" Value="LeftAligned" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Window Type="TLBB_SimpleText" Name="NoDiffMatch_SetprizeJin_SelfMoney">
+              <Property Name="UnifiedSize" Value="{{1.000000,-28.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="NoDiffMatch_SetprizeJin_Yuanbao">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,-2.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Image" Value="set:UIIcons image:UI_Yuanbao"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+            <Window Type="TLBB_ButtonCommon" Name="NoDiffMatch_SetprizeJin_Accept">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.380000,0.000000},{1.000000,-26.000000}}"/>
+                <Property Name="Text" Value="#{WCTP_180211_52}" />
+				<Event Name="Clicked" Function="NoDiffMatch_Setprize_OnOk1()" />
+            </Window>
+        </Window>
+      <Window Type="TLBB_Frame_Lace24" Name="NoDiffMatch_Setprize_ClientYin">
+        <Property Name="UnifiedSize" Value="{{0.500000,-7.000000},{1.000000,-40.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,30.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="NoDiffMatch_Setprize_Desc_Title">
+          <Property Name="UnifiedSize" Value="{{1.00000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,8.000000}}"/>
+          <Property Name="Text" Value="#{WCTP_180211_76}"/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_HLine1" Name="NoDiffMatch_Setprize_Desc_HLine">
+          <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.000000,3.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,28.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="NoDiffMatch_SetprizeYin_Desc_Frame">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.90000,-180.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,38.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="NoDiffMatch_Setprize_Desc_Text">
+            <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{WCTP_180211_53}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        
+        <Window Type="DefaultWindow" Name="NoDiffMatch_SetprizeYin_MainBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,105.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-175.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="NoDiffMatch_SetprizeYin_Item">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.00000,10.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:CircularTaskTool37 image:CircularTaskTool37_13"/>
+            <Property Name="Tooltip" Value="#{WCTP_180211_54}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Window Type="TLBB_SimpleText" Name="NoDiffMatch_SetprizeYin_OwnNum">
+              <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{1.000000,-20.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_EditBoxNormal" Name="NoDiffMatch_SetprizeYin_Num">
+            <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,98.000000},{0.000000,80.000000}}"/>
+            <Property Name="MaxTextLength" Value="4" />
+            <Property Name="ValidationString" Value="[0-9]*"/>
+			<Event Name="TextChanged" Function="NoDiffMatch_Setprize_OnNumChanged2();" />
+          </Window>
+          <Window Type="TLBB_ButtonAdd" Name="NoDiffMatch_SetprizeYin_Addition_Button">
+            <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,82.000000}}"/>
+			<Event Name="Clicked" Function="NoDiffMatch_Setprize_OnAdd2()" />
+          </Window>
+          <Window Type="TLBB_ButtonSub" Name="NoDiffMatch_SetprizeYin_Decrease_Button">
+            <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,190.000000},{0.000000,82.000000}}"/>
+			<Event Name="Clicked" Function="NoDiffMatch_Setprize_OnDec2()" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="NoDiffMatch_SetprizeYin_Money_Text">
+          <Property Name="UnifiedPosition" Value="{{0.000,5.000000},{1.000000,-70.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.00000,-10.000000},{0.000000,22.000000}" />
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="Text" Value="#{WCTP_180211_77}" />
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_Money" Name="NoDiffMatch_SetprizeYin_DemandMoney">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+            <Property Name="MoneyNumber" Value="0" />
+            <Property Name="HorzFormatting" Value="RightAligned" />
+
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="NoDiffMatch_SetprizeYin_SelfMoney_Text">
+          <Property Name="UnifiedPosition" Value="{{0.000,5.000000},{1.000000,-48.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.00000,-10.000000},{0.000000,22.000000}" />
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="Text" Value="#{WCTP_180211_55}" />
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_Money" Name="NoDiffMatch_SetprizeYin_SelfMoney">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="MoneyNumber" Value="0" />
+
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="NoDiffMatch_SetprizeYin_Accept">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.380000,0.000000},{1.000000,-26.000000}}"/>
+          <Property Name="Text" Value="#{WCTP_180211_52}" />
+		  <Event Name="Clicked" Function="NoDiffMatch_Setprize_OnOk2()" />
+        </Window>
+      </Window>
+    </Window>
+</GUILayout>

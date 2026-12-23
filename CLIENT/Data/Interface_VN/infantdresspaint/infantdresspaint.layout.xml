@@ -1,0 +1,196 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="InfantDressPaint_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,652.000000},{0.000000,388.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-250.000000},{0.500000,-200.000000}}"/>
+    <Event Name="Hidden" Function="InfantDressPaint_OnHide();" />
+    <Window Type="TLBB_DragTitle" Name="InfantDressPaint_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,-2.000000}}"/>
+      <Property Name="Text" Value="#{ZNSZ_140718_131}" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="InfantDressPaint_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="InfantDressPaint_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="InfantDressPaint_OnHiden();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="InfantDressPaint_YeQian_BK">
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,32.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{0.000000,22.000000}" />
+      <Window Type="TLBB_ButtonFenYe2" Name="InfantDressPaint_FenYe1">
+        <Property Name="UnifiedSize" Value="{{0.000000,175.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{SZZH_170111_127}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="Clicked" Function="InfantDressPaint_FenYe1_Clicked();"/>
+      </Window>
+      <Window Type="TLBB_ButtonFenYe2" Name="InfantDressPaint_FenYe2">
+        <Property Name="UnifiedSize" Value="{{0.000000,175.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{SZZH_170111_128}"/>
+        <Property Name="Selected" Value="True"/>
+        <Property Name="CheckMode" Value="1"/>
+      </Window>
+      <Window Type="TLBB_ButtonFenYe2" Name="InfantDressPaint_FenYe3">
+        <Property Name="UnifiedSize" Value="{{0.000000,175.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,348.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{SZZH_170111_129}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Event Name="Clicked" Function="InfantDressPaint_FenYe3_Clicked();"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_FramePlayerOther" Name="InfantDressPaint_Client_Left">
+      <Property Name="UnifiedSize" Value="{{0.000000,210.000000},{1.000000,-88.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,55.000000}}"/>
+      <Window Type="TLBB_MeshWindow" Name="InfantDressPaint_FakeObject">
+        <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.900000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.050000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="InfantDressPaint_Jian">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,10.000000}}"/>
+        <Property Name="Tooltip" Value="#{}"/>
+        <Property Name="PushedImage" Value="set:CommonFrame6 image:TuJian_Pushed"/>
+        <Property Name="NormalImage" Value="set:CommonFrame6 image:TuJian_Normal"/>
+        <Property Name="HoverImage" Value="set:CommonFrame6 image:TuJian_Hover"/>
+        <Event Name="Clicked" Function="InfantDressPaint_OnJian();" />
+      </Window>
+      <Window Type="TLBB_ButtonTurnLeft" Name="InfantDressPaint_TurnLeft">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-45.000000}}"/>
+        <Event Name="MouseButtonUp" Function="InfantDressPaint_Model_TurnLeft_Handler(0);" />
+        <Event Name="MouseButtonDown" Function="InfantDressPaint_Model_TurnLeft_Handler(1);"/>
+        <Event Name="CaptureLost" Function="InfantDressPaint_Model_TurnLeft_Handler(0);" />
+      </Window>
+      <Window Type="TLBB_ButtonTurnRight" Name="InfantDressPaint_TurnRight">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{1.000000,-45.000000}}"/>
+        <Event Name="MouseButtonUp" Function="InfantDressPaint_Model_TurnRight_Handler(0);" />
+        <Event Name="MouseButtonDown" Function="InfantDressPaint_Model_TurnRight_Handler(1);"/>
+        <Event Name="CaptureLost" Function="InfantDressPaint_Model_TurnRight_Handler(0);" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="InfantDressPaint_ColorText">
+        <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value=""/>
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="InfantDressPaint_Client_Right">
+      <Property Name="UnifiedSize" Value="{{1.000000,-225.000000},{1.000000,-88.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,218.000000},{0.000000,55.000000}}"/>
+      <Window Type="DefaultWindow" Name="InfantDressPaint_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-60.000000}}"/>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="InfantDressPaint_Text">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,176.000000}}"/>
+          <Property Name="Text" Value="#{ZNSZ_140718_132}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="InfantDressPaint_Want">
+          <Property Name="UnifiedSize" Value="{{0.000000,170.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.500000,71.000000}}"/>
+          <Property Name="Text" Value="#{ZNSZ_140718_133}" />
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="InfantDressPaint_Item">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-64.000000},{0.500000,71.000000}}"/>
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="DragAcceptName" Value="D98" />
+          <Event Name="RBClicked" Function="InfantDressPaint_ReleaseItem();" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="InfantDressPaint_Cost_Text">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-60.000000}}"/>
+        <Property Name="Text" Value="#{ZNSZ_140718_134}" />
+        <Window Type="TLBB_JiaoZi" Name="InfantDressPaint_Cost">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="InfantDressPaint_Jiaozi_Text">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-40.000000}}"/>
+        <Property Name="Text" Value="#{ZNSZ_140718_135}" />
+        <Window Type="TLBB_JiaoZi" Name="InfantDressPaint_Jiaozi">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="InfantDressPaint_Money_Text">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{ZNSZ_140718_136}" />
+        <Window Type="TLBB_Money" Name="InfantDressPaint_Money">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="InfantDressPaint_Bottom">
+      <Property Name="UnifiedSize" Value="{{1.000000,-18.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,9.000000},{1.000000,-30.000000}}"/>
+      <Window Type="TLBB_Frame_Lace5" Name="InfantDressPaint_Blank">
+        <Property Name="UnifiedSize" Value="{{1.000000,-446.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,329.000000},{0.000000,1.000000}}"/>
+        <Window Type="TLBB_ButtonCheck" Name="InfantDressPaint_Blank_Queren">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,4.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="InfantDressPaint_Blank_Queren_Clicked();" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="InfantDressPaint_Blank_Queren_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,157.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,1.000000}}"/>
+          <Property Name="Text" Value="#{KJXF_161121_01}"/>
+          <Property Name="Tooltip" Value="#{KJXF_161121_05}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ComboList" Name="InfantDressPaint_Auto_Choice">
+        <Property Name="UnifiedSize" Value="{{0.000000,204.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+        <Property Name="Text" Value="#{ZNSZ_140718_137}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="ListSelectionAccepted" Function="InfantDressPaint_DestMode_Changed()" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="InfantDressPaint_Auto_Choice_Pic">
+        <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,124.000000},{0.000000,1.000000}}"/>
+        <Property Name="Tooltip" Value="#{YJRS_140613_22}"/>
+        <Property Name="Image" Value="set:Button3 image:ComboListButton_Normal"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="InfantDressPaint_Auto">
+        <Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,204.000000},{0.000000,1.000000}}"/>
+        <Property Name="Text" Value="#{ZNSZ_140718_138}"/>
+        <Window Type="TLBB_Animate" Name="InfantDressPaint_Auto_Animate">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="Animate" Value="YBNotice_65" />
+          <Event Name="Clicked" Function="InfantDressPaint_OnAuto();" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="InfantDressPaint_Time">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-446.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,329.000000},{0.000000,1.000000}}"/>
+        <Property Name="Text" Value="#{YJRS_140613_06}"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="InfantDressPaint_OK">
+        <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-117.000000},{0.000000,1.000000}}"/>
+        <Property Name="Text" Value="#{YJRS_140613_02}" />
+        <Event Name="Clicked" Function="InfantDressPaint_OnOk();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="InfantDressPaint_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,1.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_542}"/>
+        <Event Name="Clicked" Function="InfantDressPaint_OnHiden();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,123 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame_FB" Name="Frozen_DodgeBall_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,300.000000},{0.000000,154.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{1.000000,-310.000000},{1.000000,-400.000000}}"/>
+    <Property Name="AttachEnabled" Value="true" />
+    <Window Type="TLBB_TitleLace_Frozen" Name="Frozen_DodgeBall__DragTitleBK">
+      <Property Name="UnifiedSize" Value="{{0.000000,282.000000},{0.000000,30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-141.000000},{0.000000,0.000000}}"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="Frozen_DodgeBall_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-90.000000},{0.000000,30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,45.000000},{0.000000,0.000000}}"/>
+      <Property Name="Text" Value="#{BXDK_240909_42}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="AlwaysOnTop" Value="True" />
+      <Property Name="DragTarget" Value="Frozen_DodgeBall_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="Frozen_DodgeBall_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,29.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,2.000000}}"/>
+      <Property Name="PushedImage" Value="set:CommonFrame38 image:WorldBoss_Close_Pushed"/>
+      <Property Name="NormalImage" Value="set:CommonFrame38 image:WorldBoss_Close_Normal"/>
+      <Property Name="HoverImage" Value="set:CommonFrame38 image:WorldBoss_Close_Hover"/>
+      <Property Name="DisabledImage" Value="set:CommonFrame38 image:WorldBoss_Close_Disable"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="Frozen_DodgeBall_Close_Clicked()"/>
+    </Window>
+
+    <Window Type="DefaultWindow" Name="Frozen_DodgeBall_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+      <Window Type="DefaultWindow" Name="Frozen_DodgeBall_InfoBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Frozen_DodgeBall_RulesInfo">
+          <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{BXDK_240909_43}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Frozen_DodgeBall_Finish">
+          <Property Name="Visible" Value="False"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,7.000000}}"/>
+          <Property Name="Text" Value="#{BXDK_240909_51}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="ReachedZero" Function=""/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Frozen_DodgeBall_GameInfoBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,80.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,36.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Frozen_DodgeBall_Health">
+          <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,8.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Visible" Value="False"/>
+          <Property Name="Text" Value="#{BXDK_240909_44}" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Frozen_DodgeBall_TeamMember">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,4.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Text" Value="#{BXDK_240909_46}" />
+        </Window>
+        <Window Type="DefaultWindow" Name="Frozen_DodgeBall_CountdownTimeBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,30.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Frozen_DodgeBall_CountdownIcon">
+            <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.500000,-4.000000}}"/>
+            <Property Name="Image" Value="set:CommonFrame38 image:FB_Time"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Frozen_DodgeBall_CountdownTime">
+            <Property Name="UnifiedSize" Value="{{0.000000,220.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.500000,-12.000000}}"/>
+            <Property Name="Text" Value="#{BXDK_240909_45}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Font" Value="YouYuan13"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Frozen_DodgeBall_Success">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-32.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,16.000000},{0.000000,39.000000}}"/>
+        <Property Name="Text" Value="#{BXDK_240909_52}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Frozen_DodgeBall_Fail">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-32.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,16.000000},{0.000000,39.000000}}"/>
+        <Property Name="Text" Value="#{BXDK_240909_51}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_FB_Other" Name="Frozen_DodgeBall_BattleInfoBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,80.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-86.000000}}"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

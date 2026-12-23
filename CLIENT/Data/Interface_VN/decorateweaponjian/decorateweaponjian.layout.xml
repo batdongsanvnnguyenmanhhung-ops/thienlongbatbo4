@@ -1,0 +1,180 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame0" Name="DecorateWeaponJian_Frame">
+      <Property Name="UnifiedSize" Value="{{0.000000,600.000000},{0.000000,420.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-300.000000},{0.500000,-210.000000}}"/>
+      <Event Name="Hidden" Function="DecorateWeaponJian_OnHiden();" />
+      <Window Type="TLBB_DragTitle" Name="DecorateWeaponJian_DragTitle">
+        <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+        <Property Name="UnifiedSize" Value="{{1.000000,-80},{0.000000,25.000000}" />
+        <Property Name="DragTarget" Value="DecorateWeaponJian_Frame" />
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="Text" Value="#{DECOW_160126_98}" />
+      </Window>
+      <Window Type="TLBB_ButtonClose" Name="DecorateWeaponJian_Close">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+        <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+        <Event Name="Clicked" Function="DecorateWeaponJian_OnHiden();" />
+      </Window>
+      <Window Type="DefaultWindow" Name="DecorateWeaponJian_Frame_Client">
+        <Property Name="AbsolutePosition" Value="x:10.000000 y:35.000000" />
+        <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-50.000000}" />
+        <Window Type="TLBB_FramePet" Name="DecorateWeaponJian_FakeObject_Frame" >
+          <Property Name="UnifiedSize" Value="{{0.000000,380.000000},{1.000000,-5.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_MeshWindow" Name="DecorateWeaponJian_FakeObject" >
+            <Property Name="Position" Value="x:0.100000 y:0.050000" />
+            <Property Name="Size" Value="w:0.800000 h:0.800000" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Property Name="ShowControl" Value="DecorateWeaponJian_Frame" />
+          </Window>
+          <Window Type="TLBB_ButtonTurnLeft" Name="DecorateWeaponJian_Model_TurnLeft" >
+            <Property Name="UnifiedPosition" Value="{{0.100000,0.000000},{1.000000,-60.000000}" />
+            <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+        		<Event Name="MouseButtonDown" Function="DecorateWeaponJian_TurnLeft(1);" />
+        		<Event Name="MouseButtonUp" Function="DecorateWeaponJian_TurnLeft(0);" />
+          </Window>
+          <Window Type="TLBB_ButtonTurnRight" Name="DecorateWeaponJian_Model_TurnRight" >
+            <Property Name="UnifiedPosition" Value="{{0.900000,-25.000000},{1.000000,-60.000000}" />
+            <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+        		<Event Name="MouseButtonDown" Function="DecorateWeaponJian_TurnRight(1);" />
+        		<Event Name="MouseButtonUp" Function="DecorateWeaponJian_TurnRight(0);" />
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="DecorateWeaponJian_Button1">
+            <Property Name="UnifiedSize" Value="{{0.00000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.120000,-30.000000},{1.000000,-30.000000}" />
+            <Property Name="Text" Value="#{DECOW_160126_100}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="MouseLButtonDown" Function="DecorateWeaponJian_OnCheck(1);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="DecorateWeaponJian_Button2">
+            <Property Name="UnifiedSize" Value="{{0.00000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.310000,-30.000000},{1.000000,-30.000000}" />
+            <Property Name="Text" Value="#{DECOW_160126_101}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="MouseLButtonDown" Function="DecorateWeaponJian_OnCheck(2);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="DecorateWeaponJian_Button3">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{1.000000,-30.000000}" />
+            <Property Name="Text" Value="#{DECOW_160126_102}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="MouseLButtonDown" Function="DecorateWeaponJian_OnCheck(3);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="DecorateWeaponJian_Button4">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.690000,-30.000000},{1.000000,-30.000000}" />
+            <Property Name="Text" Value="#{DECOW_160126_103}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="MouseLButtonDown" Function="DecorateWeaponJian_OnCheck(4);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckForRMBShop" Name="DecorateWeaponJian_Button5">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.880000,-30.000000},{1.000000,-30.000000}" />
+            <Property Name="Text" Value="#{DECOW_160126_104}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Event Name="MouseLButtonDown" Function="DecorateWeaponJian_OnCheck(5);"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="DecorateWeaponJian_ActionOne">
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-60.000000},{1.000000,-70.000000}" />
+            <Window Type="TLBB_ButtonNULL" Name="DecorateWeaponJian_ActionOne1">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-25.000000},{0.000000,0.000000}" />
+              <Property Name="PushedImage" Value="set:PetView image:DecorateWeapon_Button_Action1_P"/>
+              <Property Name="NormalImage" Value="set:PetView image:DecorateWeapon_Button_Action1_N"/>
+              <Property Name="HoverImage" Value="set:PetView image:DecorateWeapon_Button_Action1_H"/>
+              <Property Name="DisabledImage" Value="set:PetView image:DecorateWeapon_Button_Action1_D"/>
+              <Property Name="Tooltip" Value="#{DECOW_170110_142}"/>
+              <Event Name="MouseLButtonDown" Function="DecorateWeaponJian_onAction(0)"/>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="DecorateWeaponJian_ActionTwo">
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,32.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-60.000000},{1.000000,-70.000000}" />
+            <Window Type="TLBB_ButtonNULL" Name="DecorateWeaponJian_ActionTwo1">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+              <Property Name="PushedImage" Value="set:PetView image:DecorateWeapon_Button_Action1_P"/>
+              <Property Name="NormalImage" Value="set:PetView image:DecorateWeapon_Button_Action1_N"/>
+              <Property Name="HoverImage" Value="set:PetView image:DecorateWeapon_Button_Action1_H"/>
+              <Property Name="DisabledImage" Value="set:PetView image:DecorateWeapon_Button_Action1_D"/>
+              <Property Name="Tooltip" Value="#{DECOW_170110_142}"/>
+              <Event Name="MouseLButtonDown" Function="DecorateWeaponJian_onAction(0)"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="DecorateWeaponJian_ActionTwo2">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}" />
+              <Property Name="PushedImage" Value="set:PetView image:DecorateWeapon_Button_Action2_P"/>
+              <Property Name="NormalImage" Value="set:PetView image:DecorateWeapon_Button_Action2_N"/>
+              <Property Name="HoverImage" Value="set:PetView image:DecorateWeapon_Button_Action2_H"/>
+              <Property Name="DisabledImage" Value="set:PetView image:DecorateWeapon_Button_Action2_D"/>
+              <Property Name="Tooltip" Value="#{DECOW_170110_143}"/>
+              <Event Name="MouseLButtonDown" Function="DecorateWeaponJian_onAction(1)"/>
+            </Window>
+          </Window>          
+          <Window Type="TLBB_ButtonNULL" Name="DecorateWeaponJian_Model_ZoomIn">
+            <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,-35.000000}}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Add_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Add_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Add_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Add_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="MouseLButtonDown" Function="DecorateWeaponJian_onZoomIn()"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DecorateWeaponJian_Model_ZoomIntips">
+            <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,-35.000000}}"/>
+            <Property Name="Tooltip" Value="#{YBDYL_150703_01}"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DecorateWeaponJian_Model_ZoomOut">
+            <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,6.000000}}"/>
+            <Property Name="PushedImage" Value="set:PetView image:PetView_Button_Sub_P"/>
+            <Property Name="NormalImage" Value="set:PetView image:PetView_Button_Sub_N"/>
+            <Property Name="HoverImage" Value="set:PetView image:PetView_Button_Sub_H"/>
+            <Property Name="DisabledImage" Value="set:PetView image:PetView_Button_Sub_D"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="MouseLButtonDown" Function="DecorateWeaponJian_onZoomOut()"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DecorateWeaponJian_Model_ZoomOuttips">
+            <Property Name="UnifiedSize" Value="{{0.000000,17.000000},{0.000000,17.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.500000,6.000000}}"/>
+            <Property Name="Tooltip" Value="#{YBDYL_150703_03}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DecorateWeaponJian_MenPai" >
+            <Property Name="UnifiedSize" Value="{{0.000000,164.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,202.000000},{0.000000,24.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Text" Value="#{HWMP_200619_08}" />
+            <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="DecorateWeaponJian_List_Text" >
+          <Property Name="UnifiedSize" Value="{{1.000000,-380.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,380.000000},{0.000000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="Text" Value="#{DECOW_160126_99}" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+        </Window>
+        <Window Type="TLBB_Frame_Lace1" Name="DecorateWeaponJian_ListBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,-380.000000},{1.000000,-30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,381.000000},{0.000000,25.000000}}"/>
+          <Window Type="TLBB_MultiColumnListNew" Name="DecorateWeaponJian_List" >
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,4.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-8.000000}" />
+            <Property Name="ColumnHeader" Value="text: width:0.15 id:0" />
+            <Property Name="ColumnHeader" Value="text: width:0.99 id:1" />
+            <Property Name="CreateButtonType" Value="TLBB_ButtonNULL" />
+          <Event Name="SelectionChanged" Function="DecorateWeaponJian_Selected();" />
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+</GUILayout>
+    

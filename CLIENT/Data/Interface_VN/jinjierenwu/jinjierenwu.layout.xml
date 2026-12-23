@@ -1,0 +1,67 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="JinJieRenWu_Frame">
+      <Property Name="UnifiedSize" Value="{{0.000000,251.000000},{0.000000,233.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-112.000000},{0.500000,-137.000000}}"/>
+        <Window Type="TLBB_DragTitle" Name="JinJieRenWu_DragTitle">
+          <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+          <Property Name="DragTarget" Value="JinJieRenWu_Frame" />
+            <Window Type="TLBB_SimpleText" Name="JinJieRenWu_PageHeader">
+                <Property Name="Position" Value="x:0.0 y:0.0" />
+                <Property Name="Size" Value="w:1.0 h:1.0" />
+                <Property Name="Font" Value="YouYuan9.75"/>
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Text" Value="" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="JinJieRenWu_Help">
+          <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+          <Property Name="Text" Value="TLBB_ButtonHelp" />
+            <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*JinJieRenWu&quot;);' />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="JinJieRenWu_Close">
+          <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+          <Property Name="Text" Value="TLBB_ButtonClose" />
+            <Event Name="Clicked" Function="JinJieRenWu_OnCloseClicked();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="JinJieRenWu_Frame_Client">
+          <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,31.000000}}"/>
+          <Window Type="TLBB_Frame_Lace6" Name="JinJieRenWu_Object_Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.000000,10.000000}}"/>
+              <Property Name="FrameEnabled" Value="True" />
+              <Property Name="BackgroundEnabled" Value="True" />
+              <Window Type="TLBB_StaticImageNULL" Name="JinJieRenWu_Object">
+                <Property Name="AbsolutePosition" Value="x:8.000000 y:8.000000" />
+                <Property Name="AbsoluteSize" Value="w:49 h:49" />
+                <Property Name="RiseOnClick" Value="False" />          
+            </Window>
+           </Window>
+            <Window Type="TLBB_SimpleText" Name="JinJieRenWu_Info">
+              <Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,69.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,79.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263" />
+              <Property Name="Text" Value="" />
+              <Property Name="VertFormatting" Value="VertCentred" />
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          <Window Type="TLBB_StopWatch" Name="JinJieRenWu_Jishi">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-24.000000},{1.000000,-20.000000}}"/>
+            <Property Name="Text" Value="5"/>
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+			      <Event Name="ReachedZero" Function="JinJieRenWu_Jishi_TimeReach();"/>
+          </Window>     
+        </Window>
+    </Window>
+</GUILayout>

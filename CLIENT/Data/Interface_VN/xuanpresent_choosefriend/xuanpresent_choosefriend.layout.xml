@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="XuanPresent_ChooseFriend_Frame">
+      <Property Name="UnifiedSize" Value="{{0.000000,292.000000},{0.000000,379.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,169.000000},{0.500000,-305.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True" />
+        <Window Type="TLBB_DragTitle" Name="XuanPresent_ChooseFriend_DragTitle">
+          <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+          <Property Name="DragTarget" Value="XuanPresent_ChooseFriend_Frame" />
+          <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="Text" Value="#{ZSGN_101129_43}" />
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="XuanPresent_ChooseFriend_Help">
+          <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="XuanPresent_ChooseFriend_Close">
+          <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+			<Event Name="Clicked" Function="XuanPresent_ChooseFriend_Hide()" />
+        </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanPresent_ChooseFriend_Text">
+	      <Property Name="UnifiedSize" Value="{{0.000000,267.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,33.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="#{ZSGN_101129_44}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+      <Window Type="TLBB_Frame_Lace1" Name="XuanPresent_ChooseFriend_FriendListBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,276.000000},{0.000000,274.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,56.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_IMListBoxCommon" Name="XuanPresent_ChooseFriend_FriendList">
+          <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,4.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{1.000000,-8.000000}}"/>
+		  <Event Name="ItemSelectionChanged" Function="XuanPresent_ChooseFriend_SelectChanged();" />
+		  <Event Name="MouseDoubleClick" Function="XuanPresent_ChooseFriend_OK();" />
+        </Window>
+	  </Window>
+       <Window Type="TLBB_Frame_Lace5" Name="XuanPresent_ChooseFriend_Blank">
+         <Property Name="UnifiedSize" Value="{{1.000000,-98.000000},{0.000000,20.000000}}"/>
+         <Property Name="UnifiedPosition" Value="{{0.000000,9.000000},{1.000000,-29.000000}}"/>
+         <Property Name="RiseOnClick" Value="False" />
+       </Window>
+       <Window Type="TLBB_ButtonCommon" Name="XuanPresent_ChooseFriend_OK_Button">
+         <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+         <Property Name="UnifiedPosition" Value="{{1.000000,-89.000000},{1.000000,-29.000000}}"/>
+        <Property Name="Text" Value="#{SJB_XML_29}" />
+		<Event Name="Clicked" Function="XuanPresent_ChooseFriend_OK()" />
+       </Window>
+       <Window Type="TLBB_ButtonCommon" Name="XuanPresent_ChooseFriend_Cancel_Button">
+         <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+         <Property Name="UnifiedPosition" Value="{{1.000000,-49.000000},{1.000000,-29.000000}}"/>
+        <Property Name="Text" Value="#{YXJJ_091118_05}" />
+		<Event Name="Clicked" Function="XuanPresent_ChooseFriend_Hide()" />
+      </Window>
+   </Window>
+</GUILayout>

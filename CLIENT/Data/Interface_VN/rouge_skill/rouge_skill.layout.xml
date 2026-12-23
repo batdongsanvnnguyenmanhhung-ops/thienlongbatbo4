@@ -1,0 +1,237 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame_FB" Name="RouGe_Skill_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,762.000000},{0.000000,320.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-381.000000},{0.500000,-160.000000}}"/>
+    <Property Name="AttachEnabled" Value="true"/>
+    <Window Type="DefaultWindow" Name="RouGe_Skill_Frame_BK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="TLBB_DragTitle" Name="RouGe_Skill_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-120.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{RGPT_231130_204}"/>
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="DragTarget" Value="RouGe_Skill_Frame"/>
+      </Window> 
+      <Window Type="TLBB_ButtonNULL" Name="RouGe_Skill_Small">
+        <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,29.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,2.000000}}"/>
+        <Property Name="PushedImage" Value="set:CommonFrame38 image:WorldBoss_Close_Pushed"/>
+        <Property Name="NormalImage" Value="set:CommonFrame38 image:WorldBoss_Close_Normal"/>
+        <Property Name="HoverImage" Value="set:CommonFrame38 image:WorldBoss_Close_Hover"/>
+        <Property Name="DisabledImage" Value="set:CommonFrame38 image:WorldBoss_Close_Disable"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="RouGe_Skill_Close()"/>
+      </Window>
+    <Window Type="DefaultWindow" Name="RouGe_Skill_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_FB_TimeBK" Name="RouGe_Skill_InfoBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-32.000000},{0.000000,63.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,16.000000},{0.000000,9.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="RouGe_Skill_Info">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{RGPT_231130_282}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="RouGe_Skill_BK">
+        <Property Name="UnifiedSize" Value="{{0.000000,621.000000},{0.000000,152.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-311.000000},{1.000000,-152.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="RouGe_Skill_Client6">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,162.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,70.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_FB_Other" Name="RouGe_Skill_Client6_Item1">
+          <Property Name="UnifiedSize" Value="{{0.000000,234.000000},{0.000000,66.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,16.000000},{0.000000,11.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="RouGe_Skill_Client6_Item1_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,-64.000000},{0.000000,21.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,8.000000}}"/>
+            <Property Name="Text" Value="245545524"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>            
+          <Window Type="TLBB_StaticImageNULL" Name="RouGe_Skill_Client6_Item1_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-24.000000}}"/>
+            <Property Name="Image" Value="set:FBSkill_2 image:FBSkill_2_1"/>
+          </Window>        
+          <Window Type="TLBB_ComboList3" Name="RouGe_Skill_Client6_Item1_Namelist">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{1.000000,-31.000000}}"/>
+            <Property Name="Text" Value="#{RGPT_231130_205}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ListSelectionAccepted" Function="RouGe_Skill_Select_Clicked(1)"/>
+          </Window>     
+        </Window>
+        <Window Type="TLBB_FB_Other" Name="RouGe_Skill_Client6_Item2">
+          <Property Name="UnifiedSize" Value="{{0.000000,234.000000},{0.000000,66.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-117.000000},{0.000000,11.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="RouGe_Skill_Client6_Item2_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,-64.000000},{0.000000,21.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,8.000000}}"/>
+            <Property Name="Text" Value="245545524"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>  
+          <Window Type="TLBB_StaticImageNULL" Name="RouGe_Skill_Client6_Item2_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-24.000000}}"/>
+            <Property Name="Image" Value="set:FBSkill_2 image:FBSkill_2_1"/>
+          </Window>         
+          <Window Type="TLBB_ComboList3" Name="RouGe_Skill_Client6_Item2_Namelist">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{1.000000,-31.000000}}"/>
+            <Property Name="Text" Value="#{RGPT_231130_205}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ListSelectionAccepted" Function="RouGe_Skill_Select_Clicked(2)"/>
+          </Window>     
+        </Window>
+        <Window Type="TLBB_FB_Other" Name="RouGe_Skill_Client6_Item3">
+          <Property Name="UnifiedSize" Value="{{0.000000,234.000000},{0.000000,66.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-250.000000},{0.000000,11.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="RouGe_Skill_Client6_Item3_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,-64.000000},{0.000000,21.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,8.000000}}"/>
+            <Property Name="Text" Value="245545524"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>  
+          <Window Type="TLBB_StaticImageNULL" Name="RouGe_Skill_Client6_Item3_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-24.000000}}"/>
+            <Property Name="Image" Value="set:FBSkill_2 image:FBSkill_2_1"/>
+          </Window>      
+          <Window Type="TLBB_ComboList3" Name="RouGe_Skill_Client6_Item3_Namelist">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{1.000000,-31.000000}}"/>
+            <Property Name="Text" Value="#{RGPT_231130_205}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ListSelectionAccepted" Function="RouGe_Skill_Select_Clicked(3)"/>
+          </Window>     
+        </Window>
+        <Window Type="TLBB_FB_Other" Name="RouGe_Skill_Client6_Item4">
+          <Property Name="UnifiedSize" Value="{{0.000000,234.000000},{0.000000,66.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,16.000000},{0.000000,88.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="RouGe_Skill_Client6_Item4_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,-64.000000},{0.000000,21.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,8.000000}}"/>
+            <Property Name="Text" Value="245545524"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>  
+          <Window Type="TLBB_StaticImageNULL" Name="RouGe_Skill_Client6_Item4_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-24.000000}}"/>
+            <Property Name="Image" Value="set:FBSkill_2 image:FBSkill_2_1"/>
+          </Window>        
+          <Window Type="TLBB_ComboList3" Name="RouGe_Skill_Client6_Item4_Namelist">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{1.000000,-31.000000}}"/>
+            <Property Name="Text" Value="#{RGPT_231130_205}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ListSelectionAccepted" Function="RouGe_Skill_Select_Clicked(4)"/>
+          </Window>     
+        </Window>
+        <Window Type="TLBB_FB_Other" Name="RouGe_Skill_Client6_Item5">
+          <Property Name="UnifiedSize" Value="{{0.000000,234.000000},{0.000000,66.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-117.000000},{0.000000,88.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="RouGe_Skill_Client6_Item5_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,-64.000000},{0.000000,21.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,8.000000}}"/>
+            <Property Name="Text" Value="245545524"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>  
+          <Window Type="TLBB_StaticImageNULL" Name="RouGe_Skill_Client6_Item5_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-24.000000}}"/>
+            <Property Name="Image" Value="set:FBSkill_2 image:FBSkill_2_1"/>
+          </Window>         
+          <Window Type="TLBB_ComboList3" Name="RouGe_Skill_Client6_Item5_Namelist">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{1.000000,-31.000000}}"/>
+            <Property Name="Text" Value="#{RGPT_231130_205}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ListSelectionAccepted" Function="RouGe_Skill_Select_Clicked(5)"/>
+          </Window>     
+        </Window>
+        <Window Type="TLBB_FB_Other" Name="RouGe_Skill_Client6_Item6">
+          <Property Name="UnifiedSize" Value="{{0.000000,234.000000},{0.000000,66.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-250.000000},{0.000000,88.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="RouGe_Skill_Client6_Item6_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,-64.000000},{0.000000,21.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,8.000000}}"/>
+            <Property Name="Text" Value="245545524"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>  
+          <Window Type="TLBB_StaticImageNULL" Name="RouGe_Skill_Client6_Item6_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-24.000000}}"/>
+            <Property Name="Image" Value="set:FBSkill_2 image:FBSkill_2_1"/>
+          </Window>       
+          <Window Type="TLBB_ComboList3" Name="RouGe_Skill_Client6_Item6_Namelist">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{1.000000,-31.000000}}"/>
+            <Property Name="Text" Value="#{RGPT_231130_205}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="ListSelectionAccepted" Function="RouGe_Skill_Select_Clicked(6)"/>
+          </Window>     
+        </Window>       
+      </Window>     
+      <Window Type="TLBB_WorldBoss_Button" Name="RouGe_Skill_Ok">
+        <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-39.000000},{1.000000,-50.000000}}"/>
+        <Property Name="Text" Value="#{RGPT_231130_217}"/>
+        <Property Name="Tooltip" Value="#{RGPT_231130_218}"/>  
+        <Event Name="Clicked" Function="RouGe_Skill_OkClicked()"/>
+      </Window>
+      <Window Type="TLBB_WorldBoss_Button" Name="RouGe_Skill_ALLOk">
+        <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-236.000000},{1.000000,-50.000000}}"/>
+        <Property Name="Text" Value="#{RGPT_231130_470}"/>
+        <Property Name="Tooltip" Value="#{RGPT_231130_471}"/>  
+        <Event Name="Clicked" Function="RouGe_Skill_DefaultSkill()"/>
+      </Window>
+      <Window Type="TLBB_WorldBoss_Button" Name="RouGe_Skill_ALLReset">
+        <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-151.000000},{1.000000,-50.000000}}"/>
+        <Property Name="Text" Value="#{RGPT_231130_472}"/>
+        <Property Name="Tooltip" Value="#{RGPT_231130_473}"/>  
+        <Event Name="Clicked" Function="RouGe_Skill_ReOpen()"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="RouGe_Skill_Tips">
+        <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{1.000000,-50.000000}}"/>
+        <Property Name="Text" Value="#{RGPT_231130_216}"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+      </Window>   
+      <Window Type="TLBB_StopWatch" Name="RouGe_Skill_Time">
+        <Property Name="UnifiedSize" Value="{{0.000000,49.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-83.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="00:00"/>
+        <Property Name="TextColor" Value="FF00ff00"/>
+        <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+        <Event Name="ReachedZero" Function="RouGe_Skill_TimeReach();" />
+      </Window>  
+      <Window Type="TLBB_SimpleText" Name="RouGe_Skill_Time_Text">
+        <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-31.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{RGPT_231130_215}"/>
+        <Property Name="TextColor" Value="FF00ff00"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+    </Window>	  
+    </Window>
+  </Window>
+</GUILayout>

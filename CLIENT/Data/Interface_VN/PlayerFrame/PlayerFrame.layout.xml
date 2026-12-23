@@ -1,0 +1,450 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="DefaultWindow" Name="PlayerFrame">
+    <Property Name="UnifiedPosition" Value="{{0.0,0},{0.0,0}}" />
+    <Property Name="AbsoluteSize" Value="w:290 h:150" />
+    <Property Name="ZOrderChangeEnabled" Value="False" />
+    <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_18Logo">
+      <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,50.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,5.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="Image" Value="set:VN_18Logo image:VN_18Logo02"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="PlayerFrame_ChongZhi1">
+      <Property Name="Visible" Value="False" />
+      <Property Name="UnifiedSize" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,30.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="HoverImage" Value="set:CommonItem image:Chongzhibtn_Hover" />
+      <Property Name="NormalImage" Value="set:CommonItem image:Chongzhibtn_Normal" />
+      <Property Name="PushedImage" Value="set:CommonItem image:Chongzhibtn_Pushed" />
+      <Property Name="DisabledImage" Value="set:CommonItem image:Chongzhibtn_Disabled"/>
+      <Property Name="Tooltip" Value="#{ZXCZ_120717_03}" />
+      <Event Name="Clicked" Function="PlayerFrame_ChongZhi()" />
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="PlayerFrame_DuiHuan">
+      <Property Name="Visible" Value="False" />
+      <Property Name="UnifiedSize" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,51.000000}}"/>
+      <Property Name="HoverImage" Value="set:CommonItem image:Duihuanbtn_Hover" />
+      <Property Name="NormalImage" Value="set:CommonItem image:Duihuanbtn_Normal" />
+      <Property Name="PushedImage" Value="set:CommonItem image:Duihuanbtn_Pushed" />
+      <Property Name="DisabledImage" Value="set:CommonItem image:Duihuanbtn_Disabled"/>
+      <Property Name="Tooltip" Value="#{ZXCZ_120717_06}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="MouseLButtonDown" Function="PlayerFrame_SuiShenExangeyuanbao();" />
+    </Window>
+    <!--
+    <Window Type="TLBB_ButtonNULL" Name="PlayerFrame_MenpaiExplain">
+      <Property Name="UnifiedSize" Value="{{0.000000,86.000000},{0.000000,27.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-288.000000},{0.000000,119.000000}}"/>
+      <Property Name="HoverImage" Value="set:NewFreshManPH image:NewFreshManPH_BtnMPBook_Hover" />
+      <Property Name="NormalImage" Value="set:NewFreshManPH image:NewFreshManPH_BtnMPBook_Normal" />
+      <Property Name="PushedImage" Value="set:NewFreshManPH image:NewFreshManPH_BtnMPBook_Pushed" />
+      <Property Name="DisabledImage" Value="set:NewFreshManPH image:NewFreshManPH_BtnMPBook_Disable"/>
+      <Property Name="Tooltip" Value="门派简介"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+	   <Event Name="MouseLButtonDown" Function="PlayerFrame_MenpaiClick();" />
+    </Window>
+    <Window Type="TLBB_ButtonCommon2" Name="PlayerFrame_MenpaiExplain">
+      <Property Name="UnifiedSize" Value="{{0.000000,86.000000},{0.000000,27.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-150.000000},{0.000000,94.000000}}"/>
+      <Property Name="Tooltip" Value="门派简介"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="Text" Value="门派手册"/>
+    </Window>
+    -->
+    <Window Type="TLBB_ButtonNULL" Name="PlayerFrame_UpdateBtn">
+      <Property Name="Visible" Value="False"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,97.000000}}"/>
+      <Property Name="HoverImage" Value="set:CommonFrame2 image:XinNiuIcon_B3" />
+      <Property Name="NormalImage" Value="set:CommonFrame2 image:XinNiuIcon_B1" />
+      <Property Name="PushedImage" Value="set:CommonFrame2 image:XinNiuIcon_B2" />
+      <Property Name="Tooltip" Value="" />
+      <Event Name="Clicked" Function="PlayerFrame_UpdateBtnOnClicked()" />
+      <Property Name="AlwaysOnTop" Value="True" />
+      <Property Name="ZOrderChangeEnabled" Value="False" />
+      <Window Type="TLBB_AnimateImage" Name="PlayerFrame_UpdateBtnFlash">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedPosition" Value="{{0.0000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="AbsoluteSize" Value="w:0.000 h:0.000" />
+        <Property Name="Animate" Value="XinHuoDong_Flash" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="PlayerFrame_YouLongKaBtn">
+      <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,97.000000}}"/>
+      <Property Name="NormalImage" Value="set:CommonFrame5 image:YouLongKaBtn_Normal" />
+      <Property Name="HoverImage" Value="set:CommonFrame5 image:YouLongKaBtn_Hover" />
+      <Property Name="PushedImage" Value="set:CommonFrame5 image:YouLongKaBtn_Pushed" />
+      <Property Name="Tooltip" Value="#{YLK_120307_25}" />
+      <Event Name="Clicked" Function="PlayerFrame_YouLongKa_Clicked();" />
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="ZOrderChangeEnabled" Value="False" />
+      <Window Type="TLBB_AnimateImage" Name="PlayerFrame_YouLongKaBtn2">
+        <Property Name="UnifiedPosition" Value="{{0.0000,3.000000},{0.000000,3.000000}}"/>
+        <Property Name="AbsoluteSize" Value="w:16.000 h:16.000" />
+        <Property Name="Animate" Value="PlayerFrame_YouLongKaBtn2" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="PlayerFrame_ZhizunhaoliButton">
+      <Property Name="Visible" Value="False"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,29.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,121.000000}}"/>
+      <Property Name="Tooltip" Value="#{ZZQH_140606_01}"/>
+      <Property Name="PushedImage" Value="set:ImageButtons image:ImageButtons_ZhiZun_Pushed"/>
+      <Property Name="NormalImage" Value="set:ImageButtons image:ImageButtons_ZhiZun_Normal"/>
+      <Property Name="HoverImage" Value="set:ImageButtons image:ImageButtons_ZhiZun_Hover"/>
+      <Event Name="Clicked" Function="PlayerFrame_ZhizunhaoliClick();"/>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="PlayerFrame_SongjincansiButton">
+      <Property Name="UnifiedSize" Value="{{0.000000,103.000000},{0.000000,29.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,133.000000},{0.000000,91.000000}}"/>
+      <Property Name="HoverImage" Value="set:ImageButtons image:Jincanxianli_Hover" />
+      <Property Name="NormalImage" Value="set:ImageButtons image:Jincanxianli_Normal" />
+      <Property Name="PushedImage" Value="set:ImageButtons image:Jincanxianli_Pushed" />
+      <Property Name="Tooltip" Value="#{JSXL_140821_3}" />
+      <Event Name="Clicked" Function="PlayerFrame_OnJincansiClick();"/>
+      <Window Type="TLBB_AnimateImage" Name="PlayerFrame_SongjincansiFlash">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Animate" Value="Jincanxianli" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="PlayerFrame_InfantCard">
+      <Property Name="Visible" Value="False"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,28.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,121.000000}}"/>
+      <Property Name="HoverImage" Value="set:ImageButtons image:InfantCardGift_Hover" />
+      <Property Name="NormalImage" Value="set:ImageButtons image:InfantCardGift_Normal" />
+      <Property Name="PushedImage" Value="set:ImageButtons image:InfantCardGift_Pushed" />
+      <Property Name="Tooltip" Value="#{ZNHK_151201_04}" />
+      <Event Name="Clicked" Function="PlayerFrame_InfantCard_Click()"/>
+      <Window Type="TLBB_AnimateImage" Name="PlayerFrame_InfantCardFlash">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Animate" Value="PlayerFrame_InfantCardGift" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseHollow" Value="true" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="PlayerFrame_Background">
+      <Property Name="Position" Value="x:0.000000 y:0.000000" />
+      <Property Name="AbsoluteSize" Value="w:247 h:93" />
+      <Property Name="RiseOnClick" Value="False" />
+      <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_BG">
+        <Property Name="UnifiedSize" Value="{{0.000000,247.000000},{0.000000,73.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Image" Value="set:CommonFrame8 image:PlayerFrame"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="PlayerFrame_Name">
+        <Property Name="UnifiedSize" Value="{{0.000000,129.000000},{0.000000,15.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,88.000000},{0.000000,32.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_821}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="PlayerFrame_Level">
+        <Property Name="UnifiedSize" Value="{{0.000000,23.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,73.000000},{0.000000,73.000000}}"/>
+        <Property Name="Text" Value="999" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="DefaultWindow" Name="PlayerFrame_DataBack">
+        <Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,40.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,78.000000},{0.000000,47.000000}}"/>
+        <Window Type="TLBB_ProgressPropertyRed" Name="PlayerFrame_HP">
+          <Property Name="AbsolutePosition" Value="x:3.000000 y:3.000000" />
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,6.000000}}"/>
+          <Property Name="CurrentProgress" Value="1.0" />
+          <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="MoveSpeed" Value="1" />
+          <Event Name="MouseEnter" Function="PlayerFrame_ShowTooltip(1)" />
+          <Event Name="MouseLeave" Function="PlayerFrame_HideTooltip(1)" />
+          <Window Type="TLBB_Animate" Name="PlayerFrame_HP_Flash">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="Animate" Value="ProgressFlash" />
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ProgressPropertyBK" Name="PlayerFrame_HPHDSandBoxHPBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,6.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseHollow" Value="true" />
+          <Property Name="MouseMoveHollow" Value="true" />
+          <Property Name="MouseLButtonHollow" Value="true" />
+          <Property Name="MouseRButtonHollow" Value="true" />
+        <Window Type="TLBB_ProgressPropertyRed" Name="PlayerFrame_HPHDSandBoxHP">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,6.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="CurrentProgress" Value="1.0" />
+          <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="MoveSpeed" Value="1" />
+          <Event Name="MouseEnter" Function="PlayerFrame_ShowTooltip(1)" />
+          <Event Name="MouseLeave" Function="PlayerFrame_HideTooltip(1)" />
+          <Property Name="MouseHollow" Value="true" />
+          <Property Name="MouseMoveHollow" Value="true" />
+          <Property Name="MouseLButtonHollow" Value="true" />
+          <Property Name="MouseRButtonHollow" Value="true" />
+          <Window Type="TLBB_Animate" Name="PlayerFrame_HP2_Flash">
+            <Property Name="Position" Value="x:0 y:0" />
+            <Property Name="Size" Value="w:1 h:1" />
+            <Property Name="Animate" Value="ProgressFlash" />
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+          </Window>
+        </Window>
+      </Window>
+        <Window Type="TLBB_ProgressPropertyBlue" Name="PlayerFrame_MP">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,6.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,11.000000}}"/>
+          <Property Name="CurrentProgress" Value="1.0" />
+          <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="MoveSpeed" Value="1" />
+          <Event Name="MouseEnter" Function="PlayerFrame_ShowTooltip(2)" />
+          <Event Name="MouseLeave" Function="PlayerFrame_HideTooltip(2)" />
+        </Window>
+        <Window Type="TLBB_ProgressPropertyYellow" Name="PlayerFrame_SP">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,6.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,19.000000}}"/>
+          <Property Name="CurrentProgress" Value="1" />
+          <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="MoveSpeed" Value="1" />
+          <Property Name="UseUninterruptedEffectColor" Value="defcolor=(tl:FF000000 tr:FF000000 bl:FF000000 br:FF000000) startpoint:0 startcolor=(tl:FFBD9500 tr:FFBD9500 bl:FFBD9500 br:FFBD9500) endpoint:100 endcolor=(tl:FFFFFF00 tr:FFFFFF00  bl:FFFFFF00  br:FFFFFF00)" />
+          <Property Name="FlashPoint" Value="50,100" />
+          <Property Name="FlashSetting" Value="speed:400 color=(tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF) lifetime:4800" />
+          <Property Name="EffectColorType" Value="uninterrupted" />
+          <Event Name="MouseEnter" Function="PlayerFrame_ShowTooltip(3)" />
+          <Event Name="MouseLeave" Function="PlayerFrame_HideTooltip(3)" />
+        </Window>
+        <Window Type="TLBB_ProgressPropertyTHD" Name="PlayerFrame_GQ">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,6.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,19.000000}}"/>
+          <Property Name="CurrentProgress" Value="1" />
+          <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="MoveSpeed" Value="1" />
+          <Event Name="MouseEnter" Function="PlayerFrame_ShowTooltip(5)" />
+          <Event Name="MouseLeave" Function="PlayerFrame_HideTooltip(5)" />
+        </Window>
+        <Window Type="TLBB_ProgressPropertyGreen" Name="PlayerFrame_TEP">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,6.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,11.000000}}"/>
+          <Property Name="CurrentProgress" Value="1.0" />
+          <Property Name="EffectColor" Value="tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="EffectColorLevel" Value="index:0 tl:FFFFFFFF tr:FFFFFFFF bl:FFFFFFFF br:FFFFFFFF" />
+          <Property Name="MoveSpeed" Value="1" />
+          <Property Name="Visible" Value="False" />
+          <Event Name="MouseEnter" Function="PlayerFrame_ShowTooltip(4)" />
+          <Event Name="MouseLeave" Function="PlayerFrame_HideTooltip(4)" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PlayerFrame_DoubleHitBack">
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,10.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,129.000000},{0.000000,79.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DoubleHit1">
+          <Property Name="Position" Value="x:0 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:DoubleHit_Dot1" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DoubleHit2">
+          <Property Name="Position" Value="x:0.1 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:DoubleHit_Dot1" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DoubleHit3">
+          <Property Name="Position" Value="x:0.2 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:DoubleHit_Dot1" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DoubleHit4">
+          <Property Name="Position" Value="x:0.3 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:DoubleHit_Dot2" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DoubleHit5">
+          <Property Name="Position" Value="x:0.4 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:DoubleHit_Dot2" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DoubleHit6">
+          <Property Name="Position" Value="x:0.5 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:DoubleHit_Dot2" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DoubleHit7">
+          <Property Name="Position" Value="x:0.6 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:DoubleHit_Dot3" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DoubleHit8">
+          <Property Name="Position" Value="x:0.7 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:DoubleHit_Dot3" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DoubleHit9">
+          <Property Name="Position" Value="x:0.8 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:DoubleHit_Dot3" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PlayerFrame_DaoYi">
+        <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,10.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,129.000000},{0.000000,79.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DaoyiIcon1">
+          <Property Name="Position" Value="x:0 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:UI_DaoYi" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DaoyiIcon2">
+          <Property Name="Position" Value="x:0.1 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:UI_DaoYi" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DaoyiIcon3">
+          <Property Name="Position" Value="x:0.2 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:UI_DaoYi" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_DaoyiIcon4">
+          <Property Name="Position" Value="x:0.3 y:0" />
+          <Property Name="Size" Value="w:0.1 h:1" />
+          <Property Name="Image" Value="set:UIIcons image:UI_DaoYi" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="PlayerFrame_ERenSoulHit">
+        <Property Name="UnifiedSize" Value="{{0.000000,94.000000},{0.000000,12.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,129.000000},{0.000000,79.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_ERenSoulHit1">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_ERenSoulHit2">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,0.000000}}"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_ERenSoulHit3">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,26.000000},{0.000000,0.000000}}"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_Head_2D">
+        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,18.000000}}"/>
+        <Property Name="Visible" Value="False" />
+        <Event Name="MouseRClick" Function="PlayerFrame_Show_Menu_Func();" />
+        <Event Name="MouseLClick" Function="PlayerFrame_SelectMyselfAsTarget();" />
+        <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_Mask">
+          <Property Name="Position" Value="x:0 y:0" />
+          <Property Name="Size" Value="w:1 h:1" />
+          <Property Name="MouseLButtonHollow" Value="true" />
+          <Property Name="MouseRButtonHollow" Value="true" />
+          <Property Name="MouseMoveHollow" Value="true" />
+          <Property Name="Image" Value="set:Face_04 image:Remind3_Bak" />
+          <Property Name="Alpha" Value="1.0" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_MapImage" Name="PlayerFrame_TypeFrame">
+        <Property Name="UnifiedSize" Value="{{0.000000,102.000000},{0.000000,77.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,19.000000}}"/>
+        <Property Name="MouseHollow" Value="True" />
+        <Property Name="MouseLButtonHollow" Value="True" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseRButtonHollow" Value="True" />
+        <Property Name="ChildImage" Value="name:TypeFrame8 set:CommonFrame27 image:TragetType8_3D" />
+      </Window>
+      <Window Type="TLBB_MapImage" Name="PlayerFrame_TypeFrame_2D">
+        <Property Name="UnifiedSize" Value="{{0.000000,89.000000},{0.000000,77.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Property Name="MouseHollow" Value="True" />
+        <Property Name="MouseLButtonHollow" Value="True" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseRButtonHollow" Value="True" />
+        <Property Name="Visible" Value="False" />
+        <Property Name="ChildImage" Value="name:TypeFrame8 set:CommonFrame27 image:TragetType8" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_SelectCharHeadFrame">
+        <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,10.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Property Name="MouseHollow" Value="True" />
+        <Property Name="MouseLButtonHollow" Value="True" />
+        <Property Name="MouseMoveHollow" Value="True" />
+        <Property Name="MouseRButtonHollow" Value="True" />
+
+      </Window>
+      <Window Type="TLBB_MeshWindow_ParentWindow" Name="PlayerFrame_Head_Parent">
+        <!--<Window Type="DefaultWindow" Name="PlayerFrame_Head_Parent">-->
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,80.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}"/>
+        <Property Name="RoundEnabled" Value="True" />
+        <Property Name="MaskImage" Value="HeadRoundRegion" />
+        <Property Name="MouseLButtonHollow" Value="true" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="MouseMoveHollow" Value="true" />
+        <Window Type="TLBB_MeshWindowNBG" Name="PlayerFrame_Head_3D">
+          <!--<Window Type="DefaultWindow" Name="PlayerFrame_Head_3D">-->
+          <Property Name="Position" Value="x:0.00 y:0.000" />
+          <Property Name="Size" Value="w:1.000000 h:1.00000" />
+          <Property Name="Alpha" Value="1.000"/>
+          <Event Name="MouseRClick" Function="PlayerFrame_Show_Menu_Func();" />
+          <Event Name="MouseLClick" Function="PlayerFrame_SelectMyselfAsTarget();" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_Animate" Name="PlayerFrame_Head_Animate">
+        <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,10.000000}}"/>
+        <Property Name="Animate" Value=""/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="PlayerFrame_Captain">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,52.000000},{0.000000,71.000000}}"/>
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Property Name="Image" Value="set:UIIcons image:LeaderOpening" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="PlayerFrame_Qiandao">
+      <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,220.000000},{0.000000,51.000000}}"/>
+      <Property Name="HoverImage" Value="set:UI_257 image:UI_257_JuanZhou_Hov"/>
+      <Property Name="NormalImage" Value="set:UI_257 image:UI_257_JuanZhou_Nor"/>
+      <Property Name="Tooltip" Value="#{QIANDAO_36}"/>
+      <Event Name="Clicked" Function="PlayerFrame_Qiandao_Clicked();"/>
+    </Window>
+  </Window>
+</GUILayout>

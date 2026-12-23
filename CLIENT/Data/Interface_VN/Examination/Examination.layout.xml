@@ -1,0 +1,184 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame0" Name="Examination_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,348.000000},{0.000000,400.000000}}" />
+        <Property Name="UnifiedPosition" Value="{{0.500000,-174.000000},{0.500000,-200.000000}}" />
+        <Event Name="Hidden" Function="Examination_OnHidden()"/>
+        <Window Type="TLBB_DragTitle" Name="Examination_DragTitle">
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,2.000000}}" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}" />
+            <Property Name="DragTarget" Value="Examination_Frame" />
+            <Window Type="TLBB_SimpleText" Name="Examination_Pageheader">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}" />
+                <Property Name="Font" Value="YouYuan9.75"/>
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="#{KJYH_221116_68}" />
+            </Window>
+        </Window>
+     
+        <Window Type="TLBB_ButtonHelp" Name="Examination_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}" />
+            <Property Name="Text" Value="TLBB_ButtonHelp" />
+            <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*Examination&quot;);' />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="Examination_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}" />
+            <Property Name="Text" Value="TLBB_ButtonClose" />
+            <Event Name="Clicked" Function="Examination_Cancel_Clicked();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="Examination_Frame_Client">
+            <Property Name="UnifiedPosition" Value="{{0.000000,9.000000},{0.000000,30.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-18.000000},{1.000000,-49.000000}" />
+            <Window Type="TLBB_StaticImageNULL" Name="Examination_BK">
+                <Property Name="UnifiedSize" Value="{{0.000000,334.000000},{0.000000,126.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-167.000000},{1.000000,-126.000000}}"/>
+                <Property Name="Image" Value="set:Keju image:Keju_BK1"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>      
+                <Property Name="RiseOnClick" Value="False"/>          
+            </Window>               
+            <Window Type="TLBB_SimpleText" Name="Examination_NPCName_Text">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,8.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,18.000000}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{INTERFACE_XML_400}" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace6" Name="Examination_TextBK1">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,28.000000}" />
+            </Window>        
+            <Window Type="TLBB_Frame_Lace2" Name="Examination_TextBK2">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}" />
+            </Window>                 
+            <Window Type="TLBB_SimpleText" Name="Examination_Type_Text">
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,32.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,18.000000}" />
+                <Property Name="HorzFormatting" Value="HorzLeft" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{INTERFACE_XML_423}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Examination_Number_Text">
+                <Property Name="UnifiedPosition" Value="{{0.700000,-4.000000},{0.000000,32.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,18.000000}" />
+                <Property Name="HorzFormatting" Value="RightAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{INTERFACE_XML_236}" />
+            </Window>
+            <Window Type="TLBB_StaticText" Name="Examination_Text">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,52.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,124.000000}" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="VertFormatting" Value="TopAligned" />
+                <Property Name="Text" Value="#{INTERFACE_XML_117}" />
+                <Property Name="VertScrollbar" Value="true" />
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="Examination_Button_1">
+                <Property Name="UnifiedPosition" Value="{{0.500000,-159.000000},{0.000000,205.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,318.000000},{0.000000,24.000000}" />
+                <Event Name="Clicked" Function="Examination_Button_Clicked(1);" />
+                <Property Name="PushedImage" Value="set:Keju image:Keju_Btn_Pushed"/>
+                <Property Name="NormalImage" Value="set:Keju image:Keju_Btn_Normal"/>
+                <Property Name="HoverImage" Value="set:Keju image:Keju_Btn_Hover"/>
+                <Property Name="DisabledImage" Value="set:Keju image:Keju_Btn_Disable"/>    
+                <Property Name="AlwaysOnTop" Value="True"/>            
+                <Window Type="TLBB_SimpleText" Name="Examination_Button_1_Text">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}" />
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    <Property Name="TextColor" Value="FFFFFF57"/>
+                    <Property Name="Text" Value="#{INTERFACE_XML_95}" />
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                </Window>                
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="Examination_Button_2">
+                <Property Name="UnifiedPosition" Value="{{0.500000,-159.000000},{0.000000,240.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,318.000000},{0.000000,24.000000}" />
+                <Property Name="PushedImage" Value="set:Keju image:Keju_Btn_Pushed"/>
+                <Property Name="NormalImage" Value="set:Keju image:Keju_Btn_Normal"/>
+                <Property Name="HoverImage" Value="set:Keju image:Keju_Btn_Hover"/>
+                <Property Name="DisabledImage" Value="set:Keju image:Keju_Btn_Disable"/>   
+                <Property Name="AlwaysOnTop" Value="True"/>                  
+                <Event Name="Clicked" Function="Examination_Button_Clicked(2);" />
+                <Window Type="TLBB_SimpleText" Name="Examination_Button_2_Text">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}" />
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    <Property Name="TextColor" Value="FFFFFF57"/>
+                    <Property Name="Text" Value="#{INTERFACE_XML_96}" />
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                </Window>                 
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="Examination_Button_3">
+                <Property Name="UnifiedPosition" Value="{{0.500000,-159.000000},{0.000000,275.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,318.000000},{0.000000,24.000000}" />
+                <Property Name="PushedImage" Value="set:Keju image:Keju_Btn_Pushed"/>
+                <Property Name="NormalImage" Value="set:Keju image:Keju_Btn_Normal"/>
+                <Property Name="HoverImage" Value="set:Keju image:Keju_Btn_Hover"/>
+                <Property Name="DisabledImage" Value="set:Keju image:Keju_Btn_Disable"/>   
+                <Property Name="AlwaysOnTop" Value="True"/>                  
+                <Event Name="Clicked" Function="Examination_Button_Clicked(3);" />
+                <Window Type="TLBB_SimpleText" Name="Examination_Button_3_Text">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}" />
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    <Property Name="TextColor" Value="FFFFFF57"/>
+                    <Property Name="Text" Value="#{INTERFACE_XML_98}" />
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                </Window>                
+            </Window>
+
+            <Window Type="TLBB_ButtonCommon" Name="Examination_Button_Next">
+                <Property Name="UnifiedPosition" Value="{{0.500000,-50.000000},{1.000000,-36.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,18.000000}" />
+                <Event Name="Clicked" Function="Examination_Next_Clicked()" />
+                <Property Name="Text" Value="#{KJYH_221116_65}" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Examination_Yes">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,37.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,100.000000},{0.500000,-44.000000}}"/>
+                <Property Name="Image" Value="set:Keju image:Keju_TRUE"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Examination_No">
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,37.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,100.000000},{0.500000,-44.000000}}"/>
+                <Property Name="Image" Value="set:Keju image:Keju_FALSE"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+
+            <Window Type="TLBB_StopWatch" Name="Examination_Time_Text">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+                <Property Name="AbsoluteSize" Value="w:0.000000 h:0.000000" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="00:00" />
+                <Property Name="Visible" Value="False" />
+                <Event Name="ReachedZero" Function="Examination_TimeOut();" />
+            </Window>
+
+        </Window>
+    </Window>
+</GUILayout>

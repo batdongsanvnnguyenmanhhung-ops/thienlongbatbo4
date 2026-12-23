@@ -1,0 +1,330 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="Armor_Purify_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,460.000000},{0.000000,582.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-230.000000},{0.500000,-312.000000}}"/>
+    <Event Name="Hidden" Function="Armor_Purify_OnHidden();"/>
+    <Window Type="TLBB_ButtonHelp" Name="Armor_Purify_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="Helper:GotoHelper('*Armor_Purify');"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="Armor_Purify_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,2.000000}}"/>
+      <Property Name="DragTarget" Value="Armor_Purify_Frame"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="Text" Value="#{NJBZ_220816_106}"/>
+      <Property Name="VertFormatting" Value="VertCentred"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="Armor_Purify_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="Armor_Purify_CloseClicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="Armor_Purify_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_Frame_Lace3" Name="Armor_Purify_InfoFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,78.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_SimpleText" Name="Armor_Purify_Info">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+          <Property Name="Text" Value="#{NJBZ_220816_107}"/>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="Armor_Purify_Help2">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-20.000000},{1.000000,-20.000000}" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="Armor_Purify_Help2Clicked();" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Armor_Purify_ChooseFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,78.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_SimpleText" Name="Armor_Purify_ChooseTitle">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,5.000000}}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+          <Property Name="Text" Value="#{NJBZ_220816_108}"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="Armor_Purify_Choose_Item1">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,28.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{1.000000,-30.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_220}"/>
+          <Property Name="CheckMode" Value="2"/>
+          <Event Name="MouseLButtonDown" Function="Armor_Purify_Choose_ItemClicked(1);"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="Armor_Purify_Choose_Item2">
+          <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,28.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-65.000000},{1.000000,-30.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_221}"/>
+          <Property Name="CheckMode" Value="2"/>
+          <Event Name="MouseLButtonDown" Function="Armor_Purify_Choose_ItemClicked(2);"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckForRMBShop" Name="Armor_Purify_Choose_Item3">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,28.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-152.000000},{1.000000,-30.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_222}"/>
+          <Property Name="CheckMode" Value="2"/>
+          <Event Name="MouseLButtonDown" Function="Armor_Purify_Choose_ItemClicked(3);"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Armor_Purify_AttrFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,384.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,138.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="DefaultWindow" Name="Armor_Purify_UpdateInfo">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,10.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="Armor_Purify_Before">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_30}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Armor_Purify_Arrow">
+            <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-50.000000},{0.500000,-10.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:MijiUI image:MijiUIarrow_hov"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Armor_Purify_After">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-155.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_33}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Armor_Purify_AttrInfo">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,180.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,40.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_Frame_Lace3" Name="Armor_Purify_AttrBefore_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{1.000000,-10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrBefore1">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,5.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_111}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrBefore2">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,28.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_111}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrBefore3">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,51.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_111}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrBefore4">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,74.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_111}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrBefore5">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,97.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_111}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrBefore6">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,120.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_111}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrBefore7">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,143.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_111}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="Armor_Purify_AttrAfter_BK">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{1.000000,-10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-205.000000},{0.000000,5.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrAfter1">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,5.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_113}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrAfter2">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,28.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_113}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrAfter3">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,51.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_113}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrAfter4">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,74.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_113}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrAfter5">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,97.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_113}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrAfter6">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,120.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_113}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Armor_Purify_AttrAfter7">
+              <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,143.000000}}"/>
+              <Property Name="Text" Value="#{NJBZ_220816_113}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="Armor_Purify_AttrChangeBtn">
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-155.000000},{0.000000,220.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_114}"/>
+          <Event Name="Clicked" Function="Armor_Purify_AttrChangeClicked();"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="Armor_Purify_Need">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-125.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="Armor_Purify_NeedText">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_115}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="Armor_Purify_NeedNum">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-155.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_375}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Armor_Purify_BlankTipsBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-95.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="Armor_Purify_BlankTipsText">
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_250}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="Armor_Purify_BlankTips">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-155.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_446}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Armor_Purify_Money">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,60.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-65.000000}}"/>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="Armor_Purify_Currency1">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_42}"/>
+            <Window Type="TLBB_Money" Name="Armor_Purify_Currency1Num">
+              <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+              <Property Name="MoneyNumber" Value="0"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="AlignFix" Value="True"/>
+              <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin"/>
+              <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin"/>
+              <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="Armor_Purify_Currency2">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_44}"/>
+            <Window Type="TLBB_Money" Name="Armor_Purify_Currency2Num">
+              <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+              <Property Name="MoneyNumber" Value="0"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="AlignFix" Value="True"/>
+              <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin"/>
+              <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin"/>
+              <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="Armor_Purify_Currency3">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,40.000000}}"/>
+            <Property Name="Text" Value="#{NJBZ_220816_46}"/>
+            <Window Type="TLBB_Money" Name="Armor_Purify_Currency3Num">
+              <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="MoneyNumber" Value="0"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Armor_Purify_ButtonFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace5" Name="Armor_Purify_Blank">
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="Armor_Purify_YuanbaoTipsBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,0.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheck" Name="Armor_Purify_YuanbaoTips">
+            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}"/>
+            <Property Name="Tooltip" Value="#{NJBZ_220816_448}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Armor_Purify_YuanbaoTips_Text">
+            <Property Name="UnifiedSize" Value="{{0.819000,0.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-160.000000},{0.000000,2.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Text" Value="#{NJBZ_220816_447}"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="Armor_Purify_OK">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_48}"/>
+          <Event Name="Clicked" Function="Armor_Purify_OKClicked();"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="Armor_Purify_Cancel">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{NJBZ_220816_49}"/>
+          <Event Name="Clicked" Function="Armor_Purify_CloseClicked();"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,142 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrameNULL" Name="Anniversary_XunBaoMBuy_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,340.000000},{0.000000,240.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-170.000000},{0.500000,-120.000000}}"/>
+    <Property Name="AlwaysOnTop" Value="True" />
+	<Event Name="Hidden" Function="Anniversary_XunBaoMBuy_Hidden();"/>
+    <Window Type="TLBB_ButtonNULL" Name="Anniversary_XunBaoMBuy_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,24.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,2.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="PushedImage" Value="set:Anniversary_Blessing1 image:Anniversary_Blessing_PopClose_Btn_Pushed"/>
+      <Property Name="NormalImage" Value="set:Anniversary_Blessing1 image:Anniversary_Blessing_PopClose_Btn_Normal"/>
+      <Property Name="HoverImage" Value="set:Anniversary_Blessing1 image:Anniversary_Blessing_PopClose_Btn_Hover"/>
+      <Event Name="Clicked" Function="Anniversary_XunBaoMBuy_Close_Clicked();"/>
+    </Window>
+    <Window Type="TLBB_Frame_XunBao_PopBK" Name="Anniversary_XunBaoMBuy_FrameBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-20.000000}" />
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}" />
+        <Window Type="TLBB_DragTitle" Name="Anniversary_XunBaoMBuy_DragTitle">
+          <Property Name="UnifiedSize" Value="{{0.000000,240.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.000000,10.000000}}"/>
+          <Property Name="DragTarget" Value="Anniversary_XunBaoMBuy_Frame"/>
+          <Property Name="Text" Value="#{ZNYR_200302_65}"/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+        </Window>
+    </Window> 
+		<Window Type="DefaultWindow" Name="Anniversary_XunBaoMBuy_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,-75.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,50.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Window Type="TLBB_ActionButton" Name="Anniversary_XunBaoMBuy_Item">
+        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,50.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Anniversary_XunBaoMBuy_Item_BuyLimit">
+	      	<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+	      	<Property Name="UnifiedPosition" Value="{{1.000000,-26.000000},{0.000000,0.000000}}"/>
+	      	<Property Name="AlwaysOnTop" Value="True"/>
+			<Property Name="Image" Value="set:CommonFrame20 image:Item_Limit"/>
+      	</Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Anniversary_XunBaoMBuy_Item_BuyLimitNumBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,18.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+		      <Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+		      <Property Name="MouseHollow" Value="True"/>
+					<Property Name="AlwaysOnTop" Value="True" />
+					<Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+				  <Window Type="TLBB_SimpleText" Name="Anniversary_XunBaoMBuy_Item_BuyLimitNum">
+						<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,18.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+						<Property Name="Text" Value="99"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+			      <Property Name="MouseLButtonHollow" Value="True"/>
+		        <Property Name="MouseHollow" Value="True"/>
+			      <Property Name="AlwaysOnTop" Value="True" />
+		      </Window>
+		    </Window>
+      </Window>
+      <Window Type="TLBB_Frame_XunBao_ListBK2" Name="Anniversary_XunBaoMBuy_ItemInfo">
+        <Property Name="UnifiedSize" Value="{{1.000000,-65.000000},{0.000000,50.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,5.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Anniversary_XunBaoMBuy_ItemName">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-20.000000}}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Anniversary_XunBaoMBuy_ItemPrice">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Anniversary_XunBaoMBuy_MAX">
+        <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,27.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,54.000000}}"/>
+        <Property Name="PushedImage" Value="set:Anniversary_XunBao7 image:Anniversary_XunBao_Max_Pushed"/>
+        <Property Name="NormalImage" Value="set:Anniversary_XunBao7 image:Anniversary_XunBao_Max_Normal"/>
+        <Property Name="HoverImage" Value="set:Anniversary_XunBao7 image:Anniversary_XunBao_Max_Hover"/>
+        <Event Name="Clicked" Function="Anniversary_XunBaoMBuy_OnMax();"/>
+      </Window>      
+      <Window Type="DefaultWindow" Name="Anniversary_XunBaoMBuy_ItemNumberBk">
+        <Property Name="UnifiedSize" Value="{{1.000000,-46.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,60.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Anniversary_XunBaoMBuy_BuyNum_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{ZNYR_200302_66}"/>
+        </Window>
+        <Window Type="TLBB_EditBoxInput2" Name="Anniversary_XunBaoMBuy_ItemNumberInput">
+          <Property Name="ValidationString" Value="[0-9]*"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-65.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,65.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="1"/>
+          <Property Name="MaxTextLength" Value="6"/>
+          <Event Name="TextChanged" Function="Anniversary_XunBaoMBuy_EditEnter()" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Anniversary_XunBaoMBuy_CostBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,40.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,85.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Anniversary_XunBaoMBuy_Price">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{ZNYR_200302_67}"/>
+          <Window Type="TLBB_SimpleText" Name="Anniversary_XunBaoMBuy_Price1">
+            <Property Name="UnifiedSize" Value="{{0.500000,-30.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,30.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Anniversary_XunBaoMBuy_Cash">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{ZNYR_200302_68}"/>
+          <Window Type="TLBB_SimpleText" Name="Anniversary_XunBaoMBuy_Cash1">
+            <Property Name="UnifiedSize" Value="{{0.500000,-30.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,30.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+        </Window>
+      </Window>    
+			<Window Type="TLBB_ButtonNULL" Name="Anniversary_XunBaoMBuy_Buy">
+				<Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,27.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,-89.000000},{1.000000,-28.000000}}"/>
+        <Property Name="PushedImage" Value="set:Anniversary_XunBao7 image:Anniversary_XunBao_Buy_Pushed"/>
+        <Property Name="NormalImage" Value="set:Anniversary_XunBao7 image:Anniversary_XunBao_Buy_Normal"/>
+        <Property Name="HoverImage" Value="set:Anniversary_XunBao7 image:Anniversary_XunBao_Buy_Hover"/>				
+				<Event Name="Clicked" Function="Anniversary_XunBaoMBuy_OK_Clicked()"/>
+			</Window>
+			<Window Type="TLBB_ButtonNULL" Name="Anniversary_XunBaoMBuy_Cancel">
+				<Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,27.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,23.000000},{1.000000,-28.000000}}"/>
+        <Property Name="PushedImage" Value="set:Anniversary_XunBao7 image:Anniversary_XunBao_Cancel_Pushed"/>
+        <Property Name="NormalImage" Value="set:Anniversary_XunBao7 image:Anniversary_XunBao_Cancel_Normal"/>
+        <Property Name="HoverImage" Value="set:Anniversary_XunBao7 image:Anniversary_XunBao_Cancel_Hover"/>
+				<Event Name="Clicked" Function="Anniversary_XunBaoMBuy_Close_Clicked()"/>
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

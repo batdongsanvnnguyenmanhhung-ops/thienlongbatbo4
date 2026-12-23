@@ -1,0 +1,109 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="EquipEducation_Split_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,360.000000},{0.000000,312.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{0.500000,-156.000000}}"/>
+        <Event Name="Hidden" Function="EquipEducation_Split_OnHidden();"/>
+        <Window Type="TLBB_ButtonHelp" Name="EquipEducation_Split_Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+            <Event Name="Clicked" Function="Helper:GotoHelper('*EquipEducation_Split');"/>
+        </Window>
+        <Window Type="TLBB_DragTitle" Name="EquipEducation_Split_DragTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+            <Property Name="DragTarget" Value="EquipEducation_Split_Frame"/>
+            <Property Name="Font" Value="YouYuan11.25"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="Text" Value="#{SZJJ_250801_76}"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="EquipEducation_Split_Close">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+            <Event Name="Clicked" Function="EquipEducation_Split_CloseClicked();"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="EquipEducation_Split_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_Frame_Lace3" Name="EquipEducation_Split_InfoFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,78.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="EquipEducation_Split_Info">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                    <Property Name="VertFormatting" Value="VertCentred"/>
+                    <Property Name="Text" Value="#{SZJJ_250801_77}"/>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="EquipEducation_Split_BeforeFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-100.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,80.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="DefaultWindow" Name="EquipEducation_Split_Before">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,36.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,26.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Split_BeforeText">
+                        <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="Text" Value="#{SZJJ_250801_21}"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="EquipEducation_Split_BeforeItem">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-56.000000},{0.500000,-18.000000}}"/>
+						<Property Name="DragAcceptName" Value="W55"/>
+                        <Event Name="RBClicked" Function="EquipEducation_Split_OnActionItemRClicked();"/>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="EquipEducation_Split_After">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,106.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Split_AfterText">
+                        <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,0.000000}}"/>
+                        <Property Name="Text" Value="#{SZJJ_250801_78}"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Split_AfterItem">
+                        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.000000,0.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                        <Property Name="TextColor" Value="FFFFF263"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="HorzFormatting" Value="RightAligned"/>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="EquipEducation_Split_ButtonFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_Frame_Lace5" Name="EquipEducation_Split_Blank">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-100.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_Split_Num">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,0.000000}}"/>
+                        <Property Name="Text" Value="#{SZJJ_250801_80}"/>
+                    </Window>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="EquipEducation_Split_OK">
+                    <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-100.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SZJJ_250801_79}"/>
+                    <Event Name="Clicked" Function="EquipEducation_Split_OKClicked();"/>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="EquipEducation_Split_Cancel">
+                    <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SZJJ_250801_109}"/>
+                    <Event Name="Clicked" Function="EquipEducation_Split_CloseClicked();"/>
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="DefaultWindow" Name="Play_CG_Frame_1">
+    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+    <Property Name="AlwaysOnTop" Value="True" />
+    <Event Name="Hidden" Function="Play_CG_OnHiden();" />
+    <Window Type="TLBB_MainFrame2" Name="Play_CG_Frame_2">
+      <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,140.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{0.500000,-70.000000}}"/>
+      <Window Type="TLBB_DragTitle" Name="Play_CG_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+        <Property Name="Text" Value="#{CGBF_20230726_02}"/>
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="DragTarget" Value="Play_CG_Frame_2"/>
+      </Window>
+      <Window Type="TLBB_ButtonClose" Name="Play_CG_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+        <Property Name="Text" Value="TLBB_ButtonClose"/>
+        <Event Name="Clicked" Function="Play_CG_Close_Clicked()"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="Play_CG_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{1.000000,-26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,26.000000}}"/>
+
+        <Window Type="TLBB_ButtonCommon" Name="Play_CG_New">
+          <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-65.000000},{1.000000,-90.000000}" />
+          <Property Name="Text" Value="#{CGBF_20230726_05}" />
+          <Event Name="Clicked" Function="Play_CG_NewAnimation_Clicked();" />
+        </Window>
+
+        <Window Type="TLBB_ButtonCommon" Name="Play_CG_Past">
+          <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-65.000000},{1.000000,-50.000000}" />
+          <Property Name="Text" Value="#{CGBF_20230726_07}" />
+          <Event Name="Clicked" Function="Play_CG_OldAnimation_Clicked();" />
+        </Window>
+
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

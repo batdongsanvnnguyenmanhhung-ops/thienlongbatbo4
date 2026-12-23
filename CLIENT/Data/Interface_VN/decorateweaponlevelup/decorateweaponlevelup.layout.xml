@@ -1,0 +1,192 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrame1" Name="DecorateWeaponLevelUp_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,800.000000},{0.000000,400.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-400.000000},{0.500000,-200.000000}}"/>
+		<Event Name="Hidden" Function="DecorateWeaponLevelUp_OnHiden();"/>
+		<Window Type="TLBB_DragTitle" Name="DecorateWeaponLevelUp_DragTitle">
+			<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+			<Property Name="Text" Value="#{DECOW_160126_38}"/>
+			<Property Name="Font" Value="YouYuan9.75"/>
+			<Property Name="DragTarget" Value="DecorateWeaponLevelUp_Frame"/>
+		</Window>
+		<Window Type="TLBB_ButtonClose" Name="DecorateWeaponLevelUp_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+			<Event Name="Clicked" Function="DecorateWeaponLevelUp_OnHiden();"/>
+		</Window>
+		<Window Type="TLBB_FramePlayerOther" Name="DecorateWeaponLevelUp_Frame_LeftClient">
+			<Property Name="UnifiedSize" Value="{{0.000000,260.000000},{1.000000,-62.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}"/>
+			<Window Type="TLBB_MeshWindow" Name="DecorateWeaponLevelUp_FakeObject">
+				<Property Name="UnifiedSize" Value="{{0.860000,0.000000},{0.820000,0.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.070000,0.000000},{0.050000,0.000000}}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+			</Window>
+			<Window Type="TLBB_ButtonTurnLeft" Name="DecorateWeaponLevelUp_Model_TurnLeft">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{1.000000,-65.000000}}"/>
+				<Event Name="MouseButtonUp" Function="DecorateWeaponLevelUp_TurnLeft(0);"/>
+				<Event Name="MouseButtonDown" Function="DecorateWeaponLevelUp_TurnLeft(1);"/>
+			</Window>
+			<Window Type="TLBB_ButtonTurnRight" Name="DecorateWeaponLevelUp_Model_TurnRight">
+				<Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{1.000000,-65.000000}}"/>
+				<Event Name="MouseButtonUp" Function="DecorateWeaponLevelUp_TurnRight(0);"/>
+				<Event Name="MouseButtonDown" Function="DecorateWeaponLevelUp_TurnRight(1);"/>
+			</Window>
+			<Window Type="TLBB_SimpleText" Name="DecorateWeaponLevelUp_Name">
+        <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-42.000000}}"/>
+				<Property Name="Text" Value="#{DECOW_160126_39}"/>
+				<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+			</Window>
+			<Window Type="TLBB_ComboList" Name="DecorateWeaponLevelUp_ALLChoice">
+        <Property Name="UnifiedSize" Value="{{0.000000,253.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-24.000000}}"/>
+				<Property Name="Text" Value="#{JJHC_160620_180}"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Event Name="ListSelectionAccepted" Function="DecorateWeaponLevelUp_Level_Changed();"/>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="DecorateWeaponLevelUp_ALLChoice_Pic">
+		<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.000000,234.000000},{1.000000,-22.000000}}"/>
+				<Property Name="Tooltip" Value="#{DECOW_160126_94}"/>
+				<Property Name="Image" Value="set:Button3 image:ComboListButton_Normal"/>
+			</Window>
+		</Window>
+		<Window Type="DefaultWindow" Name="DecorateWeaponLevelUp_Frame_RightClient">
+			<Property Name="UnifiedSize" Value="{{1.000000,-277.000000},{1.000000,-63.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,269.000000},{0.000000,30.000000}}"/>
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="DecorateWeaponLevelUp_Explian">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.390000,-2.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+				<Property Name="Text" Value="#{DECOW_160126_41}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+			</Window>
+			<Window Type="TLBB_SimpleText" Name="DecorateWeaponLevelUp_Info1">
+        <Property Name="UnifiedSize" Value="{{0.000000,210.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.040000,0.000000},{0.480000,-10.000000}}"/>
+				<Property Name="Text" Value="#{DECOW_160126_42}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+			</Window>
+			<Window Type="TLBB_ActionButton" Name="DecorateWeaponLevelUp_Object1">
+        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.750000,-30.000000},{0.480000,-18.000000}}"/>
+				<Property Name="Tooltip" Value="#{DECOW_160126_90}"/>
+				<Property Name="DraggingEnabled" Value="True"/>
+				<Property Name="DragAcceptName" Value="I15"/>
+				<Event Name="RBClicked" Function="DecorateWeaponLevelUp_Resume_Equip();"/>
+			</Window>
+			<Window Type="TLBB_SimpleText" Name="DecorateWeaponLevelUp_Level">
+        <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.040000,0.000000},{0.590000,-10.000000}}"/>
+				<Property Name="Text" Value="#{DECOW_160126_87}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+			</Window>
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="DecorateWeaponLevelUp_LevelInfo">
+        <Property Name="UnifiedSize" Value="{{0.000000,330.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.750000,-200.000000},{0.590000,-10.000000}}"/>
+				<Property Name="Text" Value="#{DECOW_160126_91}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="HorzFormatting" Value="HorzCentred"/>
+			</Window>
+			<Window Type="TLBB_SimpleText" Name="DecorateWeaponLevelUp_NeedName">
+        <Property Name="UnifiedSize" Value="{{0.000000,187.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.040000,0.000000},{0.670000,-10.000000}}"/>
+				<Property Name="Text" Value="#{DECOW_160126_88}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+			</Window>
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="DecorateWeaponLevelUp_NeedNameInfo">
+        <Property Name="UnifiedSize" Value="{{0.000000,330.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.750000,-200.000000},{0.670000,-10.000000}}"/>
+				<Property Name="Text" Value="#{DECOW_160126_92}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="HorzFormatting" Value="HorzCentred"/>
+			</Window>
+			<Window Type="TLBB_SimpleText" Name="DecorateWeaponLevelUp_NeedNumber">
+        <Property Name="UnifiedSize" Value="{{0.000000,192.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.040000,0.000000},{0.750000,-10.000000}}"/>
+				<Property Name="Text" Value="#{DECOW_160126_89}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+			</Window>
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="DecorateWeaponLevelUp_NeedNumberInfo">
+		<Property Name="UnifiedSize" Value="{{0.000000,330.000000},{0.000000,22.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.750000,-200.000000},{0.750000,-10.000000}}"/>
+				<Property Name="Text" Value="#{}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="HorzFormatting" Value="HorzCentred"/>
+			</Window>
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="DecorateWeaponLevelUp_Money_Text">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-65.000000}}"/>
+				<Property Name="Text" Value="#{JJHC_160620_25}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Window Type="TLBB_Money" Name="DecorateWeaponLevelUp_DemandMoney">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+					<Property Name="SilverIcon" Value="set:Button6 image:Lace_JiaoziYin"/>
+					<Property Name="HorzFormatting" Value="RightAligned"/>
+					<Property Name="GoldIcon" Value="set:Button6 image:Lace_JiaoziJin"/>
+					<Property Name="CopperIcon" Value="set:Button6 image:Lace_JiaoziTong"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="DecorateWeaponLevelUp_Jiaozi_Text">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-43.000000}}"/>
+				<Property Name="Text" Value="#{JJHC_160620_26}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Window Type="TLBB_Money" Name="DecorateWeaponLevelUp_SelfJiaozi">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+					<Property Name="SilverIcon" Value="set:Button6 image:Lace_JiaoziYin"/>
+					<Property Name="HorzFormatting" Value="RightAligned"/>
+					<Property Name="GoldIcon" Value="set:Button6 image:Lace_JiaoziJin"/>
+					<Property Name="CopperIcon" Value="set:Button6 image:Lace_JiaoziTong"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="DecorateWeaponLevelUp_SelfMoney_Text">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-21.000000}}"/>
+				<Property Name="Text" Value="#{BYFUR_160531_44}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Window Type="TLBB_Money" Name="DecorateWeaponLevelUp_SelfMoney">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+					<Property Name="HorzFormatting" Value="RightAligned"/>
+				</Window>
+			</Window>
+		</Window>
+		<Window Type="TLBB_ButtonCheck" Name="DecorateWeaponLevelUp_YuanBaoPay">
+			<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-24.000000}}"/>
+			<Property Name="Tooltip" Value="#{KXYH_170608_26}"/>
+		</Window>
+		<Window Type="TLBB_SimpleText" Name="DecorateWeaponLevelUp_YuanBaoPay_TXT">
+			<Property Name="UnifiedSize" Value="{{0.000000,167.000000},{0.000000,20.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,27.000000},{1.000000,-28.000000}}"/>
+			<Property Name="Tooltip" Value="#{KXYH_170608_26}"/>
+			<Property Name="Text" Value="#{KXYH_170608_32}"/>
+		</Window>
+		<Window Type="TLBB_ButtonCommon" Name="DecorateWeaponLevelUp_OK">
+			<Property Name="UnifiedSize" Value="{{0.000000,79.000000},{0.000000,20.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-139.000000},{1.000000,-29.000000}}"/>
+			<Property Name="Text" Value="#{DECOW_160126_93}"/>
+			<Event Name="Clicked" Function="DecorateWeaponLevelUp_OnOK();"/>
+		</Window>
+		<Window Type="TLBB_ButtonCommon" Name="DecorateWeaponLevelUp_Cancel">
+			<Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,20.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{1.000000,-29.000000}}"/>
+			<Property Name="Text" Value="#{INTERFACE_XML_1059}"/>
+			<Event Name="Clicked" Function="DecorateWeaponLevelUp_OnHiden();"/>
+		</Window>
+	</Window>
+</GUILayout>

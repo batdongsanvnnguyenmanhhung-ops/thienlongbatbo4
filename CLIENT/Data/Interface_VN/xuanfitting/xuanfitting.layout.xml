@@ -1,0 +1,327 @@
+<?xml version="1.0"?>
+<GUILayout>
+	<Window Type="TLBB_MainFrame0" Name="XuanFitting_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,621.000000},{0.000000,400.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-369.000000},{0.500000,-174.000000}}"/>
+		<Event Name="Hidden" Function="XuanFitting_OnClose();" />
+		<Window Type="TLBB_DragTitle" Name="XuanFitting_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+			<Property Name="DragTarget" Value="XuanFitting_Frame"/>
+			<Property Name="Font" Value="YouYuan9.75"/>
+			<Property Name="HorzFormatting" Value="HorzCentred"/>
+			<Property Name="Text" Value="#{IMXZ_20100813_68}"/>
+		</Window>
+		<Window Type="TLBB_ButtonHelp" Name="XuanFitting_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000"/>
+      <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*XuanFitting&quot;);"/>
+		</Window>
+		<Window Type="TLBB_ButtonClose" Name="XuanFitting_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000"/>
+			<Event Name="Clicked" Function="XuanFitting_OnClose();"/>
+		</Window>
+    <Window Type="TLBB_Frame_Lace2" Name="XuanFitting_fittingFrame">
+      <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,353.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,29.000000}}"/>
+      <Window Type="DefaultWindow" Name="XuanFitting_fitting">
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,3.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,240.000000}}"/>
+        <Window Type="TLBB_Animate" Name="XuanFitting_fitting_BK">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,240.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="XuanFitting_fitting_DownBody">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,80.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,160.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="XuanFitting_fitting_UpBody">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,32.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,128.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="XuanFitting_fitting_Head">
+          <Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.000000,0.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,80.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="XuanFitting_fitting_FK">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,240.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="XuanFitting_fitting_Suit">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,240.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="XuanFitting_fittingFrame_Bt1">
+				<Property Name="UnifiedSize" Value="{{0.000000,141.000000},{0.000000,21.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-90.000000}}"/>
+	<Property Name="Text" Value="#{IMXZ_20100813_19}"/>
+	<Event Name="Clicked" Function="XuanFitting_ShowDefault();"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="XuanFitting_fittingFrame_Bt2">
+				<Property Name="UnifiedSize" Value="{{0.000000,141.000000},{0.000000,21.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-68.000000}}"/>
+	      <Property Name="Text" Value="#{IMXZ_20100813_07}"/>
+        <Property Name="Tooltip" Value="#{IMXZ_20100813_56}"/>
+	      <Event Name="Clicked" Function="XuanFitting_ShowXuanShop();"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="XuanFitting_fittingFrame_Bt3">
+				<Property Name="UnifiedSize" Value="{{0.000000,141.000000},{0.000000,21.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-46.000000}}"/>
+      	<Property Name="Text" Value="#{IMXZ_20100813_57}"/>
+        <Property Name="Tooltip" Value="#{IMXZ_20100813_58}"/>
+      	<Event Name="Clicked" Function="XuanFitting_ShowMyDress();"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="XuanFitting_fittingFrame_Bt4">
+				<Property Name="UnifiedSize" Value="{{0.000000,141.000000},{0.000000,21.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-24.000000}}"/>
+	      <Property Name="Text" Value="#{IMXZ_20100813_59}"/>
+        <Property Name="Tooltip" Value="#{IMXZ_20100813_60}"/>
+	      <Event Name="Clicked" Function="XuanFitting_ChangeMyDress_Clicked();"/>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="XuanFitting_Action_Set">
+			<Property Name="UnifiedSize" Value="{{0.000000,467.000000},{0.000000,300.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,149.000000},{0.000000,37.000000}}"/>
+      <Window Type="TLBB_ActionButton" Name="XuanFitting_Item1">
+        <Property Name="AbsolutePosition" Value="x:0.000000 y:1.000000"/>
+	<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	<Event Name="Clicked" Function="XuanFitting_DressButton_Clicked(0);"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="XuanFitting_Item2">
+        <Property Name="AbsolutePosition" Value="x:0.000000 y:39.000000"/>
+	<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	<Event Name="Clicked" Function="XuanFitting_DressButton_Clicked(1);"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="XuanFitting_Item3">
+        <Property Name="AbsolutePosition" Value="x:0.000000 y:77.000000"/>
+	<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	<Event Name="Clicked" Function="XuanFitting_DressButton_Clicked(2);"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="XuanFitting_Item4">
+        <Property Name="AbsolutePosition" Value="x:0.000000 y:115.000000"/>
+	<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	<Event Name="Clicked" Function="XuanFitting_DressButton_Clicked(3);"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="XuanFitting_Item5">
+        <Property Name="AbsolutePosition" Value="x:0.000000 y:153.000000"/>
+	<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	<Event Name="Clicked" Function="XuanFitting_DressButton_Clicked(4);"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="XuanFitting_Item6">
+				<Property Name="AbsolutePosition" Value="x:233.000000 y:1.000000"/>
+	<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	<Event Name="Clicked" Function="XuanFitting_DressButton_Clicked(5);"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="XuanFitting_Item7">
+				<Property Name="AbsolutePosition" Value="x:233.000000 y:39.000000"/>
+	<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	<Event Name="Clicked" Function="XuanFitting_DressButton_Clicked(6);"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="XuanFitting_Item8">
+				<Property Name="AbsolutePosition" Value="x:233.000000 y:77.000000"/>
+	<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	<Event Name="Clicked" Function="XuanFitting_DressButton_Clicked(7);"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="XuanFitting_Item9">
+				<Property Name="AbsolutePosition" Value="x:233.000000 y:115.000000"/>
+	<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	<Event Name="Clicked" Function="XuanFitting_DressButton_Clicked(8);"/>
+      </Window>
+      <Window Type="TLBB_ActionButton" Name="XuanFitting_Item10">
+				<Property Name="AbsolutePosition" Value="x:233.000000 y:153.000000"/>
+	<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	<Event Name="Clicked" Function="XuanFitting_DressButton_Clicked(9);"/>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanFitting_ItemInfo1">
+        <Property Name="AbsolutePosition" Value="x:37.000000 y:0.000000"/>
+				<Property Name="AbsoluteSize" Value="w:194.000000 h:36.000000"/>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo1_Text">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo1_GB">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanFitting_ItemInfo2">
+        <Property Name="AbsolutePosition" Value="x:37.000000 y:38.000000"/>
+				<Property Name="AbsoluteSize" Value="w:194.000000 h:36.000000"/>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo2_Text">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo2_GB">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanFitting_ItemInfo3">
+        <Property Name="AbsolutePosition" Value="x:37.000000 y:76.000000"/>
+				<Property Name="AbsoluteSize" Value="w:194.000000 h:36.000000"/>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo3_Text">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo3_GB">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanFitting_ItemInfo4">
+        <Property Name="AbsolutePosition" Value="x:37.000000 y:114.000000"/>
+				<Property Name="AbsoluteSize" Value="w:194.000000 h:36.000000"/>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo4_Text">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo4_GB">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanFitting_ItemInfo5">
+        <Property Name="AbsolutePosition" Value="x:37.000000 y:152.000000"/>
+				<Property Name="AbsoluteSize" Value="w:194.000000 h:36.000000"/>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo5_Text">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo5_GB">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanFitting_ItemInfo6">
+				<Property Name="AbsolutePosition" Value="x:269.000000 y:0.000000"/>
+				<Property Name="AbsoluteSize" Value="w:194.000000 h:36.000000"/>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo6_Text">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo6_GB">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanFitting_ItemInfo7">
+				<Property Name="AbsolutePosition" Value="x:269.000000 y:38.000000"/>
+				<Property Name="AbsoluteSize" Value="w:194.000000 h:36.000000"/>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo7_Text">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo7_GB">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanFitting_ItemInfo8">
+				<Property Name="AbsolutePosition" Value="x:269.000000 y:76.000000"/>
+				<Property Name="AbsoluteSize" Value="w:194.000000 h:36.000000"/>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo8_Text">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo8_GB">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanFitting_ItemInfo9">
+				<Property Name="AbsolutePosition" Value="x:269.000000 y:114.000000"/>
+				<Property Name="AbsoluteSize" Value="w:194.000000 h:36.000000"/>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo9_Text">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo9_GB">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanFitting_ItemInfo10">
+				<Property Name="AbsolutePosition" Value="x:269.000000 y:152.000000"/>
+				<Property Name="AbsoluteSize" Value="w:194.000000 h:36.000000"/>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo10_Text">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XuanFitting_ItemInfo10_GB">
+          <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon2" Name="XuanFitting_UpPage">
+				<Property Name="UnifiedPosition" Value="{{0.500000,-105.500000},{1.000000,-40.000000}}"/>
+				<Property Name="UnifiedSize" Value="{{0.000000,51.000000},{0.000000,22.000000}}"/>
+	<Property Name="Text" Value="#{YBSD_081225_078}"/>
+	<Event Name="Clicked" Function="XuanFitting_UpPageClicked();"/>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanFitting_CurrentlyPage">
+				<Property Name="UnifiedPosition" Value="{{0.500000,-52.500000},{1.000000,-40.000000}}"/>
+				<Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,22.000000}}"/>
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="VertFormatting" Value="VertCentred"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon2" Name="XuanFitting_DownPage">
+				<Property Name="UnifiedPosition" Value="{{0.500000,15.500000},{1.000000,-40.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+	<Property Name="Text" Value="#{YBSD_081225_079}"/>
+	<Event Name="Clicked" Function="XuanFitting_DownPageClicked();"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonCheckForRMBShop" Name="XuanFitting_DelItem">
+			<Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.930000,-175.000000},{1.000000,-45.000000}}"/>
+      <Property Name="Text" Value="#{IMXZ_20100813_49}"/>
+      <Event Name="Clicked" Function="XuanFitting_DeleteItem();"/>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="XuanFitting_Cancel">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-90.000000},{1.000000,-45.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,22.000000}}"/>
+      <Property Name="Text" Value="#{IMXZ_20100813_50}"/>
+      <Event Name="Clicked" Function="XuanFitting_OnClose();"/>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,212 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="PetNeidan_Lianhua_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,350.000000},{0.000000,510.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-150.000000},{0.500000,-255.000000}}"/>
+    <Event Name="Hidden" Function="PetNeidan_Lianhua_OnHidden();" />
+    <Window Type="TLBB_DragTitle" Name="PetNeidan_Lianhua_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,-2.000000}}"/>
+      <Property Name="DragTarget" Value="PetNeidan_Lianhua_Frame" />
+      <Property Name="Font" Value="YouYuan9.75" />
+      <Property Name="Text" Value="#{ZSLH_230426_29}" />
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="PetNeidan_Lianhua_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function='Helper:GotoHelper("");'  />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="PetNeidan_Lianhua_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="PetNeidan_Lianhua_OnClose();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="PetNeidan_Lianhua_Function_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-41.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,32.000000}}"/>
+      <Window Type="TLBB_FramePet" Name="PetNeidan_Lianhua_FakeObject_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,334.000000},{0.000000,140.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_MeshWindow" Name="PetNeidan_Lianhua_FakeObject">
+          <Property Name="UnifiedSize" Value="{{0.800000,0.000000},{0.850000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.100000,0.000000},{0.100000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_Lianhua_FakeObject_Frame_PetHead">
+          <Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,26.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,109.000000},{0.000000,0.000000}}"/>
+          <Property Name="Image" Value="set:CommonItem image:PetFrame_Head" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="PetNeidan_Lianhua_Model_TurnLeft">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.100000,0.299999},{1.000000,-34.000000}}"/>
+          <Event Name="CaptureLost" Function="PetNeidan_Lianhua_Modle_TurnLeft(0);" />
+          <Event Name="MouseButtonDown" Function="PetNeidan_Lianhua_Modle_TurnLeft(1);" />
+          <Event Name="MouseButtonUp" Function="PetNeidan_Lianhua_Modle_TurnLeft(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="PetNeidan_Lianhua_Model_TurnRight">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.790000,-0.330002},{1.000000,-34.000000}}"/>
+          <Event Name="CaptureLost" Function="PetNeidan_Lianhua_Modle_TurnRight(0);" />
+          <Event Name="MouseButtonDown" Function="PetNeidan_Lianhua_Modle_TurnRight(1);" />
+          <Event Name="MouseButtonUp" Function="PetNeidan_Lianhua_Modle_TurnRight(0);" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_Lianhua_FakeObject_Image">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.850000,0.000000},{0.000000,27.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:PetNeidan image:Lianhua1"/>
+          <Window Type="TLBB_StaticImageNULL" Name="PetNeidan_Lianhua_FakeObject_Image_Mask">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:PetNeidan image:Lianhua2"/>
+          </Window>          
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="PetNeidan_Lianhua_Text2">
+        <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,152.000000}}"/>
+        <Property Name="Text" Value="#{ZSLH_230426_33}" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetNeidan_Lianhua_Pet_Text">
+        <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,21.000000},{0.000000,179.000000}}"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="PetNeidan_Lianhua_PetList_Select">
+        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,186.000000},{0.000000,179.000000}}"/>
+        <Property Name="Text" Value="#{ZSLH_230426_34}" />
+        <Event Name="Clicked" Function="PetNeidan_Lianhua_SelectPet_Clicked();" />
+      </Window>
+      <Window Type="DefaultWindow" Name="PetNeidan_Lianhua_NUM">
+        <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,146.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,214.000000}}"/>
+        <Window Type="TLBB_Frame_Lace1" Name="PetNeidan_Lianhua_NUM1">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,23.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleTextFrame" Name="PetNeidan_Lianhua_WuXing">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,16.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,4.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_35}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+          <Window Type="TLBB_SimpleTextFrame" Name="PetNeidan_Lianhua_LingXing">
+            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,16.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,4.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_36}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+          <Window Type="TLBB_SimpleTextFrame" Name="PetNeidan_Lianhua_RongHeDu">
+            <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,16.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-100.000000},{0.000000,4.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_37}"/>
+            <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+        </Window>      
+        <Window Type="DefaultWindow" Name="PetNeidan_Lianhua_NUM2">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,112.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,26.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="PetNeidan_Lianhua_StrAptitude_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_38}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="PetNeidan_Lianhua_NimbusAptitude_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,22.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_39}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="PetNeidan_Lianhua_PhysicalStrengthAptitude_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,44.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_40}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="PetNeidan_Lianhua_StabilityAptitude_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,66.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_41}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="PetNeidan_Lianhua_FootworkAptitude_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,88.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_42}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetNeidan_Lianhua_StrAptitude">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_43}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window> 
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetNeidan_Lianhua_NimbusAptitude">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,22.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_43}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window> 
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetNeidan_Lianhua_PhysicalStrengthAptitude">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,44.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_43}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetNeidan_Lianhua_StabilityAptitude">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,66.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_43}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetNeidan_Lianhua_DexterityAptitude">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,88.000000}}"/>
+            <Property Name="Text" Value="#{ZSLH_230426_43}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>  
+        </Window>        
+      </Window>  
+      <Window Type="TLBB_SimpleText" Name="PetNeidan_Lianhua_Title">
+        <Property Name="VertFormatting" Value="TopAligned"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-220.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,358.000000}}"/>
+        <Property Name="Text" Value="#{ZSLH_230426_91}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window> 
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetNeidan_Lianhua_Text3">
+        <Property Name="VertFormatting" Value="VertCentred"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,380.000000}}"/>
+        <Property Name="Text" Value="#{ZSLH_230426_72}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>   
+      <Window Type="TLBB_ButtonCommon" Name="PetNeidan_Lianhua_OK">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-103.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{ZSZHD_220620_29}" />
+        <Event Name="Clicked" Function="PetNeidan_Lianhua_OnOK();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="PetNeidan_Lianhua_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{ZSZHD_220620_30}" />
+        <Event Name="Clicked" Function="PetNeidan_Lianhua_Cancel_Clicked();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="BieYeFurnitureDestroy_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,290.000000},{0.000000,306.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-145.000000},{0.500000,-130.000000}}"/>
+    <Window Type="TLBB_ButtonClose" Name="BieYeFurnitureDestroy_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+      <Event Name="Clicked" Function="this:Hide()" />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="BieYeFurnitureDestroy_DragTitle">
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="BieYeFurnitureDestroy_Frame" />
+      <Property Name="Font" Value="YouYuan9.75" />
+      <Property Name="Text" Value="#{BYFUR_160531_126}"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="BieYeFurnitureDestroy_Client">
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}" />
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeFurnitureDestroy_Name">
+        <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,156.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,2.000000}}"/>
+        <Property Name="Text" Value="#{BYFUR_160531_272}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_EditBoxNormal" Name="BieYeFurnitureDestroy_Number">
+        <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.200000,0.000000},{0.650000,0.000000}}"/>
+        <Property Name="ValidationString" Value="[0-9]*"/>
+        <Property Name="MaxTextLength" Value="3"/>
+        <Property Name="DefaultEditBox" Value="True"/>
+        <Property Name="Text" Value="1"/>
+        <Event Name="TextChanged" Function="BieYeFurnitureDestroy_Check()"/>
+      </Window>
+      <Window Type="TLBB_ButtonAdd" Name="BieYeFurnitureDestroy_Addition">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.730000,0.000000},{0.700000,3.000000}}"/>
+        <Event Name="Clicked" Function="BieYeFurnitureDestroy_Add_Clicked()"/>
+      </Window>
+      <Window Type="TLBB_ButtonSub" Name="BieYeFurnitureDestroy_Subtraction">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.730000,15.000000},{0.700000,3.000000}}"/>
+        <Event Name="Clicked" Function="BieYeFurnitureDestroy_Mini_Clicked()"/>
+      </Window>
+      <Window Type="TLBB_Frame_Lace5" Name="BieYeFurnitureDestroy_Blank">
+        <Property Name="UnifiedSize" Value="{{1.000000,-125.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}}"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureDestroy_Destroy">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-123.000000},{1.000000,-20.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="Text" Value="#{BYFUR_160531_71}"/>
+        <Event Name="Clicked" Function="BieYeFurnitureDestroy_OK_Click()" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureDestroy_Cancel">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{1.000000,-20.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="Text" Value="#{BYFUR_160531_123}"/>
+        <Event Name="Clicked" Function="this:Hide()" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

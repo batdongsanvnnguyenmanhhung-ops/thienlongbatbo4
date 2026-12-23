@@ -1,0 +1,154 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="BangHui_Fight_TeamView_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,320.000000},{0.000000,256.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.5,-160.000000},{0.2,0.000000}}"/>
+    <Window Type="TLBB_DragTitle" Name="BangHui_Fight_TeamView_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="BangHui_Fight_TeamView_Frame"/>
+      <Window Type="TLBB_SimpleText" Name="BangHui_Fight_TeamView_PageHeader">
+        <Property Name="Position" Value="x:0.0 y:0.0" />
+        <Property Name="Size" Value="w:1.0 h:1.0" />
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="#{BHSDZ_150310_52}" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="BangHui_Fight_TeamView_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="BangHui_Fight_TeamView_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="Text" Value="TLBB_ButtonClose" />
+      <Event Name="Clicked" Function="BangHui_Fight_TeamView_OnClosed();"/>
+    </Window>
+
+    <Window Type="DefaultWindow" Name="BangHui_Fight_TeamView_BasicInfo">
+      <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.000000,60.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}"/>
+      <Property Name="Visible" Value="True" />
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_SimpleText" Name="BangHui_Fight_TeamView_BanghuiText">
+        <Property Name="UnifiedSize" Value="{{0.300000,-5.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="#{BHSDZ_150310_53}" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="BangHui_Fight_TeamView_BanghuiInput">
+        <Property Name="UnifiedSize" Value="{{0.700000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.300000,-20.000000},{0.000000,2.000000}}"/>
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="BangHui_Fight_TeamView_CapacityText">
+        <Property Name="UnifiedSize" Value="{{0.300000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,28.000000}}"/>
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="#{BHSDZ_150310_54}" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="BangHui_Fight_TeamView_CapacityInput">
+        <Property Name="UnifiedSize" Value="{{0.700000,-65.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.300000,60.000000},{0.000000,28.000000}}"/>
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="" />
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="BangHui_Fight_TeamView_MemberInfo">
+      <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.0,88.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{1.0,-120.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_MultiColumnList" Name="BangHui_Fight_TeamView_List">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.0,0.000000}" />
+        <Property Name="ForceHorzScrollbar" Value="False" />
+        <Property Name="ForceVertScrollbar" Value="False" />
+        <Property Name="SortSettingEnabled" Value="False" />
+        <Property Name="ColumnHeader" Value="text: width:0.07 id:0" />
+        <Property Name="ColumnHeader" Value="text:#{BHSDZ_150310_55} width:0.53 id:1" />
+        <Property Name="ColumnHeader" Value="text:#{BHSDZ_150310_56} width:0.2 id:2" />
+        <Property Name="ColumnHeader" Value="text:#{BHSDZ_150310_57} width:0.2 id:3" />
+        <Property Name="ColumnsSizable" Value="False" />
+        <Property Name="ColumnsMovable" Value="False" />
+        <Property Name="ColumnsAdjust" Value="True" />
+      </Window>
+      <Window Type="DefaultWindow" Name="BangHui_Fight_TeamView_PicFrame">
+        <Property Name="UnifiedPosition" Value="{{0.0,3.000000},{0.000000,22.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.0,20.000000},{1.000000,0.000000}" />
+        <Property Name="AlwaysOnTop" Value="True" />
+        <Window Type="TLBB_StaticImageNULL" Name="BangHui_Fight_TeamView_Pic1">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,17.000000},{0.000000,17.000000}" />
+          <Property Name="Image" Value="set:Union1 image:Union_LeaderIcon_L" />
+          <Property Name="MouseMoveHollow" Value="True" />
+          <Property Name="MouseHollow" Value="True" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BangHui_Fight_TeamView_Pic2">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,17.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,17.000000},{0.000000,17.000000}" />
+          <Property Name="Image" Value="set:Union1 image:Union_MemberIcon_L" />
+          <Property Name="MouseMoveHollow" Value="True" />
+          <Property Name="MouseHollow" Value="True" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BangHui_Fight_TeamView_Pic3">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,34.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,17.000000},{0.000000,17.000000}" />
+          <Property Name="Image" Value="set:Union1 image:Union_MemberIcon_L" />
+          <Property Name="MouseMoveHollow" Value="True" />
+          <Property Name="MouseHollow" Value="True" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BangHui_Fight_TeamView_Pic4">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,51.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,17.000000},{0.000000,17.000000}" />
+          <Property Name="Image" Value="set:Union1 image:Union_MemberIcon_L" />
+          <Property Name="MouseMoveHollow" Value="True" />
+          <Property Name="MouseHollow" Value="True" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BangHui_Fight_TeamView_Pic5">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,68.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,17.000000},{0.000000,17.000000}" />
+          <Property Name="Image" Value="set:Union1 image:Union_MemberIcon_L" />
+          <Property Name="MouseMoveHollow" Value="True" />
+          <Property Name="MouseHollow" Value="True" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="BangHui_Fight_TeamView_Pic6">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,85.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.0,17.000000},{0.000000,17.000000}" />
+          <Property Name="Image" Value="set:Union1 image:Union_MemberIcon_L" />
+          <Property Name="MouseMoveHollow" Value="True" />
+          <Property Name="MouseHollow" Value="True" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="BangHui_Fight_TeamView_Invite">
+      <Property Name="UnifiedPosition" Value="{{1.0,-68.000000},{1.000000,-29.000000}" />
+      <Property Name="UnifiedSize" Value="{{0.0,60.000000},{0.000000,20.000000}" />
+      <Property Name="Text" Value="#{BHSDZ_150310_59}" />
+      <Event Name="Clicked" Function="BangHui_Fight_TeamView_OnInvite();"/>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="BangHui_Fight_TeamView_PickOut">
+      <Property Name="UnifiedPosition" Value="{{1.0,-128.000000},{1.000000,-29.000000}" />
+      <Property Name="UnifiedSize" Value="{{0.0,60.000000},{0.000000,20.000000}" />
+      <Property Name="Text" Value="#{BHSDZ_150310_58}" />
+       <Event Name="Clicked" Function="BangHui_Fight_TeamView_OnCheckInfo();"/>
+    </Window>
+  </Window>
+</GUILayout>

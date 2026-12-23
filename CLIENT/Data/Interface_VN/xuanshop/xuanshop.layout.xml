@@ -1,0 +1,1329 @@
+<?xml version="1.0"?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="XuanShop_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,911.000000},{0.000000,501.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.400000,-387.600006},{0.120000,-36.159996}}"/>
+    <Window Type="TLBB_MainFrame2" Name="XuanShop_ShopFrame">
+			<Property Name="UnifiedSize" Value="{{0.000000,908.000000},{1.000000,0.000000}}"/>
+      <Event Name="Hidden" Function="XuanShop_Close_Clicked();" />
+        <Window Type="TLBB_DragTitle" Name="XuanShop_DragTitle">
+				<Property Name="AbsolutePosition" Value="x:39.000000 y:1.000000"/>
+				<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+          <Property Name="DragTarget" Value="XuanShop_Frame"/>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_Text">
+            <Property Name="RelativePosition" Value="x:0.000000 y:0.000000"/>
+            <Property Name="RelativeSize" Value="w:1.000000 h:1.000000"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Text" Value="#{IMXZ_20100813_06}"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="XuanShop_Help">
+				<Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000"/>
+				<Event Name="Clicked" Function="Helper:GotoHelper('*XuanShop');"/>
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="XuanShop_Close">
+				<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000"/>
+			<Event Name="Clicked" Function="XuanShop_Close_Clicked();"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="XuanShop_Background_Frame1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-33.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,29.000000}}"/>
+        <Window Type="DefaultWindow" Name="XuanShop_CheckBox_Frame">
+					<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,1.000000}}"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,24.000000}}"/>
+          <Window Type="TLBB_ButtonFenYe2" Name="XuanShop_YuanBaoShop">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+						<Property Name="AbsoluteSize" Value="w:169.000000 h:24.000000"/>
+            <Property Name="Text" Value="#{BDYB_090714_16}" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="True" />
+            <Event Name="MouseLClick" Function="XuanShop_ChangeTabIndex(1);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="XuanShop_BindYuanbaoShop">
+						<Property Name="AbsolutePosition" Value="x:168.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:176.000000 h:24.000000"/>
+            <Property Name="Text" Value="#{BDYB_090714_15}" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="Tooltip" Value="#{BDYB_XML_7}" />
+            <Event Name="MouseLClick" Function="XuanShop_ChangeTabIndex(2);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="XuanShop_Xuanzhuang">
+						<Property Name="AbsolutePosition" Value="x:341.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:160.000000 h:24.000000"/>
+            <Property Name="Text" Value="#{IMXZ_20100813_07}" />
+            <Property Name="Tooltip" Value="#{IMXZ_20100813_08}" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+            <Event Name="MouseLClick" Function="XuanShop_ChangeTabIndex(4);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="XuanShop_GiftToken">
+          <Property Name="Visible" Value="False"/>
+						<Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:0.000000 h:0.000000"/>
+            <Property Name="Text" Value="" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="Tooltip" Value="" />
+            <Event Name="MouseLClick" Function="XuanShop_ChangeTabIndex(3);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="XuanShop_VIP">
+						<Property Name="AbsolutePosition" Value="x:390.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:0.000000 h:0.000000"/>
+            <Property Name="Text" Value="" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+						<Property Name="Visible" Value="False"/>
+            <Property Name="Tooltip" Value=""/>
+			<Event Name="MouseLClick" Function="XuanShop_ChangeTabIndex(5);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="XuanShop_Lijin">
+						<Property Name="AbsolutePosition" Value="x:499.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:109.000000 h:24.000000"/>
+            <Property Name="Text" Value="#{TBSD_130816_8}" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="Tooltip" Value="#{TBSD_130816_9}"/>
+            <Event Name="MouseLClick" Function="XuanShop_ChangeTabIndex(6);"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="XuanShop_Xinyibi">
+          <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,525.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="" />
+            <Property Name="CheckMode" Value="1" />
+            <Property Name="Selected" Value="False" />
+            <Property Name="Tooltip" Value=""/>
+            <Event Name="MouseLClick" Function="XuanShop_ChangeTabIndex(7);"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="XuanShop_fbk_Frame">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,24.000000}}"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-1.000000},{0.000000,83.000000}}"/>
+          <Window Type="TLBB_Frame_Lace2" Name="XuanShop_fbk">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,2.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_Bk1">
+						<Property Name="UnifiedPosition" Value="{{0.020000,-46.339996},{0.000000,7.159996}}"/>
+						<Property Name="UnifiedSize" Value="{{0.840000,1.520020},{0.000000,47.000000}}"/>
+            <Window Type="TLBB_ButtonCheckForRMBShop" Name="XuanShop_Button1">
+              <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.040000,0.000000}}" />
+							<Property Name="UnifiedSize" Value="{{0.000000,175.000000},{0.000000,21.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{IMXZ_20100813_09}"/>
+              <Event Name="MouseLButtonDown" Function="XuanShop_UpdateList(1);"/>
+              <!--<Property Name="Tooltip" Value="#{YBSD_081225_083}" />-->
+            </Window>
+            <Window Type="TLBB_ButtonCheckForRMBShop" Name="XuanShop_Button2">
+							<Property Name="UnifiedPosition" Value="{{0.300000,0.000000},{0.040000,0.000000}}"/>
+							<Property Name="UnifiedSize" Value="{{0.000000,175.000000},{0.000000,21.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{IMXZ_20100813_10}"/>
+              <Event Name="MouseLButtonDown" Function="XuanShop_UpdateList(2);"/>
+              <!--<Property Name="Tooltip" Value="#{YBSD_081225_084}" />-->
+            </Window>
+            <Window Type="TLBB_ButtonCheckForRMBShop" Name="XuanShop_Button3">
+							<Property Name="UnifiedPosition" Value="{{0.550000,0.000000},{0.040000,0.000000}}"/>
+							<Property Name="UnifiedSize" Value="{{0.000000,168.000000},{0.000000,21.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{IMXZ_20100813_11}"/>
+              <Event Name="MouseLButtonDown" Function="XuanShop_UpdateList(3);"/>
+              <!--<Property Name="Tooltip" Value="#{YBSD_081225_085}" />-->
+            </Window>
+            <Window Type="TLBB_ButtonCheckForRMBShop" Name="XuanShop_Button4">
+							<Property Name="UnifiedPosition" Value="{{0.800000,-17.016052},{0.040000,0.120000}}"/>
+							<Property Name="UnifiedSize" Value="{{0.000000,168.000000},{0.000000,21.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{IMXZ_20100813_12}"/>
+              <Event Name="MouseLButtonDown" Function="XuanShop_UpdateList(4);"/>
+              <!--<Property Name="Tooltip" Value="#{YBSD_081225_086}" />-->
+            </Window>
+            <Window Type="TLBB_ButtonCheckForRMBShop" Name="XuanShop_Button5">
+              <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.520000,0.000000}}" />
+							<Property Name="UnifiedSize" Value="{{0.000000,175.000000},{0.000000,21.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{IMXZ_20100813_13}"/>
+              <Event Name="MouseLButtonDown" Function="XuanShop_UpdateList(5);"/>
+              <!--<Property Name="Tooltip" Value="#{YBSD_081225_087}" />-->
+            </Window>
+            <Window Type="TLBB_ButtonCheckForRMBShop" Name="XuanShop_Button6">
+							<Property Name="UnifiedPosition" Value="{{0.300000,0.000000},{0.520000,0.000000}}"/>
+							<Property Name="UnifiedSize" Value="{{0.000000,175.000000},{0.000000,21.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{IMXZ_20100813_14}"/>
+              <Event Name="MouseLButtonDown" Function="XuanShop_UpdateList(6);"/>
+              <!--<Property Name="Tooltip" Value="#{YBSD_081225_088}" />-->
+            </Window>
+            <Window Type="TLBB_ButtonCheckForRMBShop" Name="XuanShop_Button7">
+              <Property Name="UnifiedPosition" Value="{{0.550000,0.000000},{0.520000,0.000000}}" />
+							<Property Name="UnifiedSize" Value="{{0.000000,168.000000},{0.000000,21.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{IMXZ_20100813_15}"/>
+              <Event Name="MouseLButtonDown" Function="XuanShop_UpdateList(7);"/>
+              <!--<Property Name="Tooltip" Value="#{YBSD_081225_089}" />-->
+            </Window>
+            <Window Type="TLBB_ButtonCheckForRMBShop" Name="XuanShop_Button8">
+							<Property Name="UnifiedPosition" Value="{{0.800000,-16.016052},{0.520000,2.560001}}"/>
+							<Property Name="UnifiedSize" Value="{{0.000000,168.000000},{0.000000,21.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{IMXZ_20100813_16}"/>
+              <Event Name="MouseLButtonDown" Function="XuanShop_UpdateList(8);"/>
+              <!--<Property Name="Tooltip" Value="#{YBSD_081225_090}" />-->
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_Bk3">
+						<Property Name="UnifiedPosition" Value="{{0.822934,-6.571777},{0.000000,8.159996}}"/>
+						<Property Name="UnifiedSize" Value="{{0.177066,5.171768},{0.000000,47.000000}}"/>
+            <Window Type="TLBB_ButtonCheck" Name="XuanShop_Notice1">
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}" />
+              <Property Name="AbsoluteSize" Value="w:12.000000 h:13.000000"/>
+              <Property Name="Tooltip" Value="#{IMXZ_20100813_18}"/>
+              <Event Name="MouseLButtonDown" Function="XuanShop_NotPayNotice_Clicked();"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_Notice1_Text">
+							<Property Name="UnifiedPosition" Value="{{1.000000,-149.400024},{0.000000,3.159996}}"/>
+							<Property Name="UnifiedSize" Value="{{0.819000,18.778992},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{IMXZ_20100813_17}"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="XuanShop_Notice2">
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,26.000000}}" />
+              <Property Name="AbsoluteSize" Value="w:12.000000 h:13.000000"/>
+              <Property Name="Visible" Value="False"/>
+              <Event Name="MouseLButtonDown" Function="XuanShop_PresDirectly_Clicked();"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_Notice2_Text">
+              <Property Name="UnifiedPosition" Value="{{1.000000,-87.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedSize" Value="{{0.819000,0.000000},{0.000000,18.000000}}" />
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+              <Property Name="Text" Value="#{ZSGN_101129_03}"/>
+              <Property Name="Visible" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ScrollInfoFixedFrame" Name="XuanShop_ScrollInfo">
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,57.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{1.000000,1.000000},{0.000000,25.000000}}"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Window Type="TLBB_ScrollInfoFixed" Name="XuanShop_ScrollInfo_Frame">
+              <Property Name="UnifiedPosition" Value="{{0.000000,26.000000},{0.000000,6.000000}}"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-52.000000},{1.000000,-10.000000}}"/>
+              <Property Name="CoolDown" Value="1.5"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MoveSpeed" Value="32"/>
+              <Property Name="ScrollTime" Value="0"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="XuanShop_fittingFrame">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,107.000000}}"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,182.000000},{0.000000,334.000000}}"/>
+          <Window Type="DefaultWindow" Name="XuanShop_fitting">
+						<Property Name="UnifiedPosition" Value="{{0.000000,25.600006},{0.000000,2.160004}}"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,240.000000}}"/>
+            <Window Type="TLBB_Animate" Name="XuanShop_fitting_BK">
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,240.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="XuanShop_fitting_DownBody">
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,80.000000}}"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,160.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="XuanShop_fitting_UpBody">
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,128.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="XuanShop_fitting_Head">
+              <Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.000000,0.000000}}"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,80.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="XuanShop_fitting_FK">
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,240.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_Animate" Name="XuanShop_fitting_Suit">
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,240.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_fittingFrame_Bt1">
+						<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,21.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,24.600006},{1.000000,-88.839996}}"/>
+            <Property Name="Text" Value="#{IMXZ_20100813_19}"/>
+            <Property Name="Tooltip" Value="#{IMXZ_20100813_20}"/>
+            <Event Name="Clicked" Function="XuanShop_ShowDefault();"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_fittingFrame_Bt2">
+						<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,21.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,25.600006},{1.000000,-66.839996}}"/>
+            <Property Name="Text" Value="#{IMXZ_20100813_21}"/>
+            <Property Name="Tooltip" Value="#{IMXZ_20100813_23}"/>
+            <Event Name="Clicked" Function="XuanShop_ChangeRaceID(2);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_fittingFrame_Bt3">
+						<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,21.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,25.600006},{1.000000,-65.839996}}"/>
+            <Property Name="Text" Value="#{IMXZ_20100813_22}"/>
+            <Property Name="Tooltip" Value="#{IMXZ_20100813_24}"/>
+            <Event Name="Clicked" Function="XuanShop_ChangeRaceID(1);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_fittingFrame_Bt4">
+						<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,21.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,26.600006},{1.000000,-45.839996}}"/>
+            <Property Name="Text" Value="#{IMXZ_20100813_25}"/>
+            <Property Name="Tooltip" Value="#{IMXZ_20100813_26}"/>
+            <Event Name="Clicked" Function="XuanShop_LoadFitting();"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_fittingFrame_Bt5">
+						<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,21.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,26.600006},{1.000000,-23.839996}}"/>
+            <Property Name="Text" Value="#{IMXZ_20100813_27}"/>
+            <Property Name="Tooltip" Value="#{IMXZ_20100813_28}"/>
+            <Event Name="Clicked" Function="XuanShop_SaveFitting();"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="XuanShop_Action_Set">
+					<Property Name="UnifiedPosition" Value="{{0.000000,188.600006},{0.000000,106.159996}}"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,700.000000},{0.000000,334.000000}}"/>
+          <!--<Property Name="Visible" Value="False"/>-->
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item1">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:1.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(1);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_1">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item2">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:39.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(2);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_2">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item3">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:77.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(3);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_3">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item4">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:115.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(4);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_4">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item5">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:153.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(5);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_5">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item6">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:191.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(6);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_6">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item9">
+						<Property Name="AbsolutePosition" Value="x:232.000000 y:1.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(9);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_9">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item10">
+						<Property Name="AbsolutePosition" Value="x:232.000000 y:39.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(10);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_10">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item11">
+						<Property Name="AbsolutePosition" Value="x:232.000000 y:77.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(11);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_11">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item12">
+						<Property Name="AbsolutePosition" Value="x:232.000000 y:115.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(12);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_12">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item13">
+						<Property Name="AbsolutePosition" Value="x:232.000000 y:153.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(13);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_13">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item14">
+						<Property Name="AbsolutePosition" Value="x:232.000000 y:191.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(14);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_14">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item17">
+						<Property Name="AbsolutePosition" Value="x:464.000000 y:1.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(17);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_17">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item18">
+						<Property Name="AbsolutePosition" Value="x:464.000000 y:39.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(18);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_18">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item19">
+						<Property Name="AbsolutePosition" Value="x:464.000000 y:77.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(19);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_19">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item20">
+						<Property Name="AbsolutePosition" Value="x:464.000000 y:115.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(20);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_20">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item21">
+						<Property Name="AbsolutePosition" Value="x:464.000000 y:153.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(21);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_21">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item22">
+						<Property Name="AbsolutePosition" Value="x:464.000000 y:191.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(22);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_22">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo1">
+						<Property Name="AbsolutePosition" Value="x:37.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo1_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo1_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo2">
+						<Property Name="AbsolutePosition" Value="x:37.000000 y:38.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo2_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo2_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo3">
+						<Property Name="AbsolutePosition" Value="x:37.000000 y:76.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo3_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo3_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo4">
+						<Property Name="AbsolutePosition" Value="x:37.000000 y:114.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo4_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo4_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo5">
+						<Property Name="AbsolutePosition" Value="x:37.000000 y:152.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo5_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo5_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo6">
+						<Property Name="AbsolutePosition" Value="x:37.000000 y:190.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo6_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo6_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo9">
+						<Property Name="AbsolutePosition" Value="x:269.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo9_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo9_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo10">
+						<Property Name="AbsolutePosition" Value="x:269.000000 y:38.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo10_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo10_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo11">
+						<Property Name="AbsolutePosition" Value="x:269.000000 y:76.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo11_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo11_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo12">
+						<Property Name="AbsolutePosition" Value="x:269.000000 y:114.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo12_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo12_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo13">
+						<Property Name="AbsolutePosition" Value="x:269.000000 y:152.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo13_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo13_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo14">
+						<Property Name="AbsolutePosition" Value="x:269.000000 y:190.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo14_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo14_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo17">
+						<Property Name="AbsolutePosition" Value="x:501.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo17_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo17_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo18">
+						<Property Name="AbsolutePosition" Value="x:501.000000 y:38.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo18_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo18_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo19">
+						<Property Name="AbsolutePosition" Value="x:501.000000 y:76.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo19_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo19_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo20">
+						<Property Name="AbsolutePosition" Value="x:501.000000 y:114.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo20_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo20_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo21">
+						<Property Name="AbsolutePosition" Value="x:501.000000 y:152.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo21_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo21_GB">
+							<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+							<Property Name="AbsoluteSize" Value="w:180.000000 h:18.000000"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo22">
+						<Property Name="AbsolutePosition" Value="x:501.000000 y:190.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo22_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo22_GB">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item7">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:229.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(7);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_7">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item8">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:267.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(8);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_8">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item15">
+						<Property Name="AbsolutePosition" Value="x:232.000000 y:229.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(15);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_15">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item16">
+						<Property Name="AbsolutePosition" Value="x:232.000000 y:267.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(16);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_16">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item23">
+						<Property Name="AbsolutePosition" Value="x:464.000000 y:229.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(23);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_23">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="XuanShop_Item24">
+						<Property Name="AbsolutePosition" Value="x:464.000000 y:267.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="XuanShop_GoodButton_Clicked(24);"/>
+            <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ItemIcon_24">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo7">
+            <Property Name="AbsolutePosition" Value="x:36.000000 y:228.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo7_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo7_GB">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo8">
+            <Property Name="AbsolutePosition" Value="x:36.000000 y:266.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo8_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo8_GB">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo15">
+						<Property Name="AbsolutePosition" Value="x:269.000000 y:228.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo15_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo15_GB">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo16">
+						<Property Name="AbsolutePosition" Value="x:269.000000 y:266.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo16_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo16_GB">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo23">
+						<Property Name="AbsolutePosition" Value="x:501.000000 y:228.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo23_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo23_GB">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ItemInfo24">
+						<Property Name="AbsolutePosition" Value="x:501.000000 y:266.000000"/>
+						<Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo24_Text">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="XuanShop_ItemInfo24_GB">
+              <Property Name="AbsolutePosition" Value="x:5.000000 y:18.000000"/>
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCommon2" Name="XuanShop_UpPage">
+            <Property Name="UnifiedPosition" Value="{{0.500000,-82.000000},{1.000000,-25.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+            <Property Name="Text" Value="#{YBSD_081225_078}"/>
+            <Event Name="Clicked" Function="XuanShop_PageUp();"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_CurrentlyPage">
+            <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{1.000000,-25.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon2" Name="XuanShop_DownPage">
+            <Property Name="UnifiedPosition" Value="{{0.500000,32.000000},{1.000000,-25.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+            <Property Name="Text" Value="#{YBSD_081225_079}"/>
+            <Event Name="Clicked" Function="XuanShop_PageDown();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace3" Name="XuanShop_Repair_SaleBack">
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-25.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,25.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_YBNum">
+            <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,3.000000}}"/>
+						<Property Name="UnifiedSize" Value="{{0.000000,266.000000},{0.000000,17.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+            <Property Name="Text" Value="#{IMXZ_20100813_31}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_Present">
+						<Property Name="UnifiedSize" Value="{{0.000000,206.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,322.000000},{0.000000,2.000000}}"/>
+            <Property Name="Text" Value="#{ZSGN_101129_45}"/>
+            <Property Name="Tooltip" Value="#{ZSGN_101129_02}"/>
+            <Event Name="Clicked" Function="XuanShop_Present_Clicked();"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_PayBtn">
+						<Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,20.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-170.400024},{0.000000,1.159973}}"/>
+            <Property Name="Text" Value="#{IMXZ_20100813_36}"/>
+            <Event Name="Clicked" Function="XuanShop_PayMoney_Clicked();"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon2" Name="XuanShop_Duihuan">
+          <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-92.000000},{0.000000,2.000000}}"/>
+            <Property Name="Tooltip" Value="#{ZXCZ_120717_06}"/>
+            <Property Name="Text" Value="#{ZXCZ_120717_05}"/>
+            <Event Name="Clicked" Function="XuanShop_DuiHuanClicked();"/>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="XuanShop_ExFrameClient">
+      <Property Name="Visible" Value="False"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,167.000000},{1.000000,-69.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-167.000000},{0.000000,23.000000}}"/>
+    <Window Type="TLBB_MainFrame2" Name="XuanShop_ExFrame">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,23.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-23.000000}}"/>
+      <Window Type="TLBB_ButtonNULL" Name="XuanShop_Image">
+          <Property Name="Visible" Value="False"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,93.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}"/>
+        <Property Name="NormalImage" Value="" />
+        <Property Name="HoverImage" Value="" />
+        <Property Name="DisabledImage" Value="" />
+        <Property Name="PushedImage" Value="" />
+		<Event Name="Clicked" Function="XuanShop_ImageClicked();"/>
+      </Window>
+        <Window Type="DefaultWindow" Name="XuanShop_ExButton">
+          <Property Name="UnifiedSize" Value="{{0.000000,77.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-85.000000},{0.000000,105.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_ButtonCheck" Name="XuanShop_ExButton1">
+        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="CheckMode" Value="1"/>
+		<Event Name="Clicked" Function="XuanShop_PlayCardChangePage(1);"/>
+      </Window>
+      <Window Type="TLBB_ButtonCheck" Name="XuanShop_ExButton2">
+        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,3.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="CheckMode" Value="1"/>
+		<Event Name="Clicked" Function="XuanShop_PlayCardChangePage(2);"/>
+      </Window>
+      <Window Type="TLBB_ButtonCheck" Name="XuanShop_ExButton3">
+        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,41.000000},{0.000000,3.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="CheckMode" Value="1"/>
+		<Event Name="Clicked" Function="XuanShop_PlayCardChangePage(3);"/>
+      </Window>
+      <Window Type="TLBB_ButtonCheck" Name="XuanShop_ExButton4">
+        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,3.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="CheckMode" Value="1"/>
+		<Event Name="Clicked" Function="XuanShop_PlayCardChangePage(4);"/>
+      </Window>
+        </Window>     
+      <Window Type="TLBB_Frame_Lace2" Name="XuanShop_ExText">
+        <Property Name="UnifiedSize" Value="{{0.000000,152.000000},{0.000000,85.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,124.000000}}"/>
+        <Window Type="TLBB_Frame_FangchenmiLace" Name="XuanShop_ExText1Lace">
+          <Property Name="UnifiedSize" Value="{{1.000000,-1.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,2.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExText1">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_90}"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XuanShop_ExText2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,36.000000}}"/>
+          <Property Name="Text" Value="#{FFSDGZ_120615_29}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+	  <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="XuanShop_ExAction_Set">
+        <Property Name="UnifiedSize" Value="{{0.000000,151.000000},{0.000000,225.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{1.000000,-232.000000}}"/>
+        <Window Type="TLBB_ActionButton" Name="XuanShop_ExItem1">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:1.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	  <Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(1);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ExItemIcon_1">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="XuanShop_ExItem2">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:39.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	  <Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(2);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ExItemIcon_2">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="XuanShop_ExItem3">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:77.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	   <Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(3);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ExItemIcon_3">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="XuanShop_ExItem4">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:115.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	  <Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(4);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ExItemIcon_4">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="XuanShop_ExItem5">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:153.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	  <Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(5);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ExItemIcon_5">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="XuanShop_ExItem6">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:191.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+	  <Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(6);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="XuanShop_ExItemIcon_6">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ExItemInfo1">
+          <Property Name="AbsolutePosition" Value="x:36.000000 y:0.000000"/>
+          <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo1_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo1_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_ExItemInfo1_Buy">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+			<Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(1);"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ExItemInfo2">
+          <Property Name="AbsolutePosition" Value="x:36.000000 y:38.000000"/>
+          <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo2_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo2_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_ExItemInfo2_Buy">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+			<Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(2);"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ExItemInfo3">
+          <Property Name="AbsolutePosition" Value="x:36.000000 y:76.000000"/>
+          <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo3_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo3_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_ExItemInfo3_Buy">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+			<Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(3);"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ExItemInfo4">
+          <Property Name="AbsolutePosition" Value="x:36.000000 y:114.000000"/>
+          <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo4_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo4_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_ExItemInfo4_Buy">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+			<Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(4);"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ExItemInfo5">
+          <Property Name="AbsolutePosition" Value="x:36.000000 y:152.000000"/>
+          <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo5_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo5_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_ExItemInfo5_Buy">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+			<Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(5);"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="XuanShop_ExItemInfo6">
+          <Property Name="AbsolutePosition" Value="x:36.000000 y:190.000000"/>
+          <Property Name="AbsoluteSize" Value="w:116.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo6_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:121.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="XuanShop_ExItemInfo6_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:70.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="XuanShop_ExItemInfo6_Buy">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.000000,14.000000}}"/>
+            <Property Name="Text" Value="#{FFSDGZ_120615_03}"/>
+			<Event Name="Clicked" Function="XuanShop_JiYuanGood_Clicked(6);"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="XuanShop_ExPay" >
+			<Property Name="Visible" Value="False"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-167.000000},{1.000000,-46.000000}}"/>
+			<Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,45.000000}}"/>
+      <Property Name="NormalImage" Value="set:Button13 image:PayBtn_Normal" />
+      <Property Name="HoverImage" Value="set:Button13 image:PayBtn_Hover" />
+      <Property Name="DisabledImage" Value="set:Button13 image:PayBtn_Disable" />
+      <Property Name="PushedImage" Value="set:Button13 image:PayBtn_Pushed" />
+	  <Event Name="Clicked" Function="XuanShop_web_Clicked();"/>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="XuanShop_ExHelp" >
+			<Property Name="Visible" Value="False"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-67.000000},{1.000000,-46.000000}}"/>
+			<Property Name="UnifiedSize" Value="{{0.000000,67.000000},{0.000000,45.000000}}"/>
+      <Property Name="NormalImage" Value="set:Button13 image:HelpBtn_Normal" />
+      <Property Name="HoverImage" Value="set:Button13 image:HelpBtn_Hover" />
+      <Property Name="DisabledImage" Value="set:Button13 image:HelpBtn_Disable" />
+      <Property Name="PushedImage" Value="set:Button13 image:HelpBtn_Pushed" />
+	  <Event Name="Clicked" Function="XuanShop_Dis2_Clicked();"/>
+    </Window>
+  </Window>
+</GUILayout>

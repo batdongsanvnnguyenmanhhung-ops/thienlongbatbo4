@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="DongJi_Boat_MBuy_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,360.000000},{0.000000,200.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-147.000000},{0.500000,-107.000000}}"/>
+    <Event Name="Hidden" Function="DongJi_Boat_MBuy_OnHidden()"/>
+    <Property Name="AlwaysOnTop" Value="True"/>
+    <Window Type="TLBB_DragTitle" Name="DongJi_Boat_MBuy_DragTitle">
+      <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-160.000000},{0.000000,14.000000}}"/>
+      <Property Name="DragTarget" Value="DongJi_Boat_MBuy_Frame" />
+      <Property Name="Font" Value="YouYuan11.25" />
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_MBuy_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,16.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="PushedImage" Value="set:DongJiBoat01 image:DongJiBoat_Close_P"/>
+      <Property Name="NormalImage" Value="set:DongJiBoat01 image:DongJiBoat_Close_N"/>
+      <Property Name="HoverImage" Value="set:DongJiBoat01 image:DongJiBoat_Close_H"/>
+      <Property Name="DisabledImage" Value="set:DongJiBoat01 image:DongJiBoat_Close_D"/>
+      <Event Name="Clicked" Function="DongJi_Boat_MBuy_Close_Clicked()" />
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="DongJi_Boat_MBuy_ClientBK">
+      <Property Name="UnifiedSize" Value="{{0.000000,350.000000},{0.000000,192.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-175.000000},{0.500000,-96.000000}}"/>
+      <Property Name="Image" Value="set:DongJiBoat02 image:DongJiBoat_Buy_BK"/>
+      <Window Type="DefaultWindow" Name="DongJi_Boat_MBuy_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,24.000000}}"/>
+        <Window Type="TLBB_ActionButton" Name="DongJi_Boat_MBuy_But">
+          <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="DongJi_Boat_MBuy_ItemInfo">
+          <Property Name="UnifiedSize" Value="{{1.000000,-130.000000},{0.000000,44.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,30.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_MBuy_ItemInfo_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,4.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_20210508_13}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_MBuy_ItemInfo_Lilianzhi">
+            <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-100.000000},{0.000000,22.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_20210508_14}"/>
+            <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="DongJi_Boat_MBuy_BuyNum_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,85.000000}}"/>
+          <Property Name="Text" Value="#{DWKC_20210508_10}"/>
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="DongJi_Boat_MBuy_InputNum">
+          <Property Name="ValidationString" Value="[0-9]*"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,158.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{0.000000,84.000000}}"/>
+          <Property Name="Text" Value="1"/>
+          <Property Name="MaxTextLength" Value="6"/>
+          <Event Name="TextChanged" Function="DongJi_Boat_MBuy_TextChanged()"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_MBuy_MAX">
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-82.000000},{0.000000,83.000000}}"/>
+          <Property Name="PushedImage" Value="set:DongJiBoat02 image:DongJiBoat_Max_P"/>
+          <Property Name="NormalImage" Value="set:DongJiBoat02 image:DongJiBoat_Max_N"/>
+          <Property Name="HoverImage" Value="set:DongJiBoat02 image:DongJiBoat_Max_H"/>
+          <Property Name="DisabledImage" Value="set:DongJiBoat02 image:DongJiBoat_Max_D"/>
+          <Event Name="Clicked" Function="DongJi_Boat_MBuy_CalMax()"/>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="DongJi_Boat_MBuy_Price">
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{1.000000,-60.000000}}"/>
+          <Property Name="Text" Value="#{DWKC_20210508_11}"/>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_MBuy_Price_Lilianzhi">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="#{DWKC_20210508_30}"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="DongJi_Boat_MBuy_Cash">
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{1.000000,-46.000000}}"/>
+          <Property Name="Text" Value="#{DWKC_20210508_12}"/>
+          <Window Type="TLBB_SimpleText" Name="DongJi_Boat_MBuy_Cash_Lilianzhi">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="#{DWKC_20210508_30}"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="DongJi_Boat_MBuy_Title_Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,36.000000},{0.000000,132.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_MBuy_But1">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,32.000000},{0.500000,-11.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat02 image:DongJiBoat_Yes_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat02 image:DongJiBoat_Yes_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat02 image:DongJiBoat_Yes_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat02 image:DongJiBoat_Yes_D"/>
+            <Event Name="Clicked" Function="DongJi_Boat_MBuy_OK_Clicked()"/>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="DongJi_Boat_MBuy_But2">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,84.000000},{0.500000,-11.000000}}"/>
+            <Property Name="PushedImage" Value="set:DongJiBoat02 image:DongJiBoat_No_P"/>
+            <Property Name="NormalImage" Value="set:DongJiBoat02 image:DongJiBoat_No_N"/>
+            <Property Name="HoverImage" Value="set:DongJiBoat02 image:DongJiBoat_No_H"/>
+            <Property Name="DisabledImage" Value="set:DongJiBoat02 image:DongJiBoat_No_D"/>
+            <Event Name="Clicked" Function="DongJi_Boat_MBuy_Close_Clicked()" />
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

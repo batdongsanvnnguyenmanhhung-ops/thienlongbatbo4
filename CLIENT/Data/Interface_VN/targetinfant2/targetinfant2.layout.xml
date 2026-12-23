@@ -1,0 +1,893 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="TargetInfant2_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,671.000000},{0.000000,454.000031}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.000000,94.000000},{0.120000,91.840004}}"/>
+    <Property Name="AttachEnabled" Value="False"/>
+
+    <Window Type="TLBB_MainFrame0" Name="TargetInfant2_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-28.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,10.000000}}"/>
+
+      <Window Type="TLBB_DragTitle" Name="TargetInfant2_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-166.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,117.000000},{0.000000,1.000000}}"/>
+        <Property Name="DragTarget" Value="TargetInfant2_Frame" />
+        <Window Type="TLBB_SimpleText" Name="TargetInfant2_PageHeader">
+          <Property Name="Position" Value="x:0.000000 y:0.000000"/>
+          <Property Name="Size" Value="w:1.000000 h:1.000000"/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Text" Value="#{ZNJCS_130825_10}" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonHelp" Name="TargetInfant2_Help">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,28.000000},{0.000000,5.160004}}"/>
+        <Event Name="Clicked" Function="Helper:GotoHelper('*TargetInfant2');"/>
+      </Window>
+      <Window Type="TLBB_ButtonClose" Name="TargetInfant2_Close">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,6.000000}}"/>
+        <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+        <Event Name="MouseButtonUp" Function="TargetInfant2_Close();" />
+      </Window>
+      <Window Type="DefaultWindow" Name="TargetInfant2_Frame_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{1.000000,-37.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}"/>
+        <Window Type="TLBB_ButtonFenYe2" Name="TargetInfant2_DefaultWindow_FenYe1">
+          <Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,23.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,279.000000},{0.000000,-0.839996}}"/>
+          <Property Name="Text" Value="#{YXPY_20131118_44}"/>
+          <Property Name="Tooltip" Value="#{YXPY_20131118_46}"/>
+          <Property Name="Selected" Value="True"/>
+          <Event Name="Clicked" Function="TargetInfant2_SetCheckBox(0);" />
+          <Property Name="CheckMode" Value="1"/>
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="TargetInfant2_DefaultWindow_FenYe2">
+          <Property Name="UnifiedSize" Value="{{0.000000,88.000000},{0.000000,23.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,352.000000},{0.000000,-1.000000}}"/>
+          <Property Name="Text" Value="#{YXPY_20131118_45}"/>
+          <Property Name="Tooltip" Value="#{YXPY_20131118_47}"/>
+          <Event Name="Clicked" Function="TargetInfant2_SetCheckBox(1);" />
+          <Property Name="CheckMode" Value="1"/>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="TargetInfant2_FakeObject_Frame">
+          <Property Name="UnifiedSize" Value="{{0.500000,-50.000000},{0.000000,378.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_MeshWindow" Name="TargetInfant2_FakeObject">
+            <Property Name="UnifiedSize" Value="{{0.800000,-17.000000},{0.900000,-63.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.100000,6.000000},{0.100000,20.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+          </Window>
+          <!--
+          <Window Type="TLBB_Frame_Lace2" Name="TargetInfant2_HealthyWindow">
+            <Property Name="AbsolutePosition" Value="x:6.0 y:13.0" />
+            <Property Name="AbsoluteSize" Value="w:86.000000 h:26.000000" />
+            <Property Name="Tooltip" Value="每隔一段时间，宝宝的健康值都会下降哦。。。。。"/>
+            <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_HealthyWindow_Image">
+              <Property Name="AbsolutePosition" Value="x:6.0 y:0.0" />
+              <Property Name="AbsoluteSize" Value="w:24.000000 h:24.000000" />
+              <Property Name="Image" Value="set:Face_02 image:32.gif_00" />
+              <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="TargetInfant2_HealthyNum">
+              <Property Name="AbsolutePosition" Value="x:30.0 y:0.0" />
+              <Property Name="AbsoluteSize" Value="w:50.000000 h:26.000000" />
+              <Property Name="Text" Value="100" />
+              <Property Name="TextColor" Value="FFFFF263" />
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+
+          <Window Type="TLBB_SimpleText" Name="TargetInfant2_Mood">
+            <Property Name="UnifiedSize" Value="{{0.000000,203.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-223.000000},{0.000000,46.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="谁来抱抱我~~~~lalalalalalalalala"/>
+          </Window>
+          -->
+          <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_HealthyType">
+            <Property Name="AbsolutePosition" Value="x:6.000000 y:19.000000"/>
+            <Property Name="AbsoluteSize" Value="w:16.000000 h:15.000000"/>
+            <Property Name="Visible" Value="False"/>
+            <Property Name="Image" Value="set:UIIcons image:PetFood_Type" />
+          </Window>
+
+          <Window Type="TLBB_ButtonTurnLeft" Name="TargetInfant2_Model_TurnLeft">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,326.000000}}"/>
+            <Event Name="MouseButtonDown" Function="TargetInfant2_Modle_TurnLeft(1);"/>
+            <Event Name="MouseButtonUp" Function="TargetInfant2_Modle_TurnLeft(0);" />
+            <Event Name="CaptureLost" Function="TargetInfant2_Modle_TurnLeft(0);" />
+          </Window>
+          <Window Type="TLBB_ButtonTurnRight" Name="TargetInfant2_Model_TurnRight">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-55.000000},{0.000000,326.000000}}"/>
+            <Event Name="MouseButtonDown" Function="TargetInfant2_Modle_TurnRight(1);"/>
+            <Event Name="MouseButtonUp" Function="TargetInfant2_Modle_TurnRight(0);" />
+            <Event Name="CaptureLost" Function="TargetInfant2_Modle_TurnRight(0);" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="TargetInfant2_Proficient_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,111.000000},{0.000000,18.000000}}"/>
+            <Property Name="AbsolutePosition" Value="x:159.000000 y:19.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="儿童期" />
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="TargetInfant2_DressItem">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,60.000000}}"/>
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Cloth" />
+            <Property Name="Tooltip" Value="#{ZNSZ_140718_169}"/>
+          </Window>
+        </Window>
+
+        <Window Type="DefaultWindow" Name="TargetInfant2_DefaultWindow1">
+          <Property Name="UnifiedSize" Value="{{0.000000,372.000000},{0.000000,358.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-373.000000},{0.000000,19.160004}}"/>
+          <Window Type="TLBB_Frame_Lace2" Name="TargetInfant2_Attribute_Window">
+            <Property Name="UnifiedSize" Value="{{0.000000,367.000000},{0.000000,241.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="DefaultWindow" Name="TargetInfant2_Name_Frame">
+              <Property Name="UnifiedSize" Value="{{0.490000,0.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,4.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_NameText">
+                <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+
+                <Property Name="Text" Value="#{ZNJCS_130825_129}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace3" Name="TargetInfant2_NameLace">
+                <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,1.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_NameLace_Text">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,23.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="Text" Value="#{ZNJCS_130825_11}"/>
+                </Window>
+              </Window>
+
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_Sex_Frame">
+              <Property Name="UnifiedSize" Value="{{0.000000,164.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.510000,0.070007},{0.000000,4.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SexText">
+                <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+
+                <Property Name="Text" Value="#{ZNJCS_130825_131}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace3" Name="TargetInfant2_SexLace">
+                <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,1.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_SexLace_Text">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,23.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="Text" Value="?"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_Level_Frame">
+              <Property Name="UnifiedSize" Value="{{0.490000,0.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,33.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_LevelText">
+                <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{ZNJCS_130825_132}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace3" Name="TargetInfant2_LevelLace">
+                <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,1.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_LevelLace_Text">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,23.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="1"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_Ex_Frame">
+              <Property Name="UnifiedSize" Value="{{0.000000,164.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.510000,0.000000},{0.000000,33.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_ExText">
+                <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{ZNJCS_130825_133}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace3" Name="TargetInfant2_ExLace">
+                <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,1.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_ExLace_Text">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,23.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="Text" Value="1000/1000"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_Father_Frame">
+              <Property Name="UnifiedSize" Value="{{0.490000,0.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,63.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_FatherText">
+                <Property Name="UnifiedSize" Value="{{0.000000,54.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="Text" Value="#{ZNJCS_130825_134}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace3" Name="TargetInfant2_FatherLace">
+                <Property Name="UnifiedSize" Value="{{1.000000,-58.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,1.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_FatherLace_Text">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,23.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="Text" Value="??????"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_Mother_Frame">
+              <Property Name="UnifiedSize" Value="{{0.000000,164.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.510000,0.000000},{0.000000,63.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_MotherText">
+                <Property Name="UnifiedSize" Value="{{0.000000,54.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="Text" Value="#{ZNJCS_130825_135}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace3" Name="TargetInfant2_MotherLace">
+                <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,1.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_MotherLace_Text">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,23.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="Text" Value="??????"/>
+                </Window>
+              </Window>
+            </Window>
+
+            <Window Type="DefaultWindow" Name="TargetInfant2_SHI_Frame">
+              <Property Name="UnifiedSize" Value="{{0.490000,0.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,93.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SHIText">
+                <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{ZNJCS_130825_138}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace3" Name="TargetInfant2_SHILace">
+                <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,1.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_SHILace_Text">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,23.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="100/100"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_SHU_Frame">
+              <Property Name="UnifiedSize" Value="{{0.490000,0.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,123.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SHUText">
+                <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+
+                <Property Name="Text" Value="#{ZNJCS_130825_139}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace3" Name="TargetInfant2_SHULace">
+                <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,1.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_SHULace_Text">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,23.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="Text" Value="100/100"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_LI_Frame">
+              <Property Name="UnifiedSize" Value="{{0.490000,0.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,153.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_LIText">
+                <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+
+                <Property Name="Text" Value="#{ZNJCS_130825_140}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace3" Name="TargetInfant2_LILace">
+                <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,1.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_LILace_Text">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,23.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="100/100"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_YUE_Frame">
+              <Property Name="UnifiedSize" Value="{{0.490000,0.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,183.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_YUEText">
+                <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+
+                <Property Name="Text" Value="#{ZNJCS_130825_141}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace3" Name="TargetInfant2_YUELace">
+                <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,1.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_YUELace_Text">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,23.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="100/100"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_SHE_Frame">
+              <Property Name="UnifiedSize" Value="{{0.490000,0.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,213.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SHEText">
+                <Property Name="UnifiedSize" Value="{{0.000000,39.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}"/>
+
+                <Property Name="Text" Value="#{ZNJCS_130825_142}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace3" Name="TargetInfant2_SHELace">
+                <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,23.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,1.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_SHELace_Text">
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,23.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="100/100"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_Frame_Lace2" Name="TargetInfant2_MainAttributeLace">
+              <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,142.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.510000,0.000000},{0.000000,93.000000}}"/>
+              <Window Type="DefaultWindow" Name="TargetInfant2_MainAttributetext1">
+                <Property Name="UnifiedSize" Value="{{0.000000,122.000000},{0.000000,45.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,85.160004}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_MainAttributetext1_Text1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,59.000000},{0.000000,41.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,1.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{ZNJCS_130825_143}"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_MainAttributetext1_Text2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,51.000000},{0.000000,37.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.000000,1.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="2000"/>
+                </Window>
+
+              </Window>
+
+              <Window Type="DefaultWindow" Name="TargetInfant2_MainAttributeText2">
+                <Property Name="UnifiedSize" Value="{{0.000000,127.000000},{0.000000,41.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,21.000000},{0.000000,30.160004}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_MainAttributeText2_Text1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,40.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,1.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{ZNJCS_130825_144}"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_MainAttributeText2_Text2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,39.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,94.000000},{0.000000,1.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="200%"/>
+                </Window>
+              </Window>
+
+            </Window>
+
+          </Window>
+          <Window Type="TLBB_Frame_Lace2" Name="TargetInfant2_Skill_Window">
+            <Property Name="UnifiedSize" Value="{{0.000000,367.000000},{0.000000,115.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,243.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="TargetInfant2_infantSkillText">
+              <Property Name="UnifiedSize" Value="{{0.000000,159.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{VN_20140723_01}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_SkillImage1">
+              <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,21.000000},{0.000000,19.000000}}"/>
+              <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+              <Event Name="MouseLeave" Function="TargetInfant2_Set_MouseLeave();"/>
+              <Event Name="MouseEnter" Function="TargetInfant2_Set_MouseEnter(0);"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_SkillImage2">
+              <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-63.000000},{0.000000,19.000000}}"/>
+              <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+              <Event Name="MouseLeave" Function="TargetInfant2_Set_MouseLeave();"/>
+              <Event Name="MouseEnter" Function="TargetInfant2_Set_MouseEnter(1);"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_SkillImage3">
+              <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,27.000000},{0.000000,19.000000}}"/>
+              <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+              <Event Name="MouseLeave" Function="TargetInfant2_Set_MouseLeave();"/>
+              <Event Name="MouseEnter" Function="TargetInfant2_Set_MouseEnter(2);"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_SkillImage4">
+              <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-57.000000},{0.000000,19.000000}}"/>
+              <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+              <Event Name="MouseLeave" Function="TargetInfant2_Set_MouseLeave();"/>
+              <Event Name="MouseEnter" Function="TargetInfant2_Set_MouseEnter(3);"/>
+            </Window>
+
+            <Window Type="DefaultWindow" Name="TargetInfant2_SkillNum1_Window">
+              <Property Name="UnifiedSize" Value="{{0.000000,92.000000},{0.000000,55.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,56.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SkillNum1_text1">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,36.000000}}"/>
+                <Property Name="Text" Value="???(10?)"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SkillNum1_text2">
+                <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,21.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,34.000000}}"/>
+                <Property Name="Text" Value="+999"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_SkillNum2_Window">
+              <Property Name="UnifiedSize" Value="{{0.000000,93.000000},{0.000000,55.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,94.000000},{0.000000,56.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SkillNum2_text1">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,36.000000}}"/>
+                <Property Name="Text" Value="???(10?)"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SkillNum2_text2">
+                <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,21.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,34.000000}}"/>
+                <Property Name="Text" Value="+999"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_SkillNum3_Window">
+              <Property Name="UnifiedSize" Value="{{0.000000,94.000000},{0.000000,55.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,188.000000},{0.000000,56.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SkillNum3_text1">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,36.000000}}"/>
+                <Property Name="Text" Value="???(10?)"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SkillNum3_text2">
+                <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,21.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,34.000000}}"/>
+                <Property Name="Text" Value="+999"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="TargetInfant2_SkillNum4_Window">
+              <Property Name="UnifiedSize" Value="{{0.000000,83.000000},{0.000000,55.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-83.000000},{0.000000,56.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SkillNum4_text1">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,36.000000}}"/>
+                <Property Name="Text" Value="???(10?)"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_SkillNum4_text2">
+                <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,21.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,34.000000}}"/>
+                <Property Name="Text" Value="+999"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="TargetInfant2_DefaultWindow2">
+          <Property Name="UnifiedSize" Value="{{0.000000,373.000000},{0.000000,358.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-374.000000},{0.000000,19.160004}}"/>
+          <Window Type="TLBB_Frame_Lace2" Name="TargetInfant2_HeroInfo_Window">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="TargetInfant2_Hero_Name">
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,19.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,6.000000}}"/>
+              <Property Name="Text" Value="#{YXPY_20131118_51}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="TargetInfant2_Hero_Name_Text">
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,116.000000},{0.000000,19.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,27.000000}}"/>
+              <Property Name="Text" Value="#{TLYXP_130620_35}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <!--
+            <Window Type="TLBB_SimpleText" Name="TargetInfant2_Hero_Level">
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="TextColor" Value="FFFFFFFF"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,19.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,22.000000}}"/>
+              <Property Name="Text" Value="侠情等级："/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="TargetInfant2_Hero_Level_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,19.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{0.000000,22.000000}}"/>
+              <Property Name="TextColor" Value="FFFFFFFF"/>
+              <Property Name="Text" Value="10"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="TargetInfant2_Hero_Score">
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="TextColor" Value="FFFFFFFF"/>
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,19.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,38.000000}}"/>
+              <Property Name="Text" Value="侠情值："/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="TargetInfant2_Hero_Score_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,84.000000},{0.000000,19.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,38.000000}}"/>
+              <Property Name="TextColor" Value="FFFFFFFF"/>
+              <Property Name="Text" Value="11/15"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            -->
+
+            <Window Type="TLBB_ActionButton" Name="TargetInfant2_HeroInfo_Equip1">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.200000,-29.000000},{0.200000,0.000000}}"/>
+              <Property Name="Tooltip" Value=""/>
+              <Property Name="BackImage" Value=""/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TargetInfant2_HeroInfo_Equip2">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.200000,-29.000000},{0.350000,0.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Tooltip" Value=""/>
+              <Property Name="BackImage" Value=""/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TargetInfant2_HeroInfo_Equip3">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.200000,-29.000000},{0.500000,0.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Tooltip" Value=""/>
+              <Property Name="BackImage" Value=""/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TargetInfant2_HeroInfo_Equip4">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,29.000000},{0.200000,0.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Tooltip" Value=""/>
+              <Property Name="BackImage" Value=""/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TargetInfant2_HeroInfo_Equip5">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,29.000000},{0.350000,0.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Tooltip" Value=""/>
+              <Property Name="BackImage" Value=""/>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="TargetInfant2_HeroInfo_Equip6">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,29.000000},{0.500000,0.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Tooltip" Value=""/>
+              <Property Name="BackImage" Value=""/>
+            </Window>
+
+            <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_HeroInfo_Tile">
+              <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,23.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{0.000000,227.000000}}"/>
+              <Property Name="Tooltip" Value="#{YXPY_20131118_69}"/>
+              <Property Name="Image" Value="set:Infant_Hero_FrameImage image:Infant_Hero_FrameText"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_HeroInfo_Image">
+              <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{1.000000,-5.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:Infant_Hero_FrameImage image:Infant_Hero_FrameBackImage"/>
+              <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_Hero_DuanyuImage">
+                <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,240.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-91.000000},{0.000000,4.000000}}"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Tooltip" Value="#{YXPY_20131118_52}"/>
+                <Property Name="Image" Value="set:Infant_Hero_Duanyu_Hui image:Infant_Hero_Duanyu_Hui"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_Hero_QiaofengImage">
+                <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,240.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-91.000000},{0.000000,4.000000}}"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Tooltip" Value="#{YXPY_20131118_52}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="Image" Value="set:Infant_Hero_Qiaofeng_Hui image:Infant_Hero_Qiaofeng_Hui"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_Hero_XuzhuImage">
+                <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,240.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-89.000000},{0.000000,4.000000}}"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Tooltip" Value="#{YXPY_20131118_52}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="Image" Value="set:Infant_Hero_Xuzhu_Hui image:Infant_Hero_Xuzhu_Hui"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_Hero_WangyuyanImage">
+                <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,240.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-91.000000},{0.000000,4.000000}}"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Tooltip" Value="#{YXPY_20131118_52}"/>
+                <Property Name="Visible" Value="False"/>
+                <Property Name="Image" Value="set:Infant_Hero_Wangyuyan_Hui image:Infant_Hero_Wangyuyan_Hui"/>
+              </Window>
+              <!--调用英雄的Flash控件-->
+              <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_Hero_DuanyuFlash">
+                <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,240.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-91.000000},{0.000000,4.000000}}"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Tooltip" Value="#{YXPY_20131118_52}"/>
+                <Property Name="Image" Value="set:Infant_Hero_Duanyu image:Infant_Hero_Duanyu"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_Hero_QiaofengFlash">
+                <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,240.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-91.000000},{0.000000,4.000000}}"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Tooltip" Value="#{YXPY_20131118_52}"/>
+                <Property Name="Image" Value="set:Infant_Hero_Qiaofeng image:Infant_Hero_Qiaofeng"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_Hero_XuzhuFlash">
+                <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,240.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-89.000000},{0.000000,4.000000}}"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Tooltip" Value="#{YXPY_20131118_52}"/>
+                <Property Name="Image" Value="set:Infant_Hero_Xuzhu image:Infant_Hero_Xuzhu"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="TargetInfant2_Hero_WangyuyanFlash">
+                <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,240.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-91.000000},{0.000000,4.000000}}"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Tooltip" Value="#{YXPY_20131118_52}"/>
+                <Property Name="Image" Value="set:Infant_Hero_Wangyuyan image:Infant_Hero_Wangyuyan"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="TargetInfant2_HeroInfo_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,365.000000},{0.000000,103.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-182.500000},{0.000000,250.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Window Type="TLBB_VLine" Name="TargetInfant2_HeroInfo_Text_Vline">
+                <Property Name="UnifiedSize" Value="{{0.000000,4.000000},{1.000000,-4.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,2.000000}}"/>
+              </Window>
+              <Window Type="DefaultWindow" Name="TargetInfant2_HeroInfo_Tili">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,2.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Tili_Vigor1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_60}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_74}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Tili_Vigor2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,51.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-51.500000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_79}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_84}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Mingzhong">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,22.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Mingzhong_Vigor1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_61}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_75}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Mingzhong_Vigor2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,51.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-51.500000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_79}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_85}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Shenfa">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,42.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Shenfa_Vigor1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_62}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_76}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Shenfa_Vigor2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,51.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-51.500000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_79}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_86}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Shanbi">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,62.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Shanbi_Vigor1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_63}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_77}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Shanbi_Vigor2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,51.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-51.500000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_79}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_87}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Huixin">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,82.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Huixin_Vigor1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_64}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_78}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Huixin_Vigor2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,51.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-51.500000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_79}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_88}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="RightAligned"/>
+                </Window>
+              </Window>
+
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Bing">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.520000,0.000000},{0.000000,11.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Bing_Vigor1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_65}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_70}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Bing_Vigor2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,51.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-53.500000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_79}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_80}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Huo">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.520000,0.000000},{0.000000,31.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Huo_Vigor1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_66}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_71}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Huo_Vigor2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,51.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-53.500000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_79}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_81}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Xuan">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.520000,0.000000},{0.000000,51.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Xuan_Vigor1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_67}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_72}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Xuan_Vigor2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,51.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-53.500000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_79}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_82}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Du">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.520000,0.000000},{0.000000,71.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Du_Vigor1">
+                  <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_68}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_73}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Du_Vigor2">
+                  <Property Name="UnifiedSize" Value="{{0.000000,51.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.000000,-53.500000},{0.000000,0.000000}}"/>
+                  <Property Name="TextColor" Value="FFFFF263"/>
+                  <Property Name="Text" Value="#{YXPY_20131118_79}"/>
+                  <Property Name="Tooltip" Value="#{YXPY_20131118_83}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="LeftAligned"/>
+                </Window>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="TargetInfant2_HeroInfo_Kong">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,82.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="Text" Value=""/>
+                <Property Name="RiseOnClick" Value="False"/>
+
+              </Window>
+
+            </Window>
+
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

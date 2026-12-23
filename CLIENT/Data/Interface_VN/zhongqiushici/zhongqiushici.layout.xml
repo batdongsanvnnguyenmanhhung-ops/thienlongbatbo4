@@ -1,0 +1,351 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="ZhongQiuShiCi_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,768.000000},{0.000000,390.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-350.000000},{0.500000,-275.000000}}"/>
+    <Window Type="TLBB_ButtonClose" Name="ZhongQiuShiCi_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-26.000000},{0.000000,30.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="ZhongQiuShiCi_OnClosed();"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="ZhongQiuShiCi_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,25.000000}}"/>
+      <Property Name="Text" Value=""/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="DragTarget" Value="ZhongQiuShiCi_Frame"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="ZhongQiuShiCi_Client">
+      <Window Type="DefaultWindow" Name="ZhongQiuShiCi_Ci_Button">
+        <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-170.000000},{0.000000,300.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_ButtonCheckNULL" Name="ZhongQiuShiCi_Ci_Pick">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+          <Property Name="Tooltip" Value="#{ZQYJ_170906_77}"/>
+          <Property Name="PushedImage" Value="set:ZhongQiutitle2 image:ShiButton_Normal"/>
+          <Property Name="NormalImage" Value="set:ZhongQiutitle2 image:ShiButton_Hover"/>
+          <Property Name="HoverImage" Value="set:ZhongQiutitle2 image:ShiButton_Hover"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="ZhongQiuShiCi_ChangePage(1);"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="ZhongQiuShiCi_Shi_Pick">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,60.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.000000,0.000000}}"/>
+          <Property Name="Tooltip" Value="#{ZQYJ_170906_76}"/>
+          <Property Name="PushedImage" Value="set:ZhongQiutitle2 image:CiButton_Normal"/>
+          <Property Name="NormalImage" Value="set:ZhongQiutitle2 image:CiButton_Hover"/>
+          <Property Name="HoverImage" Value="set:ZhongQiutitle2 image:CiButton_Hover"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="ZhongQiuShiCi_ChangePage(2);"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZhongQiuShiCi_Shi_BK">
+        <Window Type="DefaultWindow" Name="ZhongQiuShiCi_Shi_Image">
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Shi_ImageBk">
+            <Property Name="UnifiedSize" Value="{{0.000000,512.000000},{0.000000,390.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiutitle image:ZQS1"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Shi_ImageBk1">
+            <Property Name="UnifiedSize" Value="{{0.000000,256.000000},{0.000000,122.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,512.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiutitle image:ZQS2"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Shi_ImageBk2">
+            <Property Name="UnifiedSize" Value="{{0.000000,256.000000},{0.000000,122.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,512.000000},{0.000000,122.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiutitle image:ZQS3"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Shi_ImageBk3">
+            <Property Name="UnifiedSize" Value="{{0.000000,256.000000},{0.000000,146.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,512.000000},{0.000000,244.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiutitle2 image:ZQS4"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZhongQiuShiCi_Shi_Sentence">
+          <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.800000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Shi_Sentence1">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,228.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,341.000000},{0.000000,64.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiushi image:Shi1_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="Image" Value="set:ZhongQiushi image:Shi1_2"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Shi_Sentence1_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Shi1"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Shi_Sentence2">
+            <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,221.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,270.000000},{0.000000,69.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiushi image:Shi2_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Shi_Sentence2_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Shi2"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Shi_Sentence3">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,223.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,197.000000},{0.000000,66.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiushi image:Shi3_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Shi_Sentence3_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Shi3"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Shi_Sentence4">
+            <Property Name="UnifiedSize" Value="{{0.000000,27.000000},{0.000000,226.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,129.000000},{0.000000,65.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiushi image:Shi4_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Shi_Sentence4_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Shi4"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZhongQiuShiCi_Shi_Explain">
+          <Property Name="UnifiedSize" Value="{{1.000000,-340.000000},{0.480000,-164.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,330.000000},{0.000000,374.000000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="ZhongQiuShiCi_Shi_ExplainText">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{ZQYJ_170906_91}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ZhongQiuShiCi_Shi_Jihuo">
+          <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,32.000000},{0.000000,293.000000}}"/>
+          <Property Name="Text" Value="#{ZQYJ_170906_137}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="ZhongQiuShiCi_Ci_BK">
+        <Window Type="DefaultWindow" Name="ZhongQiuShiCi_Ci_Image">
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_ImageBk">
+            <Property Name="UnifiedSize" Value="{{0.000000,512.000000},{0.000000,390.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiutitle1 image:ZQC1"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_ImageBk1">
+            <Property Name="UnifiedSize" Value="{{0.000000,256.000000},{0.000000,122.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,512.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiutitle1 image:ZQC2"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_ImageBk2">
+            <Property Name="UnifiedSize" Value="{{0.000000,256.000000},{0.000000,122.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,512.000000},{0.000000,122.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiutitle1 image:ZQC3"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_ImageBk3">
+            <Property Name="UnifiedSize" Value="{{0.000000,256.000000},{0.000000,146.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,512.000000},{0.000000,244.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiutitle2 image:ZQC4"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZhongQiuShiCi_Ci_Sentence">
+          <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.800000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,10.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_Sentence1">
+            <Property Name="UnifiedSize" Value="{{0.000000,21.000000},{0.000000,203.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,354.000000},{0.000000,60.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiuci image:Ci1_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Ci_Sentence1_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Ci1"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_Sentence2">
+            <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,225.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,317.000000},{0.000000,61.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiuci image:Ci2_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Ci_Sentence2_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Ci2"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_Sentence3">
+            <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,243.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,246.000000},{0.000000,58.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiuci image:Ci3_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Ci_Sentence3_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Ci3"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_Sentence4">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,205.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,208.000000},{0.000000,61.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiuci image:Ci4_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Ci_Sentence4_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Ci4"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_Sentence5">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,204.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{0.000000,60.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiuci1 image:Ci5_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Ci_Sentence5_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Ci5"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_Sentence6">
+            <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,226.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,137.000000},{0.000000,61.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiuci1 image:Ci6_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Ci_Sentence6_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Ci6"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_Sentence7">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,240.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,64.000000},{0.000000,61.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiuci1 image:Ci7_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Ci_Sentence7_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Ci7"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="ZhongQiuShiCi_Ci_Sentence8">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,204.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,28.000000},{0.000000,62.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:ZhongQiuci1 image:Ci8_2"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="ZhongQiuShiCi_Ci_Sentence8_Animate">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="Zhongqiu_Ci8"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZhongQiuShiCi_Ci_Explain">
+          <Property Name="UnifiedSize" Value="{{1.000000,-340.000000},{0.480000,-164.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,330.000000},{0.000000,374.000000}}"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="ZhongQiuShiCi_Ci_ExplainText">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{ZQYJ_170906_91}"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Visible" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="ZhongQiuShiCi_Ci_Jihuo">
+          <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,45.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,32.000000},{0.000000,293.000000}}"/>
+          <Property Name="Text" Value="#{ZQYJ_170906_138}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

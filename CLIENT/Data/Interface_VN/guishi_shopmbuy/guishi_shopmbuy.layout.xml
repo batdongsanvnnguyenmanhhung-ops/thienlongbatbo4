@@ -1,0 +1,174 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="GuiShi_ShopMBuy_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,370.000000},{0.000000,220.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-185.000000},{0.500000,-110.000000}}"/>
+    <Property Name="AlwaysOnTop" Value="True" />
+    <Event Name="Hidden" Function="GuiShi_ShopMBuy_OnHidden();" />
+    <Window Type="DefaultWindow" Name="GuiShi_ShopMBuy_FrameBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}" />
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+      <Window Type="TLBB_GuiShiTitle02" Name="GuiShi_ShopMBuy_DragTitleBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,290.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-145.000000},{0.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_DragTitle" Name="GuiShi_ShopMBuy_DragTitle">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+          <Property Name="DragTarget" Value="GuiShi_ShopMBuy_Frame"/>
+          <Property Name="Text" Value="#{GSHB_190801_78}"/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+        </Window>
+      </Window>
+
+      <Window Type="TLBB_ButtonNULL" Name="GuiShi_ShopMBuy_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,28.000000},{0.000000,28.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-28.000000},{0.000000,10.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="PushedImage" Value="set:GuiShiBase image:GuiShiClose_Pushed"/>
+        <Property Name="NormalImage" Value="set:GuiShiBase image:GuiShiClose_Normal"/>
+        <Property Name="HoverImage" Value="set:GuiShiBase image:GuiShiClose_Hover"/>
+        <Event Name="Clicked" Function="GuiShi_ShopMBuy_OnClose();"/>
+      </Window>
+      <Window Type="TLBB_GuiShiFrame02" Name="GuiShi_ShopMBuy_MainFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-23.000000}" />
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,23.000000}" />
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+    </Window>
+
+    <Window Type="DefaultWindow" Name="GuiShi_ShopMBuy_Function_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-50.000000},{1.000000,-60.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,45.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True" />
+      <Window Type="TLBB_ActionButton" Name="GuiShi_ShopMBuy_Item">
+        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,50.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="GuiShi_ShopMBuy_ItemLimitNumberBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="AlwaysOnTop" Value="True" />
+          <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+        <Window Type="TLBB_SimpleText" Name="GuiShi_ShopMBuy_ItemLimitNumber">
+          <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+          <Property Name="Text" Value="99"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="AlwaysOnTop" Value="True" />
+        </Window>          
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="GuiShi_ShopMBuy_ItemIcon">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+          <Property Name="Image" Value="set:CommonFrame20 image:Item_Limit"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_GuiShiTextBK" Name="GuiShi_ShopMBuy_ItemInfo">
+        <Property Name="UnifiedSize" Value="{{1.000000,-65.000000},{0.000000,50.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,5.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="GuiShi_ShopMBuy_ItemName">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-20.000000}}"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="GuiShi_ShopMBuy_ItemLimitiImage">
+          <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-48.000000},{0.000000,2.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="Image" Value="set:GuiShiBase image:GuiShiLimitImage"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="GuiShi_ShopMBuy_ItemPrice2">
+          <Property Name="UnifiedSize" Value="{{0.500000,-5.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="GuiShi_ShopMBuy_ItemPrice1">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,0.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="GuiShi_ShopMBuy_BuyNumberBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,60.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="GuiShi_ShopMBuy_BuyNum_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{GSHB_190801_50}"/>
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="GuiShi_ShopMBuy_InputNum">
+          <Property Name="ValidationString" Value="[0-9]*"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,-120.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,55.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="1"/>
+          <Property Name="MaxTextLength" Value="6"/>
+          <Event Name="TextChanged" Function="GuiShi_ShopMBuy_TextChanged();"/>
+        </Window>
+        <Window Type="TLBB_GuiShiButton02" Name="GuiShi_ShopMBuy_MAX">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{GSHB_190801_51}"/>
+          <Event Name="Clicked" Function="GuiShi_ShopMBuy_OnMax();"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="GuiShi_ShopMBuy_CostBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,40.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,85.000000}}"/>
+        <Window Type="TLBB_SimpleTextFrame" Name="GuiShi_ShopMBuy_Price">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{GSHB_190801_53}"/>
+          <Window Type="TLBB_SimpleText" Name="GuiShi_ShopMBuy_Price2">
+            <Property Name="UnifiedSize" Value="{{0.500000,-30.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="GuiShi_ShopMBuy_Price1">
+            <Property Name="UnifiedSize" Value="{{0.500000,-30.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,30.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="GuiShi_ShopMBuy_Cash">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{GSHB_190801_52}"/>
+          <Window Type="TLBB_SimpleText" Name="GuiShi_ShopMBuy_Cash2">
+            <Property Name="UnifiedSize" Value="{{0.500000,-30.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="GuiShi_ShopMBuy_Cash1">
+            <Property Name="UnifiedSize" Value="{{0.500000,-30.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,30.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_GuiShiButton01" Name="GuiShi_ShopMBuy_Buy">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-125.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{GSHB_190801_54}"/>
+        <Event Name="Clicked" Function="GuiShi_ShopMBuy_OnOK();"/>
+      </Window>
+      <Window Type="TLBB_GuiShiButton01" Name="GuiShi_ShopMBuy_Cancel">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,26.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{1.000000,-28.000000}}"/>
+        <Property Name="Text" Value="#{GSHB_190801_55}"/>
+        <Event Name="Clicked" Function="GuiShi_ShopMBuy_OnClose();"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,131 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="New_InputFrame">
+    <Property Name="UnifiedSize" Value="{{0.000000,300.000000},{0.000000,220.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.400000,0.000000},{0.150000,0.000000}}"/>
+    <Event Name="Hidden" Function="New_Input_OnHiden();"/>
+    <Window Type="TLBB_ButtonClose" Name="New_InputClose">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="New_Input_Clicked_Cancel();"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="New_InputDragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="New_InputFrame" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="Text" Value="#{DPPC_150327_1}" />
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+    </Window>
+    <Window Type="DefaultWindow" Name="New_Input_Frame">
+      <Property Name="AbsolutePosition" Value="x:7.000000 y:32.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-41.000000}" />
+      <Window Type="TLBB_StaticText" Name="New_Input_Info">
+        <Property Name="UnifiedSize" Value="{{0.960000,0.000000},{1.000000,-80.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.020000,0.000000},{0.000000,3.000000}}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred"/>
+        <Property Name="Text" Value="#{DPPC_150327_2}" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="New_InputText1">
+        <Property Name="UnifiedSize" Value="{{0.900000,-190.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.050000,30.000000},{1.000000,-72.000000}}"/>
+        <Property Name="Text" Value="#{DPPC_150327_3}" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_ButtonCheck" Name="New_Input_Bind1">
+        <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{1.000000,-70.000000}}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Property Name="Tooltip" Value=""/>
+        <Event Name="MouseLButtonDown" Function="New_Input_ChangeMode(0);" />
+      </Window>
+      <Window Type="DefaultWindow" Name="New_InputMoney_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,143.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-160.000000},{1.000000,-72.000000}}"/>
+        <Window Type="TLBB_EditBoxNormal" Name="New_InputGold">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MaxTextLength" Value="5" />
+          <Property Name="ValidationString" Value="[0-9]*" />
+          <Property Name="Text" Value="0" />
+          <Event Name="TextChanged" Function="New_Input_ChangeMoney();" />
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="New_InputSilver">
+          <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,18.000000}" />
+          <Property Name="MaxTextLength" Value="2" />
+          <Property Name="ValidationString" Value="[0-9]*" />
+          <Property Name="Text" Value="0" />
+          <Event Name="TextChanged" Function="New_Input_ChangeMoney();" />
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="New_InputCopperCoin">
+          <Property Name="UnifiedPosition" Value="{{0.000000,100.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,18.000000}" />
+          <Property Name="MaxTextLength" Value="2" />
+          <Property Name="ValidationString" Value="[0-9]*" />
+          <Property Name="Text" Value="0" />
+          <Event Name="TextChanged" Function="New_Input_ChangeMoney();" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="New_InputGold_Icon">
+          <Property Name="UnifiedPosition" Value="{{0.000000,41.000000},{0.000000,1.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Image" Value="set:Button2 image:Icon_GoldCoin" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="New_InputSilver_Icon">
+          <Property Name="UnifiedPosition" Value="{{0.000000,84.000000},{0.000000,1.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Image" Value="set:Button2 image:Icon_SilverCoin" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="New_InputCopperCoin_Icon">
+          <Property Name="UnifiedPosition" Value="{{0.000000,126.000000},{0.000000,1.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Image" Value="set:Button2 image:Icon_CopperCoin" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="New_InputText2">
+        <Property Name="UnifiedSize" Value="{{0.900000,-190.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.050000,30.000000},{1.000000,-46.000000}}"/>
+        <Property Name="Text" Value="#{DPPC_150327_4}" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_ButtonCheck" Name="New_Input_Bind2">
+        <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{1.000000,-44.000000}}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Property Name="Tooltip" Value=""/>
+        <Event Name="MouseLButtonDown" Function="New_Input_ChangeMode(1);" />
+      </Window>
+      <Window Type="TLBB_EditBoxNormal" Name="New_InputText3">
+        <Property Name="UnifiedSize" Value="{{0.000000,143.000000},{0.000000,18.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-160.000000},{1.000000,-46.000000}}"/>
+        <Property Name="MaxTextLength" Value="6" />
+        <Property Name="ValidationString" Value="[0-9]*" />
+        <Property Name="Text" Value="0" />
+        <Event Name="TextChanged" Function="New_Input_ChangeMoney();" />
+      </Window>
+      <Window Type="TLBB_Frame_Lace5" Name="New_InputBlank">
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,-85.000000},{0.000000,20.000000}" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="New_InputAccept">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-83.000000},{1.000000,-20.000000}" />
+        <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+        <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+        <Event Name="Clicked" Function="New_Input_Clicked_Accept();"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="New_InputCancel">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{1.000000,-20.000000}" />
+        <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+        <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+        <Event Name="Clicked" Function="New_Input_Clicked_Cancel();"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

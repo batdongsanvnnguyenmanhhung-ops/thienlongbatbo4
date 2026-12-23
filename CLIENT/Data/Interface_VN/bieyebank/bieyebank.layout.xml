@@ -1,0 +1,611 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="BieYeBank_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,430.000000},{0.000000,333.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-210.000000},{0.200000,31.399994}}"/>
+    <Window Type="TLBB_ButtonClose" Name="BieYeBank_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="this:Hide()" />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="BieYeBank_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="BieYeBank_Frame" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{JYYH_160520_16}" />
+    </Window>
+    <Window Type="DefaultWindow" Name="BieYeBank_Client">
+      <Property Name="AbsolutePosition" Value="x:7.000000 y:30.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}" />
+
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeBank_Info">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,178.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+        <Property Name="Text" Value="#{JYYH_160520_17}" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+      <Window Type="DefaultWindow" Name="BieYeBank_ItemSetClinet">
+        <Property Name="UnifiedSize" Value="{{0.000000,398.000000},{0.000000,78.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-199.000000},{0.000000,188.000000}}"/>
+
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet1">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet1_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f00" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet1_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet1_othersbk">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet1_locked">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet2">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet2_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f01" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet2_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet2_othersbk">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet2_locked">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet3">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet3_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f02" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet3_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet3_othersbk">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet3_locked">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet4">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet4_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f03" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet4_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet4_othersbk">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet4_locked">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+          
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet5">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,160.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet5_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f04" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet5_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet5_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet5_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet6">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet6_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f05" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet6_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet6_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet6_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet7">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,240.000000},{0.000000,0.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet7_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f06" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet7_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet7_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet7_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet8">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,0.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet8_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f07" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet8_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet8_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet8_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet9">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,320.000000},{0.000000,0.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet9_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f08" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet9_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet9_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet9_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet10">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,360.000000},{0.000000,0.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet10_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f09" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet10_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet10_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet10_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet11">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,40.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet11_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f10" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet11_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet11_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet11_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet12">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,40.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet12_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f11" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet12_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet12_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet12_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet13">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,80.000000},{0.000000,40.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet13_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f12" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet13_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet13_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet13_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet14">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,40.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet14_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f13" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet14_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet14_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet14_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet15">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,160.000000},{0.000000,40.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet15_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f14" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet15_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet15_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet15_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet16">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,40.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet16_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f15" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet16_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet16_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet16_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet17">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,240.000000},{0.000000,40.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet17_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f16" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet17_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet17_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet17_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet18">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,40.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet18_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f17" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet18_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet18_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet18_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet19">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,320.000000},{0.000000,40.000000}}"/>
+          
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet19_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f18" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Property Name="Empty" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet19_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet19_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet19_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYeBank_ItemSet20">
+          <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,360.000000},{0.000000,40.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="BieYeBank_ItemSet20_icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragAcceptName" Value="f19" />
+            <Property Name="DraggingEnabled" Value="True" />
+            <Event Name="RBClicked" Function="BieYeBank_ItemSet20_icon:DoAction();"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet20_othersbk">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,38.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Face_04 image:Remind3_Bak"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeBank_ItemSet20_locked">
+            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="Image" Value="set:DressBox image:DressFrame3"/>
+          </Window>
+        </Window>
+      </Window>
+
+      <Window Type="DefaultWindow" Name="BieYeBank_BtnClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}}"/>
+      <Window Type="TLBB_Frame_Lace5" Name="BieYeBank_BtnLace">
+        <Property Name="UnifiedSize" Value="{{1.000000,-84.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      </Window>
+      
+      <Window Type="TLBB_ButtonCommon" Name="BieYeBank_ZhengLiBtn">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-84.000000},{1.000000,-20.000000}" />
+        <Property Name="Text" Value="#{JYYH_160520_22}" />
+        <Event Name="Clicked" Function="BieYeBank_PackUp_Clicked()" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="BieYeBank_CloseBtn">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-44.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{JYYH_160520_23}" />
+   	    <Event Name="Clicked" Function="this:Hide()" />
+      </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

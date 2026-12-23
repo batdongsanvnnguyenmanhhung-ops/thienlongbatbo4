@@ -1,0 +1,148 @@
+﻿<?xml version="1.0"?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="FeiyuShow_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,712.000000},{0.000000,393.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-280.000000},{0.500000,-196.000000}}"/>
+    <Event Name="Hidden" Function="FeiyuShow_OnHide();" />
+    <Property Name="MouseRButtonHollow" Value="True"/>
+    <Property Name="MouseMoveHollow" Value="True"/>
+    <Property Name="MouseLButtonHollow" Value="True"/>
+    <Property Name="MouseHollow" Value="True"/>
+      <Window Type="TLBB_ButtonClose" Name="FeiyuShow_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+        <Event Name="Clicked" Function="FeiyuShow_OnHide();" />
+      </Window>
+    <Window Type="TLBB_DragTitle" Name="FeiyuShow_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,31.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,-7.000000}}"/>
+      <Property Name="Font" Value="YouYuan9.75" />
+      <Property Name="Text" Value="#{FYYR_200610_07}"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="DragTarget" Value="FeiyuShow_Frame" />
+      <Window Type="TLBB_SimpleText" Name="FeiyuShow_Title">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="FeiyuShow_FrameBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-34.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,29.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="AttachEnabled" Value="True"/>
+      <Window Type="DefaultWindow" Name="FeiyuShow_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Window Type="DefaultWindow" Name="FeiyuShow_Text_Bk">
+          <Property Name="UnifiedSize" Value="{{1.000000,-285.000000},{1.000000,-254.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,285.000000},{0.000000,3.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="FeiyuShow_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{FYYR_200610_08}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+        </Window>  
+        <Window Type="TLBB_FramePlayerOther" Name="FeiyuShow_FakeObject_Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,279.000000},{0.000000,328.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,3.000000}}"/>
+          <Window Type="TLBB_MeshWindow" Name="FeiyuShow_FakeObject">
+            <Property Name="UnifiedSize" Value="{{0.000000,246.000000},{0.000000,292.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{0.000000,10.000000}}"/>
+            <Property Name="MouseHollow" Value="True" />
+          </Window>
+          <Window Type="TLBB_ButtonTurnLeft" Name="FeiyuShow_Model_TurnLeft">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{1.000000,-50.000000}}"/>
+            <Event Name="MouseButtonDown" Function="FeiyuShow_TurnLeft(1);" />
+        		<Event Name="MouseButtonUp" Function="FeiyuShow_TurnLeft(0);" />
+          </Window>
+          <Window Type="TLBB_ButtonTurnRight" Name="FeiyuShow_Model_TurnRight">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{1.000000,-50.000000}}"/>
+            <Event Name="MouseButtonDown" Function="FeiyuShow_TurnRight(1);" />
+   		      <Event Name="MouseButtonUp" Function="FeiyuShow_TurnRight(0);" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="FeiyuShow_Text3">
+            <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-20.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="FeiyuShow_Text1">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,320.000000},{0.000000,147.000000}}"/>
+          <Property Name="Text" Value="#{FYYR_200610_09}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="FeiyuShow_Text1_But">
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,548.000000},{0.000000,220.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="DraggingEnabled" Value="True"/>
+          <Property Name="DragAcceptName" Value="D106"/>
+          <Event Name="RBClicked" Function="FeiyuShow_ItemClear();"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="FeiyuShow_Text2">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,320.000000},{0.000000,224.000000}}"/>
+          <Property Name="Text" Value="#{FYYR_200610_10}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="VertFormatting" Value="VertCentred"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="FeiyuShow_Text2_But">
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,548.000000},{0.000000,143.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="DraggingEnabled" Value="True"/>
+          <Property Name="DragAcceptName" Value="D105"/>
+          <Event Name="RBClicked" Function="FeiyuShow_DressClear();"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="FeiyuShow_Btn">
+          <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,96.000000},{1.000000,-24.000000}}"/>
+          <Property Name="Tooltip" Value=""/>
+          <Property Name="Text" Value="#{FYYR_200610_45}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="FeiyuShow_OKClick(1);"/>
+        </Window>
+      </Window>      
+      <Window Type="TLBB_ComboList" Name="FeiyuShow_Zidong_ALLChoice">
+        <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,52.000000},{1.000000,-24.000000}}"/>
+        <Property Name="Text" Value="#{FYYR_200610_37}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="ListSelectionAccepted" Function="FeiyuShow_DestMode_Changed()" />
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="FeiyuShow_Zidong_ALLChoice_Pic">
+        <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,214.000000},{1.000000,-24.000000}}"/>
+        <Property Name="Tooltip" Value="#{FYYR_200610_38}"/>
+        <Property Name="Image" Value="set:Button3 image:ComboListButton_Normal"/>
+      </Window>
+      <Window Type="TLBB_Frame_Lace5" Name="FeiyuShow_Blank">
+        <Property Name="UnifiedSize" Value="{{1.000000,-285.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,282.000000},{1.000000,-25.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

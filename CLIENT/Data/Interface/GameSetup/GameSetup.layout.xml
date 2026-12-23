@@ -1,0 +1,591 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="GameSetup_Frame">
+        <Property Name="UnifiedPosition" Value="{{0.225000,0.000000},{0.200000,0.000000}}" />
+        <Property Name="AbsoluteSize" Value="w:768.000000 h:479.000000" />
+        <Window Type="TLBB_StaticImageNULL" Name="GameSetup_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+            <Property Name="Image" Value="set:MainFrame3 image:MainFrame3_15" />
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="AlwaysOnTop" Value="True" />
+        </Window>
+        <Window Type="TLBB_MainMenuFrame" Name="GameSetup_Client">
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,16.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:760.000000 h:463.000000" />
+            <Window Type="TLBB_DragTitle" Name="GameSetup_DragTitle">
+                <Property Name="AbsolutePosition" Value="x:90.000000 y:26.000000" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-130.000000},{0.000000,20.000000}}" />
+                <Property Name="DragTarget" Value="GameSetup_Frame" />
+                <Window Type="TLBB_SimpleText" Name="GameSetup_PageHeader">
+                    <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                    <Property Name="Size" Value="w:1.000000 h:1.000000" />
+                    <Property Name="Font" Value="YouYuan11.25" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_83}" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonHelp" Name="GameSetup_Help">
+                <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,28.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+                <Property Name="Text" Value="TLBB_ButtonHelp" />
+                <Event Name="Clicked" Function="Helper:GotoHelper(&quot;GameSetup&quot;);" />
+            </Window>
+            <Window Type="TLBB_ButtonClose" Name="GameSetup_Close">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,28.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+                <Property Name="Text" Value="TLBB_ButtonClose" />
+                <Event Name="Clicked" Function="GameSetup_Close_Clicked()" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace6" Name="GameSetup_Frame_MenuBox">
+                <Property Name="UnifiedPosition" Value="{{0.000000,23.000000},{0.000000,55.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,154.000000},{1.000000,-90.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="TLBB_ButtonCheckForRMBShop" Name="GameSetup_MenuBox_ViewSetup">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,15.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,26.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_744}" />
+                    <Event Name="Clicked" Function="GameSetup_ViewSetup_Clicked()" />
+                </Window>
+                <Window Type="TLBB_ButtonCheckForRMBShop" Name="GameSetup_MenuBox_SoundSetup">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,46.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,26.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_637}" />
+                    <Event Name="Clicked" Function="GameSetup_SoundSetup_Clicked()" />
+                </Window>
+                <Window Type="TLBB_ButtonCheckForRMBShop" Name="GameSetup_MenuBox_GameSetup">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,77.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,26.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_837}" />
+                    <Event Name="Clicked" Function="GameSetup_GameSetup_Clicked()" />
+                </Window>
+                <Window Type="TLBB_ButtonCheckForRMBShop" Name="GameSetup_MenuBox_AcceSetup">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,108.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,26.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_1053}" />
+                    <Event Name="Clicked" Function="GameSetup_AcceSetup_Clicked()" />
+                </Window>
+                <Window Type="TLBB_ButtonCheckForRMBShop" Name="GameSetup_MenuBox_WASD">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,139.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,26.000000}}" />
+                    <Property Name="Text" Value="#{JPYD_130415_11}" />
+                    <Event Name="Clicked" Function="GameSetup_WASD_Clicked()" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Frame_Lace6" Name="GameSetup_Frame_Client">
+                <Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,55.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-190.000000},{1.000000,-90.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="DefaultWindow" Name="GameSetup_Frame_JiaoHuSetupBk">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,120.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameSetup_JiaoHuSetup">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,30.000000}}" />
+                        <Property Name="Text" Value="#{XSYH_XML_38}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Item1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,35.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(1)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Item1_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.200000,-6.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,30.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_394}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_616}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Item2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.300000,15.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(2)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Item2_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.200000,-6.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.200000,24.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_391}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_619}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Item3">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.500000,9.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(3)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Item3_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.200000,-6.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.400000,18.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_393}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_610}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Item4">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.700000,3.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(4)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Item4_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.200000,-6.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.600000,12.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_392}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_613}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Item5">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.900000,-3.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(5)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Item5_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.200000,-6.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.800000,6.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_390}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_611}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_TeamFollow">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.100000,21.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(16)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_TeamFollow_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.200000,-6.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.000000,30.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{ZDGS_90602_03}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{ZDGS_90602_04}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Item7">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.300000,15.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(7)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Item7_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.200000,-6.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.200000,24.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_389}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_617}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Item12">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.500000,9.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(18)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Item11_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.200000,-6.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.400000,18.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(11)" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{SRDZ_XML_21}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{SRDZ_XML_22}" />
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="GameSetup_Frame_GongNengSetupBk">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-129.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,125.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="GameSetup_GongNengSetup">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,30.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                        <Property Name="Text" Value="#{XSYH_XML_39}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Item6">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,33.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(6)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Item6_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,30.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_303}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_612}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Item8">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,52.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(8)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Item8_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,49.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_371}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_615}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Item9">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,71.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(9)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Item9_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,68.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_271}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{FLTMS_101103_01}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_WeaponOnBack">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,71.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(30);" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_WeaponOnBack_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,68.000000}}" />
+                        <Property Name="Text" Value="#{WQBC_130415_1}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{WQBC_130415_2}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Lock">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,90.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(12)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Lock_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,87.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_677}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_614}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_FunctionBar_2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,109.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(24)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_FunctionBar_2_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,106.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{XKJL_110225_1}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{XKJL_110225_2}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_FunctionBar_3">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,128.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked()" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_FunctionBar_3_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,125.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{JNKJL_121213_01}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{JNKJL_121213_02}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Item11">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,147.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(11)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Item10_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,144.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{KJPB_0913_01}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{KJPB_0913_02}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_cooltime">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,166.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(31)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_cooltime_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,163.000000}}" />
+                        <Property Name="Text" Value="#{JNLQ_141103_02}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{JNLQ_141103_01}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_Aggregate">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,185.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked()" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Aggregate_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,182.000000}}" />
+                        <Property Name="Tooltip" Value="#{HYGX_150515_53}" />
+                        <Property Name="Text" Value="#{HYGX_150515_52}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_ClosePetPaoPao">
+                        <Property Name="Visible" Value="False" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,33.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(24)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_ClosePetPaoPao_Text">
+                        <Property Name="Visible" Value="False" />
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.000000,30.000000}}" />
+                        <Property Name="Tooltip" Value="#{ZSPP_101222_02}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{ZSPP_101222_01}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_ChatItem">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,33.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(15)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_ChatItem_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.000000,30.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_939}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{INTERFACE_XML_940}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_EquipCompare">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,52.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(19)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_EquipCompare_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.000000,49.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{ZBBJ_100329_1}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{ZBBJ_100329_2}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_EquipCompareAttr">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,71.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(20)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_EquipCompareAttr_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.000000,68.000000}}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{ZBBJ_100816_03}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{ZBBJ_100816_04}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_HuoDongTiShi">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,90.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(29)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_HuoDongTiShi_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.000000,87.000000}}" />
+                        <Property Name="Text" Value="#{XSHD_130116_03}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{XSHD_130116_02}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_leverup">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,109.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(32)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_leverup_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.000000,106.000000}}" />
+                        <Property Name="Text" Value="#{SJQR_150417_1}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{SJQR_150417_2}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_BugSubmit">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,128.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(34)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_BugSubmit_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.000000,125.000000}}" />
+                        <Property Name="Text" Value="#{XZTY_220608_1}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{XZTY_220608_2}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_FlyRide">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,147.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(37)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_FlyRide_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.000000,144.000000}}" />
+                        <Property Name="Text" Value="#{ZQJL_240422_01}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{ZQJL_240422_02}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_MenPaiJinJie">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,147.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_OnMenpaijinjie_Clicked();" />
+                        <Property Name="Visible" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_Scene_MenPaiJinJie_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.000000,144.000000}}" />
+                        <Property Name="Text" Value="#{MPJJ_XT_XML_16}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{MPJJ_XT_XML_17}" />
+                        <Property Name="Visible" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="GameSetup_AutoMount">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,166.000000}}" />
+                        <Event Name="MouseButtonUp" Function="GameSetup_CheckSetting_Clicked(38)" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="GameSetup_AutoMount_Text">
+                        <Property Name="UnifiedSize" Value="{{0.400000,50.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.000000,163.000000}}" />
+                        <Property Name="Text" Value="#{ZHSZQ_250303_01}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="Tooltip" Value="#{ZHSZQ_250303_02}" />
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace3" Name="GameSetup_Bk">
+                        <Property Name="UnifiedSize" Value="{{0.500000,-10.000000},{0.000000,40.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-40.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Window Type="TLBB_SimpleText" Name="GameSetup_Item80_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="Text" Value="#{INTERFACE_XML_435}" />
+                            <Property Name="HorzFormatting" Value="HorzCentred" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_Slider" Name="GameSetup_ChatBkg_Slider">
+                            <Property Name="UnifiedPosition" Value="{{0.100000,-6.000000},{0.000000,24.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.800000,14.000000},{0.000000,14.000000}}" />
+                            <Event Name="ScrollPosChanged" Function="GameSetup_ChatBkg_Change();" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace3" Name="GameSetup_TrackBk">
+                        <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,40.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-9.000000},{1.000000,-40.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Window Type="TLBB_SimpleText" Name="GameSetup_TrackBk_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="Text" Value="#{RWZZ_090619_01}" />
+                            <Property Name="HorzFormatting" Value="HorzCentred" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_Slider" Name="GameSetup_TrackBkg_Slider">
+                            <Property Name="UnifiedPosition" Value="{{0.100000,-8.000000},{0.000000,24.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.800000,16.000000},{0.000000,14.000000}}" />
+                            <Event Name="ScrollPosChanged" Function="GameSetup_TrackBkg_Change();" />
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="GameSetup_Frame_ConfirmBox">
+                <Property Name="UnifiedPosition" Value="{{0.000000,23.000000},{1.000000,-33.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-23.000000},{0.000000,30.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="TLBB_ButtonCommon2" Name="GameSetup_DefaultSetup">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,23.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_335}" />
+                    <Property Name="Tooltip" Value="#{XTSZYH_111220_07}" />
+                    <Event Name="Clicked" Function="GameSetup_Default_Clicked()" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon2" Name="GameSetup_Accept">
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-250.000000},{0.000000,1.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,23.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+                    <Event Name="Clicked" Function="GameSetup_Accept_Clicked()" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon2" Name="GameSetup_Cancel">
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-170.000000},{0.000000,1.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,23.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+                    <Event Name="Clicked" Function="GameSetup_Cancel_Clicked();" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon2" Name="GameSetup_YingYong">
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-90.000000},{0.000000,1.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,23.000000}}" />
+                    <Property Name="Text" Value="#{LTQH_XML_46}" />
+                    <Property Name="Tooltip" Value="#{XTSZYH_111220_01}" />
+                    <Event Name="Clicked" Function="GameSetup_YingYong_Clicked();" />
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

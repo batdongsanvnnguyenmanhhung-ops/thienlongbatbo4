@@ -1,0 +1,209 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="T3BianJingGashapon_MBuy_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,336.000000},{0.000000,233.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-168.000000},{0.500000,-120.000000}}"/>
+    <Property Name="AlwaysOnTop" Value="True"/>
+    <Event Name="Hidden" Function="T3BianJingGashapon_MBuy_OnHidden();"/>
+    <Window Type="TLBB_DragTitle" Name="T3BianJingGashapon_MBuy_DragTitle">
+      <Property Name="UnifiedSize" Value="{{0.000000,280.000000},{0.000000,34.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-140.000000},{0.000000,0.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="DragTarget" Value="T3BianJingGashapon_MBuy_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="T3BianJingGashapon_MBuy_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,18.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-22.000000},{0.000000,10.000000}}"/>
+      <Property Name="PushedImage" Value="set:T3Gashapon4 image:T3Gashapon_PopCloseBtn_Pushed"/>
+      <Property Name="NormalImage" Value="set:T3Gashapon4 image:T3Gashapon_PopCloseBtn_Normal"/>
+      <Property Name="HoverImage" Value="set:T3Gashapon4 image:T3Gashapon_PopCloseBtn_Hover"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="T3BianJingGashapon_MBuy_Close_Clicked();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="T3BianJingGashapon_MBuy_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_StaticImageNULL" Name="T3BianJingGashapon_MBuy_ClientBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,336.000000},{0.000000,233.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Image" Value="set:T3Gashapon4 image:T3Gashapon_ShopPopBK"/>
+        <Window Type="DefaultWindow" Name="T3BianJingGashapon_MBuy_TitleBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,276.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-138.000000},{0.000000,4.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_StaticImageNULL" Name="T3BianJingGashapon_MBuy_TitlePoint1">
+            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-78.000000},{0.000000,12.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:T3Gashapon3 image:T3Gashapon_Dot"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3BianJingGashapon_MBuy_TitlePoint2">
+            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,66.000000},{0.000000,12.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:T3Gashapon3 image:T3Gashapon_Dot"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3BianJingGashapon_MBuy_Title">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{PTLS_200902_40}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="T3BianJingGashapon_MBuy_Item">
+          <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,38.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="T3BianJingGashapon_MBuy_Item_BuyLimitNumBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+            <Window Type="TLBB_SimpleText" Name="T3BianJingGashapon_MBuy_Item_BuyLimitNum">
+              <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,-1.000000}}"/>
+              <Property Name="Text" Value="99"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="T3BianJingGashapon_MBuy_Item_BuyLimit">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:CommonFrame20 image:Item_Limit"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Gashapon_InfoBK1" Name="T3BianJingGashapon_MBuy_ItemInfo">
+          <Property Name="UnifiedSize" Value="{{0.000000,220.000000},{0.000000,64.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,94.000000},{0.000000,38.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="T3BianJingGashapon_MBuy_ItemInfo_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,6.000000}}"/>
+            <Property Name="Text" Value="#{PTLS_200902_41}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="T3BianJingGashapon_MBuy_ItemInfo_Lilianzhi2">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,34.000000}}"/>
+            <Property Name="Text" Value="#{PTLS_200902_43}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="T3BianJingGashapon_MBuy_BuyNumBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,294.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,112.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="T3BianJingGashapon_MBuy_BuyNum_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{PTLS_200902_120}"/>
+          </Window>
+          <Window Type="TLBB_Frame_Gashapon_InfoBK2" Name="T3BianJingGashapon_MBuy_InputNumBK">
+            <Property Name="UnifiedSize" Value="{{0.000000,175.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,74.000000},{0.500000,-10.000000}}"/>
+            <Window Type="TLBB_EditBoxNull" Name="T3BianJingGashapon_MBuy_InputNum">
+              <Property Name="UnifiedSize" Value="{{0.000000,175.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="ValidationString" Value="[0-9]*"/>
+              <Property Name="Text" Value="#{PTLS_200902_43}"/>
+              <Property Name="MaxTextLength" Value="6"/>
+              <Event Name="TextChanged" Function="T3BianJingGashapon_MBuy_TextChanged();"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_GashaponButton02" Name="T3BianJingGashapon_MBuy_Max">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="T3BianJingGashapon_MBuy_CalMax();"/>
+            <Window Type="TLBB_SimpleText" Name="T3BianJingGashapon_MBuy_MaxText">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,-1.000000},{0.000000,1.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Text" Value="#{PTLS_200902_44}"/>
+              <Property Name="HorizontalAlignment" Value="Centre"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="T3BianJingGashapon_MBuy_Price">
+          <Property Name="UnifiedSize" Value="{{0.000000,294.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,136.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Text" Value="#{PTLS_200902_45}"/>
+          <Window Type="TLBB_SimpleText" Name="T3BianJingGashapon_MBuy_PriceNum">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="#{PTLS_200902_46}"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="T3BianJingGashapon_MBuy_Cash">
+          <Property Name="UnifiedSize" Value="{{0.000000,294.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,160.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Text" Value="#{PTLS_200902_47}"/>
+          <Window Type="TLBB_SimpleText" Name="T3BianJingGashapon_MBuy_CashNum">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="#{PTLS_200902_48}"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="T3BianJingGashapon_MBuy_ButtonFrame">
+          <Property Name="UnifiedSize" Value="{{0.000000,294.000000},{0.000000,36.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,186.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_GashaponButton01" Name="T3BianJingGashapon_MBuy_Submit">
+            <Property Name="UnifiedSize" Value="{{0.000000,94.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-104.000000},{0.500000,-18.000000}}"/>
+            <Event Name="Clicked" Function="T3BianJingGashapon_MBuy_OK_Clicked();"/>
+            <Window Type="TLBB_SimpleText" Name="T3BianJingGashapon_MBuy_SubmitText">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Font" Value="YouYuan13"/>
+              <Property Name="Text" Value="#{PTLS_200902_49}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_GashaponButton01" Name="T3BianJingGashapon_MBuy_Cancel">
+            <Property Name="UnifiedSize" Value="{{0.000000,94.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,10.000000},{0.500000,-18.000000}}"/>
+            <Event Name="Clicked" Function="T3BianJingGashapon_MBuy_Close_Clicked();" />
+            <Window Type="TLBB_SimpleText" Name="T3BianJingGashapon_MBuy_CancelText">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Font" Value="YouYuan13"/>
+              <Property Name="Text" Value="#{PTLS_200902_50}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

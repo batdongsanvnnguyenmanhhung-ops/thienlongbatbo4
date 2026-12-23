@@ -1,0 +1,658 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="JinLiInfo_MainFrame">
+        <Property Name="UnifiedSize" Value="{{0.000000,398.000000},{0.000000,286.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-199.000000},{0.500000,-143.000000}}"/>
+        <Window Type="TLBB_DragTitle" Name="JinLiInfo_DragTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,-30.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="DragTarget" Value="JinLiInfo_MainFrame"/>
+        </Window>
+        <Window Type="TLBB_DragTitle" Name="JinLiInfo_DragTitle2">
+            <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="DragTarget" Value="JinLiInfo_MainFrame"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="JinLiInfo_Close">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.00000,-28.000000},{0.000000,8.000000}}"/>
+            <Property Name="PushedImage" Value="set:JinLi1 image:JinLi_CloseBtn_Pushed"/>
+            <Property Name="NormalImage" Value="set:JinLi1 image:JinLi_CloseBtn_Normal"/>
+            <Property Name="HoverImage" Value="set:JinLi1 image:JinLi_CloseBtn_Hover"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="JinLiInfo_OnClose();"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="JinLiInfo_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Window Type="TLBB_StaticImageNULL" Name="JinLiInfo_ClientBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,398.000000},{0.000000,286.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:JinLi5 image:JinLiInfo_BK"/>
+            </Window>
+            <Window Type="DefaultWindow" Name="JinLiInfo_About_Reward">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Visible" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="JinLiInfo_About_Title">
+                    <Property Name="UnifiedSize" Value="{{0.000000,262.000000},{0.000000,25.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-131.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value=""/>
+                    <Property Name="Font" Value="YouYuan9.75"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+                <Window Type="DefaultWindow" Name="JinLiInfo_About_RewardBK">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-30.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,24.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="JinLiInfo_About_Text">
+                        <Property Name="UnifiedSize" Value="{{0.000000,278.000000},{0.000000,332.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-139.000000},{0.000000,6.000000}}"/>
+                        <Property Name="Text" Value="#{ZQJL_190725_65}"/>
+                        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="JinLiInfo_FullService_Reward">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="JinLiInfo_FullService_Title">
+                    <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,134.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.500000,-67.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:JinLi3 image:JinLiInfo_Headline1"/>
+                </Window>
+                <Window Type="DefaultWindow" Name="JinLiInfo_FullService_RewardBK">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-54.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,54.000000},{0.000000,0.000000}}"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Window Type="DefaultWindow" Name="JinLiInfo_FullService_InfoBK">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-50.000000},{0.000000,22.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,14.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="JinLiInfo_FullService_InfoPoint">
+                            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-6.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Image" Value="set:JinLi1 image:JinLi_Point"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_InfoText">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-30.000000},{1.000000,0.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,0.000000}}"/>
+                            <Property Name="Text" Value="#{ZQJL_190725_282}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="JinLiInfo_FullService_Client">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-50.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,38.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="JinLiInfo_FullService_TitleBK1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,94.000000},{0.000000,18.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.00000,26.000000},{0.000000,2.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Image" Value="set:JinLi3 image:JinLi_TitleBK"/>
+                            <Window Type="TLBB_StaticImageNULL" Name="JinLiInfo_FullService_Title1Text">
+                                <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,12.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.500000,-42.000000},{0.500000,-6.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="Image" Value="set:JinLi3 image:JinLiInfo_Title1"/>
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_Lace_JinLi_TopListTextBK" Name="JinLiInfo_FullService_TextBK1">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,24.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,21.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_Text0">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                                <Property Name="Text" Value="#{ZQJL_190725_294}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_Text1">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_Text1_1">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                                <Property Name="Text" Value="#{ZQJL_190725_195}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_TextFin">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                                <Property Name="Text" Value="#{ZQJL_190725_245}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="JinLiInfo_FullService_TitleBK2">
+                            <Property Name="UnifiedSize" Value="{{0.000000,94.000000},{0.000000,18.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.00000,26.000000},{0.000000,55.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Image" Value="set:JinLi3 image:JinLi_TitleBK"/>
+                            <Window Type="TLBB_StaticImageNULL" Name="JinLiInfo_FullService_Title2Text">
+                                <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,12.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.500000,-42.000000},{0.500000,-6.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="Image" Value="set:JinLi3 image:JinLiInfo_Title2"/>
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_Lace_JinLi_TopListTextBK" Name="JinLiInfo_FullService_TextBK2">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,146.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,74.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_Text2">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}"/>
+                                <Property Name="Visible" Value="False"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                                <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_FullService_Text2Line">
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{1.000000,-2.000000}}"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_Text3">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                                <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_FullService_Text3Line">
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{1.000000,-2.000000}}"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_Text4">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,24.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                                <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_FullService_Text4Line">
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{1.000000,-2.000000}}"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_Text5">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,44.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                                <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_FullService_Text5Line">
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{1.000000,-2.000000}}"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_Text6">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,64.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                                <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_FullService_Text6Line">
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{1.000000,-2.000000}}"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_Text7">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,84.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                                <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_FullService_Text7Line">
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{1.000000,-2.000000}}"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_Text8">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,104.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                                <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_FullService_Text8Line">
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{1.000000,-2.000000}}"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_FullService_Text9">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,124.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="JinLiInfo_BangHui_Reward">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="JinLiInfo_BangHui_Title">
+                    <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,134.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.500000,-67.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:JinLi3 image:JinLiInfo_Headline2"/>
+                </Window>
+                <Window Type="DefaultWindow" Name="JinLiInfo_BangHui_RewardBK">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-54.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,54.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="DefaultWindow" Name="JinLiInfo_BangHui_InfoBK">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-50.000000},{0.000000,22.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,20.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="JinLiInfo_BangHui_InfoPoint">
+                            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-6.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Image" Value="set:JinLi1 image:JinLi_Point"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_InfoText">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-30.000000},{1.000000,0.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,0.000000}}"/>
+                            <Property Name="Text" Value="#{ZQJL_190725_281}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="JinLiInfo_BangHui_Client">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-50.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,38.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_Lace_JinLi_TopListTextBK" Name="JinLiInfo_BangHui_TextBK">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,198.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,16.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Window Type="TLBB_Lace_JinLi_TopListTitleBK" Name="JinLiInfo_BangHui_TitleBK">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Title1">
+                                    <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+                                    <Property Name="Text" Value="#{ZQJL_190725_302}"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                                </Window>
+                                <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Title2">
+                                    <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                    <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,3.000000}}"/>
+                                    <Property Name="Text" Value="#{ZQJL_190725_303}"/>
+                                    <Property Name="RiseOnClick" Value="False"/>
+                                    <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text1">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,28.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text1_1">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,28.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text1_Null">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,28.000000}}"/>
+                                <Property Name="Text" Value="#{ZQJL_190725_195}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_BangHui_Text1Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,48.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text2">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,52.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text2_1">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,52.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text2_Null">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,52.000000}}"/>
+                                <Property Name="Text" Value="#{ZQJL_190725_195}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_BangHui_Text2Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,72.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text3">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,76.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text3_1">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,76.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text3_Null">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,76.000000}}"/>
+                                <Property Name="Text" Value="#{ZQJL_190725_195}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_BangHui_Text3Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,96.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text4">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,100.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text4_1">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,100.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text4_Null">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,100.000000}}"/>
+                                <Property Name="Text" Value="#{ZQJL_190725_195}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_BangHui_Text4Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,120.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text5">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,124.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text5_1">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,124.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text5_Null">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,124.000000}}"/>
+                                <Property Name="Text" Value="#{ZQJL_190725_195}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_BangHui_Text5Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,144.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text6">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,148.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text6_1">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,148.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text6_Null">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,148.000000}}"/>
+                                <Property Name="Text" Value="#{ZQJL_190725_195}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_BangHui_Text6Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,168.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text7">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,172.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text7_1">
+                                <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,172.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_BangHui_Text7_Null">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,172.000000}}"/>
+                                <Property Name="Text" Value="#{ZQJL_190725_195}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="JinLiInfo_Friend_Reward">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_StaticImageNULL" Name="JinLiInfo_Friend_Title">
+                    <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,134.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.500000,-67.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:JinLi3 image:JinLiInfo_Headline3"/>
+                </Window>
+                <Window Type="DefaultWindow" Name="JinLiInfo_Friend_BK">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-54.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,54.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="DefaultWindow" Name="JinLiInfo_Friend_InfoBK">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-50.000000},{0.000000,22.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,30.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="JinLiInfo_Friend_InfoPoint">
+                            <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-6.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Image" Value="set:JinLi1 image:JinLi_Point"/>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_InfoText">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-30.000000},{1.000000,0.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,0.000000}}"/>
+                            <Property Name="Text" Value="#{ZQJL_190725_280}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="JinLiInfo_Friend_Client">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-50.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,38.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_Lace_JinLi_TopListTextBK" Name="JinLiInfo_Friend_TextBK">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,174.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,28.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text1">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}"/>
+                                <Property Name="Visible" Value="False"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text1_1">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_Friend_Text1Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,26.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text2">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,28.000000}}"/>
+                                <Property Name="Visible" Value="False"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text2_1">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,28.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_Friend_Text2Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,50.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text3">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,52.000000}}"/>
+                                <Property Name="Visible" Value="False"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text3_1">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,52.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_Friend_Text3Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,74.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text4">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,76.000000}}"/>
+                                <Property Name="Visible" Value="False"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text4_1">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,76.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_Friend_Text4Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,98.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text5">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,100.000000}}"/>
+                                <Property Name="Visible" Value="False"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text5_1">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,100.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_Friend_Text5Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,122.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text6">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,124.000000}}"/>
+                                <Property Name="Visible" Value="False"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text6_1">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,124.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                            <Window Type="TLBB_Lace_JinLi_TopListLine" Name="JinLiInfo_Friend_Text6Line">
+                                <Property Name="UnifiedSize" Value="{{1.000000,-26.000000},{0.000000,2.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,146.000000}}"/>
+                                <Property Name="RiseOnClick" Value="False"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text7">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,148.000000}}"/>
+                                <Property Name="Visible" Value="False"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                            </Window>
+                            <Window Type="TLBB_SimpleText" Name="JinLiInfo_Friend_Text7_1">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,148.000000}}"/>
+                                <Property Name="Text" Value="#{}"/>
+                                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                            </Window>
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

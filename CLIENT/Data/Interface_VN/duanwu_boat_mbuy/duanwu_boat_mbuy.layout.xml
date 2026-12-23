@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="DuanWu_Boat_MBuy_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,294.000000},{0.000000,214.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-147.000000},{0.500000,-107.000000}}"/>
+    <Event Name="Hidden" Function="DuanWu_Boat_MBuy_OnHidden()"/>
+    <Property Name="AlwaysOnTop" Value="True"/>
+    <Window Type="TLBB_DragTitle" Name="DuanWu_Boat_MBuy_DragTitle">
+      <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{0.000000,0.000000}}"/>
+      <Property Name="DragTarget" Value="DuanWu_Boat_MBuy_Frame" />
+      <Property Name="Text" Value="#{DWKC_20210508_09}" />
+      <Property Name="Font" Value="YouYuan9.75" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="DuanWu_Boat_MBuy_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-26.000000},{0.000000,5.000000}}"/>
+      <Event Name="Clicked" Function="DuanWu_Boat_MBuy_Close_Clicked()" />
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_MainFrame16" Name="DuanWu_Boat_MBuy_ClientBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="TLBB_Frame_Lace62" Name="DuanWu_Boat_MBuy_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,24.000000}}"/>
+        <Window Type="TLBB_ActionButton" Name="DuanWu_Boat_MBuy_But">
+          <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,43.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+        </Window>
+        <Window Type="TLBB_Lace_Q1_AwardsBK" Name="DuanWu_Boat_MBuy_ItemInfo">
+          <Property Name="UnifiedSize" Value="{{1.000000,-88.000000},{0.000000,43.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,69.000000},{0.000000,20.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="DuanWu_Boat_MBuy_ItemInfo_Text">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_20210508_13}"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="DuanWu_Boat_MBuy_ItemInfo_Lilianzhi">
+            <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-96.000000},{0.000000,22.000000}}"/>
+            <Property Name="Text" Value="#{DWKC_20210508_14}"/>
+            <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="DuanWu_Boat_MBuy_BuyNum_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,72.000000}}"/>
+          <Property Name="Text" Value="#{DWKC_20210508_10}"/>
+        </Window>
+        <Window Type="TLBB_EditBoxNormal" Name="DuanWu_Boat_MBuy_InputNum">
+          <Property Name="ValidationString" Value="[0-9]*"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,134.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,84.000000},{0.000000,68.000000}}"/>
+          <Property Name="Text" Value="1"/>
+          <Property Name="MaxTextLength" Value="6"/>
+          <Event Name="TextChanged" Function="DuanWu_Boat_MBuy_TextChanged()"/>
+        </Window>
+        <Window Type="TLBB_GuiShiButton02" Name="DuanWu_Boat_MBuy_MAX">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.000000,68.000000}}"/>
+          <Property Name="Text" Value="#{RCLS_200731_146}"/>
+          <Event Name="Clicked" Function="DuanWu_Boat_MBuy_CalMax()"/>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="DuanWu_Boat_MBuy_Price">
+          <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{1.000000,-87.000000}}"/>
+          <Property Name="Text" Value="#{DWKC_20210508_11}"/>
+          <Window Type="TLBB_SimpleText" Name="DuanWu_Boat_MBuy_Price_Lilianzhi">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="#{DWKC_20210508_30}"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleTextFrame" Name="DuanWu_Boat_MBuy_Cash">
+          <Property Name="UnifiedSize" Value="{{1.000000,-42.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{1.000000,-66.000000}}"/>
+          <Property Name="Text" Value="#{DWKC_20210508_12}"/>
+          <Window Type="TLBB_SimpleText" Name="DuanWu_Boat_MBuy_Cash_Lilianzhi">
+            <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="Text" Value="#{DWKC_20210508_30}"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="DuanWu_Boat_MBuy_Title_Frame">
+          <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,154.000000}}"/>
+          <Window Type="TLBB_GuiShiButton02" Name="DuanWu_Boat_MBuy_But1">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,32.000000},{0.500000,-11.000000}}"/>
+            <Property Name="Text" Value="#{RCLS_200731_152}"/>
+            <Event Name="Clicked" Function="DuanWu_Boat_MBuy_OK_Clicked()"/>
+          </Window>
+          <Window Type="TLBB_GuiShiButton02" Name="DuanWu_Boat_MBuy_But2">
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,84.000000},{0.500000,-11.000000}}"/>
+            <Property Name="Text" Value="#{RCLS_200731_153}"/>
+            <Event Name="Clicked" Function="DuanWu_Boat_MBuy_Close_Clicked()" />
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

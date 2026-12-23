@@ -1,0 +1,164 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="JinGangCuo_AddNum_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,452.000000},{0.000000,410.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-136.000000},{0.500000,-205.000000}}"/>
+        <Event Name="Hidden" Function="JinGangCuo_AddNum_OnHidden();"/>
+        <!-- <Window Type="TLBB_ButtonHelp" Name="JinGangCuo_AddNum_Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+            <Event Name="Clicked" Function="JinGangCuo_AddNum_OnHelp(1)"/>
+        </Window> -->
+        <Window Type="TLBB_DragTitle" Name="JinGangCuo_AddNum_DragTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+            <Property Name="DragTarget" Value="JinGangCuo_AddNum_Frame"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="Text" Value="#{JGCYH_230414_06}"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="JinGangCuo_AddNum_Close">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+            <Event Name="Clicked" Function="JinGangCuo_AddNum_OnClose();"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="JinGangCuo_AddNum_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_Frame_Lace2" Name="JinGangCuo_AddNum_InfoFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,100.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="JinGangCuo_AddNum_Info">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                    <Property Name="VertFormatting" Value="VertCentred"/>
+                    <Property Name="Text" Value="#{JGCYH_230414_07}"/>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="JinGangCuo_AddNum_FileFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-100.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,80.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="DefaultWindow" Name="JinGangCuo_AddNum_BeforeFile">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,56.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,25.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="JinGangCuo_AddNum_BeforeFileItemText">
+                        <Property Name="UnifiedSize" Value="{{0.000000,275.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="Text" Value="#{JGCYH_230414_08}"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="JinGangCuo_AddNum_BeforeFileItem">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.500000,-18.000000}}"/>
+                        <Property Name="DragAcceptName" Value="W43"/>
+						<Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="RBClicked" Function="JinGangCuo_AddNum_OnRClickActionButton(1);"/>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="JinGangCuo_AddNum_UseFile">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,56.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,120.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="JinGangCuo_AddNum_UseFileItemText">
+                        <Property Name="UnifiedSize" Value="{{0.000000,275.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="Text" Value="#{JGCYH_230414_16}"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="JinGangCuo_AddNum_UseFileItem">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{0.500000,-18.000000}}"/>
+                        <Property Name="DragAcceptName" Value="W44"/>
+						<Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="RBClicked" Function="JinGangCuo_AddNum_OnRClickActionButton(2);"/>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="JinGangCuo_AddNum_AddFile">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,40.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,80.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="JinGangCuo_AddNum_AddFileItemText">
+                        <Property Name="UnifiedSize" Value="{{0.000000,275.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="Text" Value="#{JGCYH_230414_12}"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace3" Name="JinGangCuo_AddNum_AddFile_BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-90.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_SimpleText" Name="JinGangCuo_AddNum_AddFileTxt">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                            <Property Name="Text" Value="#{JGCYH_230414_13}"/>
+                            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                        </Window>
+                    </Window>
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="JinGangCuo_AddNum_AfterFile">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,40.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,228.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="JinGangCuo_AddNum_AfterFileItemText">
+                        <Property Name="UnifiedSize" Value="{{0.000000,275.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="Text" Value="#{JGCYH_230414_14}"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace3" Name="JinGangCuo_AddNum_AttrAfter_BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-94.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_SimpleText" Name="JinGangCuo_AddNum_AfterFileTxt">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                            <Property Name="Text" Value="#{JGCYH_230414_15}"/>
+                            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                        </Window>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="JinGangCuo_AddNum_RemainFile">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,40.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,180.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="JinGangCuo_AddNum_RemainFileItemText">
+                        <Property Name="UnifiedSize" Value="{{0.000000,275.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="Text" Value="#{JGCYH_230414_12}"/>
+                        <Property Name="HorzFormatting" Value="LeftAligned"/>
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace3" Name="JinGangCuo_AddNum_AttrRemain_BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-90.000000},{0.500000,-10.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_SimpleText" Name="JinGangCuo_AddNum_RemainFileTxt">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                            <Property Name="Text" Value="#{JGCYH_230414_13}"/>
+                            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="JinGangCuo_AddNum_ButtonFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_Frame_Lace5" Name="JinGangCuo_AddNum_Blank">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-140.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="JinGangCuo_AddNum_ConfirmClick">
+                    <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-141.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{NJBZ_220816_48}"/>
+                    <Event Name="Clicked" Function="JinGangCuo_AddNum_ConfirmClick();"/>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="JinGangCuo_AddNum_Cancel">
+                    <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{NJBZ_220816_49}"/>
+                    <Event Name="Clicked" Function="JinGangCuo_AddNum_OnClose();"/>
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

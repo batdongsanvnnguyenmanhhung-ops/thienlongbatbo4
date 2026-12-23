@@ -1,0 +1,172 @@
+<?xml version="1.0"?>
+<GUILayout>
+	<Window Type="TLBB_MainFrame1" Name="SuperWeaponSoulless_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,317.000000},{0.000000,419.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-150.000000},{0.500000,-206.000000}}"/>
+		<Event Name="Hidden" Function="SuperWeaponSoulless_CancleEvent();"/>
+		<Window Type="TLBB_DragTitle" Name="SuperWeaponSoulless_DragTitle">
+			<Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+			<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}" />
+			<Property Name="DragTarget" Value="SuperWeaponSoulless_Frame" />
+			<Window Type="TLBB_SimpleText" Name="SuperWeaponSoulless_Title">
+				<Property Name="RelativePosition" Value="x:0.000000 y:0.000000" />
+				<Property Name="RelativeSize" Value="w:1.000000 h:1.000000" />
+				<Property Name="Font" Value="YouYuan9.75"/>
+				<Property Name="HorzFormatting" Value="HorzCentred" />
+				<Property Name="RiseOnClick" Value="False" />
+				<Property Name="Text" Value="#{SQSX_120806_66}" />
+				<Property Name="VertFormatting" Value="VertCentred" />
+			</Window>
+		</Window>
+		<Window Type="TLBB_ButtonHelp" Name="SuperWeaponSoulless_Help">
+			<Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}" />
+			<Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+			<Property Name="Text" Value="TLBB_ButtonHelp" />
+			<Event Name="Clicked" Function="Helper:GotoHelper('DWQianghua');"/>
+		</Window>
+		<Window Type="TLBB_ButtonClose" Name="SuperWeaponSoulless_Close">
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}" />
+			<Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+			<Property Name="Text" Value="TLBB_ButtonClose" />
+			<Event Name="Clicked" Function="SuperWeaponSoulless_CancleEvent();" />
+		</Window>
+		<Window Type="DefaultWindow" Name="SuperWeaponSoulless_Frame_Client">
+			<Property Name="AbsolutePosition" Value="x:7.000000 y:30.000000" />
+			<Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}" />
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="SuperWeaponSoulless_Info">
+				<Property Name="RelativePosition" Value="x:0.000000 y:0.000000" />
+				<Property Name="UnifiedSize" Value="{{0.000000,299.000000},{0.000000,152.000000}}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+				<Property Name="RiseOnClick" Value="False" />
+				<Property Name="Text" Value="#{SQSX_120806_65}" />
+				<Property Name="TextColor" Value="FFFFF263" />
+			</Window>
+			<Window Type="TLBB_SimpleText" Name="SuperWeaponSoulless_Info2">
+				<Property Name="UnifiedSize" Value="{{0.695473,0.000000},{0.000000,40.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,155.000000}}"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+				<Property Name="RiseOnClick" Value="False" />
+				<Property Name="Text" Value="#{SQSX_120806_67}" />
+				<Property Name="TextColor" Value="FFFFF263" />
+			</Window>
+			<Window Type="TLBB_ActionButton" Name="SuperWeaponSoulless_Object">
+        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,225.000000},{0.000000,160.000000}}"/>
+        <Property Name="DragAcceptName" Value="I9" />
+				<Property Name="DraggingEnabled" Value="True" />
+				<Event Name="RBClicked" Function="SuperWeaponSoulless_ResetWeaponSlot();" />
+			</Window>
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="SuperWeaponSoulless_Money_Text">
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-89.000000}}" />
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}" />
+				<Property Name="HorzFormatting" Value="LeftAligned" />
+				<Property Name="RiseOnClick" Value="False" />
+				<Property Name="Text" Value="#{SQSX_120806_70}" />
+				<Property Name="TextColor" Value="FFFFF263" />
+				<Property Name="VertFormatting" Value="VertCentred" />
+				<Window Type="TLBB_Money" Name="SuperWeaponSoulless_DemandMoney">
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+					<Property Name="AlignFix" Value="True" />
+					<Property Name="CopperIcon" Value="set:Button6 image:Lace_JiaoziTong" />
+					<Property Name="GoldIcon" Value="set:Button6 image:Lace_JiaoziJin" />
+					<Property Name="HorzFormatting" Value="RightAligned" />
+					<Property Name="MoneyNumber" Value="0" />
+					<Property Name="SilverIcon" Value="set:Button6 image:Lace_JiaoziYin" />
+				</Window>
+			</Window>
+        <Window Type="TLBB_SimpleText" Name="SuperWeaponSoulless_Explain_Text2">
+				<Property Name="UnifiedSize" Value="{{0.552511,13.589172},{1.000000,-342.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.196347,-49.493141},{0.000000,203.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="#{SQSX_120806_68}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="SuperWeaponSoulless_Explain">
+          <Property Name="UnifiedSize" Value="{{0.900000,-170.799988},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.053498,178.790100},{1.000000,-166.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="SuperWeaponSoulless_Explain_Text3">
+          <Property Name="UnifiedSize" Value="{{0.100000,31.279999},{1.000000,-1.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.946533},{1.000000,-21.000000}}"/>
+            <Property Name="TextColor" Value="FF00FF00"/>
+            <Property Name="Text" Value="100" />
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="SuperWeaponSoulless_Explain_Text4">
+				<Property Name="UnifiedSize" Value="{{0.552511,-3.410828},{1.000000,-340.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.196347,-50.493141},{0.000000,246.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="Text" Value="#{SQSX_120806_69}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="SuperWeaponSoulless_Explain2">
+        <Property Name="UnifiedSize" Value="{{0.900000,-169.799988},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.053498,176.790100},{1.000000,-120.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="SuperWeaponSoulless_Explain_Text5">
+          <Property Name="UnifiedSize" Value="{{0.100000,32.180000},{1.000000,-1.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.946533},{1.000000,-21.000000}}"/>
+          <Property Name="TextColor" Value="FF00FF00"/>
+          <Property Name="Text" Value="100" />
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+      </Window>
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="SuperWeaponSoulless_Jiaozi_Text">
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-67.000000}}" />
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}" />
+				<Property Name="HorzFormatting" Value="LeftAligned" />
+				<Property Name="RiseOnClick" Value="False" />
+				<Property Name="Text" Value="#{SQSX_120806_71}" />
+				<Property Name="TextColor" Value="FFFFF263" />
+				<Property Name="VertFormatting" Value="VertCentred" />
+				<Window Type="TLBB_Money" Name="SuperWeaponSoulless_SelfJiaozi">
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+					<Property Name="AlignFix" Value="True" />
+					<Property Name="CopperIcon" Value="set:Button6 image:Lace_JiaoziTong" />
+					<Property Name="GoldIcon" Value="set:Button6 image:Lace_JiaoziJin" />
+					<Property Name="HorzFormatting" Value="RightAligned" />
+					<Property Name="MoneyNumber" Value="0" />
+					<Property Name="SilverIcon" Value="set:Button6 image:Lace_JiaoziYin" />
+				</Window>
+			</Window>
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="SuperWeaponSoulless_SelfMoney_Text">
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-45.000000}}" />
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}" />
+				<Property Name="HorzFormatting" Value="LeftAligned" />
+				<Property Name="RiseOnClick" Value="False" />
+				<Property Name="Text" Value="#{SQSX_120806_72}" />
+				<Property Name="TextColor" Value="FFFFF263" />
+				<Property Name="VertFormatting" Value="VertCentred" />
+				<Window Type="TLBB_Money" Name="SuperWeaponSoulless_SelfMoney">
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+					<Property Name="HorzFormatting" Value="RightAligned" />
+					<Property Name="MoneyNumber" Value="0" />
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace5" Name="SuperWeaponSoulless_Blank">
+				<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}}" />
+				<Property Name="UnifiedSize" Value="{{1.000000,-97.000000},{0.000000,20.000000}}"/>
+			</Window>
+			<Window Type="TLBB_ButtonCommon" Name="SuperWeaponSoulless_OK">
+				<Property Name="UnifiedPosition" Value="{{1.000000,-95.000000},{1.000000,-20.000000}}"/>
+				<Property Name="AbsoluteSize" Value="w:53.000000 h:20.000000"/>
+				<Property Name="Text" Value="#{SQSX_120806_73}" />
+				<Event Name="Clicked" Function="SuperWeaponSoulless_OKEvent();" />
+			</Window>
+			<Window Type="TLBB_ButtonCommon" Name="SuperWeaponSoulless_Cancel">
+				<Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{1.000000,-20.000000}}" />
+				<Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+				<Property Name="Text" Value="#{SQSX_120806_74}" />
+				<Event Name="Clicked" Function="SuperWeaponSoulless_CancleEvent();" />
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

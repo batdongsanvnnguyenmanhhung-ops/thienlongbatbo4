@@ -1,0 +1,117 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrameNULL" Name="XingXia_Buy_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,416.000000},{0.000000,260.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-208.000000},{0.500000,-130.000000}}"/>
+		<Property Name="AlwaysOnTop" Value="True" />
+		<Window Type="TLBB_ButtonHelp" Name="XingXia_Buy_Help">
+			<Property Name="Visible" Value="False"/>
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+			<Property Name="AlwaysOnTop" Value="True"/>
+			<Event Name="Clicked" Function="Helper:GotoHelper('*XingXia_Buy');"/>
+		</Window>
+		<Window Type="TLBB_ButtonNULL" Name="XingXia_Buy_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,42.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-48.000000},{0.000000,-7.000000}}"/>
+			<Property Name="PushedImage" Value="set:SZWG2 image:SZWG_Buy_Close_Pushed"/>
+			<Property Name="NormalImage" Value="set:SZWG2 image:SZWG_Buy_Close_Normal"/>
+			<Property Name="HoverImage" Value="set:SZWG2 image:SZWG_Buy_Close_Hover"/>
+			<Property Name="AlwaysOnTop" Value="True"/>
+			<Event Name="Clicked" Function="XingXia_Buy_Closed();"/>
+		</Window>
+		<Window Type="TLBB_DragTitle" Name="XingXia_Buy_DragTitle">
+			<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,4.000000}}"/>
+			<Property Name="AlwaysOnTop" Value="True"/>
+			<Property Name="Text" Value="#{XXSD_220209_52}"/>
+			<Property Name="HorzFormatting" Value="HorzCentred"/>
+			<Property Name="Font" Value="YouYuan9.75"/>
+			<Property Name="DragTarget" Value="XingXia_Buy_Frame"/>
+		</Window>
+		<Window Type="DefaultWindow" Name="XingXia_Buy_Client">
+			<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+			<Property Name="RiseOnClick" Value="False"/>
+			<Window Type="TLBB_StaticImageNULL" Name="XingXia_Buy_ClientBK">
+				<Property Name="UnifiedSize" Value="{{0.000000,416.000000},{0.000000,260.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="Image" Value="set:SZWG2 image:SZWG_BuyBK"/>
+			</Window>
+			<Window Type="TLBB_SimpleText" Name="XingXia_Buy_ItemInfo">
+				<Property Name="UnifiedSize" Value="{{1.000000,-66.000000},{1.000000,-174.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,33.000000},{0.000000,40.000000}}"/>
+				<Property Name="Text" Value="#{XXSD_220209_53}"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+			</Window>
+			<Window Type="DefaultWindow" Name="XingXia_Buy_BuyNum">
+				<Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,134.000000}}"/>
+				<Window Type="TLBB_SimpleText" Name="XingXia_Buy_BuyNum_Text">
+					<Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.500000,-10.000000}}"/>
+					<Property Name="Text" Value="#{XXSD_220209_54}"/>
+				</Window>
+				<Window Type="TLBB_EditBoxNull" Name="XingXia_Buy_InputNum">
+					<Property Name="ValidationString" Value="[0-9]*"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,248.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.500000,-10.000000}}"/>
+					<Property Name="Text" Value="1"/>
+					<Property Name="MaxTextLength" Value="6"/>
+					<Event Name="TextChanged" Function="XingXia_Buy_TextChanged();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="XingXia_Buy_MAX">
+					<Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,24.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{0.500000,-12.000000}}"/>
+					<Property Name="PushedImage" Value="set:SZWG1 image:SZWG_Big_Pushed"/>
+					<Property Name="NormalImage" Value="set:SZWG1 image:SZWG_Big_Normal"/>
+					<Property Name="HoverImage" Value="set:SZWG1 image:SZWG_Big_Hover"/>
+					<Event Name="Clicked" Function="XingXia_Buy_CalMax();"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_SimpleTextFrame" Name="XingXia_Buy_Price">
+				<Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,160.000000}}"/>
+				<Property Name="Text" Value="#{XXSD_220209_56}"/>
+				<Window Type="TLBB_SimpleText" Name="XingXia_Buy_Price_Yuanbao">
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+					<Property Name="HorzFormatting" Value="RightAligned"/>
+					<Property Name="Text" Value="#{XXSD_220209_57}"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_SimpleTextFrame" Name="XingXia_Buy_Cash">
+				<Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,186.000000}}"/>
+				<Property Name="Text" Value="#{XXSD_220209_58}"/>
+				<Window Type="TLBB_SimpleText" Name="XingXia_Buy_Cash_Yuanbao">
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+					<Property Name="HorzFormatting" Value="RightAligned"/>
+					<Property Name="Text" Value="#{XXSD_220209_59}"/>
+				</Window>
+			</Window>
+			<Window Type="DefaultWindow" Name="XingXia_Buy_ButtonFrame">
+				<Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,28.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{1.000000,-44.000000}}"/>
+				<Window Type="TLBB_ButtonNULL" Name="XingXia_Buy_Buy">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,28.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-98.000000},{0.000000,0.000000}}"/>
+					<Property Name="PushedImage" Value="set:SZWG1 image:SZWG_Yes_Pushed"/>
+					<Property Name="NormalImage" Value="set:SZWG1 image:SZWG_Yes_Normal"/>
+					<Property Name="HoverImage" Value="set:SZWG1 image:SZWG_Yes_Hover"/>
+					<Event Name="Clicked" Function="XingXia_Buy_Buy_Clicked();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="XingXia_Buy_Cancel">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,28.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,20.000000},{0.000000,0.000000}}"/>
+					<Property Name="PushedImage" Value="set:SZWG1 image:SZWG_Cancel_Pushed"/>
+					<Property Name="NormalImage" Value="set:SZWG1 image:SZWG_Cancel_Normal"/>
+					<Property Name="HoverImage" Value="set:SZWG1 image:SZWG_Cancel_Hover"/>
+					<Event Name="Clicked" Function="XingXia_Buy_CancelClicked();"/>
+				</Window>
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

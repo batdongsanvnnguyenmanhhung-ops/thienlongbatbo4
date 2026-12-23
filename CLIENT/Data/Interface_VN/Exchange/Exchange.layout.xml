@@ -1,0 +1,383 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="Exchange_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,520.000000},{0.000000,455.000000}}"/>
+        <Property Name="UnifiedXPosition" Value="{0.0,0}" />
+        <Property Name="UnifiedYPosition" Value="{0.12,0}" />
+        <Event Name="Hidden" Function="Exchange_Cancel();" />
+        <Window Type="TLBB_DragTitle" Name="Exchange_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:40.000000 y:4.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}" />
+            <Property Name="DragTarget" Value="Exchange_Frame" />
+            <Window Type="TLBB_SimpleText" Name="Exchange_PageHeader_Name">
+                <Property Name="Position" Value="x:0.0 y:0.0" />
+                <Property Name="Size" Value="w:1.0 h:1.0" />
+                <Property Name="Font" Value="YouYuan9.75" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="#{INTERFACE_XML_40}" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="Exchange_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*Exchange&quot;);' />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="Exchange_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="this:Hide();" />
+        </Window>
+        <!--client start-->
+        <Window Type="DefaultWindow" Name="Exchange_Frame_Client">
+            <Property Name="AbsolutePosition" Value="x:7.000000 y:31.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-40.000000}" />
+            <Window Type="TLBB_SimpleText" Name="Exchange_OtherName">
+                <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,8.000000}}"/>
+                <Property Name="UnifiedSize" Value="{{0.500000,-127.000000},{0.000000,24.000000}}"/>
+                <Property Name="HorzFormatting" Value="LeftAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{INTERFACE_XML_691}" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace3" Name="Exchange_SelfName_ItemInfo">
+                <Property Name="UnifiedSize" Value="{{1.000000,-255.000000},{0.000000,70.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,252.000000},{0.000000,4.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+            </Window>
+
+            <Window Type="TLBB_SimpleText" Name="Exchange_SelfName">
+                <Property Name="UnifiedSize" Value="{{0.300000,-3.000000},{0.000000,24.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,8.000000},{0.000000,8.000000}}"/>
+                <Property Name="HorzFormatting" Value="LeftAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{INTERFACE_XML_139}" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="Exchange_Open_InputMoney1">
+                <Property Name="UnifiedSize" Value="{{0.200000,24.000000},{0.000000,24.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.800000,-32.000000},{0.000000,45.000000}}"/>
+                <Property Name="Text" Value="#{INTERFACE_XML_657}" />
+                <Event Name="Clicked" Function="Exchange_Open_InputMoney_Clicked();" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace3" Name="Other_Exchange_BK_L">
+                <Property Name="UnifiedSize" Value="{{1.000000,-252.000000},{0.000000,392.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_Frame_Lace3" Name="Other_Exchange_BK_R">
+                <Property Name="UnifiedSize" Value="{{1.000000,-253.000000},{0.000000,392.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,253.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_Frame_Lace3" Name="Other_Exchange_ItemInfo">
+                <Property Name="UnifiedSize" Value="{{1.000000,-254.000000},{0.000000,70.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,4.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Window Type="TLBB_SimpleText" Name="Other_Exchange_ItemInfo_MP">
+                    <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,18.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,28.000000}}"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="Text" Value="#{WJJY_231123_01}"/>
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Other_Exchange_ItemInfo_DJ">
+                    <Property Name="UnifiedSize" Value="{{0.000000,103.000000},{0.000000,18.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,8.000000}}"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="Text" Value="#{WJJY_231123_16}"/>
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Other_Exchange_ItemInfo_BH">
+                    <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,18.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,48.000000}}"/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                    <Property Name="Text" Value="#{WJJY_231123_17}"/>
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                </Window>
+                <Window Type="TLBB_ButtonNULL" Name="Other_Exchange_ItemInfo_Btn">
+                    <Property Name="UnifiedSize" Value="{{0.000000,23.000000},{0.000000,23.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{0.500000,8.000000}}"/>
+                    <Property Name="Tooltip" Value="#{WJJY_231123_19}"/>
+                    <Property Name="PushedImage" Value="set:Rune_Star01 image:Cha_Push"/>
+                    <Property Name="NormalImage" Value="set:Rune_Star01 image:Cha_Normal"/>
+                    <Property Name="HoverImage" Value="set:Rune_Star01 image:Cha_Hover"/>
+                    <Property Name="DisabledImage" Value="set:Rune_Star01 image:Cha_Dis"/>
+                    <Property Name="AlwaysOnTop" Value="True"/>
+                    <Event Name="Clicked" Function="Exchange_ShowDetail();" />
+                </Window>
+
+            </Window>
+
+            <Window Type="TLBB_Frame_Lace5" Name="Exchange_Other_Money_Blank">
+                <Property Name="UnifiedSize" Value="{{0.500000,-1.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,74.000000}}"/>
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_Money" Name="Exchange_Other_Money">
+                <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,74.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.49,0.000000},{0.000000,19.000000}" />
+                <Property Name="MoneyNumber" Value="0" />
+                <Property Name="HorzFormatting" Value="RightAligned" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="Exchange_Slfe_Money_Blank">
+                <Property Name="UnifiedPosition" Value="{{0.5,0.000000},{0.000000,74.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.5,0.000000},{0.000000,20.000000}" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_Money" Name="Exchange_Slfe_Money">
+                <Property Name="UnifiedPosition" Value="{{0.5,0.000000},{0.000000,74.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.49,0.000000},{0.000000,19.000000}" />
+                <Property Name="MoneyNumber" Value="0" />
+                <Property Name="HorzFormatting" Value="RightAligned" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="Exchange_Open_InputMoney">
+                <Property Name="UnifiedPosition" Value="{{0.5,0.000000},{0.000000,74.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.5,0.000000},{0.000000,20.000000}" />
+                <Event Name="Clicked" Function="Exchange_Open_InputMoney_Clicked();" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="Other_Exchange_Item1">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,94.000000}}"/>
+                <Property Name="Empty" Value="False" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="Other_Exchange_Item2">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,128.000000}}"/>
+                <Property Name="Empty" Value="False" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="Other_Exchange_Item3">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,162.000000}}"/>
+                <Property Name="Empty" Value="False" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="Other_Exchange_Item4">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,196.000000}}"/>
+                <Property Name="Empty" Value="False" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="Other_Exchange_Item5">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,230.000000}}"/>
+                <Property Name="Empty" Value="False" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Other_Exchange_Item_Text1">
+                <Property Name="UnifiedPosition" Value="{{0.12,-24.000000},{0.000000,94.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.000000,34.000000}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{INTERFACE_XML_899}"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Other_Exchange_Item_Text2">
+                <Property Name="UnifiedPosition" Value="{{0.12,-24.000000},{0.000000,128.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.000000,34.000000}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Other_Exchange_Item_Text3">
+                <Property Name="UnifiedPosition" Value="{{0.12,-24.000000},{0.000000,162.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.000000,34.000000}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Other_Exchange_Item_Text4">
+                <Property Name="UnifiedPosition" Value="{{0.12,-24.000000},{0.000000,196.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.000000,34.000000}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Other_Exchange_Item_Text5">
+                <Property Name="UnifiedPosition" Value="{{0.12,-24.000000},{0.000000,230.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.000000,34.000000}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="Self_Exchange_Item1">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,3.000000},{0.000000,94.000000}}"/>
+                <Property Name="Empty" Value="False" />
+                <Property Name="DragAcceptName" Value="E0" />
+                <Event Name="Clicked" Function="Self_Exchange_Item1:DoAction();" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="Self_Exchange_Item2">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,3.000000},{0.000000,128.000000}}"/>
+                <Property Name="Empty" Value="False" />
+                <Property Name="DragAcceptName" Value="E1" />
+                <Event Name="Clicked" Function="Self_Exchange_Item2:DoAction();" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="Self_Exchange_Item3">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,3.000000},{0.000000,162.000000}}"/>
+                <Property Name="Empty" Value="False" />
+                <Property Name="DragAcceptName" Value="E2" />
+                <Event Name="Clicked" Function="Self_Exchange_Item3:DoAction();" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="Self_Exchange_Item4">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,3.000000},{0.000000,196.000000}}"/>
+                <Property Name="Empty" Value="False" />
+                <Property Name="DragAcceptName" Value="E3" />
+                <Event Name="Clicked" Function="Self_Exchange_Item4:DoAction();" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="Self_Exchange_Item5">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,3.000000},{0.000000,230.000000}}"/>
+                <Property Name="Empty" Value="False" />
+                <Property Name="DragAcceptName" Value="E4" />
+                <Event Name="Clicked" Function="Self_Exchange_Item5:DoAction();" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Self_Exchange_Item_Text1">
+                <Property Name="UnifiedPosition" Value="{{0.62,-24.000000},{0.000000,94.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.000000,34.000000}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{INTERFACE_XML_899}" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Self_Exchange_Item_Text2">
+                <Property Name="UnifiedPosition" Value="{{0.62,-24.000000},{0.000000,128.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.000000,34.000000}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Self_Exchange_Item_Text3">
+                <Property Name="UnifiedPosition" Value="{{0.62,-24.000000},{0.000000,162.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.000000,34.000000}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Self_Exchange_Item_Text4">
+                <Property Name="UnifiedPosition" Value="{{0.62,-24.000000},{0.000000,196.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.000000,34.000000}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Self_Exchange_Item_Text5">
+                <Property Name="UnifiedPosition" Value="{{0.62,-24.000000},{0.000000,230.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.000000,34.000000}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Exchange_Other_Pet">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,80.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,264.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{INTERFACE_XML_854}" />
+                <Property Name="HorzFormatting" Value="WordWrapCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Font" Value="YouYuan9.75" />
+            </Window>
+            <Window Type="TLBB_ListBoxCommon" Name="Exchange_Other_PetList">
+                <Property Name="UnifiedPosition" Value="{{0.12,-24.000000},{0.0,264.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.0,60.000000}" />
+                <Event Name="MouseRClick" Function="Exchange_Other_PetList_RClick();" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Exchange_Self_Pet">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,80.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,3.000000},{0.000000,264.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{INTERFACE_XML_854}" />
+                <Property Name="HorzFormatting" Value="WordWrapCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Font" Value="YouYuan9.75" />
+            </Window>
+            <Window Type="TLBB_ListBoxCommon" Name="Exchange_Self_PetList">
+                <Property Name="UnifiedPosition" Value="{{0.62,-24.000000},{0.0,264.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.38,24.000000},{0.0,60.000000}" />
+                <Event Name="MouseRClick" Function="Exchange_Self_PetList_RClick();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon2" Name="Trade_DeletePet_Button">
+                <Property Name="UnifiedSize" Value="{{0.380000,20.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.620000,-22.000000},{0.000000,324.000000}}"/>
+                <Property Name="Text" Value="#{INTERFACE_XML_585}" />
+                <Event Name="Clicked" Function="Trade_DeletePet_Button_Clicked();" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Exchange_Checkbox_other_Locked">
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.030000,0.000000},{1.00000,-55.000000}}"/>
+                <Property Name="CheckMode" Value="0" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="Exchange_Other_Locked_Button">
+                <Property Name="UnifiedSize" Value="{{0.400000,-4.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.100000,0.000000},{1.00000,-58.000000}}"/>
+                <Property Name="Text" Value="#{INTERFACE_XML_603}" />
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="Exchange_Checkbox_Locked">
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.530000,0.000000},{1.00000,-55.000000}}"/>
+                <Property Name="CheckMode" Value="0" />
+                <Event Name="Clicked" Function="Exchange_Lock_Button_Clicked();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="Exchange_Locked_Button">
+                <Property Name="UnifiedSize" Value="{{0.400000,-4.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.600000,0.000000},{1.00000,-58.000000}}"/>
+                <Property Name="Text" Value="#{INTERFACE_XML_676}" />
+                <Event Name="Clicked" Function="Exchange_Lock_Button_Clicked();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Exchange_PetCheck">
+                <Property Name="UnifiedPosition" Value="{{0.000000,37.000000},{0.000000,324.000000}}"/>
+                <Property Name="UnifiedSize" Value="{{0.000000,210.000000},{0.000000,20.000000}" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="Text" Value="#{INTERFACE_XML_1039}" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Exchange_TradeExchange_Text">
+                <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,21.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,292.000000}}"/>
+                <Property Name="Text" Value="#{JSJY_160612_2}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Visible" Value="False"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="Trade_Accept_Button">
+                <Property Name="UnifiedPosition" Value="{{0.6,0.000000},{1.0,-20.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.22,0.000000},{0.0,20.000000}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_366}" />
+                <Event Name="Clicked" Function="Trade_Accept_Button_Clicked(1);" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="Trade_Cancel_Button">
+                <Property Name="UnifiedPosition" Value="{{0.82,0.000000},{1.0,-20.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.18,0.000000},{0.0,20.000000}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_539}" />
+                <Event Name="Clicked" Function="Exchange_Cancel();" />
+            </Window>
+            <Window Type="TLBB_StopWatch" Name="ExchangeValidate_StopWatch1">
+                <Property Name="UnifiedPosition" Value="{{1.0,1.000000},{1.000000,1.000000}" />
+                <Property Name="UnifiedSize" Value="{{0.5,0.000000},{0.000000,18.000000}" />
+                <Property Name="Timer" Value="-1" />
+                <Event Name="ReachedZero" Function="ExchangeValidate_TimeReach1();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

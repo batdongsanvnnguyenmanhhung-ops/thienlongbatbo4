@@ -1,0 +1,2110 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="YuShou_XuanWu_Frame">
+    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.12,0.000000}}" />
+    <Property Name="UnifiedSize" Value="{{0.000000,860.000000},{0.000000,560.000000}}" />
+    <Property Name="AttachEnabled" Value="False"/>
+    <Event Name="Hidden" Function="YuShou_XuanWu_OnHidden();"/>
+    <Window Type="TLBB_StaticImageNULL" Name="YuShou_XuanWu_Icon">
+      <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="Image" Value="set:MainFrame2 image:MainFrame2_16" />
+      <Property Name="MouseHollow" Value="true" />
+      <Property Name="MouseMoveHollow" Value="true" />
+      <Property Name="MouseLButtonHollow" Value="true" />
+      <Property Name="MouseRButtonHollow" Value="true" />
+      <Property Name="AlwaysOnTop" Value="True" />
+    </Window>
+    <Window Type="TLBB_MainMenuFrame" Name="YuShou_XuanWu_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-28.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,10.000000}}"/>
+      <Window Type="TLBB_DragTitle" Name="YuShou_XuanWu_DragTitle">
+        <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,25.000000}}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,-133.000000},{0.000000,25.000000}}" />
+        <Property Name="DragTarget" Value="YuShou_XuanWu_Frame" />
+        <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_PageHeader">
+          <Property Name="Position" Value="x:0.0 y:0.0" />
+          <Property Name="Size" Value="w:1.0 h:1.0" />
+          <Property Name="Font" Value="YouYuan11.25" />
+          <Property Name="HorzFormatting" Value="HorzCentred" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Text" Value="#{YSSJ_140818_76}" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonHelp" Name="YuShou_XuanWu_Help">
+        <Property Name="UnifiedPosition" Value="{{0.000000,76.000000},{0.000000,29.000000}" />
+        <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+        <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*Pet&quot;);" />
+      </Window>
+      <Window Type="TLBB_ButtonClose" Name="YuShou_XuanWu_Close">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,29.000000}" />
+        <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+        <Event Name="Clicked" Function="YuShou_XuanWu_Close()" />
+      </Window>
+
+      <Window Type="TLBB_ButtonFenYe2" Name="YuShou_XuanWu_Client_Button01">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,23.000000},{0.000000,54.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_854}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_Pet_Page_Switch();" />
+      </Window>
+
+      <Window Type="TLBB_ButtonFenYe2" Name="YuShou_XuanWu_Client_Button02">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,117.000000},{0.000000,54.000000}}"/>
+        <Property Name="CheckMode" Value="1"/>
+        <Property Name="Text" Value="#{YSSJ_140818_4}" />
+      </Window>
+      <Window Type="TLBB_ButtonFenYe2" Name="YuShou_XuanWu_Client_Button03">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,211.000000},{0.000000,54.000000}}"/>
+        <Property Name="Text" Value="#{ZSHP_180814_05}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_HuanLing_Page_Switch();" />
+      </Window>
+	  <Window Type="TLBB_ButtonFenYe2" Name="YuShou_XuanWu_Client_Button04">
+	      <Property Name="Visible" Value="False" /><!-- ui-fixes-20261121 -->
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,305.000000},{0.000000,54.000000}}"/>
+        <Property Name="Text" Value="#{ZSND_230428_22}" />
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Window Type="TLBB_StaticImageNULL" Name="YuShou_XuanWu_Client_Button04tips">
+          <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-14.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>        
+      </Window> 
+	  
+      <Window Type="TLBB_HLine" Name="YuShou_XuanWu_Client_Line01">
+        <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,72.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,606.000000},{0.000000,3.000000}}" />
+      </Window>
+
+      <Window Type="DefaultWindow" Name="YuShou_XuanWu_Frame_Client2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-28.000000},{1.000000,-80.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,21.000000},{0.000000,73.000000}}"/>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="YuShou_XuanWu_Frame_Client2_Client">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="YuShou_XuanWu_Frame_Client2_Client_Text01">
+            <Property Name="UnifiedPosition" Value="{{0.000000,415.000000},{0.000000,149.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,420.000000},{0.000000,175.000000}}" />
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP01">
+              <Property Name="UnifiedPosition" Value="{{0.000000,175.000000},{0.000000,30.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP02">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,45.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP03">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,61.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP04">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,77.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP05">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,93.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP06">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,110.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP07">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,126.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP08">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,143.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP09">
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,158.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_01">
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,276.000000},{0.000000,27.000000}}" />
+              <Property Name="Text" Value="#{YSSJ_140818_15}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_02">
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,26.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,20.000000}}" />
+              <Property Name="Text" Value="#{YSSJ_140818_16}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_17}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_03">
+              <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,41.000000}}"/>
+              <Property Name="Text" Value="#{YSSJ_140818_18}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_19}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_04">
+              <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,57.000000}}"/>
+              <Property Name="Text" Value="#{YSSJ_140818_20}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_21}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_05">
+              <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,73.000000}}"/>
+              <Property Name="Text" Value="#{YSSJ_140818_22}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_23}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_06">
+              <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,89.000000}}"/>
+              <Property Name="Text" Value="#{YSSJ_140818_24}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_25}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_07">
+              <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,106.000000}}"/>
+              <Property Name="Text" Value="#{YSSJ_140818_26}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_27}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_08">
+              <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,122.000000}}"/>
+              <Property Name="Text" Value="#{YSSJ_140818_28}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_29}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_09">
+              <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,139.000000}}"/>
+              <Property Name="Text" Value="#{YSSJ_140818_30}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_31}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_10">
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,154.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,20.000000}}" />
+              <Property Name="Text" Value="#{YSSJ_140818_32}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_33}" />
+            </Window>
+
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_002">
+              <Property Name="UnifiedPosition" Value="{{0.000000,99.000000},{0.000000,26.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,71.000000},{0.000000,20.000000}}" />
+              <Property Name="Tooltip" Value="#{YSSJ_140818_17}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_003">
+              <Property Name="UnifiedSize" Value="{{0.000000,71.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{0.000000,41.000000}}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_19}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_004">
+              <Property Name="UnifiedSize" Value="{{0.000000,71.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{0.000000,57.000000}}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_21}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_005">
+              <Property Name="UnifiedSize" Value="{{0.000000,71.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{0.000000,73.000000}}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_23}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_006">
+              <Property Name="UnifiedSize" Value="{{0.000000,71.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{0.000000,89.000000}}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_25}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_007">
+              <Property Name="UnifiedSize" Value="{{0.000000,71.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{0.000000,106.000000}}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_27}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_008">
+              <Property Name="UnifiedSize" Value="{{0.000000,71.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{0.000000,122.000000}}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_29}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_009">
+              <Property Name="UnifiedSize" Value="{{0.000000,71.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{0.000000,139.000000}}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_31}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text01_010">
+              <Property Name="UnifiedPosition" Value="{{0.000000,103.000000},{0.000000,152.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,71.000000},{0.000000,20.000000}}" />
+              <Property Name="Tooltip" Value="#{YSSJ_140818_33}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_HLine" Name="YuShou_XuanWu_Frame_Client2_Client_Text01line">
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,21.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,420.000000},{0.000000,2.000000}}" />
+            </Window>
+          </Window>
+
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="YuShou_XuanWu_Frame_Client2_Client_Text03">
+            <Property Name="UnifiedPosition" Value="{{0.000000,415.000000},{0.000000,323.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,420.000000},{0.000000,108.000000}}" />
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP10">
+              <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{0.000000,30.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP11">
+              <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{0.000000,45.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP12">
+              <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{0.000000,61.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP13">
+              <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{0.000000,77.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointUP14">
+              <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{0.000000,93.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+              <Property Name="Animate" Value="ButtonYuShou01_JT" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_01">
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,2.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,279.000000},{0.000000,20.000000}}" />
+              <Property Name="Text" Value="#{YSSJ_140818_34}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_02">
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,26.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,20.000000}}" />
+              <Property Name="Text" Value="#{YSSJ_140818_35}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_36}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_03">
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,41.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,146.000000},{0.000000,20.000000}}" />
+              <Property Name="Text" Value="#{YSSJ_140818_37}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_38}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_04">
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,57.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,141.000000},{0.000000,20.000000}}" />
+              <Property Name="Text" Value="#{YSSJ_140818_39}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_40}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_05">
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,73.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,139.000000},{0.000000,20.000000}}" />
+              <Property Name="Text" Value="#{YSSJ_140818_41}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_42}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_06">
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,89.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,19.000000}}" />
+              <Property Name="Text" Value="#{YSSJ_140818_43}"/>
+              <Property Name="Tooltip" Value="#{YSSJ_140818_44}" />
+            </Window>
+
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_002">
+              <Property Name="UnifiedPosition" Value="{{0.000000,165.000000},{0.000000,26.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,20.000000}}" />
+              <Property Name="Tooltip" Value="#{YSSJ_140818_36}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_003">
+              <Property Name="UnifiedPosition" Value="{{0.000000,165.000000},{0.000000,41.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,20.000000}}" />
+              <Property Name="Tooltip" Value="#{YSSJ_140818_38}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_004">
+              <Property Name="UnifiedPosition" Value="{{0.000000,165.000000},{0.000000,57.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,20.000000}}" />
+              <Property Name="Tooltip" Value="#{YSSJ_140818_40}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_005">
+              <Property Name="UnifiedPosition" Value="{{0.000000,165.000000},{0.000000,73.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,20.000000}}" />
+              <Property Name="Tooltip" Value="#{YSSJ_140818_42}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_006">
+              <Property Name="UnifiedPosition" Value="{{0.000000,165.000000},{0.000000,89.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,20.000000}}" />
+              <Property Name="Tooltip" Value="#{YSSJ_140818_44}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+
+            <Window Type="TLBB_HLine" Name="YuShou_XuanWu_Frame_Client2_Client_Text03_Text01line">
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,22.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,420.000000},{0.000000,1.000000}}" />
+            </Window>
+          </Window>
+
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="YuShou_XuanWu_Frame_Client2_Client_Text05">
+            <Property Name="UnifiedPosition" Value="{{0.000000,415.000000},{0.000000,28.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,420.000000},{0.000000,122.000000}}" />
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text05_01">
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,4.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,277.000000},{0.000000,114.000000}}" />
+              <Property Name="Text" Value="#{YSSJ_140818_99}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+
+
+
+          </Window>
+
+
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="YuShou_XuanWu_Frame_Client2_Client_Text08">
+            <Property Name="UnifiedPosition" Value="{{0.000000,415.000000},{0.000000,430.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,420.000000},{0.000000,20.000000}}" />
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text08_01">
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,1.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,103.000000},{0.000000,19.000000}}" />
+              <Property Name="Tooltip" Value="#{YSSJ_140818_108}"/>
+              <Property Name="Text" Value="#{YSSJ_140818_13}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Frame_Client2_Client_Text08_001">
+              <Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.000000,2.000000}}" />
+              <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}" />
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+
+          <Window Type="TLBB_ButtonFenYe2" Name="YuShou_XuanWu_Frame_Client2_Client_Image01_Button01">
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,8.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}" />
+            <Property Name="Text" Value="#{YSSJ_140818_5}" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Event Name="MouseButtonUp" Function="YuShou_XuanWu_ZhuQue_Page_Switch();" />
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="YuShou_XuanWu_Frame_Client2_Client_Image01_Button02">
+            <Property Name="UnifiedPosition" Value="{{0.000000,127.000000},{0.000000,8.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}" />
+            <Property Name="Text" Value="#{YSSJ_140818_6}" />
+            <Property Name="CheckMode" Value="1"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="YuShou_XuanWu_Frame_Client2_Client_Image01_Button03">
+            <Property Name="UnifiedPosition" Value="{{0.000000,247.000000},{0.000000,8.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}" />
+            <Property Name="Text" Value="#{YSSJ_140818_7}" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Event Name="MouseButtonUp" Function="YuShou_XuanWu_QingLong_Page_Switch();" />
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="YuShou_XuanWu_Frame_Client2_Client_Image01_Button04">
+            <Property Name="UnifiedPosition" Value="{{0.000000,367.000000},{0.000000,8.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}" />
+            <Property Name="Text" Value="#{YSSJ_140818_8}" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Event Name="MouseButtonUp" Function="YuShou_XuanWu_BaiHu_Page_Switch();" />
+          </Window>
+          <Window Type="DefaultWindow" Name="YuShou_XuanWu_FakeTip03">
+            <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,207.000000},{0.000000,8.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="true"/>
+            <Property Name="Tooltip" Value="#{YSSJ_140818_78}"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="YuShou_XuanWu_FakeTip04">
+            <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,307.000000},{0.000000,8.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="true"/>
+            <Property Name="Tooltip" Value="#{YSSJ_140818_79}"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="YuShou_XuanWu_Frame_Client2_Client_Image01">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,26.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="YuShou_XuanWu_Frame_Client2_Client_Image0ImageDB">
+              <Property Name="UnifiedSize" Value="{{0.000000,413.000000},{0.000000,422.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Image" Value="set:YuShou_DiBan image:YuShou_DiBan_Picture"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuShou_XuanWu_Frame_Client2_Client_Image0Image">
+              <Property Name="UnifiedSize" Value="{{0.000000,413.000000},{0.000000,422.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Image" Value="set:YuShou_XuanWu image:YuShou_XuanWu_Picture"/>
+            </Window>
+
+            <Window Type="TLBB_StaticImageNULL" Name="YuShou_XuanWu_Frame_Client2_Client_Image0ImageX">
+              <Property Name="UnifiedSize" Value="{{0.000000,413.000000},{0.000000,422.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Image" Value="set:YuShou_XuanWuX image:YuShou_XuanWuX_Picture"/>
+            </Window>
+
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point01">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,109.000000},{1.000000,-377.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(1);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point02">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{1.000000,-346.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(2);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point03">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{1.000000,-316.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(3);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point04">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,142.000000},{1.000000,-327.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(4);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point05">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,184.000000},{1.000000,-358.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(5);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point06">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{1.000000,-366.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(6);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point07">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{1.000000,-366.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(7);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point08">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,310.000000},{1.000000,-324.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(8);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point09">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,294.000000},{1.000000,-283.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(9);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point10">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,237.000000},{1.000000,-270.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(10);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point11">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{1.000000,-263.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(11);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point12">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,104.000000},{1.000000,-231.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(12);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point13">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,84.000000},{1.000000,-159.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(13);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point14">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,122.000000},{1.000000,-179.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(14);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point15">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,168.000000},{1.000000,-223.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(15);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point16">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{1.000000,-236.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(16);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point17">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-202.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(17);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point18">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,153.000000},{1.000000,-157.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(18);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point19">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{1.000000,-149.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(19);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point20">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,167.000000},{1.000000,-87.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(20);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point21">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-53.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(21);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point22">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{1.000000,-69.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(22);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point23">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{1.000000,-98.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(23);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point24">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{1.000000,-126.000000}}"/>
+
+
+
+
+
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(24);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point25">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,281.000000},{1.000000,-116.000000}}"/>
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(25);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point26">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,321.000000},{1.000000,-138.000000}}"/>
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(26);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point27">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,366.000000},{1.000000,-147.000000}}"/>
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(27);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point28">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,339.000000},{1.000000,-169.000000}}"/>
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(28);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuShou_XuanWu_Point29">
+              <Property Name="AbsoluteSize" Value="w:30.000000 h:30.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,291.000000},{1.000000,-214.000000}}"/>
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(29);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point01_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,109.000000},{1.000000,-377.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(1);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point02_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{1.000000,-346.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(2);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point03_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{1.000000,-316.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(3);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point04_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,142.000000},{1.000000,-327.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(4);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point05_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,184.000000},{1.000000,-358.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(5);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point06_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{1.000000,-366.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(6);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point07_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{1.000000,-366.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(7);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point08_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,310.000000},{1.000000,-324.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(8);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point09_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,294.000000},{1.000000,-283.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(9);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point10_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,237.000000},{1.000000,-270.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(10);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point11_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{1.000000,-263.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(11);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point12_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,104.000000},{1.000000,-231.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(12);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point13_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,84.000000},{1.000000,-159.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(13);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point14_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,122.000000},{1.000000,-179.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(14);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point15_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,168.000000},{1.000000,-223.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(15);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point16_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{1.000000,-236.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(16);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point17_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-202.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(17);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point18_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,153.000000},{1.000000,-157.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(18);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point19_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{1.000000,-149.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(19);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point20_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,167.000000},{1.000000,-87.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(20);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point21_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-53.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(21);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point22_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{1.000000,-69.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(22);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point23_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{1.000000,-98.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(23);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point24_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{1.000000,-126.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(24);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point25_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,281.000000},{1.000000,-116.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(25);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point26_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,321.000000},{1.000000,-138.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(26);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point27_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,366.000000},{1.000000,-147.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(27);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTX" Name="YuShou_XuanWu_Point28_T">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,339.000000},{1.000000,-169.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(28);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTD" Name="YuShou_XuanWu_Point29_T">
+              <Property Name="AbsoluteSize" Value="w:30.000000 h:30.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,291.000000},{1.000000,-214.000000}}"/>
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(29);"/>
+            </Window>
+
+
+
+
+
+
+
+
+
+
+
+
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA01">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,109.000000},{1.000000,-377.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(1);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA02">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{1.000000,-346.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(2);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA03">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{1.000000,-316.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(3);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA04">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,142.000000},{1.000000,-327.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(4);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA05">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,184.000000},{1.000000,-358.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(5);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA06">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{1.000000,-366.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(6);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA07">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{1.000000,-366.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(7);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA08">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,310.000000},{1.000000,-324.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(8);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA09">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,294.000000},{1.000000,-283.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(9);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA10">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,237.000000},{1.000000,-270.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(10);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA11">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{1.000000,-263.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(11);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA12">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,104.000000},{1.000000,-231.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(12);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA13">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,84.000000},{1.000000,-159.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(13);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA14">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,122.000000},{1.000000,-179.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(14);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA15">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,168.000000},{1.000000,-223.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(15);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA16">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{1.000000,-236.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(16);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA17">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-202.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(17);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA18">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,153.000000},{1.000000,-157.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(18);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA19">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{1.000000,-149.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(19);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA20">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,167.000000},{1.000000,-87.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(20);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA21">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-53.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(21);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA22">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{1.000000,-69.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(22);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA23">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{1.000000,-98.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(23);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA24">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{1.000000,-126.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(24);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA25">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,281.000000},{1.000000,-116.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(25);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA26">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,321.000000},{1.000000,-138.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(26);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA27">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,366.000000},{1.000000,-147.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(27);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTXH" Name="YuShou_XuanWu_PointA28">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,339.000000},{1.000000,-169.000000}}"/>
+
+
+
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(28);"/>
+            </Window>
+            <Window Type="TLBB_ButtonYuShouFTDH" Name="YuShou_XuanWu_PointA29">
+              <Property Name="AbsoluteSize" Value="w:30.000000 h:30.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,291.000000},{1.000000,-214.000000}}"/>
+
+              <Property Name="CheckMode" Value="2" />
+              <Event Name="Clicked" Function="YuShou_XuanWu_Point_Clicked(29);"/>
+            </Window>
+
+
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB01">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,109.000000},{1.000000,-377.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB02">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{1.000000,-346.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB03">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{1.000000,-316.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB04">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,142.000000},{1.000000,-327.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB05">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,184.000000},{1.000000,-358.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB06">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{1.000000,-366.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB07">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{1.000000,-366.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB08">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,310.000000},{1.000000,-324.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB09">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,294.000000},{1.000000,-283.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB10">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,237.000000},{1.000000,-270.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB11">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{1.000000,-263.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB12">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,104.000000},{1.000000,-231.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB13">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,84.000000},{1.000000,-159.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB14">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,122.000000},{1.000000,-179.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB15">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,168.000000},{1.000000,-223.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB16">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{1.000000,-236.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB17">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-202.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB18">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,153.000000},{1.000000,-157.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB19">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{1.000000,-149.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB20">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,167.000000},{1.000000,-87.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB21">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-53.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB22">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{1.000000,-69.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB23">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{1.000000,-98.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB24">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{1.000000,-126.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB25">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,281.000000},{1.000000,-116.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB26">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,321.000000},{1.000000,-138.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB27">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,366.000000},{1.000000,-147.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB28">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,339.000000},{1.000000,-169.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointB29">
+              <Property Name="AbsoluteSize" Value="w:30.000000 h:30.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,291.000000},{1.000000,-214.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_JHD" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC01">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,109.000000},{1.000000,-377.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC02">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,71.000000},{1.000000,-346.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC03">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,96.000000},{1.000000,-316.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC04">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,142.000000},{1.000000,-327.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC05">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,184.000000},{1.000000,-358.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC06">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{1.000000,-366.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC07">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,288.000000},{1.000000,-366.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC08">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,310.000000},{1.000000,-324.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC09">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,294.000000},{1.000000,-283.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC10">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,237.000000},{1.000000,-270.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC11">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{1.000000,-263.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC12">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,104.000000},{1.000000,-231.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC13">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,84.000000},{1.000000,-159.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC14">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,122.000000},{1.000000,-179.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC15">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,168.000000},{1.000000,-223.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC16">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{1.000000,-236.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC17">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-202.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC18">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,153.000000},{1.000000,-157.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC19">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{1.000000,-149.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC20">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,167.000000},{1.000000,-87.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC21">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,213.000000},{1.000000,-53.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC22">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{1.000000,-69.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC23">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{1.000000,-98.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC24">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,235.000000},{1.000000,-126.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC25">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,281.000000},{1.000000,-116.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC26">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,321.000000},{1.000000,-138.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC27">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,366.000000},{1.000000,-147.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC28">
+              <Property Name="AbsoluteSize" Value="w:20.000000 h:20.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,339.000000},{1.000000,-169.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHX" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuShou_XuanWu_PointC29">
+              <Property Name="AbsoluteSize" Value="w:30.000000 h:30.000000"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,291.000000},{1.000000,-214.000000}}"/>
+              <Property Name="Animate" Value="ButtonYuShou01_KJHD" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="YuShou_XuanWu_Checkbox_Frame">
+      <Property Name="UnifiedPosition" Value="{{0.0,14.000000},{1.000000,-18.000000}" />
+      <Property Name="UnifiedSize" Value="{{1,0.000000},{0.000000,18.000000}" />
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_SelfEquip">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="Text" Value="#{INTERFACE_XML_877}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_SelfEquip_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_SelfData">
+        <Property Name="UnifiedPosition" Value="{{0.000000,36.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+        <Property Name="Text" Value="#{INTERFACE_XML_882}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_SelfData_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_Pet">
+        <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,31.000000},{0.000000,18.000000}}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="Text" Value="#{INTERFACE_XML_854}" />
+        <Property Name="CheckMode" Value="1"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_Infant">
+        <Property Name="UnifiedPosition" Value="{{0.000000,107.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,31.000000},{0.000000,18.000000}}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="Text" Value="#{ZNJCS_130825_7}"/>
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_Infant_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Infant_tips">
+        <Property Name="UnifiedPosition" Value="{{0.000000,107.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,31.000000},{0.000000,18.000000}}" />
+        <Property Name="Tooltip" Value="#{RWYQ_150707_01}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_Wuhun">
+        <Property Name="UnifiedPosition" Value="{{0.000000,139.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,18.000000}}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="Text" Value="#{WH_xml_XX(95)}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_Wuhun_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Wuhun_tips">
+        <Property Name="UnifiedPosition" Value="{{0.000000,139.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,18.000000}}" />
+        <Property Name="Tooltip" Value="#{RWYQ_150707_02}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_Xiulian">
+        <Property Name="UnifiedPosition" Value="{{0.000000,190.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,18.000000}}" />
+        <Property Name="Text" Value="#{XL_XML_35}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_Xiulian_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Xiulian_tips">
+        <Property Name="UnifiedPosition" Value="{{0.000000,190.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,18.000000}}" />
+        <Property Name="Tooltip" Value="#{RWYQ_150707_03}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_Miji">
+        <Property Name="UnifiedPosition" Value="{{0.000000,233.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,18.000000}}" />
+        <Property Name="Text" Value="#{WLMJ_130121_54}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_Miji_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_Miji_tips">
+        <Property Name="UnifiedPosition" Value="{{0.000000,233.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,18.000000}}" />
+        <Property Name="Tooltip" Value="#{RWYQ_150707_04}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_ZhenYuan">
+        <Property Name="UnifiedPosition" Value="{{0.000000,278.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,18.000000}}" />
+        <Property Name="Text" Value="#{ZYXT_120528_154}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_ZhenYuan_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_ZhenYuan_tips">
+        <Property Name="UnifiedPosition" Value="{{0.000000,278.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,18.000000}}" />
+        <Property Name="Tooltip" Value="#{RWYQ_150707_05}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_JingMai">
+        <Property Name="UnifiedPosition" Value="{{0.000000,361.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+        <Property Name="Text" Value="#{MPJJ_XT_XML_01}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_JingMai_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_JingMai_tips">
+        <Property Name="UnifiedPosition" Value="{{0.000000,361.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+        <Property Name="Tooltip" Value="#{RWYQ_150707_06}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_ShenDing">
+        <Property Name="UnifiedPosition" Value="{{0.000000,400.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,18.000000}}" />
+        <Property Name="Text" Value="#{XLDL_140606_04}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_ShenDing_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_ShenDing_tips">
+        <Property Name="UnifiedPosition" Value="{{0.000000,400.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,18.000000}}" />
+        <Property Name="Tooltip" Value="#{RWYQ_150707_07}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_JueWei">
+        <Property Name="UnifiedPosition" Value="{{0.000000,467.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,18.000000}}" />
+        <Property Name="Text" Value="#{JXJW_140822_22}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_JueWei_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_JueWei_tips">
+        <Property Name="UnifiedPosition" Value="{{0.000000,467.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,18.000000}}" />
+        <Property Name="Tooltip" Value="#{RWYQ_150707_08}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_BaoJian">
+        <Property Name="UnifiedPosition" Value="{{0.000000,520.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,18.000000}}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="Text" Value="#{ZZZB_150811_113}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="CheckMode" Value="1" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_OpenBaoJian();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_BaoJian_tips">
+        <Property Name="UnifiedPosition" Value="{{0.000000,520.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,18.000000}}" />
+        <Property Name="Tooltip" Value="#{ZZZB_150811_114}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_WuYi">
+        <Property Name="UnifiedPosition" Value="{{0.000000,582.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="Text" Value="#{WYXT_20170807_86}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="CheckMode" Value="1" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_OpenWuYi();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_WuYi_tips">
+        <Property Name="UnifiedPosition" Value="{{0.000000,582.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}" />
+        <Property Name="Tooltip" Value="#{WYXT_20170907_302}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_ShenQi">
+        <Property Name="UnifiedPosition" Value="{{0.000000,618.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="Text" Value="#{JXSQ_170829_216}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Property Name="CheckMode" Value="1" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_OpenShenQi();" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="YuShou_XuanWu_ShenQi_tips">
+        <Property Name="UnifiedPosition" Value="{{0.000000,618.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+        <Property Name="Tooltip" Value="#{JXSQ_170829_217}"/>
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_Ride">
+        <Property Name="UnifiedPosition" Value="{{0.000000,677.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="Text" Value="#{NJBZ_220816_11}" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_Ride_Page_Switch();" />
+      </Window>
+      <Window Type="TLBB_ButtonPageDown" Name="YuShou_XuanWu_OtherInfo">
+        <Property Name="UnifiedPosition" Value="{{0.000000,736.000000},{0.000000,0.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,18.000000}}" />
+        <Property Name="Text" Value="#{INTERFACE_XML_496}" />
+        <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+        <Property Name="MouseRButtonHollow" Value="true" />
+        <Event Name="MouseButtonUp" Function="YuShou_XuanWu_OtherInfo_Page_Switch();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,82 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrameNULL" Name="PanguListIntime_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,284.000000},{0.000000,324.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-490.000000},{0.300000,-61.400009}}"/>
+		<Property Name="AttachEnabled" Value="True"/>
+		<Window Type="TLBB_MultiColumnList" Name="PanguListIntime_List">
+			<Property Name="UnifiedSize" Value="{{0.000000,285.000000},{0.000000,285.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-283.000000},{0.000000,38.400009}}"/>
+			<Property Name="ColumnsSizable" Value="False"/>
+			<Property Name="ColumnsMovable" Value="False"/>
+		</Window>
+		<Window Type="DefaultWindow" Name="PanguListIntime_Single">
+			<Property Name="UnifiedSize" Value="{{0.000000,285.000000},{0.000000,37.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-283.000000},{0.000000,0.400009}}"/>
+			<Property Name="MouseRButtonHollow" Value="True"/>
+			<Property Name="MouseMoveHollow" Value="True"/>
+			<Property Name="MouseLButtonHollow" Value="True"/>
+			<Property Name="MouseHollow" Value="True"/>
+			<Window Type="TLBB_DragTitle" Name="PanguListIntime_DragTitle">
+				<Property Name="UnifiedSize" Value="{{0.000000,283.000000},{0.000000,25.000000}}"/>
+				<Property Name="DragTarget" Value="PanguListIntime_Frame"/>
+				<Window Type="TLBB_SimpleText" Name="PanguListIntime_TEXT">
+					<Property Name="UnifiedSize" Value="{{1.000000,-35.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,35.000000},{0.000000,-1.000000}}"/>
+					<Property Name="Text" Value="#{PGZL_130904_intime}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="Font" Value="YouYuan9.75"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="PanguListIntime_Single_Picture">
+				<Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,37.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="Image" Value="set:CommonFrame2 image:Bang"/>
+			</Window>
+			<Window Type="TLBB_Frame2" Name="PanguListIntime_Single_Show">
+				<Property Name="UnifiedSize" Value="{{0.000000,228.000000},{0.000000,18.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,33.000000},{0.000000,19.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Window Type="TLBB_SimpleText" Name="PanguListIntime_Single_TEXT">
+					<Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,1.000000}}"/>
+					<Property Name="Text" Value="#{PGZL_130904_Self}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="PanguListIntime_Single_ChampName">
+					<Property Name="UnifiedSize" Value="{{0.000000,73.000000},{0.000000,17.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,148.000000},{0.000000,1.000000}}"/>
+					<Property Name="Text" Value="#{PGZL_130904_126}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="PanguListIntime_Single_Button">
+				<Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,263.000000},{0.000000,16.000000}}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="Image" Value="set:CommonFrame image:BtnHelp_BK2"/>
+				<Window Type="TLBB_ButtonNULL" Name="PanguListIntime_Single_Open">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,4.000000}}"/>
+					<Property Name="Tooltip" Value="#{PGZL_130904_open}"/>
+					<Property Name="PushedImage" Value="set:CommonStaticImage image:MinimapZoomOut_Pushed"/>
+					<Property Name="NormalImage" Value="set:CommonStaticImage image:MinimapZoomOut_Normal"/>
+					<Property Name="HoverImage" Value="set:CommonStaticImage image:MinimapZoomOut_Hover"/>
+					<Event Name="Clicked" Function="PanguListIntime_SlideDown();"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="PanguListIntime_Single_Close">
+					<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,4.000000}}"/>
+					<Property Name="Tooltip" Value="#{PGZL_130904_close}"/>
+					<Property Name="PushedImage" Value="set:CommonStaticImage image:MinimapZoomIn_Pushed"/>
+					<Property Name="NormalImage" Value="set:CommonStaticImage image:MinimapZoomIn_Normal"/>
+					<Property Name="HoverImage" Value="set:CommonStaticImage image:MinimapZoomIn_Hover"/>
+					<Event Name="Clicked" Function="PanguListIntime_SlideUp();"/>
+				</Window>
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

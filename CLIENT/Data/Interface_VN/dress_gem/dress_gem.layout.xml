@@ -1,0 +1,369 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame0" Name="Dress_Gem_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,712.000000},{0.000000,467.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-356.000000},{0.120000,33.000000}}"/>
+    <Event Name="Hidden" Function="Dress_Gem_OnHiden();"/>
+    <Window Type="TLBB_DragTitle" Name="Dress_Gem_Title">
+      <Property Name="UnifiedSize" Value="{{1.000000,-88.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,44.000000},{0.000000,1.000000}}"/>
+      <Property Name="Text" Value="#{SZBSYL_150327_89}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="Dress_Gem_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="Dress_Gem_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-44.000000},{0.000000,6.000000}}"/>
+      <Event Name="Clicked" Function="Dress_Gem_OnClosed();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="Dress_Gem_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-45.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,29.000000}}"/>
+      <Window Type="TLBB_FramePlayerOther" Name="Dress_Gem_ModelFrame">
+        <Property Name="UnifiedSize" Value="{{0.000000,277.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_MeshWindow" Name="Dress_Gem_Model_FakeObject">
+          <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.800000,26.600006}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.050000,0.500000},{0.050000,-0.489996}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="Dress_Gem_Model_Jian">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,10.000000}}"/>
+            <Property Name="Tooltip" Value=""/>
+            <Property Name="PushedImage" Value="set:CommonFrame6 image:TuJian_Pushed"/>
+            <Property Name="NormalImage" Value="set:CommonFrame6 image:TuJian_Normal"/>
+            <Property Name="HoverImage" Value="set:CommonFrame6 image:TuJian_Hover"/>
+		        <Event Name="MouseLClick" Function="Dress_Gem_Model_Jian_Clicked();"/>
+          </Window>
+          <Window Type="TLBB_ButtonTurnLeft" Name="Dress_Gem_Model_TurnLeft">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-30.000000}}"/>
+            <Event Name="MouseButtonUp" Function="Dress_Gem_TurnLeft(0);"/>
+            <Event Name="MouseButtonDown" Function="Dress_Gem_TurnLeft(1);"/>
+          </Window>
+          <Window Type="TLBB_ButtonTurnRight" Name="Dress_Gem_Model_TurnRight">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{1.000000,-30.000000}}"/>
+            <Event Name="MouseButtonUp" Function="Dress_Gem_TurnRight(0);"/>
+            <Event Name="MouseButtonDown" Function="Dress_Gem_TurnRight(1);"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Dress_Gem_Model_LeftFrame_Text">
+		<Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,39.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-44.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="Text" Value=""/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="Dress_Gem_RightFrame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-279.000000},{1.000000,-1.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,278.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_InfoBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,150.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="Dress_Gem_Info">
+            <Property Name="UnifiedSize" Value="{{1.000000,-17.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,9.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{SZZH_170111_97}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Dress_Gem_LevelupFrameBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-150.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,150.000000}}"/>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_LevelupFrame">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-21.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="DefaultWindow" Name="Dress_Gem_Levelup_TopFrame">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,60.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Window Type="TLBB_ActionButton" Name="Dress_Gem_Levelup_Dress">
+                <Property Name="UnifiedPosition" Value="{{0.000000,250.000000},{0.000000,11.000000}" />
+                <Property Name="AbsoluteSize" Value="w:42.000000 h:42.000000" />
+                <Property Name="DraggingEnabled" Value="True"/>
+                <Property Name="DragAcceptName" Value="D101"/>
+                <Event Name="RBClicked" Function="Dress_Gem_RemoveEquip();"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="Dress_Gem_Levelup_Dress_Text">
+                <Property Name="UnifiedSize" Value="{{0.000000,222.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,22.000000}}"/>
+                <Property Name="Text" Value="#{SZZH_170111_98}"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="Dress_Gem_RightClient2">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,137.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,62.000000}}"/>
+              <Window Type="TLBB_Frame_Lace2" Name="Dress_Gem_RightClient2_title">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="Dress_Gem_RightClient2_titletext" >
+                  <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,22.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+                  <Property Name="RiseOnClick" Value="False" />
+                  <Property Name="Text" Value="#{SZZH_170111_99}" />
+                  <Property Name="TextColor" Value="FFFFF263" />
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred" />
+                </Window>
+              </Window>
+              <Window Type="DefaultWindow" Name="Dress_Gem_RightClient2_P1">
+                <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,86.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-175.000000},{0.000000,27.000000}}"/>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_RightClient2_P1_text1">
+                  <Property Name="UnifiedSize" Value="{{0.0000,42.0000},{0.000000,22.000000}" />
+                  <Property Name="UnifiedPosition" Value="{{0.50000,-21.000000},{0.000000,0.000000}" />
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred" />
+                  <Property Name="Text" Value="#{SZZH_170111_30}" />
+                  <Property Name="TextColor" Value="FFFFF263" />
+                  <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="Dress_Gem_RightClient2_P1_Item">
+                  <Property Name="AbsoluteSize" Value="w:42.000000 h:42.000000" />
+                  <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,22.000000}" />
+                  <Window Type="TLBB_SimpleText" Name="Dress_Gem_RightClient2_P1_Item_tips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="AlwaysOnTop" Value="True"/>
+                    <Property Name="Tooltip" Value=""/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+                <Window Type="TLBB_Animate" Name="Dress_Gem_RightClient2_P1_Item_Animate">
+                  <Property Name="AbsoluteSize" Value="w:44.000000 h:44.000000" />
+                  <Property Name="UnifiedPosition" Value="{{0.500000,-22.000000},{0.000000,21.000000}" />
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="BaoShiCheck" />
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_RightClient2_P1_text2">
+                  <Property Name="UnifiedSize" Value="{{1.0000,0.0000},{0.000000,22.000000}" />
+                  <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,64.000000}" />
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred" />
+                  <Property Name="Text" Value="#{SZZH_170111_34}" />
+                  <Property Name="TextColor" Value="FFFFF263" />
+                  <Property Name="RiseOnClick" Value="False" />
+                </Window>
+              </Window>
+              <Window Type="TLBB_ComboList" Name="Dress_Gem_Type1_Level">
+                <Property Name="UnifiedSize" Value="{{0.00000,110.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-175.000000},{1.000000,-22.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Event Name="ListSelectionAccepted" Function="Dress_Gem_Levelup_Seleceted(1);"/>
+              </Window>
+              <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_Type1_Level_max">
+                <Property Name="Visible" Value="False"/>
+                <Property Name="UnifiedSize" Value="{{0.00000,110.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-175.000000},{1.000000,-22.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="Text" Value="#{SZZH_170111_103}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="Dress_Gem_Type1_Level_Pic">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-87.000000},{1.000000,-22.000000}}"/>
+                <Property Name="Image" Value="set:Button3 image:ComboListButton_Normal"/>
+              </Window>
+              <Window Type="DefaultWindow" Name="Dress_Gem_RightClient2_P2">
+                <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,86.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-55.00000},{0.000000,27.000000}}"/>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_RightClient2_P2_text1">
+                  <Property Name="UnifiedSize" Value="{{0.0000,42.0000},{0.000000,22.000000}" />
+                  <Property Name="UnifiedPosition" Value="{{0.50000,-21.000000},{0.000000,0.000000}" />
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred" />
+                  <Property Name="Text" Value="#{SZZH_170111_31}" />
+                  <Property Name="TextColor" Value="FFFFF263" />
+                  <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="Dress_Gem_RightClient2_P2_Item">
+                  <Property Name="AbsoluteSize" Value="w:42.000000 h:42.000000" />
+                  <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,22.000000}" />
+                  <Window Type="TLBB_SimpleText" Name="Dress_Gem_RightClient2_P2_Item_tips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="AlwaysOnTop" Value="True"/>
+                    <Property Name="Tooltip" Value=""/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+                <Window Type="TLBB_Animate" Name="Dress_Gem_RightClient2_P2_Item_Animate">
+                  <Property Name="AbsoluteSize" Value="w:44.000000 h:44.000000" />
+                  <Property Name="UnifiedPosition" Value="{{0.500000,-22.000000},{0.000000,21.000000}" />
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="BaoShiCheck" />
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_RightClient2_P2_text2">
+                  <Property Name="UnifiedSize" Value="{{1.0000,0.0000},{0.000000,22.000000}" />
+                  <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,64.000000}" />
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred" />
+                  <Property Name="Text" Value="#{SZZH_170111_34}" />
+                  <Property Name="TextColor" Value="FFFFF263" />
+                  <Property Name="RiseOnClick" Value="False" />
+                </Window>
+              </Window>
+              <Window Type="TLBB_ComboList" Name="Dress_Gem_Type1_Leve2">
+                <Property Name="UnifiedSize" Value="{{0.00000,110.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-55.00000},{1.000000,-22.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Event Name="ListSelectionAccepted" Function="Dress_Gem_Levelup_Seleceted(2);"/>
+                
+              </Window>
+              <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_Type1_Level2_max">
+                <Property Name="Visible" Value="False"/>
+                <Property Name="UnifiedSize" Value="{{0.00000,110.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-55.00000},{1.000000,-22.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="Text" Value="#{SZZH_170111_103}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="Dress_Gem_Type1_Level2_Pic">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,33.000000},{1.000000,-22.000000}}"/>
+                <Property Name="Image" Value="set:Button3 image:ComboListButton_Normal"/>
+              </Window>
+              <Window Type="DefaultWindow" Name="Dress_Gem_RightClient2_P3">
+                <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,86.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,65.00000},{0.000000,27.000000}}"/>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_RightClient2_P3_text1">
+		<Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,22.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-24.000000},{0.000000,0.000000}}"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred" />
+                  <Property Name="Text" Value="#{SZZH_170111_32}" />
+                  <Property Name="TextColor" Value="FFFFF263" />
+                  <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="Dress_Gem_RightClient2_P3_Item">
+                  <Property Name="AbsoluteSize" Value="w:42.000000 h:42.000000" />
+                  <Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.000000,22.000000}" />
+                  <Window Type="TLBB_SimpleText" Name="Dress_Gem_RightClient2_P3_Item_tips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="AlwaysOnTop" Value="True"/>
+                    <Property Name="Tooltip" Value=""/>
+                    <Property Name="MouseRButtonHollow" Value="True"/>
+                    <Property Name="MouseMoveHollow" Value="True"/>
+                    <Property Name="MouseLButtonHollow" Value="True"/>
+                    <Property Name="MouseHollow" Value="True"/>
+                  </Window>
+                </Window>
+                <Window Type="TLBB_Animate" Name="Dress_Gem_RightClient2_P3_Item_Animate">
+                  <Property Name="AbsoluteSize" Value="w:44.000000 h:44.000000" />
+                  <Property Name="UnifiedPosition" Value="{{0.500000,-22.000000},{0.000000,21.000000}" />
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="BaoShiCheck" />
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_RightClient2_P3_text2">
+                  <Property Name="UnifiedSize" Value="{{1.0000,0.0000},{0.000000,22.000000}" />
+                  <Property Name="UnifiedPosition" Value="{{0.00000,0.000000},{0.000000,64.000000}" />
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred" />
+                  <Property Name="Text" Value="#{SZZH_170111_34}" />
+                  <Property Name="TextColor" Value="FFFFF263" />
+                  <Property Name="RiseOnClick" Value="False" />
+                </Window>
+              </Window>
+              <Window Type="TLBB_ComboList" Name="Dress_Gem_Type1_Leve3">
+                <Property Name="UnifiedSize" Value="{{0.00000,110.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,65.00000},{1.000000,-22.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Event Name="ListSelectionAccepted" Function="Dress_Gem_Levelup_Seleceted(3);"/>
+                
+              </Window>
+              <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_Type1_Level3_max">
+                <Property Name="Visible" Value="False"/>
+                <Property Name="UnifiedSize" Value="{{0.00000,110.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,65.00000},{1.000000,-22.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263"/>
+                <Property Name="Text" Value="#{SZZH_170111_103}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+              <Window Type="TLBB_StaticImageNULL" Name="Dress_Gem_Type1_Level3_Pic">
+                <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,153.000000},{1.000000,-22.000000}}"/>
+                <Property Name="Image" Value="set:Button3 image:ComboListButton_Normal"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_Suoxuyuangbao">
+              <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{1.000000,-49.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned" />
+              <Property Name="RiseOnClick" Value="False" />
+              <Property Name="Text" Value="#{SZBSYL_150327_104}" />
+              <Property Name="VertFormatting" Value="VertCentred" />
+              <Window Type="TLBB_SimpleText" Name="Dress_Gem_Suoxuyuangbao_Text">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+                <Property Name="Text" Value="" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="Dress_Gem_Yiyouyuangbao">
+              <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{1.000000,-26.000000}}"/>
+              <Property Name="HorzFormatting" Value="LeftAligned" />
+              <Property Name="RiseOnClick" Value="False" />
+              <Property Name="Text" Value="#{SZBSYL_150327_105}" />
+              <Property Name="VertFormatting" Value="VertCentred" />
+              <Window Type="TLBB_SimpleText" Name="Dress_Gem_Yiyouyuangbao_Text">
+                <Property Name="UnifiedSize" Value="{{0.480000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="HorzFormatting" Value="RightAligned"/>
+                <Property Name="Text" Value="" />
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace5" Name="Dress_Gem_Blank">
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}}" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-124.000000},{0.000000,20.000000}}" />
+            <Window Type="TLBB_ButtonCheck" Name="Dress_Gem_cost">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,4.000000}}"/>
+              <Property Name="Selected" Value="True"/>
+              <Event Name="MouseButtonUp" Function=""/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Dress_Gem_cost_Text">
+              <Property Name="UnifiedSize" Value="{{0.800000,0.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{SZBSYL_150327_95}"/>
+              <Property Name="Tooltip" Value="#{SZBSYL_150327_96}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Dress_Gem_OK">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-122.000000},{1.000000,-20.000000}}"/>
+            <Property Name="Text" Value="#{SZBSYL_150327_97}" />
+            <Event Name="Clicked" Function="Dress_Gem_Stiletto();" />
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Dress_Gem_Cancel">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{1.000000,-20.000000}}"/>
+            <Property Name="Text" Value="#{DWSJ_141202_14}" />
+            <Event Name="Clicked" Function="Dress_Gem_OnHiden();" />
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

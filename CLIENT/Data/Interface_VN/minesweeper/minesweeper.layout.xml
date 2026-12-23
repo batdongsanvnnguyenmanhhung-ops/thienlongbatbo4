@@ -1,0 +1,1194 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Minesweeper_FrameNULL">
+    <Property Name="UnifiedSize" Value="{{0.000000,746.000000},{0.000000,412.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-373.000000},{0.500000,-206.000000}}"/>
+    <Window Type="TLBB_ButtonNULL" Name="Minesweeper_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{0.000000,15.000000}}"/>
+      <Property Name="PushedImage" Value="set:Saolei image:saolei_close_pushed"/>
+      <Property Name="NormalImage" Value="set:Saolei image:saolei_close_noraml"/>
+      <Property Name="HoverImage" Value="set:Saolei image:saolei_close_hover"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="Minesweeper_CloseWindow();"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="Minesweeper_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-220.000000},{0.000000,44.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,11.000000}}"/>
+      <Property Name="DragTarget" Value="Minesweeper_FrameNULL" />
+    </Window>
+    <Window Type="DefaultWindow" Name="Minesweeper_FrameBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Ditu">
+        <Property Name="UnifiedSize" Value="{{0.000000,746.000000},{0.000000,412.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Image" Value="set:Saolei image:saolei_ditu"/>
+      </Window>
+      <Window Type="DefaultWindow" Name="Minesweeper_MenPaiBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,503.000000},{0.000000,323.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-351.000000},{0.500000,-145.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button1_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,7.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button1">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(1);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button1_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button2_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.000000,60.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button2">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(2);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button2_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button3_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,36.000000},{0.000000,113.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button3">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(3);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button3_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button4_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,59.000000},{0.000000,208.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button4">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(4);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button4_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button5_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,88.000000},{0.000000,265.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button5">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(5);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button5_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button6_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,5.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button6">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(6);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button6_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button7_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,115.000000},{0.000000,33.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button7">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(7);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button7_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button8_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,142.000000},{0.000000,83.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button8">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(8);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button8_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button9_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,133.000000},{0.000000,143.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button9">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(9);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button9_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button10_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,221.000000},{0.000000,82.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button10">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(10);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button10_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button11_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,224.000000},{0.000000,168.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button11">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(11);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button11_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button12_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,220.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button12">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(12);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button12_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button13_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,267.000000},{0.000000,251.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button13">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(13);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button13_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button14_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,171.000000},{0.000000,171.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button14">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(14);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button14_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button15_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,365.000000},{0.000000,62.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button15">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(15);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button15_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button16_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,297.000000},{0.000000,31.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button16">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(16);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button16_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button17_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,366.000000},{0.000000,1.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button17">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(17);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button17_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button18_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,450.000000},{0.000000,0.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button18">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(18);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button18_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button19_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,426.000000},{0.000000,31.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button19">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(19);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button19_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button20_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,447.000000},{0.000000,74.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button20">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(20);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button20_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button21_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,447.000000},{0.000000,134.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button21">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(21);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button21_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button22_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,359.000000},{0.000000,131.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button22">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(22);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button22_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button23_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,236.000000},{0.000000,219.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button23">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(23);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button23_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button24_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,378.000000},{0.000000,252.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button24">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(24);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button24_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button25_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,446.000000},{0.000000,251.000000}}"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_dingwei1_normal"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Minesweeper_Button25">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+            <Property Name="PushedImage" Value=""/>
+            <Property Name="NormalImage" Value=""/>
+            <Property Name="HoverImage" Value="set:Saolei image:saolei_guangquan"/>
+            <Event Name="MouseLButtonDown" Function="Minesweeper_ButtonOnClick(25);"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button25_Show">
+            <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Saolei image:saolei_guangquan"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Minesweeper_AnimateBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,503.000000},{0.000000,323.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-351.000000},{0.500000,-145.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button1_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,53.000000},{0.000000,1.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button2_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,53.000000},{0.000000,54.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button3_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,31.000000},{0.000000,107.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button4_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,54.000000},{0.000000,202.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button5_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,83.000000},{0.000000,259.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button6_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,175.000000},{0.000000,-1.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button7_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.000000,27.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button8_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,137.000000},{0.000000,77.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button9_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,128.000000},{0.000000,137.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button10_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,216.000000},{0.000000,76.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button11_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,219.000000},{0.000000,162.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button12_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,165.000000},{0.000000,214.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button13_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,261.000000},{0.000000,245.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button14_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,166.000000},{0.000000,165.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button15_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,360.000000},{0.000000,56.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button16_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,292.000000},{0.000000,25.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button17_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,361.000000},{0.000000,-5.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button18_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,445.000000},{0.000000,-6.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button19_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,421.000000},{0.000000,26.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button20_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,442.000000},{0.000000,68.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button21_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,442.000000},{0.000000,128.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button22_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,354.000000},{0.000000,125.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button23_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,231.000000},{0.000000,213.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button24_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,373.000000},{0.000000,246.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+        <Window Type="TLBB_Animate" Name="Minesweeper_Button25_Animate">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,38.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,441.000000},{0.000000,245.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="Animate" Value="Saolei_Animate1"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Minesweeper_BaoxiangBK">
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,503.000000},{0.000000,323.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,67.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button1_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,53.000000},{0.000000,1.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button2_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,53.000000},{0.000000,54.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button3_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,31.000000},{0.000000,107.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button4_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,54.000000},{0.000000,202.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button5_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,83.000000},{0.000000,259.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button6_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,175.000000},{0.000000,-1.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button7_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.000000,27.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button8_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,137.000000},{0.000000,77.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button9_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,128.000000},{0.000000,137.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button10_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,216.000000},{0.000000,76.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button11_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,219.000000},{0.000000,162.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button12_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,165.000000},{0.000000,214.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button13_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,261.000000},{0.000000,245.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button14_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,166.000000},{0.000000,165.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button15_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,360.000000},{0.000000,56.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button16_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,292.000000},{0.000000,25.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button17_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,361.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button18_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,446.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button19_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,421.000000},{0.000000,26.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button20_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,444.000000},{0.000000,68.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button21_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,444.000000},{0.000000,128.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button22_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,354.000000},{0.000000,125.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button23_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,231.000000},{0.000000,213.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button24_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,373.000000},{0.000000,246.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Minesweeper_Button25_Baoxiang">
+          <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,441.000000},{0.000000,245.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:Saolei image:saolei_baoxiang_close"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Minesweeper_ConfirmButton">
+        <Property Name="UnifiedSize" Value="{{0.000000,122.000000},{0.000000,32.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,175.000000},{1.000000,-66.000000}}"/>
+        <Property Name="PushedImage" Value="set:Saolei image:saolei_goto_pushed"/>
+        <Property Name="NormalImage" Value="set:Saolei image:saolei_goto_normal"/>
+        <Property Name="HoverImage" Value="set:Saolei image:saolei_goto_hover"/>
+        <Event Name="Clicked" Function="Minesweeper_ConfirmButtonOnClick();"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="Minesweeper_XunshiButton">
+        <Property Name="UnifiedSize" Value="{{0.000000,122.000000},{0.000000,32.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,175.000000},{1.000000,-66.000000}}"/>
+        <Property Name="PushedImage" Value="set:Saolei image:saolei_xunshi_pushed"/>
+        <Property Name="NormalImage" Value="set:Saolei image:saolei_xunshi_normal"/>
+        <Property Name="HoverImage" Value="set:Saolei image:saolei_xunshi_hover"/>
+        <Event Name="Clicked" Function="Minesweeper_ConfirmButtonOnClick();"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Minesweeper_Clue_shuoming">
+        <Property Name="UnifiedSize" Value="{{1.000000,-232.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{0.000000,22.000000}}"/>
+        <Property Name="Text" Value="#{BHSL_210715_86}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Minesweeper_Clue1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-602.000000},{0.000000,95.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,540.000000},{0.000000,89.000000}}"/>
+        <Property Name="Text" Value=""/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="Minesweeper_Clue2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-602.000000},{0.000000,125.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,540.000000},{0.000000,215.000000}}"/>
+        <Property Name="Text" Value=""/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

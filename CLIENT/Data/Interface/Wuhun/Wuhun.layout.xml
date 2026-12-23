@@ -1,0 +1,1316 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="Wuhun_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,808.000000},{0.000000,393.000000}}" />
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.120000,0.000000}}" />
+        <Window Type="TLBB_MainFrame3" Name="Wuhun_Client">
+            <Property Name="UnifiedSize" Value="{{0.000000,807.000000},{0.000000,377.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+            <Event Name="Hidden" Function="Wuhun_OnHiden();" />
+            <Window Type="TLBB_DragTitle" Name="Wuhun_DragTitle">
+                <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,1.000000}}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-146.000000},{0.000000,25.000000}}" />
+                <Property Name="DragTarget" Value="Wuhun_Frame" />
+                <Window Type="TLBB_SimpleText" Name="Wuhun_PageHeader">
+                    <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                    <Property Name="Size" Value="w:1.000000 h:1.000000" />
+                    <Property Name="Font" Value="YouYuan9.75" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Text" Value="" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonHelp" Name="Wuhun_Help">
+                <Property Name="UnifiedPosition" Value="{{0.000000,91.000000},{0.000000,7.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+                <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*Wuhun&quot;);" />
+            </Window>
+            <Window Type="TLBB_ButtonClose" Name="Wuhun_Close">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+                <Event Name="Clicked" Function="this:Hide();" />
+            </Window>
+            <Window Type="DefaultWindow" Name="Wuhun_Frame_Client">
+                <Property Name="UnifiedSize" Value="{{1.000000,-17.000000},{1.000000,-37.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,9.000000},{0.000000,30.000000}}" />
+                <Window Type="TLBB_FramePlayerOther" Name="Wuhun_FakeObject_Frame">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,390.000000},{0.000000,160.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_StaticImageNULL" Name="Wuhun_BK4_TupuBK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,140.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-85.000000},{1.000000,-145.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_MeshWindow" Name="Wuhun_FakeObject">
+                        <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.040000,0.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.550000,0.000000},{0.920000,0.000000}}" />
+                        <Property Name="ShowControl" Value="Wuhun_Frame" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="Wuhun_FakeObject_ShowCheck">
+                        <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,14.000000}}" />
+                        <Property Name="Tooltip" Value="#{WH_210223_146}" />
+                        <Event Name="Clicked" Function="Wuhun_ChangeYY()" />
+                        <Event Name="MouseButtonUp" Function="Wuhun_RestoreYY()" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Wuhun_FakeObject_ShowText">
+                        <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,10.000000}}" />
+                        <Property Name="Tooltip" Value="#{WH_210223_146}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="Text" Value="#{WH_210223_128}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Wuhun_Growth1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,18.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-120.000000},{0.000000,2.000000}}" />
+                        <Property Name="HorzFormatting" Value="WordWrapRightAligned" />
+                        <Property Name="Text" Value="#{ZS_CZL}" />
+                        <Property Name="Tooltip" Value="#{WH_090729_43}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Wuhun_Growth">
+                        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-120.000000},{0.000000,20.000000}}" />
+                        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                        <Property Name="Text" Value="" />
+                        <Property Name="TextColor" Value="#G" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                    </Window>
+                    <Window Type="TLBB_ButtonNULL" Name="Wuhun_Tujian">
+                        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,33.000000}}" />
+                        <Property Name="HoverImage" Value="set:CommonFrame6 image:TuJian_Hover" />
+                        <Property Name="NormalImage" Value="set:CommonFrame6 image:TuJian_Normal" />
+                        <Property Name="PushedImage" Value="set:CommonFrame6 image:TuJian_Pushed" />
+                        <Property Name="Tooltip" Value="#{WH_210223_16}" />
+                        <Event Name="Clicked" Function="Wuhun_OpenWG()" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Wuhun_BK4_Tupu1">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.50000,-35.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,32.000000}}" />
+                        <Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+                        <Property Name="Empty" Value="True" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Window Type="TLBB_StaticImageNULL" Name="Wuhun_BK4_Tupu1_Mask">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                            <Property Name="MouseLButtonHollow" Value="true" />
+                            <Property Name="MouseMoveHollow" Value="true" />
+                            <Property Name="MouseRButtonHollow" Value="true" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Wuhun_BK4_Tupu2">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.50000,15.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,32.000000}}" />
+                        <Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+                        <Property Name="Empty" Value="True" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Window Type="TLBB_StaticImageNULL" Name="Wuhun_BK4_Tupu2_Mask">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                            <Property Name="MouseLButtonHollow" Value="true" />
+                            <Property Name="MouseMoveHollow" Value="true" />
+                            <Property Name="MouseRButtonHollow" Value="true" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_ButtonTurnLeft" Name="Wuhun_Model_TurnLeft">
+                        <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{1.000000,-35.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Event Name="MouseButtonDown" Function="Wuhun_Model_TurnLeft(1);" />
+                        <Event Name="MouseButtonUp" Function="Wuhun_Model_TurnLeft(0);" />
+                        <Event Name="CaptureLost" Function="Wuhun_Model_TurnLeft(0);" />
+                    </Window>
+                    <Window Type="TLBB_ButtonTurnRight" Name="Wuhun_Model_TurnRight">
+                        <Property Name="UnifiedPosition" Value="{{0.600000,-25.000000},{1.000000,-35.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Event Name="MouseButtonDown" Function="Wuhun_Model_TurnRight(1);" />
+                        <Event Name="MouseButtonUp" Function="Wuhun_Model_TurnRight(0);" />
+                        <Event Name="CaptureLost" Function="Wuhun_Model_TurnRight(0);" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCheck" Name="Wuhun_Show">
+                        <Property Name="UnifiedSize" Value="{{0.000000,15.000000},{0.000000,15.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,64.000000}}" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Event Name="Clicked" Function="Wuhun_OnShowClick()" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Wuhun_Show_Text">
+                        <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,15.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,28.000000},{0.000000,63.000000}}" />
+                        <Property Name="Tooltip" Value="#{WHYC_180102_02}" />
+                        <Property Name="Text" Value="#{WHYC_180102_01}" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace1" Name="Wuhun_Bk1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,390.000000},{0.000000,180.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,160.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_ActionButton" Name="Wuhun_Equip">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,15.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}" />
+                        <Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+                        <Property Name="DragAcceptName" Value="Z18" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Property Name="Empty" Value="True" />
+                        <Property Name="Tooltip" Value="#{WH_xml_XX(95)}" />
+                        <Event Name="Clicked" Function="Wuhun_Equip_Clicked( 1 );" />
+                        <Event Name="MouseRClick" Function="Wuhun_Equip_Clicked( 0 );" />
+                        <Window Type="TLBB_StaticImageNULL" Name="Wuhun_Equip_Mask">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                            <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                            <Property Name="MouseLButtonHollow" Value="true" />
+                            <Property Name="MouseMoveHollow" Value="true" />
+                            <Property Name="MouseRButtonHollow" Value="true" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Wuhun_Name">
+                        <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,40.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,80.000000}}" />
+                        <Property Name="Text" Value="" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Property Name="HorzFormatting" Value="WordWrapCentred" />
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace2" Name="Wuhun_BK2">
+                        <Window Type="TLBB_ActionButton" Name="Wuhun_Skill1">
+                            <Property Name="DraggingEnabled" Value="False" />
+                            <Property Name="UseDefaultTooltip" Value="True" />
+                            <Property Name="Empty" Value="False" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.200000,-20.000000},{0.500000,-20.000000}}" />
+                        </Window>
+                        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,58.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-62.000000}}" />
+                        <Window Type="TLBB_ActionButton" Name="Wuhun_Skill2">
+                            <Property Name="UnifiedPosition" Value="{{0.400000,-20.000000},{0.500000,-20.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+                            <Property Name="DraggingEnabled" Value="False" />
+                            <Property Name="UseDefaultTooltip" Value="True" />
+                            <Property Name="Empty" Value="False" />
+                            <Property Name="Tooltip" Value="" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Wuhun_Skill3">
+                            <Property Name="UnifiedPosition" Value="{{0.600000,-20.000000},{0.500000,-20.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Property Name="Tooltip" Value="" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Wuhun_Skill4">
+                            <Property Name="UnifiedPosition" Value="{{0.800000,-20.000000},{0.500000,-20.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Property Name="Tooltip" Value="" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_ExtraLevel">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,15.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Text" Value="#{WH_xml_XX(94)}" />
+                        <Property Name="Tooltip" Value="#{WH_090729_44}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                    </Window>
+                    <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_ExtraLevel_Text">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-220.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,215.000000},{0.000000,15.000000}}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Text" Value="999" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                    </Window>
+                    <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Level">
+                        <Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,35.000000}}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_228}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                    </Window>
+                    <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Level_Text">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,215.000000},{0.000000,35.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-220.000000},{0.000000,20.000000}}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Text" Value="999" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                    </Window>
+                    <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Exp">
+                        <Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,55.000000}}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Text" Value="#{XYLP_20071222_04}" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                        <Property Name="RiseOnClick" Value="False" />
+                    </Window>
+                    <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Exp_Text">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,215.000000},{0.000000,55.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-220.000000},{0.000000,20.000000}}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Text" Value="999" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="Wuhun_Life">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-95.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,75.000000}}" />
+                        <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Life_Text1">
+                            <Property Name="UnifiedPosition" Value="{{0.0000000,0.000000},{0.000000,0.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}" />
+                            <Property Name="Text" Value="#{WH_xml_XX(107)}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Life_Text2">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-125.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,125.000000},{0.000000,0.000000}}" />
+                            <Property Name="Text" Value="#{INTERFACE_XML_432}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Type">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,95.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Text" Value="#cfff263Loại hình:" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                    </Window>
+                    <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Type_Text">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-220.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,215.000000},{0.000000,95.000000}}" />
+                        <Property Name="HorzFormatting" Value="LeftAligned" />
+                        <Property Name="VertFormatting" Value="VertCentred" />
+                        <Property Name="Text" Value="" />
+                        <Property Name="TextColor" Value="FFFFF263" />
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="Wuhun_PageBK">
+                    <Property Name="UnifiedSize" Value="{{0.000000,395.000000},{0.000000,24.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-395.000000},{0.000000,6.000000}}" />
+                    <Window Type="TLBB_ButtonFenYe2" Name="Wuhun_Page1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,24.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}" />
+                        <Property Name="Text" Value="#{WH_210223_201}" />
+                        <Event Name="Clicked" Function="Wuhun_SwitchRightPage(0)" />
+                        <Event Name="MouseButtonUp" Function="Wuhun_UpdateSwitch()" />
+                    </Window>
+                    <Window Type="TLBB_ButtonFenYe2" Name="Wuhun_Page2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,24.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,0.000000}}" />
+                        <Property Name="Text" Value="#{WH_210223_202}" />
+                        <Event Name="Clicked" Function="Wuhun_SwitchRightPage(1)" />
+                        <Event Name="MouseButtonUp" Function="Wuhun_UpdateSwitch()" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="Wuhun_NgoaiTrang">
+                        <Property Name="UnifiedSize" Value="{{0.000000,96.000000},{0.000000,22.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-100.000000},{0.000000,1.000000}}" />
+                        <Property Name="Text" Value="Ngoại trang" />
+                        <Property Name="Tooltip" Value="#YNgoại trang Võ Hồn: Lôi Phong Tháp, Thương Minh Dẫn, Tiểu Thanh Linh (riêng, không phải Huyễn Hồn)." />
+                        <Event Name="Clicked" Function="Wuhun_OpenNgoaiTrang();" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace1" Name="Wuhun_Page1Client">
+                    <Property Name="UnifiedSize" Value="{{0.000000,395.000000},{1.000000,-30.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-395.000000},{0.000000,30.000000}}" />
+                    <Window Type="DefaultWindow" Name="Wuhun_Bk3">
+                        <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{0.000000,110.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,0.000000}}" />
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_OriginalStr_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,5.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{WH_xml_XX(63)}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_OriginalNimbus_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,25.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{WH_xml_XX(61)}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_OriginalPhysicalStrength_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,45.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{WH_xml_XX(65)}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_OriginalStability_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,65.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{WH_xml_XX(67)}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_OriginalFootwork_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,85.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{WH_xml_XX(69)}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_OriginalStr">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.000000,5.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="HorzCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{INTERFACE_XML_628}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_OriginalNimbus">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.000000,25.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="HorzCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{INTERFACE_XML_628}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_OriginalPhysicalStrength">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.000000,45.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="HorzCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{INTERFACE_XML_628}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_OriginalStability">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.000000,65.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="HorzCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{INTERFACE_XML_628}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_OriginalDexterity">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.000000,85.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="HorzCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{INTERFACE_XML_628}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_Str_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,5.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{WH_xml_XX(64)}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_Nimbus_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,25.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{WH_xml_XX(62)}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_PhysicalStrength_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,45.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{WH_xml_XX(66)}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_Stability_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,65.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{WH_xml_XX(68)}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_Footwork_Text">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,118.000000},{0.000000,85.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="#{WH_xml_XX(70)}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleMulitiTextFrame" Name="Wuhun_Str">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-265.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,260.000000},{0.000000,5.000000}}" />
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="0" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleMulitiTextFrame" Name="Wuhun_Nimbus">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,260.000000},{0.000000,25.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-265.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="0" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleMulitiTextFrame" Name="Wuhun_PhysicalStrength">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,260.000000},{0.000000,45.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-265.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="0" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleMulitiTextFrame" Name="Wuhun_Stability">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,260.000000},{0.000000,65.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-265.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="0" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleMulitiTextFrame" Name="Wuhun_Dexterity">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,260.000000},{0.000000,85.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-265.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="Text" Value="0" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="Wuhun_PropertyBK">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,110.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{1.000000,-110.000000}}" />
+                        <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_Property1">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{0.000000,20.000000}}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_Property2">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{0.000000,20.000000}}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_Property3">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,40.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{0.000000,20.000000}}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_Property4">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,60.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{0.000000,20.000000}}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_Property5">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,80.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_Property6">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,100.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{0.000000,20.000000}}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_Property7">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,120.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_Property8">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,140.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_Property9">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,160.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{0.000000,20.000000}}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_Property10">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,180.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.000000,375.000000},{0.000000,20.000000}}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Property1_Text_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.7500000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Property1_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.000000,0.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Property2_Text_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.750000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Property2_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Property3_Text_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,40.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.750000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Property3_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.000000,40.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Property4_Text_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,60.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.750000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Property4_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.000000,60.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Property5_Text_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,80.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.750000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Property5_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.000000,80.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Property6_Text_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,100.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.750000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Property6_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.000000,100.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Property7_Text_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,120.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.750000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Property7_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.000000,120.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Property8_Text_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,140.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.750000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Property8_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.000000,140.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Property9_Text_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,160.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.750000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Property9_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.000000,160.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_Property10_Text_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,180.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.750000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                        </Window>
+                        <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_Property10_UnVisible">
+                            <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.000000,180.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{0.000000,20.000000}}" />
+                            <Property Name="Visible" Value="False" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="RiseOnClick" Value="False" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace1" Name="Wuhun_Page2Client">
+                    <Property Name="Visible" Value="False" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,395.000000},{1.000000,-30.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-395.000000},{0.000000,30.000000}}" />
+                    <Window Type="DefaultWindow" Name="Wuhun_BK4">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                        <Property Name="RiseOnClick" Value="False" />
+                        <Window Type="DefaultWindow" Name="Wuhun_TupuItemBk">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,105.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                            <Window Type="TLBB_ActionButton" Name="Wuhun_TupuItem_1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+                                <Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+                                <Property Name="DraggingEnabled" Value="False" />
+                                <Property Name="Empty" Value="True" />
+                                <Property Name="Tooltip" Value="#{}" />
+                                <Event Name="MouseLButtonDown" Function="Wuhun_TupuItemClicked(1)" />
+                                <Window Type="TLBB_StaticImageNULL" Name="Wuhun_TupuItem_1Mask">
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}" />
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}" />
+                                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                    <Property Name="MouseMoveHollow" Value="true" />
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_ActionButton" Name="Wuhun_TupuItem_2">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,55.000000},{0.000000,10.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+                                <Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+                                <Property Name="DraggingEnabled" Value="False" />
+                                <Property Name="Empty" Value="True" />
+                                <Property Name="Tooltip" Value="#{}" />
+                                <Event Name="MouseLButtonDown" Function="Wuhun_TupuItemClicked(2)" />
+                                <Window Type="TLBB_StaticImageNULL" Name="Wuhun_TupuItem_2Mask">
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}" />
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}" />
+                                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                    <Property Name="MouseMoveHollow" Value="true" />
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_ActionButton" Name="Wuhun_TupuItem_3">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,100.000000},{0.000000,10.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+                                <Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+                                <Property Name="DraggingEnabled" Value="False" />
+                                <Property Name="Empty" Value="True" />
+                                <Property Name="Tooltip" Value="#{}" />
+                                <Event Name="MouseLButtonDown" Function="Wuhun_TupuItemClicked(3)" />
+                                <Window Type="TLBB_StaticImageNULL" Name="Wuhun_TupuItem_3Mask">
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}" />
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}" />
+                                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                    <Property Name="MouseMoveHollow" Value="true" />
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_ActionButton" Name="Wuhun_TupuItem_4">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,55.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+                                <Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+                                <Property Name="DraggingEnabled" Value="False" />
+                                <Property Name="Empty" Value="True" />
+                                <Property Name="Tooltip" Value="#{}" />
+                                <Event Name="MouseLButtonDown" Function="Wuhun_TupuItemClicked(4)" />
+                                <Window Type="TLBB_StaticImageNULL" Name="Wuhun_TupuItem_4Mask">
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}" />
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}" />
+                                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                    <Property Name="MouseMoveHollow" Value="true" />
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_ActionButton" Name="Wuhun_TupuItem_5">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,55.000000},{0.000000,55.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+                                <Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+                                <Property Name="DraggingEnabled" Value="False" />
+                                <Property Name="Empty" Value="True" />
+                                <Property Name="Tooltip" Value="#{}" />
+                                <Event Name="MouseLButtonDown" Function="Wuhun_TupuItemClicked(5)" />
+                                <Window Type="TLBB_StaticImageNULL" Name="Wuhun_TupuItem_5Mask">
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}" />
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}" />
+                                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                    <Property Name="MouseMoveHollow" Value="true" />
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_ActionButton" Name="Wuhun_TupuItem_6">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,100.000000},{0.000000,55.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,40.000000}}" />
+                                <Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+                                <Property Name="DraggingEnabled" Value="False" />
+                                <Property Name="Empty" Value="True" />
+                                <Property Name="Tooltip" Value="#{}" />
+                                <Event Name="MouseLButtonDown" Function="Wuhun_TupuItemClicked(6)" />
+                                <Window Type="TLBB_StaticImageNULL" Name="Wuhun_TupuItem_6Mask">
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}" />
+                                    <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}" />
+                                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                    <Property Name="MouseMoveHollow" Value="true" />
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_ButtonCommon" Name="Wuhun_BK4_OK1">
+                                <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}" />
+                                <Property Name="UnifiedPosition" Value="{{1.000000,-160.000000},{0.500000,-25.000000}}" />
+                                <Property Name="Text" Value="" />
+                                <Property Name="Tooltip" Value="#{}" />
+                                <Event Name="Clicked" Function="Wuhun_ChangeWG(0)" />
+                            </Window>
+                            <Window Type="TLBB_ButtonCommon" Name="Wuhun_BK4_OK2">
+                                <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,20.000000}}" />
+                                <Property Name="UnifiedPosition" Value="{{1.000000,-160.000000},{0.500000,5.000000}}" />
+                                <Property Name="Text" Value="" />
+                                <Property Name="Tooltip" Value="#{}" />
+                                <Event Name="Clicked" Function="Wuhun_ChangeWG(1)" />
+                            </Window>
+                        </Window>
+                        <Window Type="DefaultWindow" Name="Wuhun_BK4_Info2">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,110.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,180.000000}}" />
+                            <Window Type="TLBB_SimpleText" Name="Wuhun_BK4_Info2_Title">
+                                <Property Name="UnifiedPosition" Value="{{0.00000,5.000000},{0.000000,0.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Text" Value="#{WH_210223_20}" />
+                                <Property Name="TextColor" Value="FFFFF263" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_BK4_Info2_Text1">
+                                <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,20.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_BK4_Info2_Info1">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,20.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.70000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_BK4_Info2_Number1">
+                                <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,20.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.300000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_BK4_Info2_Text2">
+                                <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,40.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_BK4_Info2_Info2">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,40.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.700000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_BK4_Info2_Number2">
+                                <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,40.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.300000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_BK4_Info2_Text3">
+                                <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,60.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_BK4_Info2_Info3">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,60.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.700000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_BK4_Info2_Number3">
+                                <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,60.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.300000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_BK4_Info2_Text4">
+                                <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,80.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_BK4_Info2_Info4">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,80.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.700000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_BK4_Info2_Number4">
+                                <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,80.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.300000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_BK4_Info2_Text5">
+                                <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,100.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_BK4_Info2_Info5">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,100.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.700000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_BK4_Info2_Number5">
+                                <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,100.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.300000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_BK4_Info2_Text6">
+                                <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,120.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_BK4_Info2_Info6">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,120.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.700000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_BK4_Info2_Number6">
+                                <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,120.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.300000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_BK4_Info2_Text7">
+                                <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,140.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_BK4_Info2_Info7">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,140.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.700000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_BK4_Info2_Number7">
+                                <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,140.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.300000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextInfo" Name="Wuhun_BK4_Info2_Text8">
+                                <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,160.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="RiseOnClick" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameLeft" Name="Wuhun_BK4_Info2_Info8">
+                                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,160.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.700000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                            <Window Type="TLBB_SimpleTextFrameRight" Name="Wuhun_BK4_Info2_Number8">
+                                <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,160.000000}}" />
+                                <Property Name="UnifiedSize" Value="{{0.300000,-2.000000},{0.000000,20.000000}}" />
+                                <Property Name="HorzFormatting" Value="LeftAligned" />
+                                <Property Name="VertFormatting" Value="VertCentred" />
+                                <Property Name="Visible" Value="False" />
+                            </Window>
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="Wuhun_BK4_Info3">
+                            <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{1.000000,-20.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Wuhun_Checkbox_Frame">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-18.000000}}" />
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_SelfEquip">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_877}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Wuhun_SelfEquip_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_SelfData">
+                <Property Name="UnifiedPosition" Value="{{0.000000,36.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_882}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Wuhun_SelfData_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_Pet">
+                <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,31.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_854}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Event Name="MouseButtonUp" Function="Wuhun_Pet_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_Infant">
+                <Property Name="UnifiedPosition" Value="{{0.000000,107.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,31.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="Text" Value="#{ZNJCS_130825_7}" />
+                <Event Name="MouseButtonUp" Function="Wuhun_Infant_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_Infant_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,107.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,31.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_01}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_Wuhun">
+                <Property Name="UnifiedPosition" Value="{{0.000000,144.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="Text" Value="#{WH_xml_XX(95)}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_Wuhun_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,144.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_02}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_Xiulian">
+                <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{XL_XML_35}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Wuhun_Xiulian_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_Xiulian_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_03}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_Miji">
+                <Property Name="UnifiedPosition" Value="{{0.000000,241.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{WLMJ_130121_54}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Wuhun_Miji_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_Miji_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,241.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_04}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_ZhenYuan">
+                <Property Name="UnifiedPosition" Value="{{0.000000,284.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,86.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{ZYXT_120528_154}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Wuhun_ZhenYuan_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_ZhenYuan_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,284.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_05}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_JingMai">
+                <Property Name="UnifiedPosition" Value="{{0.000000,371.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{MPJJ_XT_XML_01}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Wuhun_JingMai_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_JingMai_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,371.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_06}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_ShenDing">
+                <Property Name="UnifiedPosition" Value="{{0.000000,412.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{XLDL_140606_04}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Wuhun_ShenDing_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_ShenDing_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,412.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_07}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_JueWei">
+                <Property Name="UnifiedPosition" Value="{{0.000000,473.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{JXJW_140822_22}" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Event Name="MouseButtonUp" Function="Wuhun_JueWei_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_JueWei_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,473.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{RWYQ_150707_08}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_BaoJian">
+                <Property Name="UnifiedPosition" Value="{{0.000000,529.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{ZZZB_150811_113}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="Wuhun_OpenBaoJian();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_BaoJian_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,529.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{ZZZB_150811_114}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_WuYi">
+                <Property Name="UnifiedPosition" Value="{{0.000000,580.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}" />
+                <Property Name="Text" Value="#{WYXT_20170807_86}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="Wuhun_OpenWuYi();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_WuYi_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,580.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{WYXT_20170907_302}" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Wuhun_WuYi_Buttontips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,606.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="Image" Value="set:CommonFrame14 image:Tips" />
+                <Property Name="AlwaysOnTop" Value="True" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_ShenQi">
+                <Property Name="UnifiedPosition" Value="{{0.000000,616.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{JXSQ_170829_216}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="Wuhun_OpenShenQi();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_ShenQi_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,616.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{JXSQ_170829_217}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_Ride">
+                <Property Name="UnifiedPosition" Value="{{0.000000,689.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{INTERFACE_XML_497}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="Visible" Value="False" />
+                <Event Name="MouseButtonUp" Function="Wuhun_Ride_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_Armor">
+                <Property Name="UnifiedPosition" Value="{{0.000000,672.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{NJBZ_220816_11}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="Wuhun_Armor_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Wuhun_Armor_tips">
+                <Property Name="UnifiedPosition" Value="{{0.000000,672.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,18.000000}}" />
+                <Property Name="Tooltip" Value="#{NJBZ_220816_12}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="Wuhun_OtherInfo">
+                <Property Name="UnifiedPosition" Value="{{0.000000,733.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{INTERFACE_XML_496}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="Wuhun_OtherInfo_Page_Switch();" />
+                <Window Type="TLBB_StaticImageNULL" Name="Wuhun_OtherInfo_ButtonTips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,10.000000},{0.000000,10.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-10.000000},{0.000000,0.000000}}" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:CommonFrame14 image:Tips" />
+                    <Property Name="AlwaysOnTop" Value="True" />
+                    <Property Name="Visible" Value="False" />
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

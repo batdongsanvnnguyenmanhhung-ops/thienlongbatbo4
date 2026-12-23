@@ -1,0 +1,331 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame5" Name="SafeCenter_SafeTime_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,560.000000},{0.000000,510.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-360.000000},{0.500000,-300.000000}}"/>
+    <Property Name="AttachEnabled" Value="True"/>
+    <Window Type="TLBB_ButtonClose" Name="SafeCenter_SafeTime_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="this:Hide();" />
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="SafeCenter_SafeTime_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*SafeCenter_SafeTime&quot;);' />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="SafeCenter_SafeTime_TITLE">
+      <Property Name="UnifiedSize" Value="{{1.000000,-100.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,-2.000000}}"/>
+      <Property Name="TextColor" Value="FFFFFF00"/>
+      <Property Name="Text" Value="#{AQZX_130812_03}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="SafeCenter_SafeTime_Frame"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="SafeCenter_SafeTime_Background_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-7.000000},{1.000000,-20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,31.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="DefaultWindow" Name="SafeCenter_SafeTime_BackgroundUp_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,535.000000},{0.000000,75.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,4.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_SafeTime_MainButton_SafeScore">
+          <Property Name="Visible" Value="False" />
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_01 image:SafeCenter_BtnSafeSocre_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_01 image:SafeCenter_BtnSafeSocre_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_01 image:SafeCenter_BtnSafeSocre_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_04 image:SafeCenter_BtnSafeSocre_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_SafeTime_OpenSafeScore();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_SafeTime_MainButton_SafePattern">
+          <Property Name="Visible" Value="False"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.132000,-5.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafePattern_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafePattern_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafePattern_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_04 image:SafeCenter_BtnSafePattern_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_SafeTime_OpenSafePattern();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_SafeTime_MainButton_MobilePhone">
+          <Property Name="Visible" Value="False" />
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.264000,-5.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_03 image:SafeCenter_BtnMobilePhone_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_03 image:SafeCenter_BtnMobilePhone_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_03 image:SafeCenter_BtnMobilePhone_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_04 image:SafeCenter_BtnMobilePhone_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_SafeTime_OpenMobilePhone();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_SafeTime_MainButton_SafeTime">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeTime_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeTime_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeTime_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnSafeTime_Disable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_SafeTime_MainButton_AccountProtection">
+          <Property Name="Visible" Value="False" />
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.528000,-11.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_04 image:SafeCenter_BtnAccountProtection_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_04 image:SafeCenter_BtnAccountProtection_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_04 image:SafeCenter_BtnAccountProtection_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnAccountProtection_Disable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="SafeCenter_SafeTime_OpenAccountProtection();"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_SafeTime_MainButton_SecondPassword">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_03 image:SafeCenter_BtnSecondPassword_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_03 image:SafeCenter_BtnSecondPassword_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_03 image:SafeCenter_BtnSecondPassword_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnSecondPassword_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_SafeTime_OpenSecondPassword();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_SafeTime_MainButton_SafeCheck">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,320.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeCheck_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeCheck_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeCheck_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnSafeCheck_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_SafeTime_OpenSafeCheck();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_SafeTime_MainButton_LockUnlock">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,220.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_03 image:SafeCenter_BtnLockUnlock_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_03 image:SafeCenter_BtnLockUnlock_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_03 image:SafeCenter_BtnLockUnlock_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnLockUnlock_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_SafeTime_OpenLockUnlock();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="SafeCenter_SafeTime_BackgroundRight_Frame">
+        <Property Name="Visible" Value="False" />
+        <Property Name="UnifiedSize" Value="{{0.000000,163.000000},{0.000000,391.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,547.000000},{0.000000,79.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_SafeTime_Image_lace1">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_SafeTime_Image_lace2_Image1">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_160}"/>
+            <Event Name="Clicked" Function="SafeCenter_SafeTime_GW_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_SafeTime_Image_lace2">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,69.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_SafeTime_Image_lace2_Image2">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_161}"/>
+            <Event Name="Clicked" Function="SafeCenter_SafeTime_ZHPT_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_SafeTime_Image_lace3">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,134.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_SafeTime_Image_lace2_Image3">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_162}"/>
+            <Event Name="Clicked" Function="SafeCenter_SafeTime_KFZX_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_SafeTime_Image_2weima">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,156.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,199.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_SafeTime_2weima">
+            <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{1.000000,-3.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="Image" Value="set:SafeCenter_07 image:SafeCenter_erweima"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SafeCenter_SafeTime_2weimaText">
+          <Property Name="UnifiedSize" Value="{{0.000000,157.000000},{1.000000,-355.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,356.000000}}"/>
+          <Property Name="Text" Value="#{AQZX_130812_183}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="SafeCenter_SafeTime_WeGame_BackgroundRight_Frame">
+                <Property Name="Visible" Value="False" />
+        <Property Name="UnifiedSize" Value="{{0.000000,163.000000},{0.000000,391.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,547.000000},{0.000000,79.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_SafeTime_WeGame_Image_lace1">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_SafeTime_WeGame_Image_lace2_Image1">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_160}"/>
+            <Event Name="Clicked" Function="SafeCenter_SafeTime_GW_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_SafeTime_WeGame_Image_lace3">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,69.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_SafeTime_WeGame_Image_lace2_Image3">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_162}"/>
+            <Event Name="Clicked" Function="SafeCenter_SafeTime_KFZX_Clicked();"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="SafeCenter_SafeTime_BackgroundDown_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,547.000000},{0.000000,408.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,76.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <!--Frame4-->
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_SafeTime_BackgroundDown_Frame4">
+          <Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,387.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,7.000000}}"/>
+          <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_SafeTime_Frame4_Lace1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,227.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_SafeTime_Lace1_SimpleText">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value="#{AQZX_130812_40}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="SafeCenter_SafeTime_Frame4_Lace2">
+            <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,231.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_SafeTime_Frame4_Lace2_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,25.000000}}"/>
+              <Property Name="Text" Value="#{AQZX_130812_41}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="SafeCenter_SafeTime_Frame4_Lace3">
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,231.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_SafeTime_StopTime_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="SafeCenter_SafeTime_Frame4_Lace6">
+            <Property Name="Visible" Value="False"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,287.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_SafeTime_Frame4_Lace6_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,25.000000}}"/>
+              <Property Name="Text" Value="#{AQZX_130812_155}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="SafeCenter_SafeTime_Frame4_Lace4">
+            <Property Name="UnifiedSize" Value="{{0.000000,202.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,287.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_SafeTime_Frame4_Lace4_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,202.000000},{0.000000,25.000000}}"/>
+              <Property Name="Text" Value="#{AQZX_130812_42}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="SafeCenter_SafeTime_Frame4_Lace5">
+            <Property Name="UnifiedSize" Value="{{0.000000,202.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,345.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_SafeTime_Frame4_Lace5_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,202.000000},{0.000000,25.000000}}"/>
+              <Property Name="Text" Value="#{AQZX_130812_44}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="SafeCenter_SafeTime_Frame4_Time1">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,287.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_EditBoxNormal" Name="SafeCenter_SafeTime_SetMin">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,345.000000}}"/>
+            <Property Name="MaxTextLength" Value="2"/>
+            <Event Name="TextChanged" Function="SafeCenter_SafeTime_CheckIfOK();"/>
+            <Event Name="MouseLClick" Function="SafeCenter_SafeTime_ResetSelect(1);" />
+            <Property Name="ValidationString" Value="[0-9]*" />
+            <Property Name="DefaultEditBox" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ButtonGreen" Name="SafeCenter_SafeTime_OK">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,433.000000},{0.000000,345.000000}}"/>
+            <Event Name="Clicked" Function="SafeCenter_SafeTime_OK_Click();" />
+            <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SafeCenter_SafeTime_Frame4_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,340.000000},{0.000000,287.000000}}"/>
+            <Property Name="Text" Value="#{AQZX_130812_43}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SafeCenter_SafeTime_Frame4_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,43.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,340.000000},{0.000000,345.000000}}"/>
+            <Property Name="Text" Value="#{AQZX_130812_43}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <!--Frame4-->
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

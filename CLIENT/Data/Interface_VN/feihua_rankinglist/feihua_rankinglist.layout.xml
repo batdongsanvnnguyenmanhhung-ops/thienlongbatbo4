@@ -1,0 +1,505 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Feihua_RankingList_FrameNULL">
+    <Property Name="UnifiedSize" Value="{{0.000000,919.000000},{0.000000,558.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-460.500000},{0.500000,-279.500000}}"/>
+    <Event Name="Hidden" Function="Feihua_RankingList_Close();" />
+
+    <Window Type="TLBB_ButtonNULL" Name="Feihua_RankingList_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,40.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-60.000000},{0.000000,13.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="PushedImage" Value="set:Feihua_01 image:Close1_Pushed"/>
+      <Property Name="NormalImage" Value="set:Feihua_01 image:Close1_Normal"/>
+      <Property Name="HoverImage" Value="set:Feihua_01 image:Close1_Hover"/>
+      <Property Name="DisabledImage" Value="set:Feihua_01 image:Close1_Disabled"/>
+      <Event Name="Clicked" Function="Feihua_RankingList_Close();" />
+    </Window>
+
+    <Window Type="TLBB_DragTitle" Name="Feihua_RankingList_DragTitle">
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="UnifiedSize" Value="{{.000000,174.000000},{0.000000,514.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,20.000000}}"/>
+      <Property Name="Font" Value="YouYuan9.75" />
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="DragTarget" Value="Feihua_RankingList_FrameNULL" />
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_Frame">
+      <Property Name="UnifiedSize" Value="{{0.000000,919.000000},{.000000,558.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="AttachEnabled" Value="True"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="Image" Value="set:Feihua_01 image:Frame1"/>
+      <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_FrameBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,24.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+
+
+      <Window Type="DefaultWindow" Name="Feihua_RankingList_FrameList">
+        <Property Name="UnifiedSize" Value="{{0.000000,640.000000},{0.000000,96.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,230.000000},{0.000000,30.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_Text">
+          <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{0.000000,90.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{FHJY_211025_06}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+
+      <Window Type="TLBB_ButtonNULL" Name="Feihua_RankingList_Help">
+        <Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,19.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{1.000000,-461.000000}}"/>
+        <Property Name="PushedImage" Value="set:Feihua_01 image:Help_Pushed"/>
+        <Property Name="NormalImage" Value="set:Feihua_01 image:Help_Normal"/>
+        <Property Name="HoverImage" Value="set:Feihua_01 image:Help_Hover"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="Feihua_RankingList_Help();"/>
+      </Window>
+
+      <Window Type="DefaultWindow" Name="Feihua_RankingList_ListLace">
+        <Property Name="UnifiedSize" Value="{{0.000000,590.000000},{0.000000,310.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,257.000000},{0.000000,130.000000}}"/>
+
+        <Window Type="DefaultWindow" Name="Feihua_RankingList_ListTitle">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListTitle_Name">
+            <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{FHJY_211025_59}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListTitle_Gift">
+            <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.400000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{FHJY_211025_60}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListTitle_Place">
+            <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,30.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{FHJY_211025_61}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+
+        </Window>
+
+        <Window Type="DefaultWindow" Name="Feihua_RankingList_ListClient">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-28.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,32.000000}}"/>
+
+          <Window Type="DefaultWindow" Name="Feihua_RankingList_ListInfo1">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,35.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo1_Best">
+              <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,35.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Hua"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo1_NameBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,2.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_02"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo1_NullBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,2.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_01"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo1_Null">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_08}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo1_Name">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_09}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo1_Gift">
+              <Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo1_Place">
+              <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_11}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+
+          <Window Type="DefaultWindow" Name="Feihua_RankingList_ListInfo2">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,35.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,35.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo2_Best">
+              <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,35.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Hua"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo2_NameBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,2.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_02"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo2_NullBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,2.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_01"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo2_Null">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_08}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo2_Name">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_09}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo2_Gift">
+              <Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo2_Place">
+              <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_11}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+
+          <Window Type="DefaultWindow" Name="Feihua_RankingList_ListInfo3">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,35.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,70.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo3_Best">
+              <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,35.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Hua"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo3_NameBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,2.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_02"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo3_NullBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,2.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_01"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo3_Null">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_08}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo3_Name">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_09}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo3_Gift">
+              <Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo3_Place">
+              <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_11}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+
+
+          <Window Type="DefaultWindow" Name="Feihua_RankingList_ListInfo4">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,35.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,105.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo4_Best">
+              <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,35.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Hua"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo4_NameBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,2.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_02"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo4_NullBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,2.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_01"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo4_Null">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_08}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo4_Name">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_09}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo4_Gift">
+              <Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo4_Place">
+              <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_11}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+
+          <Window Type="DefaultWindow" Name="Feihua_RankingList_ListInfo5">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,35.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,140.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo5_Best">
+              <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,35.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Hua"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo5_NameBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,1.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_02"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo5_NullBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,1.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_01"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo5_Null">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_08}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo5_Name">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_09}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo5_Gift">
+              <Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo5_Place">
+              <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_11}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+
+          <Window Type="DefaultWindow" Name="Feihua_RankingList_ListInfo6">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,35.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,175.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo6_Best">
+              <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,35.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Hua"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo6_NameBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,1.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_02"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo6_NullBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,1.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_01"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo6_Null">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_08}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo6_Name">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_09}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo6_Gift">
+              <Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo6_Place">
+              <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_11}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+
+          <Window Type="DefaultWindow" Name="Feihua_RankingList_ListInfo7">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,35.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,210.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo7_Best">
+              <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,35.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Hua"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo7_NameBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,1.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_02"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo7_NullBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,1.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_01"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo7_Null">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_08}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo7_Name">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_09}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo7_Gift">
+              <Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo7_Place">
+              <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_11}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+
+          <Window Type="DefaultWindow" Name="Feihua_RankingList_ListInfo8">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,35.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,245.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo8_Best">
+              <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,35.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,11.000000},{0.000000,0.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Hua"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo8_NameBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,1.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_02"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="Feihua_RankingList_ListInfo8_NullBK">
+              <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,1.000000}}"/>
+              <Property Name="Image" Value="set:Feihua_01 image:Name_01"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo8_Null">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_08}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo8_Name">
+              <Property Name="UnifiedSize" Value="{{0.400000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_09}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo8_Gift">
+              <Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_10}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Feihua_RankingList_ListInfo8_Place">
+              <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,0.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{FHJY_211025_11}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+
+        </Window>
+      </Window>
+
+      <Window Type="DefaultWindow" Name="Feihua_RankingList_FramePlace">
+        <Property Name="UnifiedSize" Value="{{1.000000,-380.000000},{0.000000,75.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{1.000000,-110.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="DefaultWindow" Name="Feihua_RankingList_Place1">
+          <Property Name="UnifiedSize" Value="{{0.330000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="Feihua_RankingList_Hongmei">
+            <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,68.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-52.000000},{0.500000,-34.000000}}"/>
+            <Property Name="PushedImage" Value="set:Feihua_01 image:Hongmei_Pushed"/>
+            <Property Name="NormalImage" Value="set:Feihua_01 image:Hongmei_Normal"/>
+            <Property Name="HoverImage" Value="set:Feihua_01 image:Hongmei_Hover"/>
+            <Property Name="Tooltip" Value="#{FHJY_211025_17}"/>
+            <Event Name="Clicked" Function="Feihua_RankingList_Hongmei_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Feihua_RankingList_Place2">
+          <Property Name="UnifiedSize" Value="{{0.340000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.3300000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="Feihua_RankingList_Huangmei">
+            <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,68.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-52.000000},{0.500000,-34.000000}}"/>
+            <Property Name="PushedImage" Value="set:Feihua_01 image:Huangmei_Pushed"/>
+            <Property Name="NormalImage" Value="set:Feihua_01 image:Huangmei_Normal"/>
+            <Property Name="HoverImage" Value="set:Feihua_01 image:Huangmei_Hover"/>
+            <Property Name="Tooltip" Value="#{FHJY_211025_20}"/>
+            <Event Name="Clicked" Function="Feihua_RankingList_Huangmei_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Feihua_RankingList_Place3">
+          <Property Name="UnifiedSize" Value="{{0.330000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.670000,0.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="Feihua_RankingList_Baimei">
+            <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,68.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-52.000000},{0.500000,-34.000000}}"/>
+            <Property Name="PushedImage" Value="set:Feihua_01 image:Baimei_Pushed"/>
+            <Property Name="NormalImage" Value="set:Feihua_01 image:Baimei_Normal"/>
+            <Property Name="HoverImage" Value="set:Feihua_01 image:Baimei_Hover"/>
+            <Property Name="Tooltip" Value="#{FHJY_211025_55}"/>
+            <Event Name="Clicked" Function="Feihua_RankingList_Baimei_Clicked();"/>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

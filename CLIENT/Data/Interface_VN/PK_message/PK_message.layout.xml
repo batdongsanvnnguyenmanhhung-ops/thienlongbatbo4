@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame0" Name="PK_Frame">
+		<Property Name="UnifiedPosition" Value="{{0.400000,0.000000},{0.150000,0.000000}}"/>
+		<Property Name="AbsoluteSize" Value="w:327.000000 h:128.000000"/>
+        <Window Type="TLBB_DragTitle" Name="PK_message_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+			<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+            <Property Name="DragTarget" Value="PK_Frame" />
+            <Window Type="TLBB_SimpleText" Name="PK_message_Title">
+				<Property Name="Position" Value="x:0.000000 y:0.000000"/>
+				<Property Name="Size" Value="w:1.000000 h:1.000000"/>
+                <Property Name="Text" Value="#{INTERFACE_XML_44}" />
+                <Property Name="Font" Value="YouYuan9.75"/>
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="PK_Close">
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="this:Hide();" />
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="PK_Help">
+			<Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+			<Event Name="Clicked" Function="Helper:GotoHelper('*PK_Message');"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="PK_message_Frame_Client">
+            <Property Name="AbsolutePosition" Value="x:7.000000 y:32.000000" />
+			<Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-41.000000}}"/>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="PK_Info">
+				<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+				<Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,20.000000}}"/>
+                <Property Name="Text" Value="#{INTERFACE_XML_524}" />
+                <Property Name="TextColor" Value="FFFFF263" />
+				<Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="VertFormatting" Value="VertCentred" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PK_ID">
+				<Property Name="Position" Value="x:0.100000 y:0.330000"/>
+				<Property Name="UnifiedSize" Value="{{0.200000,-26.800007},{0.000000,20.000000}}"/>
+                <Property Name="Text" Value="ID:" />
+                <Property Name="TextColor" Value="FFFFF263" />
+				<Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="VertFormatting" Value="VertCentred" />
+            </Window>
+            <Window Type="TLBB_EditBoxNormal" Name="PK_Input_ID">
+				<Property Name="Position" Value="x:0.219745 y:0.333333"/>
+				<Property Name="UnifiedSize" Value="{{0.400000,27.399986},{0.000000,20.000000}}"/>
+                <Property Name="ValidationString" Value="[0-9a-fA-F]*" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon2" Name="PK_Input_ID_OK">
+				<Property Name="Position" Value="x:0.720000 y:0.330000"/>
+                <Property Name="UnifiedSize" Value="{{0.200000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+                <Event Name="Clicked" Function="PK_message_PK_Input_ID_OK_Clicked();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="PK_Name">
+				<Property Name="Position" Value="x:0.100000 y:0.650000"/>
+				<Property Name="UnifiedSize" Value="{{0.200000,-29.800007},{0.000000,20.000000}}"/>
+                <Property Name="Text" Value="#{INTERFACE_XML_463}" />
+                <Property Name="TextColor" Value="FFFFF263" />
+				<Property Name="HorzFormatting" Value="LeftAligned"/>
+                <Property Name="VertFormatting" Value="VertCentred" />
+            </Window>
+            <Window Type="TLBB_EditBoxNormal" Name="PK_Input_Name">
+				<Property Name="Position" Value="x:0.220382 y:0.650000"/>
+				<Property Name="UnifiedSize" Value="{{0.400000,27.000000},{0.000000,20.000000}}"/>
+                <Property Name="Text" Value="#{INTERFACE_XML_908}" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon2" Name="PK_Input_Name_OK">
+				<Property Name="Position" Value="x:0.720000 y:0.650000"/>
+                <Property Name="UnifiedSize" Value="{{0.200000,0.000000},{0.000000,20.000000}}"/>
+                <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+                <Event Name="Clicked" Function="PK_message_PK_Input_Name_OK_Clicked();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

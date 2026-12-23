@@ -1,0 +1,146 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="DiGong_Shop_BulkBuying_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,300.000000},{0.000000,188.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.420000,-0.079987},{0.150000,-0.200005}}"/>
+    <Property Name="AlwaysOnTop" Value="True"/>
+    <Window Type="TLBB_DragTitle" Name="DiGong_Shop_BulkBuying_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,2.000000}}"/>
+      <Property Name="DragTarget" Value="DiGong_Shop_BulkBuying_Frame" />
+      <Window Type="TLBB_SimpleText" Name="DiGong_Shop_BulkBuying_PageHeader">
+        <Property Name="Position" Value="x:0.000000 y:0.000000" />
+        <Property Name="Size" Value="w:1.000000 h:1.000000" />
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="Text" Value="#{JLQX_211206_169}" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="DiGong_Shop_BulkBuying_Help">
+      <Property Name="Visible" Value="False"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*DiGong_Shop_BulkBuying&quot;);' />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="DiGong_Shop_BulkBuying_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="DiGong_Shop_BulkBuying_Closed()" />
+    </Window>
+    <Window Type="DefaultWindow" Name="DiGong_Shop_BulkBuying_Function_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-18.000000},{1.000000,-31.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,26.000000}}"/>
+
+      <Window Type="TLBB_ActionButton" Name="DiGong_Shop_Icon">
+        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,5.000000}}"/>
+      </Window>
+
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="DiGong_Shop_BulkBuying_Money1_Bk">
+        <Property Name="UnifiedSize" Value="{{0.000000,210.000000},{0.000000,50.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,68.000000},{0.000000,5.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="DiGong_Shop_BulkBuying_Money1">
+          <Property Name="UnifiedSize" Value="{{1.000000,-7.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,24.000000}}"/>
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="MoneyNumber" Value="0" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="DiGong_Shop_BulkBuying_Need">
+          <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="#{JLQX_211206_161}"/>
+        </Window>
+
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="DiGong_Shop_BulkBuying_Text1">
+        <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,60.000000}}"/>
+        <Property Name="Text" Value="#{JLQX_211206_165}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_EditBoxNormal" Name="DiGong_Shop_BulkBuying_IME">
+        <Property Name="UnifiedSize" Value="{{0.000000,55.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,60.000000}}"/>
+        <Property Name="MaxTextLength" Value="2" />
+        <Property Name="ValidationString" Value="[0-9]*" />
+        <Event Name="TextChanged" Function="DiGong_Shop_BulkBuying_TextChanged();" />
+        <Property Name="Text" Value="99" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="DiGong_Shop_MBuy_Max">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-65.000000},{0.500000,-20.000000}}"/>
+        <Property Name="Text" Value="#{HYCT_20210629_17}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="DiGong_Shop_BulkBuying_CalMax()"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="DiGong_Shop_BulkBuying_Text3">
+        <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,88.000000}}"/>
+        <Property Name="Text" Value="#{JLQX_211206_161}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="DiGong_Shop_BulkBuying_Money2_Bk">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,85.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="DiGong_Shop_BulkBuying_Money2">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.0,-5.000000},{0.000000,20.000000}" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="MoneyMaxColour" Value="FFFF0000" />
+          <Property Name="MoneyNumber" Value="0" />
+        </Window>
+      </Window>
+
+      <Window Type="TLBB_SimpleText" Name="DiGong_Shop_BulkBuying_Text5">
+        <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,110.000000}}"/>说
+        <Property Name="Text" Value="#{JLQX_211206_163}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="DiGong_Shop_BulkBuying_Money4_Bk">
+        <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,110.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="DiGong_Shop_BulkBuying_Money4">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.0,-5.000000},{0.000000,20.000000}" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="MoneyNumber" Value="0" />
+          <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+          <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+          <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="DiGong_Shop_BulkBuying_Accept">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-99.000000},{1.000000,-20.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+        <Event Name="Clicked" Function="DiGong_Shop_BulkBuying_Accept_Clicked();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="DiGong_Shop_BulkBuying_Cancel">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{1.000000,-20.000000}" />
+        <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+        <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+        <Event Name="Clicked" Function="DiGong_Shop_BulkBuying_Closed()" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_Frame_Lace5" Name="DiGong_Shop_BulkBuying_Blank">
+      <Property Name="UnifiedSize" Value="{{1.000000,-112.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-24.000000}}"/>
+      <Property Name="RiseOnClick" Value="False" />
+    </Window>
+    <Window Type="TLBB_HLine" Name="DiGong_Shop_BulkBuying_Line1">
+      <Property Name="UnifiedPosition" Value="{{0.0,5.000000},{1.000000,-28.000000}" />
+      <Property Name="UnifiedSize" Value="{{1.0,-9.000000},{0.000000,4.000000}" />
+      <Property Name="RiseOnClick" Value="False" />
+    </Window>
+  </Window>
+</GUILayout>

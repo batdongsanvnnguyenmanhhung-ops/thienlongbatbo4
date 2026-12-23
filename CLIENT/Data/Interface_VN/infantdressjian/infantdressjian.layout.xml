@@ -1,0 +1,68 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="InfantDressJian_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,548.000000},{0.000000,300.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-240.000000},{0.500000,-180.000000}}"/>
+    <Event Name="Hidden" Function="InfantDressJian_OnHide();" />
+    <Window Type="TLBB_ButtonHelp" Name="InfantDressJian_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,29.000000},{0.000000,5.000000}}"/>
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*PetJian&quot;);' />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="InfantDressJian_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,1.000000}}"/>
+      <Property Name="Text" Value="#{ZNSZ_140718_164}" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="InfantDressJian_Frame" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="InfantDressJian_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,5.000000}}"/>
+      <Event Name="Clicked" Function="InfantDressJian_CloseOnclick();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="InfantDressJian_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-35.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,29.000000}}"/>
+      <Window Type="TLBB_FramePet" Name="InfantDressJian_FakeObject_Frame" >
+        <Property Name="UnifiedSize" Value="{{0.000000,340.000000},{1.000000,-1.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="InfantDressJian_FakeObjectHead" >
+          <Property Name="UnifiedSize" Value="{{0.000000,68.000000},{0.000000,26.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-34.000000},{0.000000,0.000000}}"/>
+          <Property Name="Image" Value="set:CommonItem image:PetFrame_Head" />
+        </Window>
+        <Window Type="TLBB_MeshWindow" Name="InfantDressJian_FakeObject">
+          <Property Name="UnifiedSize" Value="{{0.800000,0.000000},{0.850000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.100000,0.000000},{0.100000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="InfantDressJian_TurnLeft">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.200000,-25.000000},{1.000000,-35.000000}}"/>
+          <Event Name="MouseButtonUp" Function="InfantDressJian_OnModelTurnLeft(0);" />
+          <Event Name="MouseButtonDown" Function="InfantDressJian_OnModelTurnLeft(1);"/>
+          <Event Name="CaptureLost" Function="InfantDressJian_OnModelTurnLeft(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="InfantDressJian_TurnRight">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.800000,0.000000},{1.000000,-35.000000}}"/>
+          <Event Name="MouseButtonUp" Function="InfantDressJian_OnModelTurnRight(0);" />
+          <Event Name="MouseButtonDown" Function="InfantDressJian_OnModelTurnRight(1);"/>
+          <Event Name="CaptureLost" Function="InfantDressJian_OnModelTurnRight(0);" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="InfantDressJian_ListText">
+        <Property Name="UnifiedSize" Value="{{1.000000,-340.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,340.000000},{0.000000,5.000000}}"/>
+        <Property Name="Text" Value="#{ZNSZ_140718_164}"/>
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+      </Window>
+      <Window Type="TLBB_ListBoxCommon" Name="InfantDressJian_List" >
+        <Property Name="UnifiedSize" Value="{{1.000000,-340.000000},{1.000000,-25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,340.000000},{0.000000,25.000000}}"/>
+        <Event Name="ItemSelectionChanged" Function="InfantDressJian_List_Click();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

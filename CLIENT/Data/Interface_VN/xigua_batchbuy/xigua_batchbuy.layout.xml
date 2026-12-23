@@ -1,0 +1,146 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrameNULL" Name="XiGua_BatchBuy_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,319.000000},{0.000000,220.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-145.000000},{0.50000,-120.000000}}"/>
+		<Event Name="Hidden" Function="XiGua_BatchBuy_OnHidden()"/>
+		<Property Name="AlwaysOnTop" Value="True" />
+    <Window Type="TLBB_Frame_Lace68" Name="XiGua_BatchBuy_Frame2">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Window Type="TLBB_ButtonNULL" Name="XiGua_BatchBuy_Close">
+        <Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-30.000000},{0.000000,2.000000}}"/>
+        <Property Name="PushedImage" Value="set:Rune_Star01 image:Rune_ClosePush"/>
+        <Property Name="NormalImage" Value="set:Rune_Star01 image:Rune_CloseNomal"/>
+        <Property Name="HoverImage" Value="set:Rune_Star01 image:Rune_CloseHover"/>
+		<Event Name="Clicked" Function="XiGua_BatchBuy_OnClose()"/>
+      </Window>
+    </Window>
+		<Window Type="TLBB_DragTitle" Name="XiGua_BatchBuy_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,-4.000000}}"/>
+			<Property Name="DragTarget" Value="XiGua_BatchBuy_Frame"/>
+			<Property Name="Text" Value="#{MZXB_200609_86}"/>
+			<Property Name="HorzFormatting" Value="HorzCentred"/>
+			<Property Name="Font" Value="YouYuan9.75"/>
+		</Window>
+		<Window Type="TLBB_MainFrame19" Name="XiGua_BatchBuy_Function_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-22.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,22.000000}}"/>
+      <Window Type="TLBB_ActionButton" Name="XiGua_BatchBuy_Item">
+        <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,56.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="XiGua_BatchBuyBtnNumberBK">
+          <Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_SimpleText" Name="XiGua_BatchBuyBtnNumber">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}"/>
+            <Property Name="Text" Value="99"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="HorzFormatting" Value="LeftAligned"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="XiGua_BatchBuy_ItemInfo">
+        <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,56.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.000000,14.000000}}"/>
+        <Property Name="Image" Value="set:Rune_Star06 image:Rune_ImageBK"/>
+        <Window Type="TLBB_SimpleText" Name="XiGua_BatchBuy_ItemName">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="Text" Value="#{MZXB_200609_87}"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="XiGua_BatchBuy_ItemPrice">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,32.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          <Property Name="Text" Value="#{MZXB_200609_88}"/>
+        </Window>
+      </Window>
+			<Window Type="TLBB_SimpleText" Name="XiGua_BatchBuy_TextNum">
+				<Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,76.000000}}"/>
+        <Property Name="Text" Value="#{MZXB_200609_89}"/>
+			</Window>
+      <Window Type="TLBB_EditBoxInput2" Name="XiGua_BatchBuy_NumberInput">
+        <Property Name="ValidationString" Value="[0-9]*"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,81.000000},{0.000000,76.000000}}"/>
+        <Property Name="Text" Value="1"/>
+        <Property Name="MaxTextLength" Value="6"/>
+		<Event Name="TextChanged" Function="XiGua_BatchBuy_TextChanged()"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon22" Name="XiGua_BatchBuy_Number_Max">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,76.000000}}"/>
+        <Property Name="Text" Value="#{XZJC_200309_82}"/>
+        <Property Name="Font" Value="YouYuan13"/>
+        <Event Name="Clicked" Function="XiGua_BatchBuy_OnMax()"/>
+      </Window>
+		<Window Type="TLBB_SimpleTextFrame" Name="XiGua_BatchBuy_TextNeed">
+			<Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,24.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-90.000000}}"/>
+			<Property Name="Text" Value="#{MZXB_200609_91}"/>
+			<Window Type="TLBB_SimpleText" Name="XiGua_BatchBuy_TextNeedNum">
+				<Property Name="UnifiedSize" Value="{{1.000000,-110.000000},{1.000000,0.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.000000,0.000000}}"/>
+				<Property Name="HorzFormatting" Value="RightAligned"/>
+				<Property Name="Text" Value="#{MZXB_200609_92}"/>
+			</Window>
+		</Window>
+		<Window Type="TLBB_SimpleTextFrame" Name="XiGua_BatchBuy_TextHave">
+			<Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,24.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-66.000000}}"/>
+			<Property Name="Text" Value="#{MZXB_200609_93}"/>
+			<Window Type="TLBB_SimpleText" Name="XiGua_BatchBuy_TextHaveNum">
+				<Property Name="UnifiedSize" Value="{{1.000000,-110.000000},{1.000000,0.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.000000,0.000000}}"/>
+				<Property Name="HorzFormatting" Value="RightAligned"/>
+				<Property Name="Text" Value="#{MZXB_200609_94}"/>
+			</Window>
+		</Window>
+			<Window Type="TLBB_ButtonCommon22" Name="XiGua_BatchBuy_OK">
+				<Property Name="UnifiedSize" Value="{{0.000000,800.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,147.000000},{1.000000,-40.000000}}"/>
+				<Property Name="Text" Value="#{MZXB_200609_96}"/>
+				<Property Name="Font" Value="YouYuan13"/>
+				<Event Name="Clicked" Function="XiGua_BatchBuy_OnOK()"/>
+			</Window>
+			<Window Type="TLBB_ButtonCommon22" Name="XiGua_BatchBuy_Cancel">
+				<Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,236.000000},{1.000000,-40.000000}}"/>
+				<Property Name="Text" Value="#{MZXB_200609_97}"/>
+				<Property Name="Font" Value="YouYuan13"/>
+				<Event Name="Clicked" Function="XiGua_BatchBuy_OnClose()"/>
+			</Window>
+      <Window Type="TLBB_StaticImageNULL" Name="XiGua_BatchBuyBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,70.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-78.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Rune_Star07 image:HillR"/>
+      </Window>
+		</Window>
+	</Window>
+</GUILayout>

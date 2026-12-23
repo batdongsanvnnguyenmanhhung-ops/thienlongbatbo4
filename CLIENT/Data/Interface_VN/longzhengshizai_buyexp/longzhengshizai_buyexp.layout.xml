@@ -1,0 +1,105 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrame1" Name="LongZhengShiZai_BuyEXP_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,420.000000},{0.000000,295.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-135.000000},{0.500000,-100.000000}}"/>
+    	<Property Name="AlwaysOnTop" Value="True" />
+		<Window Type="TLBB_ButtonHelp" Name="LongZhengShiZai_BuyEXP_Help">
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+			<Event Name="Clicked" Function="Helper:GotoHelper('*LongZhengShiZai_BuyEXP');"/>
+		</Window>
+		<Window Type="TLBB_ButtonClose" Name="LongZhengShiZai_BuyEXP_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+			<Event Name="Clicked" Function="LongZhengShiZai_BuyEXP_Closed();"/>
+		</Window>
+		<Window Type="TLBB_DragTitle" Name="LongZhengShiZai_BuyEXP_DragTitle">
+			<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+			<Property Name="DragTarget" Value="LongZhengShiZai_BuyEXP_Frame"/>
+			<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_BuyEXP_PageHeader">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{YZTX_210310_34}"/>
+				<Property Name="HorzFormatting" Value="HorzCentred"/>
+				<Property Name="Font" Value="YouYuan9.75"/>
+        		<Property Name="TextColor" Value="FFFFF263"/>
+			</Window>
+		</Window>
+		<Window Type="DefaultWindow" Name="LongZhengShiZai_BuyEXP_Function_Frame">
+			<Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-37.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,29.000000}}"/>
+
+			<Window Type="TLBB_SimpleMulitiTextFrame" Name="LongZhengShiZai_BuyEXP_Buy_ItemInfo">
+				<Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{1.000000,-80.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,2.000000}}"/>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_BuyEXP_ItemInfo_Text">
+					<Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{1.000000,-10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,5.000000}}"/>
+					<Property Name="Text" Value="#{YZTX_210310_35}"/>
+					<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+				</Window>
+			</Window>
+
+			<Window Type="DefaultWindow" Name="LongZhengShiZai_BuyEXP_BuyNum">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-77.000000}}"/>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_BuyEXP_BuyNum_Text">
+					<Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,16.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,2.000000}}"/>
+					<Property Name="Text" Value="#{YZTX_210310_36}"/>
+				</Window>
+				<Window Type="TLBB_EditBoxNormal" Name="LongZhengShiZai_BuyEXP_InputNum">
+					<Property Name="ValidationString" Value="[0-9]*"/>
+					<Property Name="UnifiedSize" Value="{{1.000000,-279.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,151.000000},{0.000000,0.000000}}"/>
+					<Property Name="Text" Value="1"/>
+					<Property Name="MaxTextLength" Value="6"/>
+					<Event Name="TextChanged" Function="LongZhengShiZai_BuyEXP_TextChanged();"/>
+				</Window>
+				<Window Type="TLBB_ButtonCommon" Name="LongZhengShiZai_BuyEXP_MAX">
+					<Property Name="UnifiedSize" Value="{{0.000000,116.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{1.000000,-118.000000},{0.000000,0.000000}}"/>
+					<Property Name="Text" Value="#{YZTX_210310_37}"/>
+					<Event Name="Clicked" Function="LongZhengShiZai_BuyEXP_CalMax();"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_SimpleTextFrame" Name="LongZhengShiZai_BuyEXP_Price">
+				<Property Name="UnifiedSize" Value="{{1.000000,-7.000000},{0.000000,16.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-57.000000}}"/>
+				<Property Name="Text" Value="#{YZTX_210310_38}"/>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_BuyEXP_Price_Yuanbao">
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+					<Property Name="HorzFormatting" Value="RightAligned"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_SimpleTextFrame" Name="LongZhengShiZai_BuyEXP_Cash">
+				<Property Name="UnifiedSize" Value="{{1.000000,-7.000000},{0.000000,16.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-41.000000}}"/>
+				<Property Name="Text" Value="#{YZTX_210310_39}"/>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_BuyEXP_Cash_Yuanbao">
+					<Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,0.000000}}"/>
+					<Property Name="HorzFormatting" Value="RightAligned"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace5" Name="LongZhengShiZai_BuyEXP_Blank">
+				<Property Name="UnifiedSize" Value="{{1.000000,-85.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-21.000000}}"/>
+			</Window>
+			<Window Type="TLBB_ButtonCommon" Name="LongZhengShiZai_BuyEXP_Buy">
+				<Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-83.000000},{1.000000,-21.000000}}"/>
+				<Property Name="Text" Value="#{YZTX_210310_43}"/>
+				<Event Name="Clicked" Function="LongZhengShiZai_BuyEXP_Buy_Clicked();"/>
+			</Window>
+			<Window Type="TLBB_ButtonCommon" Name="LongZhengShiZai_BuyEXP_Cancel">
+				<Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{1.000000,-21.000000}}"/>
+				<Property Name="Text" Value="#{YZTX_210310_42}"/>
+				<Event Name="Clicked" Function="LongZhengShiZai_BuyEXP_CancelClicked();"/>
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

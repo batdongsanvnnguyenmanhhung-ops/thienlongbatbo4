@@ -1,0 +1,225 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Infat_HeroChoice_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,872.000000},{0.000000,537.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-417.000000},{0.500000,-319.000000}}"/>
+    <Window Type="TLBB_MainFrame2" Name="Infat_HeroChoice_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Window Type="TLBB_DragTitle" Name="Infat_HeroChoice_DragTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-148.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,74.000000},{0.000000,1.000000}}"/>
+        <Property Name="DragTarget" Value="Infat_HeroChoice_Frame" />
+            <Window Type="TLBB_SimpleText" Name="Infat_HeroChoice_Name">
+                <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                <Property Name="Size" Value="w:1.000000 h:1.000000" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="Font" Value="YouYuan9.75"/>
+                <Property Name="Text" Value="#{YXPY_20131118_15}" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="Infat_HeroChoice_Help">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,5.000000}}"/>
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="Infat_HeroChoice_Close">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-41.000000},{0.000000,5.000000}}"/>
+          <Event Name="Clicked" Function="Infant_HeroChoice_OnHiden();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="Infat_HeroChoice_Function_Frame">
+          <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{1.000000,-39.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="Infat_HeroChoice_MainText">
+            <Property Name="UnifiedSize" Value="{{0.000000,852.000000},{0.000000,142.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Property Name="Text" Value="#{YXPY_20131118_16}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_FramePlayerOther" Name="Infat_HeroChoice_Player1">
+            <Property Name="UnifiedSize" Value="{{0.240000,0.000000},{0.000000,223.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.250000,-192.000000},{0.000000,138.000000}}"/>
+            <Property Name="RiseOnClick" Value="false" />
+                <Window Type="TLBB_MeshWindow" Name="Infat_HeroChoiceFrame_FakeObject1">
+                    <Property Name="Position" Value="x:0.1 y:0.05" />
+                    <Property Name="Size" Value="w:0.8 h:0.9" />
+                    <Property Name="ShowControl" Value="Infat_HeroChoice_Frame" />
+                </Window>
+            <Window Type="TLBB_ButtonTurnLeft" Name="Infat_HeroChoiceFrame_FakeObject1_TurnLeft">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.100000,0.000000},{0.850000,0.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="MouseButtonDown" Function="Infant_HeroChoice_Hero1_TurnLeft(1);"/>
+              <Event Name="MouseButtonUp" Function="Infant_HeroChoice_Hero1_TurnLeft(0);" />
+              <Event Name="CaptureLost" Function="Infant_HeroChoice_Hero1_TurnLeft(0);" />
+            </Window>
+            <Window Type="TLBB_ButtonTurnRight" Name="Infat_HeroChoiceFrame_FakeObject1_TurnRight">
+              <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.900000,-25.000000},{0.850000,0.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="MouseButtonDown" Function="Infant_HeroChoice_Hero1_TurnRight(1);"/>
+              <Event Name="MouseButtonUp" Function="Infant_HeroChoice_Hero1_TurnRight(0);" />
+              <Event Name="CaptureLost" Function="Infant_HeroChoice_Hero1_TurnRight(0);" />
+            </Window>
+            </Window>
+            <Window Type="TLBB_FramePlayerOther" Name="Infat_HeroChoice_Player2">
+              <Property Name="UnifiedSize" Value="{{0.240000,0.000000},{0.000000,223.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.250000,15.000000},{0.000000,138.000000}}"/>
+              <Property Name="RiseOnClick" Value="false" />
+                <Window Type="TLBB_MeshWindow" Name="Infat_HeroChoiceFrame_FakeObject2">
+                    <Property Name="Position" Value="x:0.1 y:0.05" />
+                    <Property Name="Size" Value="w:0.8 h:0.9" />
+                    <Property Name="ShowControl" Value="Infat_HeroChoice_Frame" />
+                </Window>
+              <Window Type="TLBB_ButtonTurnLeft" Name="Infat_HeroChoiceFrame_FakeObject2_TurnLeft">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.100000,0.000000},{0.850000,0.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Event Name="MouseButtonDown" Function="Infant_HeroChoice_Hero2_TurnLeft(1);"/>
+                <Event Name="MouseButtonUp" Function="Infant_HeroChoice_Hero2_TurnLeft(0);" />
+                <Event Name="CaptureLost" Function="Infant_HeroChoice_Hero2_TurnLeft(0);" />
+              </Window>
+              <Window Type="TLBB_ButtonTurnRight" Name="Infat_HeroChoiceFrame_FakeObject2_TurnRight">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.900000,-25.000000},{0.850000,0.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Event Name="MouseButtonDown" Function="Infant_HeroChoice_Hero2_TurnRight(1);"/>
+                <Event Name="MouseButtonUp" Function="Infant_HeroChoice_Hero2_TurnRight(0);" />
+                <Event Name="CaptureLost" Function="Infant_HeroChoice_Hero2_TurnRight(0);" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_FramePlayerOther" Name="Infat_HeroChoice_Player3">
+              <Property Name="UnifiedSize" Value="{{0.240000,0.000000},{0.000000,223.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.750000,-205.000000},{0.000000,138.000000}}"/>
+              <Property Name="RiseOnClick" Value="false" />
+              <Window Type="TLBB_MeshWindow" Name="Infat_HeroChoiceFrame_FakeObject3">
+                <Property Name="Position" Value="x:0.1 y:0.05" />
+                <Property Name="Size" Value="w:0.8 h:0.9" />
+                <Property Name="ShowControl" Value="Infat_HeroChoice_Frame" />
+              </Window>
+              <Window Type="TLBB_ButtonTurnLeft" Name="Infat_HeroChoiceFrame_FakeObject3_TurnLeft">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.100000,0.000000},{0.850000,0.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Event Name="MouseButtonDown" Function="Infant_HeroChoice_Hero3_TurnLeft(1);"/>
+                <Event Name="MouseButtonUp" Function="Infant_HeroChoice_Hero3_TurnLeft(0);" />
+                <Event Name="CaptureLost" Function="Infant_HeroChoice_Hero3_TurnLeft(0);" />
+              </Window>
+              <Window Type="TLBB_ButtonTurnRight" Name="Infat_HeroChoiceFrame_FakeObject3_TurnRight">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.900000,-25.000000},{0.850000,0.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Event Name="MouseButtonDown" Function="Infant_HeroChoice_Hero3_TurnRight(1);"/>
+                <Event Name="MouseButtonUp" Function="Infant_HeroChoice_Hero3_TurnRight(0);" />
+                <Event Name="CaptureLost" Function="Infant_HeroChoice_Hero3_TurnRight(0);" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_FramePlayerOther" Name="Infat_HeroChoice_Player4">
+              <Property Name="UnifiedSize" Value="{{0.240000,0.000000},{0.000000,223.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.750000,2.000000},{0.000000,138.000000}}"/>
+              <Property Name="RiseOnClick" Value="false" />
+              <Window Type="TLBB_MeshWindow" Name="Infat_HeroChoiceFrame_FakeObject4">
+                <Property Name="Position" Value="x:0.1 y:0.05" />
+                <Property Name="Size" Value="w:0.8 h:0.9" />
+                <Property Name="ShowControl" Value="Infat_HeroChoice_Frame" />
+              </Window>
+              <Window Type="TLBB_ButtonTurnLeft" Name="Infat_HeroChoiceFrame_FakeObject4_TurnLeft">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.100000,0.000000},{0.850000,0.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Event Name="MouseButtonDown" Function="Infant_HeroChoice_Hero4_TurnLeft(1);"/>
+                <Event Name="MouseButtonUp" Function="Infant_HeroChoice_Hero4_TurnLeft(0);" />
+                <Event Name="CaptureLost" Function="Infant_HeroChoice_Hero4_TurnLeft(0);" />                
+              </Window>
+              <Window Type="TLBB_ButtonTurnRight" Name="Infat_HeroChoiceFrame_FakeObject4_TurnRight">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.900000,-25.000000},{0.850000,0.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Event Name="MouseButtonDown" Function="Infant_HeroChoice_Hero4_TurnRight(1);"/>
+                <Event Name="MouseButtonUp" Function="Infant_HeroChoice_Hero4_TurnRight(0);" />
+                <Event Name="CaptureLost" Function="Infant_HeroChoice_Hero4_TurnRight(0);" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_Frame_Lace1" Name="Infat_HeroChoice_Hero_1">
+              <Property Name="UnifiedSize" Value="{{0.240000,0.239990},{0.000000,85.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.250000,-192.000000},{0.750000,-8.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="Infat_HeroChoice_Hero_1_InfoText">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,5.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                <Property Name="Text" Value="#{YXPY_20131118_111}"/>
+              </Window>
+
+            </Window>
+            <Window Type="TLBB_Frame_Lace1" Name="Infat_HeroChoice_Hero_2">
+              <Property Name="UnifiedSize" Value="{{0.240000,0.000000},{0.000000,85.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.250000,15.000000},{0.750000,-8.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="Infat_HeroChoice_Hero_2_InfoText">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,5.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                <Property Name="Text" Value="#{YXPY_20131118_112}"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_Frame_Lace1" Name="Infat_HeroChoice_Hero_3">
+              <Property Name="UnifiedSize" Value="{{0.240000,0.000000},{0.000000,85.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.750000,-205.000000},{0.750000,-8.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="Infat_HeroChoice_Hero_3_InfoText1">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,5.000000}}"/>
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                <Property Name="Text" Value="#{YXPY_20131118_113}"/>
+              </Window>
+
+            </Window>
+            <Window Type="TLBB_Frame_Lace1" Name="Infat_HeroChoice_Hero_4">
+              <Property Name="UnifiedSize" Value="{{0.240000,0.000000},{0.000000,85.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.750000,2.000000},{0.750000,-8.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="Infat_HeroChoice_Hero_4_InfoText1">
+                <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{1.000000,-10.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.500000}}"/>
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                <Property Name="Text" Value="#{YXPY_20131118_114}"/>
+              </Window>
+            </Window>
+        </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Infat_HeroChoice_Button1">
+        <Property Name="UnifiedSize" Value="{{0.240000,-3.500000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.250000,-190.000000},{0.000000,490.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="Text" Value="#{YXPY_20131118_26}"/>
+        <Property Name="Tooltip" Value="#{TLYNDBB_201407_23}"/>
+        <Event Name="Clicked" Function="Infant_HeroChoice_ChooseHero(1);" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Infat_HeroChoice_Button2">
+        <Property Name="UnifiedSize" Value="{{0.240000,-3.500000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.250000,19.000000},{0.000000,490.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="Text" Value="#{YXPY_20131118_27}"/>
+        <Property Name="Tooltip" Value="#{TLYNDBB_201407_24}"/>
+        <Event Name="Clicked" Function="Infant_HeroChoice_ChooseHero(2);" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Infat_HeroChoice_Button3">
+        <Property Name="UnifiedSize" Value="{{0.240000,-3.500000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.750000,-210.000000},{0.000000,490.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="Text" Value="#{YXPY_20131118_28}"/>
+        <Property Name="Tooltip" Value="#{TLYNDBB_201407_25}"/>
+        <Event Name="Clicked" Function="Infant_HeroChoice_ChooseHero(3);" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Infat_HeroChoice_Button4">
+        <Property Name="UnifiedSize" Value="{{0.240000,-3.500000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.750000,-3.000000},{0.000000,490.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="Text" Value="#{YXPY_20131118_29}"/>
+        <Property Name="Tooltip" Value="#{TLYNDBB_201407_27}"/>
+        <Event Name="Clicked" Function="Infant_HeroChoice_ChooseHero(4);" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

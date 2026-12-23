@@ -1,0 +1,474 @@
+<?xml version="1.0" ?>
+<GUILayout>
+		<Window Type="TLBB_MainFrame1" Name="MailBox_Frame">
+				<Property Name="UnifiedSize" Value="{{0.000000,400.000000},{0.000000,448.000000}}" />
+				<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.100000,0.000000}}" />
+				<Window Type="TLBB_DragTitle" Name="MailBox_DragTitle">
+						<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}" />
+						<Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}" />
+						<Property Name="DragTarget" Value="MailBox_Frame" />
+						<Window Type="TLBB_SimpleText" Name="MailBox_PageHeader">
+								<Property Name="Position" Value="x:0.0 y:0.0" />
+								<Property Name="Size" Value="w:1.0 h:1.0" />
+								<Property Name="Font" Value="YouYuan9.75" />
+								<Property Name="HorzFormatting" Value="HorzCentred" />
+								<Property Name="VertFormatting" Value="VertCentred" />
+								<Property Name="RiseOnClick" Value="False" />
+								<Property Name="Text" Value="#{FJYX_110426_10}" />
+						</Window>
+				</Window>
+				<Window Type="TLBB_ButtonHelp" Name="MailBox_Help">
+						<Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}" />
+						<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+				</Window>
+				<Window Type="TLBB_ButtonClose" Name="MailBox_Close">
+						<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}" />
+						<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+						<Event Name="Clicked" Function="MailBox_Close();" />
+				</Window>
+				<Window Type="DefaultWindow" Name="MailBox_Layer1">
+						<Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}" />
+						<Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.000000,25.000000}}" />
+            <Window Type="TLBB_ButtonCommon" Name="MailBox_New">
+                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}" />
+                <Property Name="Text" Value="#{FJYX_110426_11}" />
+                <Event Name="Clicked" Function="MailBox_NewMail();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="MailBox_Reply">
+        <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,82.000000},{0.000000,3.000000}}"/>
+                <Property Name="Text" Value="#{FJYX_110426_12}" />
+                <Event Name="Clicked" Function="MailBox_ClickReply();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="MailBox_Refresh">
+        <Property Name="UnifiedSize" Value="{{0.000000,86.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-158.000000},{0.000000,3.000000}}"/>
+                <Property Name="Text" Value="#{FJYX_110426_13}" />
+                <Event Name="Clicked" Function="MailBox_ClickRefresh();" />
+            </Window>
+            <Window Type="TLBB_ComboList" Name="MailBox_SearchMode">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-67.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,20.000000}}" />
+                <Property Name="Tooltip" Value="#{FJYX_110426_16}" />
+                <Event Name="ListSelectionAccepted" Function="MailBox_ClickSearchMode();" />
+            </Window>
+				</Window>
+				<Window Type="TLBB_Frame_Lace2" Name="MailBox_Layer2">
+      <Property Name="UnifiedSize" Value="{{1.000000,-16.000000},{0.000000,318.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,60.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="MailBox_Text1">
+        <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,17.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-122.000000},{0.000000,8.000000}}"/>
+              <Property Name="Text" Value="#{FJYX_110426_46}" />
+              <Property Name="Tooltip" Value="#{FJYX_110426_47}" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="MailBox_Text2">
+              <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,17.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-44.000000},{0.000000,6.000000}}"/>
+              <Property Name="Tooltip" Value="#{FJYX_110426_47}" />
+            </Window>
+          <Window Type="TLBB_ButtonMail" Name="MailBox_Mail">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,149.000000},{0.000000,4.000000}}"/>
+            <Property Name="Tooltip" Value="#{FJYX_121127_01}" />
+            <Property Name="Visible" Value="False"/>
+            <Window Type="TLBB_Animate" Name="MailBox_MailAnimate">
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}" />
+              <Property Name="Animate" Value="MinMap_Mail_Flash" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+            </Window>
+          </Window>
+            <Window Type="DefaultWindow" Name="MailBox_BK1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,48.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,26.000000}}" />
+                <Window Type="TLBB_ButtonCheck" Name="MailBox_Bind1">                    
+                    <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.500000,-6.000000}}"/>
+                    <Event Name="Clicked" Function="MailBox_Bind_Clicked(1);" />
+                </Window>
+                <Window Type="DefaultWindow" Name="MailBox_Frame1">
+          <Property Name="UnifiedSize" Value="{{1.000000,-34.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,0.000000}}"/>
+                    <Event Name="MouseLButtonDown" Function="MailBox_ClickInfoSimple(0);"/>
+                    <Event Name="MouseDoubleClick" Function="MailBox_ClickInfo(0);" />
+                    <Window Type="TLBB_StaticImageNULL" Name="MailBox_Flash1">
+                        <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{1.0,0.000000},{1.000000,0.000000}" />
+                        <Property Name="Image" Value="set:CommonFrame15 image:MailBox_Green" />
+                        <Property Name="MouseHollow" Value="true" />
+                        <Property Name="MouseMoveHollow" Value="true" />
+                        <Property Name="MouseLButtonHollow" Value="true" />
+                        <Property Name="MouseRButtonHollow" Value="true" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="MailBox_Item1">
+            <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,44.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="MailBox_Info1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-48.000000},{0.000000,44.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,46.000000},{0.000000,2.000000}}"/>
+                        <Event Name="MouseEnter" Function="MailBox_ShowTooltip(0);" />
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info1_Type">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info1_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{0.000000,0.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info1_Date">
+              <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="TextColor" Value="FF00FF00" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info1_Title">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,22.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="MailBox_BK2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,74.000000}}"/>
+                <Window Type="TLBB_ButtonCheck" Name="MailBox_Bind2">                    
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.500000,-6.000000}}"/>
+                    <Event Name="Clicked" Function="MailBox_Bind_Clicked(2);" />
+                </Window>
+                <Window Type="DefaultWindow" Name="MailBox_Frame2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-34.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,0.000000}}"/>
+                    <Event Name="MouseLButtonDown" Function="MailBox_ClickInfoSimple(1);"/>
+                    <Event Name="MouseDoubleClick" Function="MailBox_ClickInfo(1);" />
+                    <Window Type="TLBB_StaticImageNULL" Name="MailBox_Flash2">
+                        <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{1.0,0.000000},{1.000000,0.000000}" />
+                        <Property Name="Image" Value="set:CommonFrame15 image:MailBox_Green" />
+                        <Property Name="MouseHollow" Value="true" />
+                        <Property Name="MouseMoveHollow" Value="true" />
+                        <Property Name="MouseLButtonHollow" Value="true" />
+                        <Property Name="MouseRButtonHollow" Value="true" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="MailBox_Item2">
+            <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,44.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                    </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="MailBox_Info2">
+            <Property Name="UnifiedSize" Value="{{1.000000,-48.000000},{0.000000,44.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,46.000000},{0.000000,2.000000}}"/>
+                        <Event Name="MouseEnter" Function="MailBox_ShowTooltip(1);" />
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info2_Type">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info2_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{0.000000,0.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info2_Date">
+              <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="TextColor" Value="FF00FF00" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info2_Title">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,22.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="MailBox_BK3">
+        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,122.000000}}"/>
+                <Window Type="TLBB_ButtonCheck" Name="MailBox_Bind3">
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.500000,-6.000000}}"/>
+                    <Event Name="Clicked" Function="MailBox_Bind_Clicked(3);" />
+                </Window>
+                <Window Type="DefaultWindow" Name="MailBox_Frame3">
+          <Property Name="UnifiedSize" Value="{{1.000000,-34.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,0.000000}}"/>
+                    <Event Name="MouseLButtonDown" Function="MailBox_ClickInfoSimple(2);"/>
+                    <Event Name="MouseDoubleClick" Function="MailBox_ClickInfo(2);" />
+                    <Window Type="TLBB_StaticImageNULL" Name="MailBox_Flash3">
+                        <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{1.0,0.000000},{1.000000,0.000000}" />
+                        <Property Name="Image" Value="set:CommonFrame15 image:MailBox_Green" />
+                        <Property Name="MouseHollow" Value="true" />
+                        <Property Name="MouseMoveHollow" Value="true" />
+                        <Property Name="MouseLButtonHollow" Value="true" />
+                        <Property Name="MouseRButtonHollow" Value="true" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="MailBox_Item3">
+            <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,44.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                    </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="MailBox_Info3">
+            <Property Name="UnifiedSize" Value="{{1.000000,-48.000000},{0.000000,44.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,46.000000},{0.000000,2.000000}}"/>
+            <Event Name="MouseEnter" Function="MailBox_ShowTooltip(2);" />
+            <Window Type="TLBB_SimpleText" Name="MailBox_Info3_Type">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="MailBox_Info3_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{0.000000,0.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="MailBox_Info3_Date">
+              <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="TextColor" Value="FF00FF00" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info3_Title">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,22.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>          
+            <Window Type="DefaultWindow" Name="MailBox_BK4">
+        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,170.000000}}"/>
+                <Window Type="TLBB_ButtonCheck" Name="MailBox_Bind4">                    
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.500000,-6.000000}}"/>
+                    <Event Name="Clicked" Function="MailBox_Bind_Clicked(4);" />
+                </Window>
+                <Window Type="DefaultWindow" Name="MailBox_Frame4">
+          <Property Name="UnifiedSize" Value="{{1.000000,-34.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,0.000000}}"/>
+                    <Event Name="MouseLButtonDown" Function="MailBox_ClickInfoSimple(3);"/>
+                    <Event Name="MouseDoubleClick" Function="MailBox_ClickInfo(3);" />
+                    <Window Type="TLBB_StaticImageNULL" Name="MailBox_Flash4">
+                        <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{1.0,0.000000},{1.000000,0.000000}" />
+                        <Property Name="Image" Value="set:CommonFrame15 image:MailBox_Green" />
+                        <Property Name="MouseHollow" Value="true" />
+                        <Property Name="MouseMoveHollow" Value="true" />
+                        <Property Name="MouseLButtonHollow" Value="true" />
+                        <Property Name="MouseRButtonHollow" Value="true" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="MailBox_Item4">
+            <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,44.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                    </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="MailBox_Info4">
+            <Property Name="UnifiedSize" Value="{{1.000000,-48.000000},{0.000000,44.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,46.000000},{0.000000,2.000000}}"/>
+                        <Event Name="MouseEnter" Function="MailBox_ShowTooltip(3);" />
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info4_Type">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info4_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{0.000000,0.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info4_Date">
+              <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="TextColor" Value="FF00FF00" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info4_Title">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,22.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="MailBox_BK5">
+        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,218.000000}}"/>
+                <Window Type="TLBB_ButtonCheck" Name="MailBox_Bind5">                    
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.500000,-6.000000}}"/>
+                    <Event Name="Clicked" Function="MailBox_Bind_Clicked(5);" />
+                </Window>
+                <Window Type="DefaultWindow" Name="MailBox_Frame5">
+          <Property Name="UnifiedSize" Value="{{1.000000,-34.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,0.000000}}"/>
+                    <Event Name="MouseLButtonDown" Function="MailBox_ClickInfoSimple(4);"/>
+                    <Event Name="MouseDoubleClick" Function="MailBox_ClickInfo(4);" />
+                    <Window Type="TLBB_StaticImageNULL" Name="MailBox_Flash5">
+                        <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+                        <Property Name="UnifiedSize" Value="{{1.0,0.000000},{1.000000,0.000000}" />
+                        <Property Name="Image" Value="set:CommonFrame15 image:MailBox_Green" />
+                        <Property Name="MouseHollow" Value="true" />
+                        <Property Name="MouseMoveHollow" Value="true" />
+                        <Property Name="MouseLButtonHollow" Value="true" />
+                        <Property Name="MouseRButtonHollow" Value="true" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="MailBox_Item5">
+            <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,44.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                    </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="MailBox_Info5">
+            <Property Name="UnifiedSize" Value="{{1.000000,-48.000000},{0.000000,44.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,46.000000},{0.000000,2.000000}}"/>
+                        <Event Name="MouseEnter" Function="MailBox_ShowTooltip(4);" />
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info5_Type">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info5_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{0.000000,0.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info5_Date">
+              <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="TextColor" Value="FF00FF00" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info5_Title">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,22.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>         
+            <Window Type="DefaultWindow" Name="MailBox_BK6">
+        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.000000,48.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,266.000000}}"/>
+                <Event Name="MouseLButtonDown" Function="MailBox_ClickInfoSimple(5);"/>
+                <Event Name="MouseDoubleClick" Function="MailBox_ClickInfo(5);" />
+                <Window Type="TLBB_ButtonCheck" Name="MailBox_Bind6">                    
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.500000,-6.000000}}"/>
+                    <Event Name="Clicked" Function="MailBox_Bind_Clicked(6);" />
+                </Window>
+                <Window Type="DefaultWindow" Name="MailBox_Frame6">
+          <Property Name="UnifiedSize" Value="{{1.000000,-34.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,0.000000}}"/>
+                    <Window Type="TLBB_StaticImageNULL" Name="MailBox_Flash6">
+                         <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+                         <Property Name="UnifiedSize" Value="{{1.0,0.000000},{1.000000,0.000000}" />
+                         <Property Name="Image" Value="set:CommonFrame15 image:MailBox_Green" />
+                         <Property Name="MouseHollow" Value="true" />
+                         <Property Name="MouseMoveHollow" Value="true" />
+                         <Property Name="MouseLButtonHollow" Value="true" />
+                         <Property Name="MouseRButtonHollow" Value="true" />
+                         <Property Name="AlwaysOnTop" Value="True" />
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="MailBox_Item6">
+            <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,44.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+                    </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="MailBox_Info6">
+            <Property Name="UnifiedSize" Value="{{1.000000,-48.000000},{0.000000,44.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,46.000000},{0.000000,2.000000}}"/>
+                        <Event Name="MouseEnter" Function="MailBox_ShowTooltip(5);" />
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info6_Type">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info6_Name">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,130.000000},{0.000000,0.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info6_Date">
+              <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="TextColor" Value="FF00FF00" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="MailBox_Info6_Title">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,22.000000}}"/>
+                            <Property Name="TextColor" Value="FFFFF263" />
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+				</Window>
+        <Window Type="DefaultWindow" Name="MailBox_Layer3">
+      <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,30.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-60.000000}}"/>
+            <Window Type="TLBB_ButtonCheck" Name="MailBox_Bind7">
+                <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,10.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}" />
+                <Event Name="MouseLButtonDown" Function="MailBox_ClickedBind7();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="MailBox_Bind7_Text">           
+              <Property Name="UnifiedPosition" Value="{{0.000000,26.000000},{0.000000,8.000000}}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,17.000000}}"/>
+              <Property Name="Text" Value="#{FJYX_110426_45}" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="MailBox_UpPage">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-225.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_499}" />
+                <Event Name="Clicked" Function="MailBox_ClickUpPage();" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="MailBox_CurrentlyPage">               
+                <Property Name="UnifiedPosition" Value="{{1.000000,-161.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}" />
+                <Property Name="TextColor" Value="FFFFF263" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="MailBox_DownPage">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-97.000000},{0.000000,3.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}" />
+                <Property Name="Text" Value="#{INTERFACE_XML_325}" />
+                <Event Name="Clicked" Function="MailBox_ClickDownPage();" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="MailBox_Open">
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-29.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}" />
+            <Property Name="Text" Value="#{FJYX_110426_14}" />
+            <Event Name="Clicked" Function="MailBox_ClickOpen();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="MailBox_Delete">
+      <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{1.000000,-29.000000}}"/>
+            <Property Name="Text" Value="#{FJYX_110426_15}" />
+            <Property Name="Tooltip" Value="#{FJYX_110426_41}" />
+            <Event Name="Clicked" Function="MailBox_ClickDelete();" />
+        </Window>
+        <Window Type="TLBB_Frame_Lace5" Name="MailBox_Blank">
+      <Property Name="UnifiedSize" Value="{{1.000000,-205.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,154.000000},{1.000000,-29.000000}}"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="MailBox_Quit">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{1.000000,-29.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}" />
+            <Property Name="Text" Value="#{INTERFACE_XML_702}" />
+            <Event Name="Clicked" Function="MailBox_Close();" />
+        </Window>      
+		</Window>
+</GUILayout>

@@ -1,0 +1,85 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="ErTongJieDaiBiPop_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,300.000000},{0.000000,180.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-150.000000},{0.500000,-90.000000}}"/>
+        <Event Name="Hidden" Function="ErTongJieDaiBiPop_Clear();" />
+        <Window Type="TLBB_DragTitle" Name="ErTongJieDaiBiPop_DragTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+            <Property Name="DragTarget" Value="ErTongJieDaiBiPop_Frame" />
+            <Window Type="TLBB_SimpleText" Name="ErTongJieDaiBiPop_Text">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Font" Value="YouYuan9.75" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="#{DBZH_220419_38}" />
+            </Window>
+        </Window>
+
+        <Window Type="TLBB_ButtonClose" Name="ErTongJieDaiBiPop_Close">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,5.000000}}"/>
+            <Property Name="Text" Value="TLBB_ButtonClose" />
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="ErTongJieDaiBiPop_Close();"/>
+        </Window>
+        <Window Type="TLBB_MainFrame16" Name="ErTongJieDaiBiPop_Frame_BK">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+
+            <Window Type="TLBB_Frame_Lace62" Name="ErTongJieDaiBiPop_Frame_Client">
+                <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-29.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,20.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="ErTongJieDaiBiPop_Text1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.50000,0.000000}}"/>
+                    <Property Name="Text" Value="#{DBZH_220419_41}" />
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="ErTongJieDaiBiPop_Text1_Num">
+                    <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,160.000000},{0.50000,0.000000}}"/>
+                    <Property Name="Text" Value="#{DBZH_220419_41}" />
+                    <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="ErTongJieDaiBiPop_Text2">
+                    <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.50000,-40.000000}}"/>
+                    <Property Name="Text" Value="#{DBZH_220419_39}" />
+                    <Property Name="HorzFormatting" Value="LeftAlign" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                </Window>
+                <Window Type="TLBB_EditBoxNormal" Name="ErTongJieDaiBiPop_FeudalName">
+                    <Property Name="ValidationString" Value="[0-9]*"/>
+                    <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-50.000000},{0.500000,-40.000000}}"/>
+                    <Property Name="Text" Value="1"/>
+                    <Property Name="MaxTextLength" Value="6"/>
+                    <Property Name="DefaultEditBox" Value="True"/>
+                    <Event Name="TextChanged" Function="ErTongJieDaiBiPop_NumChange();" />
+                </Window>
+                <Window Type="TLBB_GuiShiButton02" Name="ErTongJieDaiBiPop_Release_Button">
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-75.000000},{0.500000,-40.000000}}"/>
+                    <Property Name="Text" Value="#{DBZH_220419_40}" />
+                    <Event Name="Clicked" Function="ErTongJieDaiBiPop_MaxClicked();"/>
+                </Window>
+                <Window Type="TLBB_GuiShiButton02" Name="ErTongJieDaiBiPop_Relive_Button">
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.500000,15.000000},{0.500000,45.000000}}"/>
+                    <Property Name="Tooltip" Value="#{DBZH_220419_36}"/>
+                    <Property Name="Text" Value="#{DBZH_220419_35}"/>
+                    <Event Name="Clicked" Function="ErTongJieDaiBiPop_DuiHuanClicked();"/>
+                </Window>
+                <Window Type="TLBB_GuiShiButton02" Name="ErTongJieDaiBiPop_Relive_Button_No">
+                    <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.500000,70.000000},{0.500000,45.000000}}"/>
+                    <Property Name="Text" Value="#{INTERFACE_XML_542}"/>
+                    <Event Name="Clicked" Function="ErTongJieDaiBiPop_Close();"/>
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

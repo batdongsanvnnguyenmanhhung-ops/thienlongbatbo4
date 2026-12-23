@@ -1,0 +1,603 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="EquipEnchange_Frame">
+        <Property Name="UnifiedPosition" Value="{{0.5,-128},{0.5,-178}}" />
+        <Property Name="AbsoluteSize" Value="w:304 h:402" />
+        <Event Name="Hidden" Function="EquipEnchange_OnHiden();" />
+        <Window Type="TLBB_DragTitle" Name="EquipEnchange_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+            <Property Name="DragTarget" Value="EquipEnchange_Frame" />
+            <Window Type="TLBB_SimpleText" Name="EquipEnchange_Title">
+                <Property Name="Position" Value="x:0.0 y:0.0" />
+                <Property Name="Size" Value="w:1.0 h:1.0" />
+                <Property Name="Font" Value="YouYuan9.75"/>
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="#{INTERFACE_XML_878}" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="EquipEnchange_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Property Name="Text" Value="TLBB_ButtonHelp" />
+            <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*EquipEnchange&quot;);' />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="EquipEnchange_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Property Name="Text" Value="TLBB_ButtonClose" />
+            <Event Name="Clicked" Function="this:Hide();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="EquipEnchange_Frame_Client">
+            <Property Name="AbsolutePosition" Value="x:7.000000 y:30.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}" />
+            <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_1">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Empty" Value="True" />
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Cap" />
+            <Property Name="DraggingEnabled" Value="False" />
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 1 );" />
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_701}" />
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_1_Mask">
+              <Property Name="Position" Value="x:0 y:0" />
+              <Property Name="Size" Value="w:1 h:1" />
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_1_Animate">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+            <Property Name="AbsoluteSize" Value="w:37.000000 h:37.000000" />
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_2">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:34.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Empty" Value="True" />
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Shoulder" />
+            <Property Name="DraggingEnabled" Value="False" />
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 2 );" />
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_328}" />
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_2_Mask">
+              <Property Name="Position" Value="x:0 y:0" />
+              <Property Name="Size" Value="w:1 h:1" />
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_2_Animate">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:34.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_3">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:68.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Empty" Value="True" />
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Wrist" />
+            <Property Name="DraggingEnabled" Value="False" />
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 3 );" />
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_329}" />
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_3_Mask">
+              <Property Name="Position" Value="x:0 y:0" />
+              <Property Name="Size" Value="w:1 h:1" />
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_3_Animate">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:68.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_4">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:102.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Hand" />
+            <Property Name="Empty" Value="True" />
+            <Property Name="DraggingEnabled" Value="False" />
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 4 );" />
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_652}" />
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_4_Mask">
+              <Property Name="Position" Value="x:0 y:0" />
+              <Property Name="Size" Value="w:1 h:1" />
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_4_Animate">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:102.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_5">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:136.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Sash" />
+            <Property Name="Empty" Value="True" />
+            <Property Name="DraggingEnabled" Value="False" />
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 5 );" />
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_813}" />
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_5_Mask">
+              <Property Name="Position" Value="x:0 y:0" />
+              <Property Name="Size" Value="w:1 h:1" />
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_5_Animate">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:136.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_6">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:170.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Shot" />
+            <Property Name="Empty" Value="True" />
+            <Property Name="DraggingEnabled" Value="False" />
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 6 );" />
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_762}" />
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_6_Mask">
+              <Property Name="Position" Value="x:0 y:0" />
+              <Property Name="Size" Value="w:1 h:1" />
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_6_Animate">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:170.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_7">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:204.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Ring" />
+            <Property Name="Empty" Value="True" />
+            <Property Name="DraggingEnabled" Value="False" />
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 7 );" />
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_378}" />
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_7_Mask">
+              <Property Name="Position" Value="x:0 y:0" />
+              <Property Name="Size" Value="w:1 h:1" />
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_7_Animate">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:204.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_8">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:238.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Ring" />
+            <Property Name="Empty" Value="True" />
+            <Property Name="DraggingEnabled" Value="False" />
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 8 );" />
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_378}" />
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_8_Mask">
+              <Property Name="Position" Value="x:0 y:0" />
+              <Property Name="Size" Value="w:1 h:1" />
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_8_Animate">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:238.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_9">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:272.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Pifeng" />
+            <Property Name="Empty" Value="True" />
+            <Property Name="DraggingEnabled" Value="False" />
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 9 );" />
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_326}" />
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_9_Mask">
+              <Property Name="Position" Value="x:0 y:0" />
+              <Property Name="Size" Value="w:1 h:1" />
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_9_Animate">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:272.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_10">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:306.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Pifeng" />
+            <Property Name="Empty" Value="True" />
+            <Property Name="DraggingEnabled" Value="False" />
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 10 );" />
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_326}" />
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_10_Mask">
+              <Property Name="Position" Value="x:0 y:0" />
+              <Property Name="Size" Value="w:1 h:1" />
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_10_Animate">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:306.000000" />
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_11">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,34.000000},{0.000000,0.000000}}"/>
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Weapon" />
+            <Property Name="DraggingEnabled" Value="False"/>
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 11 );"/>
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_722}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_11_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_11_Animate">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,34.000000},{0.000000,0.000000}}"/>
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_12">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,68.000000},{0.000000,0.000000}}"/>
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Armo" />
+            <Property Name="DraggingEnabled" Value="False"/>
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 12 );"/>
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_327}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_12_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_12_Animate">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,68.000000},{0.000000,0.000000}}"/>
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_13">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,102.000000},{0.000000,0.000000}}"/>
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_Nacket" />
+            <Property Name="DraggingEnabled" Value="False"/>
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 13 );"/>
+            <Property Name="Tooltip" Value="#{INTERFACE_XML_756}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_13_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+	      	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_13_Animate">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,102.000000},{0.000000,0.000000}}"/>
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_14">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,136.000000},{0.000000,0.000000}}"/>
+            <Property Name="BackImage" Value="set:JunXian_04 image:JunXian_Equip" />
+            <Property Name="DraggingEnabled" Value="False"/>
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 14 );"/>
+            <Property Name="Tooltip" Value="#{HXYSJ_141031_21}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_14_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+	      	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_14_Animate">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,136.000000},{0.000000,0.000000}}"/>
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_15">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,0.000000}}"/>
+            <Property Name="BackImage" Value="set:MiniMap image:LongWen" />
+            <Property Name="DraggingEnabled" Value="False"/>
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 15 );"/>
+            <Property Name="Tooltip" Value="#{LW_KVK_XML_34}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_15_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+	      	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_15_Animate">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,0.000000}}"/>
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="EquipEnchange_16">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,204.000000},{0.000000,0.000000}}"/>
+            <Property Name="BackImage" Value="set:UIIcons image:Equip_LingPai" />
+            <Property Name="DraggingEnabled" Value="False"/>
+            <Event Name="Clicked" Function="EquipEnchange_ActionButton_Clk( 16 );"/>
+            <Property Name="Tooltip" Value="#{BHZB_140521_1}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="EquipEnchange_16_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+	      	      <Property Name="MouseHollow" Value="True" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Animate" Name="EquipEnchange_16_Animate">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,204.000000},{0.000000,0.000000}}"/>
+            <Property Name="Animate" Value="BaoShiCheck"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="EquipEnchange_Frame2">
+            <Property Name="UnifiedSize" Value="{{1.000000,-34.000000},{1.000000,-58.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipEnchange_Info4">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.200000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+              <Property Name="RiseOnClick" Value="False" />
+              <Property Name="Text" Value="#{XHRYH_170615_59}" />
+              <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="EquipEnchange_Info">
+              <Property Name="UnifiedSize" Value="{{0.600000,0.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.250000,20.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+              <Property Name="RiseOnClick" Value="False" />
+              <Property Name="TextColor" Value="FFFFF263" />
+              <Property Name="Text" Value="#{INTERFACE_XML_514}" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipEnchange_Object1">
+              <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,10.000000},{0.250000,20.000000}}"/>
+              <Property Name="Empty" Value="false" />
+              <Property Name="DragAcceptName" Value="G21" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="RBClicked" Function="EquipEnchange_Resume_Gem(21);" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="EquipEnchange_Endurance">
+              <Property Name="UnifiedSize" Value="{{0.600000,0.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.250000,68.000000}}"/>
+              <Property Name="Text" Value="#{XHRYH_170608_34}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipEnchange_Endurance_Num">
+              <Property Name="UnifiedSize" Value="{{0.600000,-84.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.050000,142.000000},{0.250000,74.000000}}"/>
+              <Property Name="Text" Value="#{XHRYH_170608_35}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="EquipEnchange_Info2">
+              <Property Name="UnifiedSize" Value="{{0.600000,0.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.500000,46.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+              <Property Name="RiseOnClick" Value="False" />
+              <Property Name="TextColor" Value="FFFFF263" />
+              <Property Name="Text" Value="#{CZDYH_161128_14}" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipEnchange_Object2">
+              <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.700000,10.000000},{0.450000,54.000000}}"/>
+              <Property Name="Empty" Value="True" />
+              <Property Name="DragAcceptName" Value="G22" />
+              <Property Name="DraggingEnabled" Value="True" />
+              <Event Name="RBClicked" Function="EquipEnchange_Resume_Gem(22);" />
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipEnchange_Info3">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-65.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263" />
+              <Property Name="Text" Value="#{INTERFACE_XML_789}" />
+              <Window Type="TLBB_Money" Name="EquipEnchange_Money">
+                <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+                <Property Name="HorzFormatting" Value="RightAligned" />
+                <Property Name="MoneyNumber" Value="0" />
+                <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+                <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+                <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipEnchange_SelfJiaozi_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-43.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263" />
+              <Property Name="Text" Value="#{BDJB_051210_1}" />
+              <Window Type="TLBB_Money" Name="EquipEnchange_SelfJiaozi">
+                <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+                <Property Name="HorzFormatting" Value="RightAligned" />
+                <Property Name="MoneyNumber" Value="0" />
+                <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+                <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+                <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipEnchange_SelfMoney_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-21.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263" />
+              <Property Name="Text" Value="#{INTERFACE_XML_834}" />
+              <Window Type="TLBB_Money" Name="EquipEnchange_SelfMoney">
+                <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+                <Property Name="HorzFormatting" Value="RightAligned" />
+                <Property Name="MoneyNumber" Value="0" />
+              </Window>
+            </Window>
+          </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="EquipEnchange_Blank">
+                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-84.000000},{0.000000,20.000000}" />
+              <Window Type="TLBB_ButtonCheck" Name="EquipEnchange_Queren">
+                <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,4.000000}}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+        				<Event Name="Clicked" Function="EquipEnchange_YBPay_Clicked();" />
+        				
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="EquipEnchange_Queren_Text">
+                <Property Name="UnifiedSize" Value="{{0.000000,143.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,24.000000},{0.000000,1.000000}}"/>
+                <Property Name="Tooltip" Value="#{CZDYH_161107_02}"/>
+                <Property Name="Text" Value="#{CZDYH_161107_01}"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="EquipEnchange_OK">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-82.000000},{1.000000,-20.000000}" />
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+                <Event Name="Clicked" Function="EquipEnchange_Buttons_Clicked();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="EquipEnchange_Cancel">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{1.000000,-20.000000}" />
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+                <Event Name="Clicked" Function="this:Hide();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

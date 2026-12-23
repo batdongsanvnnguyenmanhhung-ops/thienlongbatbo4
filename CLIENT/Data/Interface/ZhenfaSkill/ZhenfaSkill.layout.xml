@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="ZhenfaSkill_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,300.000000},{0.000000,460.000000}}" />
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.120000,0.000000}}" />
+        <Event Name="Moved" Function="ZhenfaSkill_OnMoved();" />
+        <Event Name="Hidden" Function="ZhenfaSkill_OnHidden();" />
+        <Window Type="TLBB_MainFrame3" Name="ZhenfaSkill_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-23.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+            <Window Type="TLBB_DragTitle" Name="ZhenfaSkill_Frame1_Title">
+                <Property Name="AbsolutePosition" Value="x:108.000000 y:4.000000" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-145.000000},{0.000000,20.000000}}" />
+                <Property Name="Text" Value="#{JBGXW_150526_206}" />
+                <Property Name="DragTarget" Value="ZhenfaSkill_Frame" />
+                <Property Name="Font" Value="YouYuan11.25" />
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+            </Window>
+            <Window Type="TLBB_ButtonHelp" Name="ZhenfaSkill_Help">
+                <Property Name="UnifiedPosition" Value="{{0.000000,91.000000},{0.000000,7.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+                <Property Name="Text" Value="TLBB_ButtonHelp" />
+                <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*ZhenfaSkill&quot;);" />
+            </Window>
+            <Window Type="TLBB_ButtonClose" Name="ZhenfaSkill_Close">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+                <Event Name="Clicked" Function="ZhenfaSkill_OnClose();" />
+            </Window>
+            <Window Type="DefaultWindow" Name="ZhenfaSkill_Frame_Client">
+                <Property Name="AbsolutePosition" Value="x:7.000000 y:30.000000" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}" />
+                <Window Type="DefaultWindow" Name="ZhenfaSkill_Zhenfa_BK">
+                    <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.050000,-1.000000}}" />
+                    <Window Type="TLBB_ActionButton" Name="ZhenfaSkill_Zhen1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.200000,-16.000000},{0.500000,-18.000000}}" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="ZhenfaSkill_Update_Cliecked(1);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="ZhenfaSkill_Zhen2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.400000,-18.000000},{0.500000,-18.000000}}" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="ZhenfaSkill_Update_Cliecked(2);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="ZhenfaSkill_Zhen3">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.600000,-16.000000},{0.500000,-18.000000}}" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="ZhenfaSkill_Update_Cliecked(3);" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="ZhenfaSkill_Zhen4">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.800000,-18.000000},{0.500000,-18.000000}}" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Event Name="Clicked" Function="ZhenfaSkill_Update_Cliecked(4);" />
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="ZhenfaSkill_Target_BK">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,80.000000}}" />
+                    <Window Type="TLBB_ActionButton" Name="ZhenfaSkill_ZhenfaTarget">
+                        <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.140000,-18.000000},{0.500000,-24.000000}}" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZhenfaSkill_Info">
+                        <Property Name="UnifiedSize" Value="{{0.430000,0.000000},{0.000000,40.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.280000,0.000000},{0.500000,-20.000000}}" />
+                        <Window Type="TLBB_SimpleText" Name="ZhenfaSkill_Info_Name">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,2.000000}}" />
+                            <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                        <Window Type="TLBB_SimpleText" Name="ZhenfaSkill_Info_Level">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                            <Property Name="VertFormatting" Value="VertCentred" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="ZhenfaSkill_Use">
+                        <Property Name="UnifiedSize" Value="{{0.200000,10.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.750000,0.000000},{0.500000,-10.000000}}" />
+                        <Property Name="Text" Value="#{JBLC_150528_295}" />
+                        <Property Name="Tooltip" Value="#{JBGXW_150526_220}" />
+                        <Event Name="Clicked" Function="ZhenfaSkill_Use_Clicked();" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace4" Name="ZhenfaSkill_Explain_Bk">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.480000,-5.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.390000,-4.000000}}" />
+                    <Window Type="TLBB_StaticText" Name="ZhenfaSkill_Explain">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,4.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-8.000000}}" />
+                        <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                        <Property Name="VertFormatting" Value="TopAligned" />
+                        <Property Name="VertScrollbar" Value="true" />
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="ZhenfaSkill_QingyiNum_BK">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,60.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-60.000000}}" />
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZhenfaSkill_QingyiNum_All">
+                        <Property Name="UnifiedSize" Value="{{0.650000,94.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                        <Property Name="Tooltip" Value="#{JBGXW_150526_11}" />
+                        <Property Name="Text" Value="#{JBGXW_150526_10}" />
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="ZhenfaSkill_QingyiNum_Have">
+                        <Property Name="UnifiedSize" Value="{{0.650000,94.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="Tooltip" Value="#{JBGXW_150526_13}" />
+                        <Property Name="Text" Value="#{JBGXW_150526_12}" />
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="ZhenfaSkill_Set">
+                        <Property Name="UnifiedSize" Value="{{0.000000,273.000000},{0.000000,20.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-276.000000},{0.500000,10.000000}}" />
+                        <Property Name="Text" Value="#{JBLC_150528_280}" />
+                        <Property Name="Tooltip" Value="#{JBGXW_150526_221}" />
+                        <Event Name="Clicked" Function="ZhenfaSkill_Button_Clicked();" />
+                    </Window>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ZhenfaSkill_Checkbox_Frame">
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-25.000000}}" />
+            <Property Name="UnifiedSize" Value="{{0.9,17.000000},{0.000000,18.000000}}" />
+            <Property Name="AlwaysOnTop" Value="True" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Window Type="TLBB_ButtonPageDown" Name="ZhenfaSkill_CommonlySkill">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,47.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="Clicked" Function="Zhenfa_Common_Page_Switch();" />
+                <Property Name="Text" Value="#{INTERFACE_XML_494}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="ZhenfaSkill_ActionSkill">
+                <Property Name="UnifiedPosition" Value="{{0.000000,48.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,33.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="Clicked" Function="Zhenfa_Action_Page_Switch();" />
+                <Property Name="Text" Value="#{INTERFACE_XML_448}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="ZhenfaSkill_ZhenfaSkill">
+                <Property Name="UnifiedPosition" Value="{{0.000000,82.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="Text" Value="#{JBGXW_150526_215}" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="ZhenfaSkill_LifeSkill">
+                <Property Name="UnifiedPosition" Value="{{0.000000,117.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="Text" Value="#{INTERFACE_XML_635}" />
+                <Event Name="Clicked" Function="Zhenfa_Life_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="ZhenfaSkill_AutoAttack">
+                <Property Name="UnifiedPosition" Value="{{0.000000,156.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{ZDZD_200724_08}" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="Clicked" Function="ZhenfaSkill_AutoAttack_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="ZhenfaSkill_AutoAttackSkill">
+                <Property Name="UnifiedPosition" Value="{{0.000000,221.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,65.000000},{0.000000,18.000000}}" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{ZMTF_230628_20}" />
+                <Event Name="Clicked" Function="Common_Action_NG_Switch();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

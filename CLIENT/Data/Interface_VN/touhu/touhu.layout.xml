@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Touhu_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,527.000000},{0.000000,500.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-263.000000},{0.500000,-350.000000}}"/>
+    <Event Name="Hidden" Function="Touhu_OnHiden();"/>
+    <Property Name="MouseRButtonHollow" Value="True"/>
+    <Property Name="MouseMoveHollow" Value="True"/>
+    <Property Name="MouseLButtonHollow" Value="True"/>
+    <Property Name="MouseHollow" Value="True"/>
+    <Window Type="TLBB_DragTitle" Name="Touhu_DragTitle">
+      <Property Name="UnifiedSize" Value="{{0.000000,185.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,45.000000},{0.000000,405.000000}}"/>
+      <Property Name="DragTarget" Value="Touhu_Frame"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="Text" Value="#{XJH_210826_60}"/>
+      <Property Name="Font" Value="YouYuan13"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="Touhu_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="AttachEnabled" Value="True"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Window Type="DefaultWindow" Name="Touhu_BK">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,95.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,-5.000000},{0.000000,400.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="DefaultWindow" Name="Touhu_Arrow_All">
+          <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,46.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.00000,20.000000},{0.00000,13.000000}}"/>
+          <Property Name="TweenPosition" Value="curve:xxx mode:Once duration:1 startx:0 starty:0 endx:0 endy:0 autoplay:0"/>
+          <Event Name="TweenEnd" Function="Touhu_Arrow_OnTweenAniEnd();" />
+
+          <Window Type="TLBB_StaticImageNULL" Name="Touhu_Arrow">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,28.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.50000,-12.000000},{0.50000,-14.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Image" Value="set:Touhu image:Touhu_Arrow"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+          </Window>
+          <Window Type="TLBB_Animate" Name="Touhu_Arrow_Animate">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="Animate" Value="Touhu_Arrow"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="Touhu_Aiming_Bk">
+        <Property Name="UnifiedSize" Value="{{0.000000,527.000000},{0.000000,53.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,405.000000}}"/>
+        <Property Name="Image" Value="set:Touhu image:Touhu_Aiming"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+      </Window>
+
+      <Window Type="TLBB_Animate" Name="Touhu_Miss">
+        <Property Name="UnifiedSize" Value="{{0.000000,330.000000},{0.000000,128.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Animate" Value="Touhu_Miss"/>
+      </Window>
+      <Window Type="TLBB_Animate" Name="Touhu_Hit">
+        <Property Name="UnifiedSize" Value="{{0.000000,330.000000},{0.000000,128.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,0.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Animate" Value="Touhu_Hit"/>
+      </Window>
+
+      <Window Type="TLBB_Animate" Name="Touhu_Countdown">
+        <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,80.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,310.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Animate" Value="Touhu_CountDown"/>
+      </Window>
+
+
+      <Window Type="TLBB_ButtonNULL" Name="Touhu_Btn">
+        <Property Name="UnifiedSize" Value="{{0.000000,89.000000},{0.000000,23.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-44.000000},{1.000000,-25.000000}}"/>
+        <Property Name="PushedImage" Value="set:Touhu image:Touhu_Touchu_Pushed"/>
+        <Property Name="NormalImage" Value="set:Touhu image:Touhu_Touchu_Normal"/>
+        <Property Name="HoverImage" Value="set:Touhu image:Touhu_Touchu_Hover"/>
+        <Property Name="DisableImage" Value="set:Touhu image:Touhu_Touchu_Disable"/>
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="Clicked" Function="Touhu_Throw()"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

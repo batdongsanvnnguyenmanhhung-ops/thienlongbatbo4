@@ -1,0 +1,498 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrame2" Name="BieYePersonnelManage_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,498.000000},{0.000000,513.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-220.000000},{0.500000,-297.000000}}"/>
+		<Property Name="AttachEnabled" Value="True"/>
+		<Window Type="TLBB_DragTitle" Name="BieYePersonnelManage_DragTitle">
+			<Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,25.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,1.000000}}"/>
+			<Property Name="Text" Value="#{JYGZ_160613_215}"/>
+			<Property Name="Font" Value="YouYuan9.75"/>
+			<Property Name="DragTarget" Value="BieYePersonnelManage_Frame"/>
+		</Window>
+		<Window Type="TLBB_ButtonClose" Name="BieYePersonnelManage_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,5.000000}}"/>
+			<Event Name="Clicked" Function="BieYePersonnelManage_Closed()"/>
+		</Window>
+		<Window Type="DefaultWindow" Name="BieYePersonnelManage_Client">
+			<Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-39.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,31.000000}}"/>
+			<Window Type="TLBB_Frame_Lace3" Name="BieYePersonnelManage_InfoLace">
+				<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,120.000000}}"/>
+				<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_info">
+					<Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="Text" Value="#{JYGZ_160613_216}"/>
+          </Window>
+        </Window>
+
+      <Window Type="TLBB_MultiColumnList" Name="BieYePersonnelManage_ListTitle">
+        <Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,22.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,121.000000}}"/>
+        <Property Name="ColumnHeader" Value="text: width:0.35 id:0" />
+        <Property Name="ColumnHeader" Value="text: width:0.15 id:1" />
+        <Property Name="ColumnHeader" Value="text: width:0.15 id:2" />
+        <Property Name="ColumnHeader" Value="text: width:0.35 id:3" />
+
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_ListTitleClient">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}"/>
+					<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_ListTitleText1">
+						<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,20.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+            <Property Name="Text" Value="#{JYGZ_160613_217}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_ListTitleText2">
+						<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,20.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,1.000000}}"/>
+						<Property Name="Text" Value="#{JYGZ_160613_218}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_ListTitleText3">
+						<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,20.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,1.000000}}"/>
+						<Property Name="Text" Value="#{JYGZ_160613_219}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_ListTitleText4">
+						<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,20.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,1.000000}}"/>
+						<Property Name="Text" Value="#{JYGZ_160613_220}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+					</Window>
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace2" Name="BieYePersonnelManage_ListInfoClient">
+				<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,300.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,143.000000}}"/>
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_List1">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+					<Event Name="MouseLButtonDown" Function="BieYePersonnelManage_PlayerSelect(1);"/>
+					<Window Type="TLBB_Frame_YBMarketFlash" Name="BieYePersonnelManage_List1_Flash">
+						<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_Frame_Lace3" Name="BieYePersonnelManage_List1_Text">
+						<Property Name="VertFormatting" Value="VertCentred"/>
+						<Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List1_Text_1">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List1_Text_2">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List1_Text_3">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List1_Text_4">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_List2">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+					<Event Name="MouseLButtonDown" Function="BieYePersonnelManage_PlayerSelect(2);"/>
+					<Window Type="TLBB_Frame_YBMarketFlash" Name="BieYePersonnelManage_List2_Flash">
+						<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_Frame_Lace3" Name="BieYePersonnelManage_List2_Text">
+						<Property Name="VertFormatting" Value="VertCentred"/>
+						<Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List2_Text_1">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List2_Text_2">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List2_Text_3">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List2_Text_4">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_List3">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,60.000000}}"/>
+					<Event Name="MouseLButtonDown" Function="BieYePersonnelManage_PlayerSelect(3);"/>
+					<Window Type="TLBB_Frame_YBMarketFlash" Name="BieYePersonnelManage_List3_Flash">
+						<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_Frame_Lace3" Name="BieYePersonnelManage_List3_Text">
+						<Property Name="VertFormatting" Value="VertCentred"/>
+						<Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List3_Text_1">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List3_Text_2">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List3_Text_3">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List3_Text_4">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_List4">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,90.000000}}"/>
+					<Event Name="MouseLButtonDown" Function="BieYePersonnelManage_PlayerSelect(4);"/>
+					<Window Type="TLBB_Frame_YBMarketFlash" Name="BieYePersonnelManage_List4_Flash">
+						<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_Frame_Lace3" Name="BieYePersonnelManage_List4_Text">
+						<Property Name="VertFormatting" Value="VertCentred"/>
+						<Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List4_Text_1">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List4_Text_2">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List4_Text_3">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List4_Text_4">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_List5">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,120.000000}}"/>
+					<Event Name="MouseLButtonDown" Function="BieYePersonnelManage_PlayerSelect(5);"/>
+					<Window Type="TLBB_Frame_YBMarketFlash" Name="BieYePersonnelManage_List5_Flash">
+						<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_Frame_Lace3" Name="BieYePersonnelManage_List5_Text">
+						<Property Name="VertFormatting" Value="VertCentred"/>
+						<Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List5_Text_1">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List5_Text_2">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List5_Text_3">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List5_Text_4">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_List6">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,150.000000}}"/>
+					<Event Name="MouseLButtonDown" Function="BieYePersonnelManage_PlayerSelect(6);"/>
+					<Window Type="TLBB_Frame_YBMarketFlash" Name="BieYePersonnelManage_List6_Flash">
+						<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_Frame_Lace3" Name="BieYePersonnelManage_List6_Text">
+						<Property Name="VertFormatting" Value="VertCentred"/>
+						<Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List6_Text_1">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List6_Text_2">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List6_Text_3">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List6_Text_4">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_List7">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,180.000000}}"/>
+					<Event Name="MouseLButtonDown" Function="BieYePersonnelManage_PlayerSelect(7);"/>
+					<Window Type="TLBB_Frame_YBMarketFlash" Name="BieYePersonnelManage_List7_Flash">
+						<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_Frame_Lace3" Name="BieYePersonnelManage_List7_Text">
+						<Property Name="VertFormatting" Value="VertCentred"/>
+						<Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List7_Text_1">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List7_Text_2">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List7_Text_3">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List7_Text_4">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_List8">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,210.000000}}"/>
+					<Event Name="MouseLButtonDown" Function="BieYePersonnelManage_PlayerSelect(8);"/>
+					<Window Type="TLBB_Frame_YBMarketFlash" Name="BieYePersonnelManage_List8_Flash">
+						<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_Frame_Lace3" Name="BieYePersonnelManage_List8_Text">
+						<Property Name="VertFormatting" Value="VertCentred"/>
+						<Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List8_Text_1">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List8_Text_2">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List8_Text_3">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List8_Text_4">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_List9">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,240.000000}}"/>
+					<Event Name="MouseLButtonDown" Function="BieYePersonnelManage_PlayerSelect(9);"/>
+					<Window Type="TLBB_Frame_YBMarketFlash" Name="BieYePersonnelManage_List9_Flash">
+						<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_Frame_Lace3" Name="BieYePersonnelManage_List9_Text">
+						<Property Name="VertFormatting" Value="VertCentred"/>
+						<Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List9_Text_1">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List9_Text_2">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List9_Text_3">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List9_Text_4">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_List10">
+					<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,270.000000}}"/>
+					<Event Name="MouseLButtonDown" Function="BieYePersonnelManage_PlayerSelect(10);"/>
+					<Window Type="TLBB_Frame_YBMarketFlash" Name="BieYePersonnelManage_List10_Flash">
+						<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_Frame_Lace3" Name="BieYePersonnelManage_List10_Text">
+						<Property Name="VertFormatting" Value="VertCentred"/>
+						<Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{0.000000,28.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,1.000000}}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List10_Text_1">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List10_Text_2">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List10_Text_3">
+							<Property Name="UnifiedSize" Value="{{0.150000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.000000,0.000000}}"/>
+							<Property Name="HorzFormatting" Value="HorzCentred"/>
+						</Window>
+						<Window Type="TLBB_SimpleText" Name="BieYePersonnelManage_List10_Text_4">
+							<Property Name="UnifiedSize" Value="{{0.350000,0.000000},{0.000000,28.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,0.000000}}"/>
+						</Window>
+					</Window>
+				</Window>
+			</Window>
+			<Window Type="TLBB_Frame_Lace2" Name="BieYePersonnelManage_BtnBK">
+				<Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,30.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-30.000000}}"/>
+				<Window Type="TLBB_ButtonCommon" Name="BieYePersonnelManage_BtnListCtrl_BtnQX">
+					<Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,22.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,4.000000}}"/>
+					<Property Name="Text" Value="#{JYGZ_160707_235}"/>
+					<Event Name="MouseLButtonDown" Function="BieYePersonnelManage_PlayerSelectAll();"/>
+				</Window>
+				<Window Type="DefaultWindow" Name="BieYePersonnelManage_BtnListCtrl">
+					<Property Name="UnifiedSize" Value="{{0.000000,185.000000},{0.000000,22.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.000000,5.000000}}"/>
+					<Window Type="TLBB_ButtonCommon2" Name="BieYePersonnelManage_BtnListCtrl_BtnUpPage">
+						<Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-90.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{JYGZ_160707_232}"/>
+						<Event Name="Clicked" Function="BieYePersonnelManage_btnUpPageClicked()"/>
+					</Window>
+					<Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePersonnelManage_BtnListCtrl_TextSplitPage">
+						<Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,22.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-40.000000},{0.000000,0.000000}}"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+					</Window>
+					<Window Type="TLBB_ButtonCommon2" Name="BieYePersonnelManage_BtnListCtrl_BtnDownPage">
+						<Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,40.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{JYGZ_160707_233}" />
+						<Event Name="Clicked" Function="BieYePersonnelManage_btnDownPageClicked()"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_ButtonCommon" Name="BieYePersonnelManage_BtnF5">
+					<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,22.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{1.000000,-186.000000},{0.000000,4.000000}}"/>
+					<Property Name="Text" Value="#{JYGZ_160613_221}"/>
+					<Event Name="Clicked" Function="BieYePersonnelManage_Refresh_PlayerList()"/>
+				</Window>
+				<Window Type="TLBB_ButtonCommon" Name="BieYePersonnelManage_BtnGoOut">
+					<Property Name="UnifiedSize" Value="{{0.000000,112.000000},{0.000000,22.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{1.000000,-112.000000},{0.000000,4.000000}}"/>
+					<Property Name="Text" Value="#{JYGZ_160613_223}"/>
+					<Event Name="Clicked" Function="BieYePersonnelManage_TickPlayerClicked()"/>
+				</Window>
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

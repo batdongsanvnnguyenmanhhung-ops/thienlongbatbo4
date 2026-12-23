@@ -1,0 +1,399 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrameNULL" Name="Fashion_Auction_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,1024.000000},{0.000000,650.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-510.000000},{0.500000,-300.000000}}"/>
+    <Event Name="Hidden" Function="Fashion_Auction_OnHidden();"/>
+    <Window Type="TLBB_DragTitle" Name="Fashion_Auction_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-90.000000},{0.000000,60.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,4.000000}}"/>
+      <Property Name="DragTarget" Value="Fashion_Auction_Frame"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="Fashion_Auction_DragTitle2">
+      <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{1.000000,0.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+      <Property Name="DragTarget" Value="Fashion_Auction_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonNULL" Name="Fashion_Auction_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,42.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-54.000000},{0.000000,50.000000}}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Property Name="PushedImage" Value="set:Fashion_Auction image:Fashion_Auction_closepush"/>
+      <Property Name="NormalImage" Value="set:Fashion_Auction image:Fashion_Auction_close"/>
+      <Property Name="HoverImage" Value="set:Fashion_Auction image:Fashion_Auction_closehover"/>
+      <Property Name="DisabledImage" Value="set:Fashion_Auction image:Fashion_Auction_closedis"/>
+      <Event Name="Clicked" Function="Fashion_Auction_CloseClicked();"/>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="Fashion_Auction_Frame1">
+      <Property Name="UnifiedSize" Value="{{0.000000,1014.000000},{0.000000,592.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,30.000000}}"/>
+      <Property Name="Image" Value="set:Fashion_Auction image:Fashion_AuctionBK"/>
+      <Window Type="DefaultWindow" Name="Fashion_Auction_PageClient">
+        <Property Name="UnifiedSize" Value="{{1.000000,-316.000000},{0.000000,68.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,260.000000},{0.000000,18.000000}}"/>
+        <Window Type="TLBB_ButtonHelp" Name="Fashion_Auction_Frame1_Help">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{1.000000,-22.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="Fashion_Auction_Help_Clicked();"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Frame1_Info">
+          <Property Name="UnifiedSize" Value="{{1.000000,-32.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{WHTJ_240117_06}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Fashion_Auction_Page1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-372.000000},{1.000000,-176.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,326.000000},{0.000000,80.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="DefaultWindow" Name="Fashion_Auction_Page1_Top">
+          <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,0.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Fashion_Auction_Page1_Sift1">
+            <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-14.000000}}"/>
+            <Property Name="PushedImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Hover"/>
+            <Property Name="NormalImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Normal"/>
+            <Property Name="HoverImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Hover"/>
+            <Property Name="DisabledImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Normal"/>
+            <Property Name="Text" Value="#{WHTJ_240117_08}"/>
+            <Property Name="Font" Value="YouYuan13"/>
+            <Event Name="MouseLButtonDown" Function="Fashion_Auction_SwitchPage(1);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Fashion_Auction_Page1_Sift2">
+            <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,85.000000},{0.500000,-14.000000}}"/>
+            <Property Name="PushedImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Hover"/>
+            <Property Name="NormalImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Normal"/>
+            <Property Name="HoverImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Hover"/>
+            <Property Name="DisabledImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Normal"/>
+            <Property Name="Text" Value="#{WHTJ_240117_09}"/>
+            <Property Name="Font" Value="YouYuan13"/>
+            <Event Name="MouseLButtonDown" Function="Fashion_Auction_SwitchPage(2);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Fashion_Auction_Page1_Sift3">
+            <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.500000,-14.000000}}"/>
+            <Property Name="PushedImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Hover"/>
+            <Property Name="NormalImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Normal"/>
+            <Property Name="HoverImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Hover"/>
+            <Property Name="DisabledImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Normal"/>
+            <Property Name="Text" Value="#{WHTJ_240117_10}"/>
+            <Property Name="Font" Value="YouYuan13"/>
+            <Event Name="MouseLButtonDown" Function="Fashion_Auction_SwitchPage(3);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Fashion_Auction_Page1_Sift4">
+            <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,255.000000},{0.500000,-14.000000}}"/>
+            <Property Name="PushedImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Hover"/>
+            <Property Name="NormalImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Normal"/>
+            <Property Name="HoverImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Hover"/>
+            <Property Name="DisabledImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Normal"/>
+            <Property Name="Text" Value="#{WHTJ_240117_11}"/>
+            <Property Name="Font" Value="YouYuan13"/>
+            <Event Name="MouseLButtonDown" Function="Fashion_Auction_SwitchPage(4);"/>
+          </Window>
+          <Window Type="TLBB_ButtonCheckNULL" Name="Fashion_Auction_Page1_Sift5">
+            <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,340.000000},{0.500000,-14.000000}}"/>
+            <Property Name="PushedImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Hover"/>
+            <Property Name="NormalImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Normal"/>
+            <Property Name="HoverImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Hover"/>
+            <Property Name="DisabledImage" Value="set:Fashion_Auction image:Fashion_Auction_Button_Normal"/>
+            <Property Name="Text" Value="#{WHTJ_240117_12}"/>
+            <Property Name="Font" Value="YouYuan13"/>
+            <Event Name="MouseLButtonDown" Function="Fashion_Auction_SwitchPage(5);"/>
+          </Window>
+          <Window Type="TLBB_Fashion_Auction_ButtonSmall" Name="Fashion_Auction_Shuaxin">
+            <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-65.000000},{0.500000,-14.000000}}"/>
+            <Property Name="Text" Value="#{WHTJ_240117_13}"/>
+            <Event Name="Clicked" Function="Fashion_Auction_Shuaxin()"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Fashion_Auction_Page1_Middle">
+          <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{1.000000,-30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="DefaultWindow" Name="Fashion_Auction_Page1_ListFrame">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,6.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_ListHeader" Name="Fashion_Auction_Page1_ListTitle">
+              <Property Name="UnifiedSize" Value="{{1.000000,-1.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}}"/>
+              <Property Name="ForceHorzScrollbar" Value="False"/>
+              <Property Name="SortSettingEnabled" Value="False"/>
+              <Property Name="SelectionMode" Value="RowSingle"/>
+              <Property Name="ColumnHeader" Value="text: width:0.08 id:0"/>
+              <Property Name="ColumnHeader" Value="text: width:0.08 id:1"/>
+              <Property Name="ColumnHeader" Value="text: width:0.18 id:2"/>
+              <Property Name="ColumnHeader" Value="text: width:0.14 id:3"/>
+              <Property Name="ColumnHeader" Value="text: width:0.14 id:4"/>
+              <Property Name="ColumnHeader" Value="text: width:0.12 id:5"/>
+              <Property Name="ColumnHeader" Value="text: width:0.26 id:6"/>
+              <Property Name="ColumnsSizable" Value="False"/>
+              <Property Name="ColumnsMovable" Value="False"/>
+              <Property Name="ColumnsAdjust" Value="True"/>
+              <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListTitle1">
+                <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{WHTJ_240117_15}"/>
+                <Property Name="Font" Value="YouYuan13"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListTitle2">
+                <Property Name="UnifiedSize" Value="{{0.080000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.080000,20.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{WHTJ_240117_16}"/>
+                <Property Name="Font" Value="YouYuan13"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListTitle3">
+                <Property Name="UnifiedSize" Value="{{0.180000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.160000,44.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{WHTJ_240117_17}"/>
+                <Property Name="Font" Value="YouYuan13"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListTitle4">
+                <Property Name="UnifiedSize" Value="{{0.140000,-20.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.340000,66.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{WHTJ_240117_18}"/>
+                <Property Name="Font" Value="YouYuan13"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListTitle5">
+                <Property Name="UnifiedSize" Value="{{0.140000,-30.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.480000,64.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{WHTJ_240117_19}"/>
+                <Property Name="Font" Value="YouYuan13"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListTitle6">
+                <Property Name="UnifiedSize" Value="{{0.120000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.620000,36.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{WHTJ_240117_20}"/>
+                <Property Name="Font" Value="YouYuan13"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListTitle7">
+                <Property Name="UnifiedSize" Value="{{0.260000,-60.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.740000,40.000000},{0.000000,0.000000}}"/>
+                <Property Name="Text" Value="#{WHTJ_240117_21}"/>
+                <Property Name="Font" Value="YouYuan13"/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_NotSuperList" Name="Fashion_Auction_Page1_List">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,22.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Window Type="TLBB_NotSuperListItemCommon3" Name="Fashion_Auction_Page1_ListItem">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,60.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Window Type="TLBB_ButtonCheckNULL" Name="Fashion_Auction_Page1_ListItem_Collect">
+                  <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,26.000000},{0.500000,-10.000000}}"/>
+                  <Property Name="PushedImage" Value="set:Fashion_Auction image:Fashion_Auction_X_Hover"/>
+                  <Property Name="NormalImage" Value="set:Fashion_Auction image:Fashion_Auction_XBK_Normal"/>
+                  <Property Name="HoverImage" Value="set:Fashion_Auction image:Fashion_Auction_X_Normal"/>
+                  <Property Name="DisabledImage" Value="set:Fashion_Auction image:Fashion_Auction_X_Disable"/>
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="Fashion_Auction_Page1_ListItem_Icon">
+                  <Property Name="UnifiedSize" Value="{{0.000000,46.000000},{0.000000,46.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.080000,22.000000},{0.500000,-23.000000}}"/>
+                  <Window Type="TLBB_ButtonNULL" Name="Fashion_Auction_Page1_ListItem_Icon_Tips">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,12.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-28.000000},{1.000000,-14.000000}}"/>
+                    <Property Name="PushedImage" Value="set:Fashion_Auction image:Fashion_Auction_eye_Pushed"/>
+                    <Property Name="NormalImage" Value="set:Fashion_Auction image:Fashion_Auction_eye_Normal"/>
+                    <Property Name="HoverImage" Value="set:Fashion_Auction image:Fashion_Auction_eye_Hover"/>
+                    <Property Name="DisabledImage" Value="set:Fashion_Auction image:Fashion_Auction_eye_Disable"/>
+                    <Property Name="AlwaysOnTop" Value="True"/>
+                    <Property Name="Tooltip" Value="#{WHTJ_240117_25}"/>
+                  </Window>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListItem_Text1">
+                  <Property Name="UnifiedSize" Value="{{0.180000,0.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.160000,44.000000},{0.500000,-22.000000}}"/>
+                  <Property Name="Text" Value="祝融仙铠·金阙"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="Fashion_Auction_Page1_ListItem_Text1BK">
+                  <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,30.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.160000,32.000000},{0.500000,-4.000000}}"/>
+                  <Property Name="Image" Value="set:Fashion_Auction image:Fashion_AuctionTextBK"/>
+                  <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListItem_Text1Num">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+                    <Property Name="Font" Value="YouYuan13"/>
+                    <Property Name="Text" Value=""/>
+                    
+                    <Property Name="HorzFormatting" Value="HorzCentred"/>
+                  </Window>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListItem_Text2">
+                  <Property Name="UnifiedSize" Value="{{0.140000,-20.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.340000,66.000000},{0.500000,-10.000000}}"/>
+                  <Property Name="Text" Value=""/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListItem_Text3">
+                  <Property Name="UnifiedSize" Value="{{0.140000,-4.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.480000,52.000000},{0.500000,-10.000000}}"/>
+                  <Property Name="Text" Value="#{WHTJ_240117_29}"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                </Window>
+                <Window Type="TLBB_Fashion_Auction_ButtonSmall" Name="Fashion_Auction_Page1_ListItem_Button">
+                  <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,24.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.620000,50.000000},{0.500000,-12.000000}}"/>
+                  <Property Name="Text" Value="#{WHTJ_240117_30}"/>
+                  <Event Name="Clicked" Function="Fashion_Auction_Page1_List_ButtonClicked(1);"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="Fashion_Auction_Page1_ListItem_Text4">
+                  <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,22.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.620000,50.000000},{0.500000,-10.000000}}"/>
+                  <Property Name="Image" Value="set:Fashion_Auction image:Fashion_Auction_Over"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListItem_BeforeText">
+                  <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,22.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.620000,42.000000},{0.500000,-10.000000}}"/>
+                  <Property Name="Text" Value="#{WHTJ_240117_26}"/>
+                  <Property Name="HorzFormatting" Value="HorzCentred"/>
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_ListItem_Name">
+                  <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,40.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.740000,40.000000},{0.500000,-20.000000}}"/>
+                  <Property Name="Text" Value=""/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="Fashion_Auction_Page1_ListItem_Line">
+                  <Property Name="UnifiedSize" Value="{{0.000000,598.000000},{0.000000,1.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.0000000},{1.000000,-2.000000}}"/>
+                  <Property Name="Image" Value="set:Fashion_Auction image:Fashion_Auction_Line"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="Fashion_Auction_Page1_Bottom">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-34.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_YuanbaoText">
+            <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{WHTJ_240117_34}"/>
+          </Window>
+          <Window Type="TLBB_Fashion_Auction_ButtonSmall" Name="Fashion_Auction_Page1_ReceiveYuanbao">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,24.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,150.000000},{0.500000,-12.000000}}"/>
+            <Property Name="Text" Value="#{WHTJ_240117_112}"/>
+            <Property Name="Tooltip" Value="#{WHTJ_240117_47}"/>
+            <Event Name="Clicked" Function="Fashion_Auction_Get_YuanBao()"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Fashion_Auction_Page1_ReceiveYuanbaoTip">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonNULL" Name="Fashion_Auction_Page1_ReceiveProp">
+            <Property Name="UnifiedSize" Value="{{0.000000,112.000000},{0.000000,28.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-112.000000},{0.500000,-14.000000}}"/>
+            <Property Name="Tooltip" Value="#{WHTJ_240117_43}"/>
+            <Property Name="PushedImage" Value="set:Fashion_Auction image:Fashion_Auction_ButtonBig_Pushed"/>
+            <Property Name="NormalImage" Value="set:Fashion_Auction image:Fashion_Auction_ButtonBig_Normal"/>
+            <Property Name="HoverImage" Value="set:Fashion_Auction image:Fashion_Auction_ButtonBig_Hover"/>
+            <Property Name="DisabledImage" Value="set:Fashion_Auction image:Fashion_Auction_ButtonBig_Disable"/>
+            <Event Name="Clicked" Function="Fashion_Auction_Get_Fashion()"/>
+            <Window Type="TLBB_StaticImageNULL" Name="Fashion_Auction_Page1_ReceivePropTip">
+              <Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-13.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page1_TipText">
+            <Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-260.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Text" Value="#{}"/>
+            <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="Fashion_Auction_Page2">
+        <Property Name="UnifiedSize" Value="{{0.000000,654.000000},{0.000000,74.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,302.000000},{0.000000,498.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page2_ListItem_Text1">
+          <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,0.000000}}"/>
+          <Property Name="Text" Value="#{WHTJ_240117_97}"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="Fashion_Auction_Page2_ListItem_Icon">
+          <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,50.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,0.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="Fashion_Auction_Page2_ListItem_Icon_Tips">
+            <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,12.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-28.000000},{1.000000,-14.000000}}"/>
+            <Property Name="PushedImage" Value="set:Fashion_Auction image:Fashion_Auction_eye_Pushed"/>
+            <Property Name="NormalImage" Value="set:Fashion_Auction image:Fashion_Auction_eye_Normal"/>
+            <Property Name="HoverImage" Value="set:Fashion_Auction image:Fashion_Auction_eye_Hover"/>
+            <Property Name="DisabledImage" Value="set:Fashion_Auction image:Fashion_Auction_eye_Disable"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Fashion_Auction_Preview_Click();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Fashion_Auction_ButtonSmall" Name="Fashion_Auction_Buy">
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-110.000000},{0.500000,-16.000000}}"/>
+          <Property Name="Text" Value="#{WHTJ_240117_114}"/>
+          <Event Name="Clicked" Function="Fashion_Auction_Buy_Click()"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page2_Text2">
+          <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,50.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,224.000000},{1.000000,-62
+                    .000000}}"/>
+          <Property Name="Text" Value="#{WHTJ_240117_100}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Fashion_Auction_Page2_Text3BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,20.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Fashion_Auction_Page2_Text3BK2">
+            <Property Name="UnifiedSize" Value="{{0.000000,8.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,-10.000000}}"/>
+            <Property Name="Image" Value="set:Fashion_Auction image:Fashion_AuctionTextBK2"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page2_Text3">
+            <Property Name="UnifiedSize" Value="{{0.000000,124.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,6.000000}}"/>
+            <Property Name="Text" Value="#{WHTJ_240117_98}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Fashion_Auction_Page2_ListItem_Text4">
+          <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-224.000000},{0.500000,-10.000000}}"/>
+          <Property Name="Text" Value="#{WHTJ_240117_99}"/>
+          <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,580 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame0" Name="LijinShop_Frame">
+		<Property Name="UnifiedPosition" Value="{{0.500000,-480.000000},{0.120000,15.840004}}"/>
+		<Property Name="AbsoluteSize" Value="w:836.000000 h:518.000000"/>
+        <Event Name="Hidden" Function="Booth_Close();" />
+        <Window Type="TLBB_DragTitle" Name="LijinShop_DragTitle">
+			<Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000"/>
+			<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+            <Property Name="DragTarget" Value="LijinShop_Frame" />
+            <Window Type="TLBB_SimpleText" Name="LijinShop_Text">
+                <Property Name="Position" Value="x:0 y:0" />
+                <Property Name="Size" Value="w:1 h:1" />
+                <Property Name="Text" Value="#{LJSD_120508_06}" />
+				<Property Name="Font" Value="YouYuan9.75"/>
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="RiseOnClick" Value="False" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="LijinShop_Help">
+          <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*LijinShop&quot;);' />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="LijinShop_Close">
+          <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="Booth_Close();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="LijinShop_Background_Frame1">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-48.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,29.000000}}"/>        
+          	<Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_LijinHallShop">
+		<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.050000,4.700001},{0.000000,9.160004}}"/>
+					<Property Name="Text" Value="lijindama"/>
+						<Property Name="Tooltip" Value="#{YBSD_081225_083}"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="MouseLButtonDown" Function="LijinShop_UpdateList(1);"/>
+			</Window>
+			  <Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_LijinBaoShiShop">
+				<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.250000,2.500000},{0.000000,9.160004}}"/>
+					<Property Name="Text" Value="#{BDYB_090714_16}"/>
+				<Property Name="CheckMode" Value="1"/>
+			
+				<Event Name="MouseLButtonDown" Function="LijinShop_UpdateList(2);"/>
+			</Window>
+          <Window Type="TLBB_HLine" Name="LijinShop_HLine">
+            <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,2.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.00000,3.000000},{0.000000,63.000000}}"/>
+          </Window>
+			  <Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_LijinPetShop">
+				<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.450000,1.300018},{0.000000,9.160004}}"/>
+					<Property Name="Text" Value="#{BDYB_090714_16}"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="MouseLButtonDown" Function="LijinShop_UpdateList(3);"/>
+			</Window>
+			  <Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_LijinQiHuoShop">
+				<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.650000,0.100037},{0.000000,9.160004}}"/>
+					<Property Name="Text" Value="#{BDYB_090714_16}"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="MouseLButtonDown" Function="LijinShop_UpdateList(4);"/>
+			</Window>
+			 <Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_LijinShop1">
+					<Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+					 <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.000000,40.000000}}"/>
+					<Property Name="Text" Value="lijindamai"/>
+						<Property Name="Tooltip" Value="#{YBSD_081225_083}"/>
+				<Property Name="CheckMode" Value="1"/>
+					<Property Name="Visible" Value="False" />
+				<Event Name="MouseLButtonDown" Function="LijinShop_UpdateList(5);"/>
+			</Window>
+			  <Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_LijinShop2">
+					<Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+					 <Property Name="UnifiedPosition" Value="{{0.250000,0.000000},{0.000000,40.000000}}"/>
+					<Property Name="Text" Value="#{BDYB_090714_16}"/>
+				<Property Name="CheckMode" Value="1"/>
+					<Property Name="Visible" Value="False" />
+				<Event Name="MouseLButtonDown" Function="LijinShop_UpdateList(6);"/>
+			</Window>
+			  <Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_LijinShop3">
+					<Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+					 <Property Name="UnifiedPosition" Value="{{0.450000,0.000000},{0.000000,40.000000}}"/>
+					<Property Name="Text" Value="#{BDYB_090714_16}"/>
+				<Property Name="CheckMode" Value="1"/>
+					<Property Name="Visible" Value="False" />
+				<Event Name="MouseLButtonDown" Function="LijinShop_UpdateList(7);"/>
+			</Window>
+			  <Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_LijinShop4">
+					<Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+					 <Property Name="UnifiedPosition" Value="{{0.650000,0.000000},{0.000000,40.000000}}"/>
+					<Property Name="Text" Value="#{BDYB_090714_16}"/>
+				<Property Name="CheckMode" Value="1"/>
+					<Property Name="Visible" Value="False" />
+				<Event Name="MouseLButtonDown" Function="LijinShop_UpdateList(8);"/>
+			</Window>
+		<Window Type="TLBB_ButtonCommon2" Name="LijinShop_UpPage">
+			<Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,439.000000},{0.000000,297.000000}}"/>
+			<Property Name="Text" Value="#{INTERFACE_XML_499}" />
+			<Event Name="Clicked" Function="LijinShop_PageUp();" />
+		</Window>
+		<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_CurrentlyPage">
+			<Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,491.000000},{0.000000,297.000000}}"/>
+			<Property Name="Text" Value="999/999" />
+			<Property Name="TextColor" Value="FFFFF263" />
+			<Property Name="HorzFormatting" Value="HorzCentred" />
+			<Property Name="VertFormatting" Value="VertCentred" />
+			<Property Name="RiseOnClick" Value="False" />
+		</Window>
+		<Window Type="TLBB_ButtonCommon2" Name="LijinShop_DownPage">
+			<Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,553.000000},{0.000000,297.000000}}"/>
+			<Property Name="Text" Value="#{INTERFACE_XML_325}" />
+			<Event Name="Clicked" Function="LijinShop_PageDown();" />
+		</Window>
+		<Window Type="TLBB_SimpleText" Name="LijinShop_HaveLijin_Text">
+				<Property Name="UnifiedSize" Value="{{1.000000,-306.000000},{0.000000,24.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,442.160004}}"/>
+				<Property Name="VertFormatting" Value="VertCentred"/>
+				<Property Name="HorzFormatting" Value="LeftAligned"/>
+				<Property Name="TextColor" Value="FFFFF263"/>
+				<Property Name="Text" Value="xiedailijinshuliang;123456" />
+				<Property Name="Tooltip" Value="#{LJSD_120508_07}"/>
+	</Window>
+				<Window Type="TLBB_SimpleTextLace" Name="LijinShop_exp_Text1">
+				<Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,119.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,320.160004}}"/>
+				<Property Name="VertFormatting" Value="VertCentred"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+				<Property Name="Text" Value="#{LJSD_120508_45}" />
+	</Window>
+						<Window Type="TLBB_Frame_Lace2" Name="LijinShop_Bk2">
+				<Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,225.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,68.000000}}"/>
+				<Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_Button01">
+					<Property Name="UnifiedPosition" Value="{{0.110000,0.000000},{0.040000,0.000000}}"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+					<Property Name="CheckMode" Value="1"/>
+					<Property Name="Text" Value=""/>
+					<Event Name="MouseLButtonDown" Function="LijinShop_UpdateShop(1);"/>
+				</Window>
+				<Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_Button02">
+					<Property Name="UnifiedPosition" Value="{{0.110000,0.000000},{0.160000,0.000000}}"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+					<Property Name="CheckMode" Value="1"/>
+					<Property Name="Text" Value=""/>
+					<Event Name="MouseLButtonDown" Function="LijinShop_UpdateShop(2);"/>
+				</Window>
+				<Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_Button03">
+					<Property Name="UnifiedPosition" Value="{{0.110000,0.000000},{0.280000,0.000000}}"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+					<Property Name="CheckMode" Value="1"/>
+					<Property Name="Text" Value=""/>
+					<Event Name="MouseLButtonDown" Function="LijinShop_UpdateShop(3);"/>
+				</Window>
+				<Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_Button04">
+					<Property Name="UnifiedPosition" Value="{{0.110000,0.000000},{0.400000,0.000000}}"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+					<Property Name="CheckMode" Value="1"/>
+					<Property Name="Text" Value=""/>
+					<Event Name="MouseLButtonDown" Function="LijinShop_UpdateShop(4);"/>
+				</Window>
+				<Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_Button05">
+					<Property Name="UnifiedPosition" Value="{{0.110000,0.000000},{0.520000,0.000000}}"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+					<Property Name="CheckMode" Value="1"/>
+					<Property Name="Text" Value=""/>
+					<Event Name="MouseLButtonDown" Function="LijinShop_UpdateShop(5);"/>
+				</Window>
+				<Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_Button06">
+					<Property Name="UnifiedPosition" Value="{{0.110000,0.000000},{0.640000,0.000000}}"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+					<Property Name="CheckMode" Value="1"/>
+					<Property Name="Text" Value=""/>
+					<Event Name="MouseLButtonDown" Function="LijinShop_UpdateShop(6);"/>
+				</Window>
+				<Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_Button07">
+					<Property Name="UnifiedPosition" Value="{{0.110000,0.000000},{0.760000,0.000000}}"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+					<Property Name="CheckMode" Value="1"/>
+					<Property Name="Text" Value=""/>
+					<Event Name="MouseLButtonDown" Function="LijinShop_UpdateShop(7);"/>
+				</Window>
+				<Window Type="TLBB_ButtonCheckForRMBShop" Name="LijinShop_Button08">
+					<Property Name="UnifiedPosition" Value="{{0.110000,0.000000},{0.880000,0.000000}}"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+					<Property Name="CheckMode" Value="1"/>
+					<Property Name="Text" Value=""/>
+					<Event Name="MouseLButtonDown" Function="LijinShop_UpdateShop(8);"/>
+				</Window>
+			</Window>
+			 <Window Type="TLBB_SimpleText" Name="LijinShop_Bk3">
+				<Property Name="UnifiedSize" Value="{{0.000000,103.000000},{0.000000,26.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-116.000000},{0.000000,6.160004}}"/>
+         	<Window Type="TLBB_ButtonCheck" Name="LijinShop_querengoumai" >
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}" />
+           <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}" />
+		   <Property Name="Tooltip" Value="#{YBSD_081225_053}"/>
+			  <Event Name="Clicked" Function="LijinShop_querengoumai_Clicked();" />
+            </Window>
+        	 <Window Type="TLBB_SimpleText" Name="LijinShop_querengoumai_Text">
+		<Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,18.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{0.000000,4.000000}}"/>
+						<Property Name="Text" Value="#{INTERFACE_XML_SHOP_QUREN1}"/>
+        		 <Property Name="HorzFormatting" Value="LeftAligned" />
+            </Window>   
+            </Window>   
+			<Window Type="DefaultWindow" Name="LijinShop_Action_Set">
+				<Property Name="UnifiedSize" Value="{{0.000000,659.000000},{0.000000,226.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,163.000000},{0.000000,68.000000}}"/>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item1">
+					<Property Name="AbsolutePosition" Value="x:0.000000 y:1.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(1);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item2">
+					<Property Name="AbsolutePosition" Value="x:0.000000 y:39.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(2);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item3">
+					<Property Name="AbsolutePosition" Value="x:0.000000 y:77.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(3);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item4">
+					<Property Name="AbsolutePosition" Value="x:0.000000 y:115.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(4);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item5">
+					<Property Name="AbsolutePosition" Value="x:0.000000 y:153.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(5);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item6">
+					<Property Name="AbsolutePosition" Value="x:0.000000 y:191.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(6);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item7">
+					<Property Name="AbsolutePosition" Value="x:219.000000 y:1.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(7);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item8">
+					<Property Name="AbsolutePosition" Value="x:219.000000 y:39.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(8);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item9">
+					<Property Name="AbsolutePosition" Value="x:219.000000 y:77.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(9);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item10">
+					<Property Name="AbsolutePosition" Value="x:219.000000 y:115.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(10);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item11">
+					<Property Name="AbsolutePosition" Value="x:219.000000 y:153.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(11);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item12">
+					<Property Name="AbsolutePosition" Value="x:219.000000 y:191.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(12);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item13">
+					<Property Name="AbsolutePosition" Value="x:438.000000 y:1.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(13);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item14">
+					<Property Name="AbsolutePosition" Value="x:438.000000 y:39.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(14);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item15">
+					<Property Name="AbsolutePosition" Value="x:438.000000 y:77.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(15);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item16">
+					<Property Name="AbsolutePosition" Value="x:438.000000 y:115.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(16);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item17">
+					<Property Name="AbsolutePosition" Value="x:438.000000 y:153.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(17);"/>
+				</Window>
+				<Window Type="TLBB_ActionButton" Name="LijinShop_Item18">
+					<Property Name="AbsolutePosition" Value="x:438.000000 y:191.000000"/>
+					<Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+					<Event Name="Clicked" Function="LijinShop_GoodButton_Clicked(18);"/>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo1">
+					<Property Name="AbsolutePosition" Value="x:37.000000 y:0.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo1_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo1_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo2">
+					<Property Name="AbsolutePosition" Value="x:37.000000 y:38.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo2_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo2_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo3">
+					<Property Name="AbsolutePosition" Value="x:37.000000 y:76.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo3_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo3_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo4">
+					<Property Name="AbsolutePosition" Value="x:37.000000 y:114.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo4_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo4_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo5">
+					<Property Name="AbsolutePosition" Value="x:37.000000 y:152.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo5_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo5_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo6">
+					<Property Name="AbsolutePosition" Value="x:37.000000 y:190.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo6_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo6_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo7">
+					<Property Name="AbsolutePosition" Value="x:256.000000 y:0.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo7_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo7_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo8">
+					<Property Name="AbsolutePosition" Value="x:256.000000 y:38.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo8_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo8_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo9">
+					<Property Name="AbsolutePosition" Value="x:256.000000 y:76.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo9_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo9_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo10">
+					<Property Name="AbsolutePosition" Value="x:256.000000 y:114.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo10_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo10_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo11">
+					<Property Name="AbsolutePosition" Value="x:256.000000 y:152.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo11_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo11_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo12">
+					<Property Name="AbsolutePosition" Value="x:256.000000 y:190.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo12_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo12_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo13">
+					<Property Name="AbsolutePosition" Value="x:475.000000 y:0.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo13_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo13_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo14">
+					<Property Name="AbsolutePosition" Value="x:475.000000 y:38.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo14_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo14_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo15">
+					<Property Name="AbsolutePosition" Value="x:475.000000 y:76.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo15_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo15_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo16">
+					<Property Name="AbsolutePosition" Value="x:475.000000 y:114.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo16_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo16_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo17">
+					<Property Name="AbsolutePosition" Value="x:475.000000 y:152.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo17_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo17_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_SimpleMulitiTextFrame" Name="LijinShop_ItemInfo18">
+					<Property Name="AbsolutePosition" Value="x:475.000000 y:190.000000"/>
+					<Property Name="AbsoluteSize" Value="w:179.000000 h:36.000000"/>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo18_Text">
+						<Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+					<Window Type="TLBB_SimpleText" Name="LijinShop_ItemInfo18_GB">
+						<Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+						<Property Name="AbsoluteSize" Value="w:172.000000 h:18.000000"/>
+						<Property Name="HorzFormatting" Value="RightAligned"/>
+						<Property Name="TextColor" Value="FFFFF263"/>
+					</Window>
+				</Window>
+			</Window>
+        </Window>
+    </Window>
+</GUILayout>

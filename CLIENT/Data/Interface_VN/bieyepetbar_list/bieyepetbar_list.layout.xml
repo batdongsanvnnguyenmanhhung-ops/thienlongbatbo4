@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="BieYePetBar_List_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,242.000000},{0.000000,262.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.600000,146.599976},{0.300000,-121.400009}}"/>
+        <Window Type="TLBB_DragTitle" Name="BieYePetBar_List_DragTitle">
+			<Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="Text" Value="#{ZSYH_120503_20}" />
+            <Property Name="DragTarget" Value="BieYePetBar_List_Frame" />
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="BieYePetBar_List_Help">
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+            <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*BieYePetBar_List&quot;);' />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="BieYePetBar_List_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+            <Event Name="Clicked" Function="BieYePetBar_List_Close_Click();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="BieYePetBar_List_Frame_Client">
+			<Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-41.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,32.000000}}"/>
+           <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYePetBar_List_TheHaveList">
+				<Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,25.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,-0.599976}}"/>
+								<Property Name="Text" Value="可携带珍兽：0/2" />
+								<Property Name="HorzFormatting" Value="HorzCentred" />
+								<Property Name="VertFormatting" Value="VertCentred" />
+								 <Property Name="Tooltip" Value="#{ZSYH_120503_29}" />
+            </Window>
+            <Window Type="TLBB_ListBoxCommon" Name="BieYePetBar_List_List">
+				<Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-48.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,25.000000}}"/>
+                <Event Name="ItemSelectionChanged" Function="BieYePetBar_List_List_Selected();" />
+                <Event Name="MouseRClick" Function="BieYePetBar_List_ShowTargetPet();" />
+            </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="BieYePetBar_List_Choose_Blank">
+				<Property Name="UnifiedSize" Value="{{1.000000,-103.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="BieYePetBar_List_Choose_Button">
+				<Property Name="UnifiedSize" Value="{{0.000000,98.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-151.599976},{1.000000,-20.599991}}"/>
+                <Property Name="Text" Value="#{ZSYH_120503_21}" />
+                 <Property Name="Tooltip" Value="#{ZSYH_120503_32}" />
+                <Event Name="Clicked" Function="BieYePetBar_List_Choose_Click();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="BieYePetBar_List_Refuse_Button">
+				<Property Name="UnifiedSize" Value="{{0.000000,51.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-54.599976},{1.000000,-20.599991}}"/>
+                <Property Name="Text" Value="#{ZSYH_120503_22}" />
+                 <Property Name="Tooltip" Value="#{ZSYH_120503_31}" />
+                <Event Name="Clicked" Function="BieYePetBar_List_Refuse_Click();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

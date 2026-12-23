@@ -1,0 +1,263 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="EquipEducation_UpstageTransfer_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,500.000000},{0.000000,514.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-250.000000},{0.500000,-257.000000}}"/>
+        <Event Name="Hidden" Function="EquipEducation_UpstageTransfer_OnHidden();"/>
+        <Window Type="TLBB_ButtonHelp" Name="EquipEducation_UpstageTransfer_Help">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+            <Event Name="Clicked" Function="Helper:GotoHelper('*EquipEducation_UpstageTransfer');"/>
+        </Window>
+        <Window Type="TLBB_DragTitle" Name="EquipEducation_UpstageTransfer_DragTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,26.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,0.000000}}"/>
+            <Property Name="Font" Value="YouYuan11.25"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+            <Property Name="Text" Value="#{SZJJ_250801_56}"/>
+            <Property Name="DragTarget" Value="EquipEducation_UpstageTransfer_Frame"/>
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="EquipEducation_UpstageTransfer_Close">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+            <Event Name="Clicked" Function="EquipEducation_UpstageTransfer_CloseClicked();"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="EquipEducation_UpstageTransfer_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Window Type="TLBB_Frame_Lace3" Name="EquipEducation_UpstageTransfer_InfoFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,78.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_Info">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                    <Property Name="VertFormatting" Value="VertCentred"/>
+                    <Property Name="Text" Value="#{SZJJ_250801_57}"/>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="EquipEducation_UpstageTransfer_ItemFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-100.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,80.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="DefaultWindow" Name="EquipEducation_UpstageTransfer_BeforeEquip">
+                    <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,60.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_BeforeEquipItemText">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                        <Property Name="Text" Value="#{SZJJ_250801_58}"/>
+                        <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="EquipEducation_UpstageTransfer_BeforeEquipItem">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-18.000000},{1.000000,-36.000000}}"/>
+						<Property Name="DragAcceptName" Value="W53"/>
+                        <Event Name="RBClicked" Function="EquipEducation_UpstageTransfer_OnEquipRClicked(1)"/>
+                    </Window>
+                </Window>
+                <Window Type="TLBB_StaticImageNULL" Name="EquipEducation_UpstageTransfer_Arrow">
+                    <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-50.000000},{0.000000,37.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Property Name="Image" Value="set:MijiUI image:MijiUIarrow_hov"/>
+                </Window>
+                <Window Type="DefaultWindow" Name="EquipEducation_UpstageTransfer_AfterEquip">
+                    <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,60.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-165.000000},{0.000000,5.000000}}"/>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_AfterEquipItemText">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                        <Property Name="Text" Value="#{SZJJ_250801_59}"/>
+                        <Property Name="HorzFormatting" Value="HorzCentred"/>
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="EquipEducation_UpstageTransfer_AfterEquipItem">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-18.000000},{1.000000,-36.000000}}"/>
+						<Property Name="DragAcceptName" Value="W54"/>
+                        <Event Name="RBClicked" Function="EquipEducation_UpstageTransfer_OnEquipRClicked(2)"/>
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace3" Name="EquipEducation_UpstageTransfer_BeforeEquipAttr">
+                    <Property Name="UnifiedSize" Value="{{0.000000,225.000000},{0.000000,220.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,75.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_BeforeEquipAttr1">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_BeforeEquipAttr2">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,26.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_BeforeEquipAttr3">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,47.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_BeforeEquipAttr4">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,68.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_BeforeEquipAttr5">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,89.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_BeforeEquipAttr6">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,110.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_BeforeEquipAttr7">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,131.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_BeforeEquipAttr8">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,152.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_BeforeEquipAttr9">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,173.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_BeforeEquipAttr10">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,194.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace3" Name="EquipEducation_UpstageTransfer_AfterEquipAttr">
+                    <Property Name="UnifiedSize" Value="{{0.000000,225.000000},{0.000000,220.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-230.000000},{0.000000,75.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_AfterEquipAttr1">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_AfterEquipAttr2">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,26.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_AfterEquipAttr3">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,47.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_AfterEquipAttr4">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,68.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_AfterEquipAttr5">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,89.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_AfterEquipAttr6">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,110.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_AfterEquipAttr7">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,131.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_AfterEquipAttr8">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,152.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_AfterEquipAttr9">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,173.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                    <Window Type="TLBB_SimpleText" Name="EquipEducation_UpstageTransfer_AfterEquipAttr10">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,194.000000}}"/>
+                        <Property Name="Text" Value="%s0"/>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="EquipEducation_UpstageTransfer_Money">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,60.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{1.000000,-65.000000}}"/>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipEducation_UpstageTransfer_Currency1">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                        <Property Name="Text" Value="#{SZJJ_250801_62}"/>
+                        <Window Type="TLBB_Money" Name="EquipEducation_UpstageTransfer_Currency1Num">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+                            <Property Name="MoneyNumber" Value="0"/>
+                            <Property Name="HorzFormatting" Value="RightAligned"/>
+                            <Property Name="AlignFix" Value="True"/>
+                            <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin"/>
+                            <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin"/>
+                            <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipEducation_UpstageTransfer_Currency2">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+                        <Property Name="Text" Value="#{SZJJ_250801_63}"/>
+                        <Window Type="TLBB_Money" Name="EquipEducation_UpstageTransfer_Currency2Num">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+                            <Property Name="MoneyNumber" Value="0"/>
+                            <Property Name="HorzFormatting" Value="RightAligned"/>
+                            <Property Name="AlignFix" Value="True"/>
+                            <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin"/>
+                            <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin"/>
+                            <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipEducation_UpstageTransfer_Currency3">
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,40.000000}}"/>
+                        <Property Name="Text" Value="#{SZJJ_250801_64}"/>
+                        <Window Type="TLBB_Money" Name="EquipEducation_UpstageTransfer_Currency3Num">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{1.000000,-4.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,2.000000}}"/>
+                            <Property Name="HorzFormatting" Value="RightAligned"/>
+                            <Property Name="MoneyNumber" Value="0"/>
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="EquipEducation_UpstageTransfer_ButtonFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_Frame_Lace5" Name="EquipEducation_UpstageTransfer_Blank">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-120.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="EquipEducation_UpstageTransfer_OK">
+                    <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-120.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SZJJ_250801_65}"/>
+                    <Event Name="Clicked" Function="EquipEducation_UpstageTransfer_OKClicked();"/>
+                </Window>
+                <Window Type="TLBB_ButtonCommon" Name="EquipEducation_UpstageTransfer_Cancel">
+                    <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Text" Value="#{SZJJ_250801_109}"/>
+                    <Event Name="Clicked" Function="EquipEducation_UpstageTransfer_CloseClicked();"/>
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

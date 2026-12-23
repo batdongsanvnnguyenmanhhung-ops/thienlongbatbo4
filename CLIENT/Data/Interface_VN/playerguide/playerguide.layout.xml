@@ -1,0 +1,312 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="PlayerGuide_Frame">
+    <Event Name="Hidden" Function="PlayerGuide_OnHide();" />
+    <Property Name="UnifiedPosition" Value="{{0.5,-400},{0.12,-30}}" />
+    <Property Name="AbsoluteSize" Value="w:800 h:600" />
+    <Window Type="TLBB_DragTitle" Name="PlayerGuide_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="PlayerGuide_Frame" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="HorzFormatting" Value="HorzCentred" />
+      <Property Name="VertFormatting" Value="VertCentred" />
+      <Property Name="Text" Value="#{XFD_XML_01}" />
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="PlayerGuide_Help">
+      <Property Name="Visible" Value="False"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonHelp" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="PlayerGuide_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonClose" />
+      <Event Name="Clicked" Function="this:Hide();"/>
+    </Window>
+    <Window Type="TLBB_StopWatch" Name="PlayerGuide_StopWatch">
+      <Property Name="UnifiedSize" Value="{{0.000000,29.000000},{0.000000,16.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-75.000000},{0.000000,5.000000}" />
+      <Property Name="TextColor" Value="FFFFF263"/>
+      <Property Name="Text" Value="0:0-1"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="Timer" Value="-1" />
+      <Event Name="ReachedZero" Function="PlayerGuide_TimeReach();" />
+    </Window>
+    <Window Type="TLBB_ComboList" Name="PlayerGuide_Select">
+      <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,32.000000}}"/>
+      <Property Name="UnifiedSize" Value="{{0.000000,260.000000},{0.000000,18.000000}}"/>
+      <Event Name="ListSelectionAccepted" Function="PlayerGuide_OnSelectAccepted();"/>
+    </Window>
+    <Window Type="TLBB_Frame_Lace3" Name="PlayerGuide_ImageFrame">
+      <Property Name="UnifiedPosition" Value="{{0.0000000,8.000000},{0.000000,54.000000}" />
+      <Property Name="UnifiedSize" Value="{{0.000000,260.000000},{0.000000,260.000000}" />
+      <Window Type="TLBB_StaticImageNULL" Name="PlayerGuide_Image">
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+      </Window>
+      <Window Type="TLBB_StopWatch" Name="PlayerGuide_Timer">
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}" />
+        <Property Name="AbsoluteSize" Value="w:0.000000 h:0.000000" />
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="Text" Value="00:00" />
+        <Event Name="ReachedZero" Function="PlayerGuide_OnTimer();" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_Frame_Lace3" Name="PlayerGuide_TextFrame">
+      <Property Name="UnifiedPosition" Value="{{0.0000000,268.000000},{0.000000,54.000000}" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-276.000000},{0.000000,510.000000}" />
+      <Window Type="TLBB_Scrollbar_Common" Name="PlayerGuide_Bar">
+        <Property Name="UnifiedPosition" Value="{{1.0000000,-20.000000},{0.000000,4.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{1.000000,-8.000000}" />
+        <Property Name="Visible" Value="False" />
+      </Window>
+      <Window Type="DefaultWindow" Name="PlayerGuide_All">
+        <Property Name="UnifiedPosition" Value="{{0.0000000,4.000000},{0.000000,4.000000}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{1.000000,-8.000000}" />
+        <Event Name="MouseWheel" Function="PlayerGuide_OnMouseWheel();" />
+        <Window Type="TLBB_SelfWindow" Name="PlayerGuide_Text">
+          <Property Name="AbsolutePosition" Value="x:8.000000 y:8.000000" />
+          <Property Name="AbsoluteSize" Value="w:0.000000 h:0.000000" />
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="MaxWidth" Value="510" />
+          <Property Name="MinHeight" Value="25" />
+        </Window>
+        <Window Type="DefaultWindow" Name="PlayerGuide_HongDong1">
+          <Property Name="UnifiedPosition" Value="{{0.0000000,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,0.000000}" />
+          <Window Type="TLBB_SimpleTextLace" Name="PlayerGuide_Text1">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,8.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,130.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+          </Window>
+          <Window Type="TLBB_SimpleTextLace" Name="PlayerGuide_Text2">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,136.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,200.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+          </Window>
+          <Window Type="TLBB_SelfWindowLace" Name="PlayerGuide_Text3">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,334.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,160.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Property Name="MaxWidth" Value="160" />
+            <Property Name="MinHeight" Value="25" />
+            <Property Name="ClippedByParent" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="PlayerGuide_HongDong2">
+          <Property Name="UnifiedPosition" Value="{{0.0000000,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,0.000000}" />
+          <Window Type="TLBB_SimpleTextLace" Name="PlayerGuide_Text4">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,8.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,130.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+          </Window>
+          <Window Type="TLBB_SimpleTextLace" Name="PlayerGuide_Text5">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,136.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,200.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+          </Window>
+          <Window Type="TLBB_SelfWindowLace" Name="PlayerGuide_Text6">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,334.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,160.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Property Name="MaxWidth" Value="160" />
+            <Property Name="MinHeight" Value="25" />
+            <Property Name="ClippedByParent" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="PlayerGuide_HongDong3">
+          <Property Name="UnifiedPosition" Value="{{0.0000000,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,0.000000}" />
+          <Window Type="TLBB_SimpleTextLace" Name="PlayerGuide_Text7">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,8.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,130.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+          </Window>
+          <Window Type="TLBB_SimpleTextLace" Name="PlayerGuide_Text8">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,136.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,200.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+          </Window>
+          <Window Type="TLBB_SelfWindowLace" Name="PlayerGuide_Text9">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,334.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,160.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Property Name="MaxWidth" Value="160" />
+            <Property Name="MinHeight" Value="25" />
+            <Property Name="ClippedByParent" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="PlayerGuide_HongDong4">
+          <Property Name="UnifiedPosition" Value="{{0.0000000,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,0.000000}" />
+          <Window Type="TLBB_SimpleTextLace" Name="PlayerGuide_Text10">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,8.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,130.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+          </Window>
+          <Window Type="TLBB_SimpleTextLace" Name="PlayerGuide_Text11">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,136.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,200.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+          </Window>
+          <Window Type="TLBB_SelfWindowLace" Name="PlayerGuide_Text12">
+            <Property Name="UnifiedPosition" Value="{{0.0000000,334.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{0.0,160.000000},{1.000000,0.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Property Name="MaxWidth" Value="160" />
+            <Property Name="MinHeight" Value="25" />
+            <Property Name="ClippedByParent" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_FangchenmiLace" Name="PlayerGuide_MenPaiJieShao_Client">
+          <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.900000,-98.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,140.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="PlayerGuide_MenPaiJieShao_Text">
+            <Property Name="VertFormatting" Value="TopAligned"/>
+            <Property Name="UnifiedSize" Value="{{0.960000,4.000000},{0.000000,340.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.020000,0.480000},{0.010000,3.000000}}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_ERenGu">
+          <Property Name="UnifiedSize" Value="{{0.000000,79.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,90.000000}}"/>
+          <Property Name="Text" Value="#{GMGameInterface_Script_DataPool_Info_ERenGu}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_ERenGu_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_HongMing">
+          <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,82.000000},{0.000000,90.000000}}"/>
+          <Property Name="Text" Value="#{XMPHM_210604_11}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_HongMing_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_TaoHuaDao">
+          <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,147.000000},{0.000000,90.000000}}"/>
+          <Property Name="Text" Value="#{THDBN_190614_01}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_TaoHuaDao_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_GuiGu">
+          <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,222.000000},{0.000000,90.000000}}"/>
+          <Property Name="Text" Value="#{XMPGG_160524_02}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_GuiGu_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_TangMen">
+          <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,273.000000},{0.000000,90.000000}}"/>
+          <Property Name="Text" Value="#{JDLS_120731_11}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_TangMen_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_ShaoLin">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,340.000000},{0.000000,90.000000}}"/>
+          <Property Name="Text" Value="#{JDLS_120731_01}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_ShaoLin_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_GaiBang">
+          <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,401.000000},{0.000000,90.000000}}"/>
+          <Property Name="Text" Value="#{JDLS_120731_02}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_GaiBang_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_MingJiao">
+          <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,458.000000},{0.000000,90.000000}}"/>
+          <Property Name="Text" Value="#{JDLS_120731_03}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_MingJiao_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_WuDang">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,112.000000}}"/>
+          <Property Name="Text" Value="#{JDLS_120731_04}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_WuDang_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_Tianlong">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.000000,112.000000}}"/>
+          <Property Name="Text" Value="#{JDLS_120731_05}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_Tianlong_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_XiaoYao">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,135.000000},{0.000000,112.000000}}"/>
+          <Property Name="Text" Value="#{JDLS_120731_06}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_XiaoYao_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_EMei">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,112.000000}}"/>
+          <Property Name="Text" Value="#{JDLS_120731_07}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_EMei_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_XingXiu">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,265.000000},{0.000000,112.000000}}"/>
+          <Property Name="Text" Value="#{JDLS_120731_08}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_XingXiu_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_TianShan">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,330.000000},{0.000000,112.000000}}"/>
+          <Property Name="Text" Value="#{JDLS_120731_09}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_TianShan_Info()"/>
+        </Window>
+        <Window Type="TLBB_ButtonCheckTextNULL" Name="PlayerGuide_MenPai_MuRong">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,17.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,395.000000},{0.000000,112.000000}}"/>
+          <Property Name="Text" Value="#{JDLS_120731_10}"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Event Name="Clicked" Function="PlayerGuide_MenPai_MuRong_Info()"/>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="PlayerGuide_Ok" >
+      <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{1.000000,-29.000000}}"/>
+      <Property Name="Text" Value="#{XFD_XML_03}" />
+      <Event Name="Clicked" Function="PlayerGuide_OnGotoWorldRefence();"/>
+    </Window>
+  </Window>
+</GUILayout>

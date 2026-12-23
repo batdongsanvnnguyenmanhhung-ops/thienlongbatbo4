@@ -1,0 +1,91 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="BieYeFurnitureShow_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,717.000000},{0.000000,400.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-250.000000},{0.500000,-250.000000}}"/>
+    <Event Name="Hidden" Function="" />
+    <Window Type="TLBB_DragTitle" Name="BieYeFurnitureShow_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="Text" Value=""/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="BieYeFurnitureShow_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="BieYeFurnitureShow_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="BieYeFurnitureShow_Close()" />
+    </Window>
+    <Window Type="DefaultWindow" Name="BieYeFurnitureShow_Frame_BK">
+      <Property Name="UnifiedSize" Value="{{1.000000,-15.000000},{1.000000,-36.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,29.000000}}"/>
+      <Window Type="TLBB_FramePlayerOther" Name="BieYeFurnitureShow_Left_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-55.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_MeshWindow" Name="BieYeFurnitureShow_FakeObject">
+          <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.900000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.050000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="BieYeFurnitureShow_Model_TurnLeft">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.120000,1.000000},{0.900000,-30.000000}}"/>
+          <Event Name="CaptureLost" Function="BieYeFurnitureShow_TurnLeft(0);" />
+          <Event Name="MouseButtonDown" Function="BieYeFurnitureShow_TurnLeft(1);" />
+          <Event Name="MouseButtonUp" Function="BieYeFurnitureShow_TurnLeft(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="BieYeFurnitureShow_Model_TurnRight">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.880000,-26.000000},{0.900000,-30.000000}}"/>
+          <Event Name="CaptureLost" Function="BieYeFurnitureShow_TurnRight(0);" />
+          <Event Name="MouseButtonDown" Function="BieYeFurnitureShow_TurnRight(1);" />
+          <Event Name="MouseButtonUp" Function="BieYeFurnitureShow_TurnRight(0);" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BieYeFurnitureShow_Jiaohu_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,126.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-59.000000},{0.000000,270.000000}}"/>
+          <Property Name="Text" Value="#{JJJH_170302_15}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="BieYeFurnitureShow_Right_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-9.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{1.000000,-50.000000}}"/>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeFurnitureShow_Right_Txet1">
+          <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_253}" />
+          <Property Name="Tooltip" Value="#{BYFUR_160531_264}"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeFurnitureShow_Right_Txet2">
+          <Property Name="UnifiedSize" Value="{{0.300000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.300000,2.000000},{0.000000,2.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_85}" />
+          <Property Name="Tooltip" Value="#{BYFUR_160531_265}"/>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeFurnitureShow_Right_Txet4">
+          <Property Name="UnifiedSize" Value="{{0.390000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.600000,2.000000},{0.000000,2.000000}}"/>
+          <Property Name="Text" Value="#{BYFUR_160531_84}" />
+          <Property Name="Tooltip" Value="#{BYFUR_160531_203}"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureShow_OK">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-162.000000},{1.000000,-23.000000}" />
+        <Property Name="AbsoluteSize" Value="w:80.000000 h:20.000000" />
+        <Property Name="Text" Value="#{BYFUR_160531_78}" />
+        <Event Name="Clicked" Function="BieYeFurnitureShow_Put()" />
+        <Event Name="Clicked" Function="BieYeFurnitureShow_Log()" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="BieYeFurnitureShow_Quit">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-82.000000},{1.000000,-23.000000}" />
+        <Property Name="AbsoluteSize" Value="w:80.000000 h:20.000000" />
+        <Property Name="Text" Value="#{BYFUR_160531_89}" />
+        <Event Name="Clicked" Function="BieYeFurnitureShow_Close()" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

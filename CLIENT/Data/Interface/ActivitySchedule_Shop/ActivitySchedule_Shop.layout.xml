@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame2" Name="ActivitySchedule_Shop_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,848.000000},{0.000000,460.000000}}" />
+        <Property Name="UnifiedPosition" Value="{{0.500000,-349.000000},{0.500000,-230.000000}}" />
+        <Window Type="TLBB_DragTitle" Name="ActivitySchedule_Shop_DragTitle">
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,4.000000}}" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="Text" Value="#{SHZJ_241220_01}" />
+            <Property Name="Font" Value="YouYuan11.25" />
+            <Property Name="DragTarget" Value="ActivitySchedule_Shop_Frame" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="ActivitySchedule_Shop_Close">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}" />
+            <Event Name="Clicked" Function="ActivitySchedule_Shop_OnHiden();" />
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="ActivitySchedule_Shop_HuaYu">
+            <Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,24.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,31.000000}}" />
+            <Property Name="Tooltip" Value="#{}" />
+            <Property Name="Text" Value="#{SHZJ_241220_05}" />
+            <Property Name="CheckMode" Value="1" />
+            <Event Name="Clicked" Function="ActivitySchedule_Shop_ChangeWorldBankPage(1)" />
+        </Window>
+        <Window Type="TLBB_ButtonFenYe2" Name="ActivitySchedule_Shop_TianHuang">
+            <Property Name="UnifiedSize" Value="{{0.000000,184.000000},{0.000000,24.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,121.000000},{0.000000,31.000000}}" />
+            <Property Name="Tooltip" Value="#{}" />
+            <Property Name="Text" Value="#{SHZJ_241220_07}" />
+            <Property Name="CheckMode" Value="1" />
+            <Event Name="Clicked" Function="ActivitySchedule_Shop_ChangeWorldBankPage(2)" />
+        </Window>
+        <Window Type="DefaultWindow" Name="ActivitySchedule_Shop_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-60.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,55.000000}}" />
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="ActivitySchedule_Shop_InfoBK">
+                <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{0.000000,58.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,1.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="TLBB_StaticText" Name="ActivitySchedule_Shop_Info">
+                    <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}" />
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Text" Value="#{HYCT_20210629_02}" />
+                    <Property Name="VertScrollbar" Value="true" />
+                    <Property Name="VertFormatting" Value="TopAligned" />
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="ActivitySchedule_Shop_ItemClient">
+                <Property Name="UnifiedSize" Value="{{0.000000,828.000000},{0.000000,310.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,61.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="TLBB_NotSuperList" Name="ActivitySchedule_Shop_ItemList">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                    <Property Name="MultiColumn" Value="1" />
+                    <Property Name="VScrollMode" Value="Hide" />
+                    <Window Type="TLBB_NotSuperListItemCommon3" Name="ActivitySchedule_Shop_ItemFrame">
+                        <Property Name="UnifiedSize" Value="{{0.000000,276.000000},{0.000000,62.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                        <Window Type="TLBB_Frame_Lace3" Name="ActivitySchedule_Shop_ItemBK">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-2.000000}}" />
+                            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,0.000000}}" />
+                            <Window Type="TLBB_ActionButton" Name="ActivitySchedule_Shop_Item">
+                                <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}" />
+                                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.500000,-24.000000}}" />
+                                <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_Shop_Item_Mask">
+                                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                                    <Property Name="MouseRButtonHollow" Value="True" />
+                                    <Property Name="MouseMoveHollow" Value="True" />
+                                    <Property Name="MouseLButtonHollow" Value="True" />
+                                    <Property Name="MouseHollow" Value="True" />
+                                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                                </Window>
+                                <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_Shop_Item_Feibang">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,28.000000}}" />
+                                    <Property Name="UnifiedPosition" Value="{{1.000000,-36.000000},{0.000000,0.000000}}" />
+                                    <Property Name="MouseRButtonHollow" Value="True" />
+                                    <Property Name="MouseMoveHollow" Value="True" />
+                                    <Property Name="MouseLButtonHollow" Value="True" />
+                                    <Property Name="MouseHollow" Value="True" />
+                                    <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Feibang" />
+                                </Window>
+                                <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_Shop_Item_BuyLimitNumBK">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,12.000000}}" />
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}" />
+                                    <Property Name="MouseRButtonHollow" Value="True" />
+                                    <Property Name="MouseMoveHollow" Value="True" />
+                                    <Property Name="MouseLButtonHollow" Value="True" />
+                                    <Property Name="MouseHollow" Value="True" />
+                                    <Property Name="Image" Value="set:GuiShiBase image:GuiShiNumberBK" />
+                                    <Window Type="TLBB_SimpleText" Name="ActivitySchedule_Shop_Item_BuyLimitNum">
+                                        <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}" />
+                                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,-5.000000}}" />
+                                        <Property Name="Text" Value="99" />
+                                        <Property Name="MouseRButtonHollow" Value="True" />
+                                        <Property Name="MouseMoveHollow" Value="True" />
+                                        <Property Name="MouseLButtonHollow" Value="True" />
+                                        <Property Name="MouseHollow" Value="True" />
+                                    </Window>
+                                </Window>
+                            </Window>
+                            <Window Type="TLBB_ButtonNULL" Name="ActivitySchedule_Shop_ItemPreview">
+                                <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}" />
+                                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-19.000000}}" />
+                                <Property Name="PushedImage" Value="set:Pretty01 image:Eye_Pushed" />
+                                <Property Name="NormalImage" Value="set:Pretty01 image:Eye_Normal" />
+                                <Property Name="HoverImage" Value="set:Pretty01 image:Eye_Hover" />
+                                <Property Name="DisabledImage" Value="set:Pretty01 image:Eye_Disabled" />
+                                <Property Name="AlwaysOnTop" Value="True" />
+                            </Window>
+                            <Window Type="DefaultWindow" Name="ActivitySchedule_Shop_ItemInfo">
+                                <Property Name="UnifiedSize" Value="{{0.000000,216.000000},{1.000000,0.000000}}" />
+                                <Property Name="UnifiedPosition" Value="{{1.000000,-216.000000},{0.000000,0.000000}}" />
+                                <Property Name="RiseOnClick" Value="False" />
+                                <Window Type="TLBB_SimpleText" Name="ActivitySchedule_Shop_ItemText">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,154.000000},{0.000000,30.000000}}" />
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}" />
+                                    <Property Name="RiseOnClick" Value="False" />
+                                    <Property Name="TextColor" Value="FFFFF263" />
+                                    <Property Name="Text" Value="#{HYCT_20210629_03}" />
+                                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                                </Window>
+                                <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_Shop_ItemPriceIcon">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}" />
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-23.000000}}" />
+                                    <Property Name="RiseOnClick" Value="False" />
+                                    <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_CurrencyIcon1" />
+                                </Window>
+                                <Window Type="TLBB_SimpleText" Name="ActivitySchedule_Shop_ItemPrice">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,18.000000}}" />
+                                    <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{1.000000,-21.000000}}" />
+                                    <Property Name="Text" Value="#{HYCT_20210629_05}" />
+                                    <Property Name="RiseOnClick" Value="False" />
+                                </Window>
+                                <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_Shop_ItemInfo_Limit">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}" />
+                                    <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{0.000000,2.000000}}" />
+                                    <Property Name="RiseOnClick" Value="False" />
+                                    <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_ShopTips_Forever" />
+                                </Window>
+                                <Window Type="TLBB_SimpleText" Name="ActivitySchedule_Shop_ItemInfo_Dynamic">
+                                    <Property Name="UnifiedSize" Value="{{0.000000,105.000000},{0.000000,18.000000}}" />
+                                    <Property Name="UnifiedPosition" Value="{{1.000000,-120.000000},{1.000000,-21.000000}}" />
+                                    <Property Name="Text" Value="#{}" />
+                                    <Property Name="RiseOnClick" Value="False" />
+                                    <Property Name="HorzFormatting" Value="RightAligned" />
+                                </Window>
+                            </Window>
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="ActivitySchedule_Shop_BottomClient">
+                <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,22.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-24.000000}}" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Window Type="TLBB_StaticImageNULL" Name="ActivitySchedule_Shop_CurrencyIcon1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,26.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-14.000000}}" />
+                    <Property Name="Tooltip" Value="#{HYCT_20210629_10}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Image" Value="set:ActivitySchedule image:ActivitySchedule_CurrencyIcon1" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="ActivitySchedule_Shop_Currency1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,32.000000},{0.000000,0.000000}}" />
+                    <Property Name="Tooltip" Value="#{HYCT_20210629_10}" />
+                    <Property Name="Text" Value="#{HYCT_20210629_09}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon2" Name="ActivitySchedule_Shop_UpPage">
+                    <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-190.000000},{0.500000,-11.000000}}" />
+                    <Property Name="Text" Value="#{HYCT_20210629_104}" />
+                    <Event Name="Clicked" Function="ActivitySchedule_Shop_PageUp();" />
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="ActivitySchedule_Shop_CurrentlyPage">
+                    <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-105.000000},{0.500000,-11.000000}}" />
+                    <Property Name="Text" Value="#{HYCT_20210629_105}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="RiseOnClick" Value="False" />
+                </Window>
+                <Window Type="TLBB_ButtonCommon2" Name="ActivitySchedule_Shop_DownPage">
+                    <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.500000,-40.000000},{0.500000,-11.000000}}" />
+                    <Property Name="Text" Value="#{HYCT_20210629_106}" />
+                    <Event Name="Clicked" Function="ActivitySchedule_Shop_PageDown();" />
+                </Window>
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

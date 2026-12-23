@@ -1,0 +1,815 @@
+﻿<?xml version="1.0"?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="StarEquip_Main_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,860.000000},{0.000000,498.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-430.000000},{0.500000,-249.000000}}"/>
+    <Event Name="Hidden" Function="StarEquip_Main_OnHidden();"/>
+    <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_FrameBK">
+      <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,26.000000}}"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="Image" Value="set:StarEquip image:BK_L"/>
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="StarEquip_Main_Frame_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,26.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,-2.000000}}"/>
+      <Property Name="Text" Value="#{XFXB_230823_03}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="StarEquip_Main_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="StarEquip_Main_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonClose" />
+      <Event Name="Clicked" Function="StarEquip_Main_OnClosed()" />
+    </Window>
+    <Window Type="TLBB_SimpleMulitiTextFrame" Name="StarEquip_Main_Frame_Info">
+      <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,80.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,30.000000}}"/>
+      <Property Name="Text" Value="#{XFXB_230823_04}"/>
+      <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      <Window Type="TLBB_ButtonHelp" Name="StarEquip_Main_Frame_Info_Help">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-24.000000},{1.000000,-24.000000}}"/>
+        <Event Name="Clicked" Function="StarEquip_Main_OnHelp()"/>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient1">
+      <Property Name="UnifiedSize" Value="{{0.000000,211.000000},{0.000000,322.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,164.000000}}"/>
+      <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient1_Step1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient1_Step1_Text1">
+          <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-60.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_06}"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient1_Luzi">
+          <Property Name="UnifiedSize" Value="{{0.000000,207.000000},{0.000000,318.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.0000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:StarEquip image:EquipDefence_BK"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient1_Step1_Text2">
+          <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-90.000000},{1.000000,-36.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_08}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="StarEquip_Main_EquipClient1_Step1_Start">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-40.000000},{1.000000,-36.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_09}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_Start_OKClicked(1);"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient1_Step2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient1_EquipCrad">
+          <Property Name="UnifiedSize" Value="{{0.000000,207.000000},{0.000000,318.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:StarEquip image:EquipFinish_BK"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="StarEquip_Main_EquipClient1_Step2_Item">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,34.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient1_StarSet">
+          <Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.000000,60.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:120.000000 h:16.000000" />
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient1_Star1">
+            <Property Name="AbsolutePosition" Value="x:1.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient1_Star2">
+            <Property Name="AbsolutePosition" Value="x:13.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient1_Star3">
+            <Property Name="AbsolutePosition" Value="x:25.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient1_Star4">
+            <Property Name="AbsolutePosition" Value="x:37.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient1_Star5">
+            <Property Name="AbsolutePosition" Value="x:49.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient1_Star6">
+            <Property Name="AbsolutePosition" Value="x:61.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient1_Star7">
+            <Property Name="AbsolutePosition" Value="x:73.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient1_Star8">
+            <Property Name="AbsolutePosition" Value="x:85.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient1_Star9">
+            <Property Name="AbsolutePosition" Value="x:97.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient1_Step2_ItemName">
+          <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-130.000000},{0.000000,36.000000}}"/>
+          <Property Name="Text" Value="装备名字六个字"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient1_Step2_Attribute">
+          <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,130.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,120.000000}}"/>
+          <Property Name="Text" Value="穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="VertFormatting" Value="TopAligned"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="StarEquip_Main_EquipClient1_Step2_Refresh">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{1.000000,-40.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_15}"/>
+          <Property Name="Tooltip" Value="#{XFXB_230823_16}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_RefreshClicked(1);"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="StarEquip_Main_EquipClient1_Step2_Get">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-90.000000},{1.000000,-40.000000}}"/>
+          <Property Name="PushedImage" Value="set:StarEquip image:EquipGetBtn_Pushed"/>
+          <Property Name="NormalImage" Value="set:StarEquip image:EquipGetBtn_Normal"/>
+          <Property Name="HoverImage" Value="set:StarEquip image:EquipGetBtn_Hover"/>
+          <Property Name="DisabledImage" Value="set:StarEquip image:EquipGetBtn_Disabled"/>
+          <Property Name="Text" Value="#{XFXB_230823_18}"/>
+          <Property Name="Tooltip" Value="#{XFXB_230823_19}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_GetEquipClicked(1);"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient1_Step2_Received">
+          <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{1.000000,-40.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient2">
+      <Property Name="UnifiedSize" Value="{{0.000000,211.000000},{0.000000,322.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,220.000000},{0.000000,164.000000}}"/>
+      <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient2_Step1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient2_Step1_Text1">
+          <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-60.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_07}"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient2_Luzi">
+          <Property Name="UnifiedSize" Value="{{0.000000,207.000000},{0.000000,318.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:StarEquip image:EquipAttack_BK"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient2_Step1_Text2">
+          <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-90.000000},{1.000000,-36.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_08}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="StarEquip_Main_EquipClient2_Step1_Start">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-40.000000},{1.000000,-36.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_09}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_Start_OKClicked(2);"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient2_Step2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+        <Window Type="TLBB_ActionButton" Name="StarEquip_Main_EquipClient2_Step2_Item">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,34.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient2_EquipCrad">
+          <Property Name="UnifiedSize" Value="{{0.000000,207.000000},{0.000000,318.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:StarEquip image:EquipFinish_BK"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient2_StarSet">
+          <Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.000000,60.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:120.000000 h:16.000000" />
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient2_Star1">
+            <Property Name="AbsolutePosition" Value="x:1.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient2_Star2">
+            <Property Name="AbsolutePosition" Value="x:13.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient2_Star3">
+            <Property Name="AbsolutePosition" Value="x:25.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient2_Star4">
+            <Property Name="AbsolutePosition" Value="x:37.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient2_Star5">
+            <Property Name="AbsolutePosition" Value="x:49.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient2_Star6">
+            <Property Name="AbsolutePosition" Value="x:61.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient2_Star7">
+            <Property Name="AbsolutePosition" Value="x:73.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient2_Star8">
+            <Property Name="AbsolutePosition" Value="x:85.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient2_Star9">
+            <Property Name="AbsolutePosition" Value="x:97.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient2_Step2_ItemName">
+          <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-130.000000},{0.000000,36.000000}}"/>
+          <Property Name="Text" Value="装备名字六个字"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient2_Step2_Attribute">
+          <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,130.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,120.000000}}"/>
+          <Property Name="Text" Value="穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="VertFormatting" Value="TopAligned"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="StarEquip_Main_EquipClient2_Step2_Refresh">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{1.000000,-40.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_15}"/>
+          <Property Name="Tooltip" Value="#{XFXB_230823_16}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_RefreshClicked(2);"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="StarEquip_Main_EquipClient2_Step2_Get">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-90.000000},{1.000000,-40.000000}}"/>
+          <Property Name="PushedImage" Value="set:StarEquip image:EquipGetBtn_Pushed"/>
+          <Property Name="NormalImage" Value="set:StarEquip image:EquipGetBtn_Normal"/>
+          <Property Name="HoverImage" Value="set:StarEquip image:EquipGetBtn_Hover"/>
+          <Property Name="DisabledImage" Value="set:StarEquip image:EquipGetBtn_Disabled"/>
+          <Property Name="Text" Value="#{XFXB_230823_18}"/>
+          <Property Name="Tooltip" Value="#{XFXB_230823_19}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_GetEquipClicked(2);"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient2_Step2_Received">
+          <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{1.000000,-40.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient3">
+      <Property Name="UnifiedSize" Value="{{0.000000,211.000000},{0.000000,322.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,430.000000},{0.000000,164.000000}}"/>
+      <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient3_Step1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient3_Step1_Text1">
+          <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-60.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_06}"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient3_Luzi">
+          <Property Name="UnifiedSize" Value="{{0.000000,207.000000},{0.000000,318.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:StarEquip image:EquipDefence_BK"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient3_Step1_Text2">
+          <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-90.000000},{1.000000,-36.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_08}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="StarEquip_Main_EquipClient3_Step1_Start">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-40.000000},{1.000000,-36.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_09}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_Start_OKClicked(3);"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient3_Step2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient3_EquipCrad">
+          <Property Name="UnifiedSize" Value="{{0.000000,207.000000},{0.000000,318.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:StarEquip image:EquipFinish_BK"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="StarEquip_Main_EquipClient3_Step2_Item">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,34.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient3_StarSet">
+          <Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.000000,60.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:120.000000 h:16.000000" />
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient3_Star1">
+            <Property Name="AbsolutePosition" Value="x:1.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient3_Star2">
+            <Property Name="AbsolutePosition" Value="x:13.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient3_Star3">
+            <Property Name="AbsolutePosition" Value="x:25.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient3_Star4">
+            <Property Name="AbsolutePosition" Value="x:37.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient3_Star5">
+            <Property Name="AbsolutePosition" Value="x:49.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient3_Star6">
+            <Property Name="AbsolutePosition" Value="x:61.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient3_Star7">
+            <Property Name="AbsolutePosition" Value="x:73.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient3_Star8">
+            <Property Name="AbsolutePosition" Value="x:85.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient3_Star9">
+            <Property Name="AbsolutePosition" Value="x:97.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient3_Step2_ItemName">
+          <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-130.000000},{0.000000,36.000000}}"/>
+          <Property Name="Text" Value="装备名字六个字"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient3_Step2_Attribute">
+          <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,130.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,120.000000}}"/>
+          <Property Name="Text" Value="穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="VertFormatting" Value="TopAligned"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="StarEquip_Main_EquipClient3_Step2_Refresh">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{1.000000,-40.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_15}"/>
+          <Property Name="Tooltip" Value="#{XFXB_230823_16}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_RefreshClicked(3);"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="StarEquip_Main_EquipClient3_Step2_Get">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-90.000000},{1.000000,-40.000000}}"/>
+          <Property Name="PushedImage" Value="set:StarEquip image:EquipGetBtn_Pushed"/>
+          <Property Name="NormalImage" Value="set:StarEquip image:EquipGetBtn_Normal"/>
+          <Property Name="HoverImage" Value="set:StarEquip image:EquipGetBtn_Hover"/>
+          <Property Name="DisabledImage" Value="set:StarEquip image:EquipGetBtn_Disabled"/>
+          <Property Name="Text" Value="#{XFXB_230823_18}"/>
+          <Property Name="Tooltip" Value="#{XFXB_230823_19}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_GetEquipClicked(3);"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient3_Step2_Received">
+          <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{1.000000,-40.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient4">
+      <Property Name="UnifiedSize" Value="{{0.000000,211.000000},{0.000000,322.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,640.000000},{0.000000,164.000000}}"/>
+      <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient4_Step1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient4_Step1_Text1">
+          <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-60.000000},{0.000000,20.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_07}"/>
+          <Property Name="Visible" Value="False"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient4_Luzi">
+          <Property Name="UnifiedSize" Value="{{0.000000,207.000000},{0.000000,318.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:StarEquip image:EquipAttack_BK"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient4_Step1_Text2">
+          <Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-90.000000},{1.000000,-36.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_08}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="StarEquip_Main_EquipClient4_Step1_Start">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-40.000000},{1.000000,-36.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_09}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_Start_OKClicked(4);"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient4_Step2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient4_EquipCrad">
+          <Property Name="UnifiedSize" Value="{{0.000000,207.000000},{0.000000,318.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:StarEquip image:EquipFinish_BK"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="StarEquip_Main_EquipClient4_Step2_Item">
+          <Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,42.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,34.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="StarEquip_Main_EquipClient4_StarSet">
+          <Property Name="UnifiedPosition" Value="{{0.000000,72.000000},{0.000000,60.000000}}"/>
+          <Property Name="AbsoluteSize" Value="w:120.000000 h:16.000000" />
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient4_Star1">
+            <Property Name="AbsolutePosition" Value="x:1.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient4_Star2">
+            <Property Name="AbsolutePosition" Value="x:13.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient4_Star3">
+            <Property Name="AbsolutePosition" Value="x:25.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient4_Star4">
+            <Property Name="AbsolutePosition" Value="x:37.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient4_Star5">
+            <Property Name="AbsolutePosition" Value="x:49.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient4_Star6">
+            <Property Name="AbsolutePosition" Value="x:61.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient4_Star7">
+            <Property Name="AbsolutePosition" Value="x:73.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient4_Star8">
+            <Property Name="AbsolutePosition" Value="x:85.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+          <Window Type="TLBB_StarPic" Name="StarEquip_Main_EquipClient4_Star9">
+            <Property Name="AbsolutePosition" Value="x:97.000000 y:3.000000" />
+            <Property Name="AbsoluteSize" Value="w:10.000000 h:10.000000" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient4_Step2_ItemName">
+          <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-130.000000},{0.000000,36.000000}}"/>
+          <Property Name="Text" Value="装备名字六个字"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StarEquip_Main_EquipClient4_Step2_Attribute">
+          <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,130.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,120.000000}}"/>
+          <Property Name="Text" Value="穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100#r穿刺攻击：+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="VertFormatting" Value="TopAligned"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="StarEquip_Main_EquipClient4_Step2_Refresh">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{1.000000,-40.000000}}"/>
+          <Property Name="Text" Value="#{XFXB_230823_15}"/>
+          <Property Name="Tooltip" Value="#{XFXB_230823_16}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_RefreshClicked(4);"/>
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="StarEquip_Main_EquipClient4_Step2_Get">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-90.000000},{1.000000,-40.000000}}"/>
+          <Property Name="PushedImage" Value="set:StarEquip image:EquipGetBtn_Pushed"/>
+          <Property Name="NormalImage" Value="set:StarEquip image:EquipGetBtn_Normal"/>
+          <Property Name="HoverImage" Value="set:StarEquip image:EquipGetBtn_Hover"/>
+          <Property Name="DisabledImage" Value="set:StarEquip image:EquipGetBtn_Disabled"/>
+          <Property Name="Text" Value="#{XFXB_230823_18}"/>
+          <Property Name="Tooltip" Value="#{XFXB_230823_19}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="Clicked" Function="StarEquip_Main_GetEquipClicked(4);"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_EquipClient4_Step2_Received">
+          <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{1.000000,-40.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_LeftBK">
+      <Property Name="UnifiedSize" Value="{{0.000000,203.000000},{0.000000,32.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,122.000000}}"/>
+      <Property Name="Tooltip" Value="#{XFXB_230823_27}"/>
+      <Property Name="Image" Value="set:StarEquip image:GetBK_S"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Window Type="TLBB_SimpleText" Name="StarEquip_Main_Frame_LeftText">
+        <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,124.000000},{0.000000,10.000000}}"/>
+        <Property Name="Text" Value="#{XFXB_230823_26}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_RightBK">
+      <Property Name="UnifiedSize" Value="{{0.000000,622.000000},{0.000000,68.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,230.000000},{0.000000,98.000000}}"/>
+      <Property Name="MouseRButtonHollow" Value="True"/>
+      <Property Name="MouseMoveHollow" Value="True"/>
+      <Property Name="MouseLButtonHollow" Value="True"/>
+      <Property Name="MouseHollow" Value="True"/>
+      <Property Name="Image" Value="set:StarEquip image:GetBK_L"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Window Type="TLBB_SimpleText" Name="StarEquip_Main_Frame_RightText">
+        <Property Name="UnifiedSize" Value="{{0.000000,108.000000},{0.000000,60.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,106.000000},{0.000000,12.000000}}"/>
+        <Property Name="Text" Value="#{XFXB_230823_28}"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="StarEquip_Main_Frame_Get1">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,21.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,232.000000},{0.000000,20.000000}}"/>
+        <Property Name="PushedImage" Value="set:StarEquip image:GetBtn_Pushed"/>
+        <Property Name="NormalImage" Value="set:StarEquip image:GetBtn_Normal"/>
+        <Property Name="HoverImage" Value="set:StarEquip image:GetBtn_Hover"/>
+        <Property Name="DisabledImage" Value="set:StarEquip image:GetBtn_Disabled"/>
+        <Property Name="Text" Value=""/>
+        <Property Name="Tooltip" Value="#{XFXB_230823_30}"/>
+        <Event Name="Clicked" Function="StarEquip_Main_GetClicked(1);"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="StarEquip_Main_Frame_DayText1">
+        <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,231.000000},{0.000000,42.000000}}"/>
+        <Property Name="Text" Value="#{XFXB_230823_79}"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_Tips1">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,252.000000},{0.000000,14.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_Received1">
+        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,216.000000},{0.000000,20.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="StarEquip_Main_Frame_Get2">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,21.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,314.000000},{0.000000,20.000000}}"/>
+        <Property Name="PushedImage" Value="set:StarEquip image:GetBtn_Pushed"/>
+        <Property Name="NormalImage" Value="set:StarEquip image:GetBtn_Normal"/>
+        <Property Name="HoverImage" Value="set:StarEquip image:GetBtn_Hover"/>
+        <Property Name="DisabledImage" Value="set:StarEquip image:GetBtn_Disabled"/>
+        <Property Name="Text" Value=""/>
+        <Property Name="Tooltip" Value="#{XFXB_230823_30}"/>
+        <Event Name="Clicked" Function="StarEquip_Main_GetClicked(2);"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="StarEquip_Main_Frame_DayText2">
+        <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,309.000000},{0.000000,42.000000}}"/>
+        <Property Name="Text" Value="#{XFXB_230823_80}"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_Tips2">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,332.000000},{0.000000,14.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_Received2">
+        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,298.000000},{0.000000,20.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="StarEquip_Main_Frame_Get3">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,21.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,400.000000},{0.000000,20.000000}}"/>
+        <Property Name="PushedImage" Value="set:StarEquip image:GetBtn_Pushed"/>
+        <Property Name="NormalImage" Value="set:StarEquip image:GetBtn_Normal"/>
+        <Property Name="HoverImage" Value="set:StarEquip image:GetBtn_Hover"/>
+        <Property Name="DisabledImage" Value="set:StarEquip image:GetBtn_Disabled"/>
+        <Property Name="Text" Value=""/>
+        <Property Name="Tooltip" Value="#{XFXB_230823_30}"/>
+        <Event Name="Clicked" Function="StarEquip_Main_GetClicked(3);"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="StarEquip_Main_Frame_DayText3">
+        <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,396.000000},{0.000000,42.000000}}"/>
+        <Property Name="Text" Value="#{XFXB_230823_81}"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_Tips3">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,420.000000},{0.000000,14.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_Received3">
+        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,384.000000},{0.000000,20.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="StarEquip_Main_Frame_Get4">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,21.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,484.000000},{0.000000,20.000000}}"/>
+        <Property Name="PushedImage" Value="set:StarEquip image:GetBtn_Pushed"/>
+        <Property Name="NormalImage" Value="set:StarEquip image:GetBtn_Normal"/>
+        <Property Name="HoverImage" Value="set:StarEquip image:GetBtn_Hover"/>
+        <Property Name="DisabledImage" Value="set:StarEquip image:GetBtn_Disabled"/>
+        <Property Name="Text" Value=""/>
+        <Property Name="Tooltip" Value="#{XFXB_230823_30}"/>
+        <Event Name="Clicked" Function="StarEquip_Main_GetClicked(4);"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="StarEquip_Main_Frame_DayText4">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,475.000000},{0.000000,42.000000}}"/>
+        <Property Name="Text" Value="#{XFXB_230823_82}"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_Tips4">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,504.000000},{0.000000,14.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_Received4">
+        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,466.000000},{0.000000,20.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="StarEquip_Main_Frame_DayText5">
+        <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,30.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,556.000000},{0.000000,42.000000}}"/>
+        <Property Name="Text" Value="#{XFXB_230823_83}"/>
+        <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_Tips5">
+        <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,588.000000},{0.000000,14.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_ButtonNULL" Name="StarEquip_Main_Frame_Get5">
+        <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,21.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,566.000000},{0.000000,20.000000}}"/>
+        <Property Name="PushedImage" Value="set:StarEquip image:GetBtn_Pushed"/>
+        <Property Name="NormalImage" Value="set:StarEquip image:GetBtn_Normal"/>
+        <Property Name="HoverImage" Value="set:StarEquip image:GetBtn_Hover"/>
+        <Property Name="DisabledImage" Value="set:StarEquip image:GetBtn_Disabled"/>
+        <Property Name="Text" Value=""/>
+        <Property Name="Tooltip" Value="#{XFXB_230823_30}"/>
+        <Event Name="Clicked" Function="StarEquip_Main_GetClicked(5);"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="StarEquip_Main_Frame_Get_Received5">
+        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,546.000000},{0.000000,20.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,721 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="StealSkill_Select_Frame">
+    <Property Name="UnifiedPosition" Value="{{0.500000,-255.000000},{0.500000,-211.000000}}" />
+    <Property Name="UnifiedSize" Value="{{0.000000,510.000000},{0.000000,423.000000}}" />
+    <Event Name="Hidden" Function="StealSkill_Select_Hide();" />
+    <Window Type="TLBB_DragTitle" Name="StealSkill_Select_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:4.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}" />
+      <Property Name="DragTarget" Value="StealSkill_Select_Frame" />
+      <Property Name="Font" Value="YouYuan11.25" />
+      <Property Name="Text" Value="#{TXJN_250903_13}" />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="StealSkill_Select_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="StealSkill_Select_Hide();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="StealSkill_Select_Function_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-64.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,32.000000}}"/>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="StealSkill_Select_Info">
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,60.000000}" />
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="Text" Value="#{TXJN_250903_14}" />
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Window Type="TLBB_ButtonHelp" Name="StealSkill_Select_HelpBtn">
+            <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-22.000000},{1.000000,-26.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="StealSkill_Select_HelpBtn_Clicked();"/>
+          </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace6" Name="StealSkill_Select_SkillSelected_Client">
+        <Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,97.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,60.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_SkillSelected_ExchangeBack">
+          <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,46.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{0.000000,2.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:XSHLY03 image:XSHLY_LWL"/>
+          <Property Name="Alpha" Value="0.400000"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_SkillSelected_ShowBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Alpha" Value="0.4" />
+          <Property Name="Image" Value="set:NewExterior6 image:NewExterior_Show_BK"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_SkillSelected_Image1">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,81.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,9.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:JinLi3 image:JinLi_01_03"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_SkillSelected_Image2">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,81.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,42.000000},{0.000000,9.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Image" Value="set:JinLi3 image:JinLi_01_03"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_SkillSelected_ShowCover">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,31.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:ButtonCloset image:ClosetFlower2_2"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_SkillSelected_ShowCover2">
+          <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,41.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,11.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Alpha" Value="0.6" />
+          <Property Name="Image" Value="set:ButtonCloset image:ClosetLight"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Selected_1">
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{0.000000,16.000000}}"/>
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+        </Window>
+        <Window Type="TLBB_Frame_LaceSnsGame" Name="StealSkill_Select_Selected_1_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,56.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,136.000000},{0.000000,12.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Selected_1_info">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,124.000000},{0.000000,72.000000}}"/>
+          <Property Name="Text" Value="#{TXJN_250903_21}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Selected_2">
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,224.000000},{0.000000,16.000000}}"/>
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+        </Window>
+        <Window Type="TLBB_Frame_LaceSnsGame" Name="StealSkill_Select_Selected_2_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,56.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,220.000000},{0.000000,12.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Selected_2_info">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,208.000000},{0.000000,72.000000}}"/>
+          <Property Name="Text" Value="#{TXJN_250903_21}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Selected_3">
+          <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,308.000000},{0.000000,16.000000}}"/>
+          <Property Name="DraggingEnabled" Value="True" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+        </Window>
+        <Window Type="TLBB_Frame_LaceSnsGame" Name="StealSkill_Select_Selected_3_BK">
+          <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,56.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,304.000000},{0.000000,12.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Selected_3_info">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,292.000000},{0.000000,72.000000}}"/>
+          <Property Name="Text" Value="#{TXJN_250903_21}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_SelectedTitleDOT">
+          <Property Name="UnifiedSize" Value="{{0.000000,8.000000},{0.000000,8.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.500000,-4.000000}}"/>
+          <Property Name="Image" Value="set:Pretty01 image:TaskTip"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="StealSkill_Select_SelectedTitle">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,16.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,33.000000},{0.500000,-8.000000}}"/>
+          <Property Name="Text" Value="#{TXJN_250903_20}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_FramePet" Name="StealSkill_Select_Skill_FrameBK">
+        <Property Name="UnifiedSize" Value="{{1.000000,-2.000000},{0.000000,200.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,159.000000}}"/>
+        <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill_ShowBK">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Alpha" Value="0.4" />
+          <Property Name="Image" Value="set:NewExterior6 image:NewExterior_Show_BK"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill_ShowCover">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,31.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-30.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="MouseRButtonHollow" Value="True"/>
+          <Property Name="MouseMoveHollow" Value="True"/>
+          <Property Name="MouseLButtonHollow" Value="True"/>
+          <Property Name="MouseHollow" Value="True"/>
+          <Property Name="Image" Value="set:ButtonCloset image:ClosetFlower2"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill_ExchangeBack2">
+          <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,46.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,13.000000}}"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="Alpha" Value="0.4" />
+          <Property Name="Image" Value="set:XSHLY03 image:XSHLY_LWR"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill_ExchangeBack">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,140.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-142.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill_ExchangeBack1">
+            <Property Name="UnifiedSize" Value="{{0.000000,238.000000},{0.000000,140.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-238.000000},{0.000000,0.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Alpha" Value="0.4" />
+            <Property Name="Image" Value="set:XSHLY03 image:XSHLY_LSR"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="StealSkill_Select_Skill_Frame">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,168.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,20.000000}}"/>
+          <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Skill1">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-192.000000},{0.000000,12.000000}}"/>
+            <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+            <Event Name="Clicked" Function="StealSkill_Select_Skill_Clicked(1);" />
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill1_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill1_LearnedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:PetNeidan image:Arrow"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill1_SelectedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill1_SpecialIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,28.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="Image" Value="set:CornerMark image:OnlyOne"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Skill1_info">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-208.000000},{0.000000,63.000000}}"/>
+            <Property Name="Text" Value="#{TXJN_250903_21}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Skill2">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-108.000000},{0.000000,12.000000}}"/>
+            <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+            <Event Name="Clicked" Function="StealSkill_Select_Skill_Clicked(2);" />
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill2_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill2_LearnedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:PetNeidan image:Arrow"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill2_SelectedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill2_SpecialIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,28.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="Image" Value="set:CornerMark image:OnlyOne"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Skill2_info">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-124.000000},{0.000000,63.000000}}"/>
+            <Property Name="Text" Value="#{TXJN_250903_21}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Skill3">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-24.000000},{0.000000,12.000000}}"/>
+            <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+            <Event Name="Clicked" Function="StealSkill_Select_Skill_Clicked(3);" />
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill3_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill3_LearnedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:PetNeidan image:Arrow"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill3_SelectedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill3_SpecialIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,28.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="Image" Value="set:CornerMark image:OnlyOne"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Skill3_info">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-40.000000},{0.000000,63.000000}}"/>
+            <Property Name="Text" Value="#{TXJN_250903_21}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Skill4">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,60.000000},{0.000000,12.000000}}"/>
+            <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+            <Event Name="Clicked" Function="StealSkill_Select_Skill_Clicked(4);" />
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill4_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill4_LearnedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:PetNeidan image:Arrow"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill4_SelectedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill4_SpecialIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,28.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="Image" Value="set:CornerMark image:OnlyOne"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Skill4_info">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,44.000000},{0.000000,63.000000}}"/>
+            <Property Name="Text" Value="#{TXJN_250903_21}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Skill5">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,144.000000},{0.000000,12.000000}}"/>
+            <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+            <Event Name="Clicked" Function="StealSkill_Select_Skill_Clicked(5);" />
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill5_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill5_LearnedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:PetNeidan image:Arrow"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill5_SelectedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>\
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill5_SpecialIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,28.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="Image" Value="set:CornerMark image:OnlyOne"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Skill5_info">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,128.000000},{0.000000,63.000000}}"/>
+            <Property Name="Text" Value="#{TXJN_250903_21}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Skill6">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-192.000000},{0.000000,96.000000}}"/>
+            <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+            <Event Name="Clicked" Function="StealSkill_Select_Skill_Clicked(6);" />
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill6_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill6_LearnedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:PetNeidan image:Arrow"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill6_SelectedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill6_SpecialIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,28.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="Image" Value="set:CornerMark image:OnlyOne"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Skill6_info">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-208.000000},{0.000000,147.000000}}"/>
+            <Property Name="Text" Value="#{TXJN_250903_21}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Skill7">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-108.000000},{0.000000,96.000000}}"/>
+            <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+            <Event Name="Clicked" Function="StealSkill_Select_Skill_Clicked(7);" />
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill7_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill7_LearnedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:PetNeidan image:Arrow"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill7_SelectedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill7_SpecialIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,28.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="Image" Value="set:CornerMark image:OnlyOne"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Skill7_info">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-124.000000},{0.000000,147.000000}}"/>
+            <Property Name="Text" Value="#{TXJN_250903_21}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Skill8">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-24.000000},{0.000000,96.000000}}"/>
+            <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+            <Event Name="Clicked" Function="StealSkill_Select_Skill_Clicked(8);" />
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill8_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill8_LearnedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:PetNeidan image:Arrow"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill8_SelectedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill8_SpecialIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,28.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="Image" Value="set:CornerMark image:OnlyOne"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Skill8_info">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-40.000000},{0.000000,147.000000}}"/>
+            <Property Name="Text" Value="#{TXJN_250903_21}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Skill9">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,60.000000},{0.000000,96.000000}}"/>
+            <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+            <Event Name="Clicked" Function="StealSkill_Select_Skill_Clicked(9);" />
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill9_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill9_LearnedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:PetNeidan image:Arrow"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill9_SelectedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill9_SpecialIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,28.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="Image" Value="set:CornerMark image:OnlyOne"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Skill9_info">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,44.000000},{0.000000,147.000000}}"/>
+            <Property Name="Text" Value="#{TXJN_250903_21}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="StealSkill_Select_Skill10">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,144.000000},{0.000000,96.000000}}"/>
+            <Property Name="BackImage" Value="set:MiniMap image:Key_F1"/>
+            <Event Name="Clicked" Function="StealSkill_Select_Skill_Clicked(10);" />
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill10_Mask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill10_LearnedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:PetNeidan image:Arrow"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill10_SelectedMask">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="Image" Value="set:CommonFrame37 image:Item_Choices_Checkmark"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="StealSkill_Select_Skill10_SpecialIcon">
+              <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,28.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-50.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="true" />
+              <Property Name="MouseRButtonHollow" Value="true" />
+              <Property Name="MouseMoveHollow" Value="true" />
+              <Property Name="MouseHollow" Value="true" />
+              <Property Name="Image" Value="set:CornerMark image:OnlyOne"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="StealSkill_Select_Skill10_info">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,128.000000},{0.000000,147.000000}}"/>
+            <Property Name="Text" Value="#{TXJN_250903_21}"/>
+            <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="StealSkill_Select_ReLearnBtn">
+      <Property Name="UnifiedSize" Value="{{0.000000,76.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-86.000000},{1.000000,-29.000000}}"/>
+      <Property Name="Text" Value="#{TXJN_250903_16}" />
+      <Property Name="Tooltip" Value="#{TXJN_250903_17}"/>
+      <Event Name="Clicked" Function="StealSkill_Select_ReLearnBtn_OnClicked();" />
+    </Window>
+    <Window Type="TLBB_ButtonJunXian" Name="StealSkill_Select_LearnBtn">
+      <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,48.000000},{1.000000,-29.000000}}"/>
+      <Property Name="Text" Value="#{TXJN_250903_15}" />
+      <Event Name="Clicked" Function="StealSkill_Select_LearnBtn_OnClicked();" />
+    </Window>
+    <Window Type="TLBB_SimpleText" Name="StealSkill_Select_WeekLearnNum">
+      <Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{1.000000,-29.000000}}"/>
+      <Property Name="Text" Value="#{TXJN_250903_19}"/>
+      <Property Name="HorzFormatting" Value="LeftAligned"/>
+    </Window>
+  </Window>
+</GUILayout>

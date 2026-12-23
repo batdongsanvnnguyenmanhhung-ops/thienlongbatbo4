@@ -1,0 +1,854 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="YuanXiao_Lottery_FrameNULL">
+      <Property Name="UnifiedSize" Value="{{0.000000,752.000000},{0.000000,510.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-376.000000},{0.500000,-255.000000}}"/>
+      <Event Name="Hidden" Function="YuanXiao_Lottery_OnHiden();" />
+      <Window Type="TLBB_DragTitle" Name="YuanXiao_Lottery_DragTitle">
+		      <Property Name="UnifiedSize" Value="{{1.000000,-240.000000},{0.000000,25.000000}}"/>
+		      <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,15.000000}}"/>      
+          <Property Name="Text" Value="#{MHCJ_181128_07}"/>
+          <Property Name="Font" Value="YouYuan9.75"/>
+		      <Property Name="DragTarget" Value="YuanXiao_Lottery_FrameNULL"/>
+        </Window>	
+      <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_Left">
+        <Property Name="UnifiedSize" Value="{{0.000000,134.000000},{0.000000,102.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,-6.000000},{0.000000,-3.000000}}"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:CommonFrame36 image:Anniversary_LaceLT"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_Right1">
+        <Property Name="UnifiedSize" Value="{{0.000000,106.000000},{0.000000,102.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-132.000000},{0.000000,-3.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:CommonFrame36 image:Anniversary_LaceRT"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_Right2">
+        <Property Name="UnifiedSize" Value="{{0.000000,54.000000},{0.000000,240.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-79.000000},{0.000000,9.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+        <Property Name="Image" Value="set:TXHW2 image:TXHW_MainFrameR"/>
+        <Window Type="TLBB_ButtonClose" Name="YuanXiao_Lottery_Close">
+          <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,13.000000}}"/>
+          <Event Name="Clicked" Function="YuanXiao_Lottery_Close();" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace37" Name="YuanXiao_Lottery_DragTitleBK">
+        <Property Name="UnifiedSize" Value="{{0.000000,400.000000},{0.000000,25.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-200.000000},{0.000000,12.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="MouseRButtonHollow" Value="True"/>
+        <Property Name="MouseMoveHollow" Value="True"/>
+        <Property Name="MouseLButtonHollow" Value="True"/>
+        <Property Name="MouseHollow" Value="True"/>
+      </Window>
+      
+      <Window Type="TLBB_MainFrame16" Name="YuanXiao_Lottery_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-98.000000},{1.000000,-16.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,47.000000},{0.000000,18.000000}}"/>
+        <Property Name="AttachEnabled" Value="True"/>
+        <Window Type="TLBB_Frame_Lace36" Name="YuanXiao_Lottery_Client">
+          <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-32.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,22.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_Background1">
+            <Property Name="UnifiedSize" Value="{{0.000000,512.000000},{0.000000,318.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.00000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:Spring11 image:YuanXiao_LotteryBK1"/>
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_Background2">
+            <Property Name="UnifiedSize" Value="{{0.000000,128.000000},{0.000000,318.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,512.000000},{0.00000,0.00000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Image" Value="set:Spring12 image:YuanXiao_LotteryBK2"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="YuanXiao_Lottery_SelectFrame">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_DiscountText">
+              <Property Name="UnifiedSize" Value="{{0.000000,208.000000},{0.000000,74.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.0000,40.000000},{0.0000,15.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Image" Value="set:Spring11 image:YuanXiao_LotteryText"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Tooltip" Value=""/>
+            </Window>
+            <Window Type="TLBB_Frame_YuanXiaoLottery_TextBK" Name="YuanXiao_Lottery_CurrencyB_Frame">
+              <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-280.000000},{0.500000,85.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_CurrencyB_Text1">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.00000,5.000000},{0.500000,-10.000000}}"/>
+                <Property Name="Text" Value="#{MHCJ_181128_08}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="VertFormatting" Value="VertCentred"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_CurrencyB_Title">
+              <Property Name="UnifiedSize" Value="{{0.000000,107.000000},{0.000000,23.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,45.000000},{0.000000,300.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Image" Value="set:Spring11 image:YuanXiao_LotteryRuyi"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="TLBB_Frame_YuanXiaoLottery_TextBK" Name="YuanXiao_Lottery_CurrencyA_Frame">
+              <Property Name="UnifiedSize" Value="{{0.000000,270.000000},{0.000000,32.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,20.000000},{0.500000,85.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_CurrencyA_Text1">
+                <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.00000,5.000000},{0.500000,-10.000000}}"/>
+                <Property Name="Text" Value="#{MHCJ_181128_15}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="VertFormatting" Value="VertCentred"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_CurrencyA_Title">
+              <Property Name="UnifiedSize" Value="{{0.000000,107.000000},{0.000000,23.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,25.000000},{0.000000,300.000000}}"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Image" Value="set:Spring11 image:YuanXiao_LotteryJiyang"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+            </Window>
+            <Window Type="DefaultWindow" Name="YuanXiao_Lottery_Select_NormalButtonsFrame">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,50.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,125.000000}}"/>
+              <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_CurrencyB_OneTimeButton">
+                <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-270.000000},{0.50000,-23.000000}}"/>
+                <Property Name="PushedImage" Value="set:Spring13 image:OneTimesButton_Normal_RuYi_Pushed"/>
+                <Property Name="NormalImage" Value="set:Spring13 image:OneTimesButton_Normal_RuYi_Normal"/>
+                <Property Name="HoverImage" Value="set:Spring13 image:OneTimesButton_Normal_RuYi_Hover"/>
+                <Property Name="Tooltip" Value=""/>
+                <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(1);"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_CurrencyB_TenTimesButton">
+                <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.50000,-23.000000}}"/>
+                <Property Name="PushedImage" Value="set:Shoot6 image:TenTimesButton_Normal_RuYi_Pushed"/>
+                <Property Name="NormalImage" Value="set:Shoot6 image:TenTimesButton_Normal_RuYi_Normal"/>
+                <Property Name="HoverImage" Value="set:Shoot6 image:TenTimesButton_Normal_RuYi_Hover"/>
+                <Property Name="Tooltip" Value=""/>
+                <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(2);"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_CurrencyA_OneTimeButton">
+                <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,30.000000},{0.50000,-23.000000}}"/>
+                <Property Name="PushedImage" Value="set:Spring13 image:OneTimesButton_Normal_JiXiang_Pushed"/>
+                <Property Name="NormalImage" Value="set:Spring13 image:OneTimesButton_Normal_JiXiang_Normal"/>
+                <Property Name="HoverImage" Value="set:Spring13 image:OneTimesButton_Normal_JiXiang_Hover"/>
+                <Property Name="Tooltip" Value=""/>
+                <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(3);"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_CurrencyA_TenTimesButton">
+                <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,152.000000},{0.50000,-23.000000}}"/>
+                <Property Name="PushedImage" Value="set:Shoot6 image:TenTimesButton_Normal_JiXiang_Pushed"/>
+                <Property Name="NormalImage" Value="set:Shoot2 image:TenTimesButton_Normal_JiXiang_Normal"/>
+                <Property Name="HoverImage" Value="set:Shoot2 image:TenTimesButton_Normal_JiXiang_Hover"/>
+                <Property Name="Tooltip" Value=""/>
+                <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(4);"/>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="YuanXiao_Lottery_Select_DiscountButtonsFrame">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,50.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,125.000000}}"/>
+              <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_CurrencyB_OneTimeButton_Discount">
+                <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-270.000000},{0.50000,-23.000000}}"/>
+                <Property Name="PushedImage" Value="set:Spring13 image:OneTimesButton_Discount_RuYi_Pushed"/>
+                <Property Name="NormalImage" Value="set:Spring13 image:OneTimesButton_Discount_RuYi_Normal"/>
+                <Property Name="HoverImage" Value="set:Spring13 image:OneTimesButton_Discount_RuYi_Hover"/>
+                <Property Name="Tooltip" Value=""/>
+                <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(1);"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_CurrencyB_TenTimesButton_Discount">
+                <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-148.000000},{0.50000,-23.000000}}"/>
+                <Property Name="PushedImage" Value="set:Shoot2 image:TenTimesButton_Discount_RuYi_Pushed"/>
+                <Property Name="NormalImage" Value="set:Shoot2 image:TenTimesButton_Discount_RuYi_Normal"/>
+                <Property Name="HoverImage" Value="set:Shoot2 image:TenTimesButton_Discount_RuYi_Hover"/>
+                <Property Name="Tooltip" Value=""/>
+                <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(2);"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_CurrencyA_OneTimeButton_Discount">
+                <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,30.000000},{0.50000,-23.000000}}"/>
+                <Property Name="PushedImage" Value="set:Spring13 image:OneTimesButton_Discount_JiXiang_Pushed"/>
+                <Property Name="NormalImage" Value="set:Spring13 image:OneTimesButton_Discount_JiXiang_Normal"/>
+                <Property Name="HoverImage" Value="set:Spring13 image:OneTimesButton_Discount_JiXiang_Hover"/>
+                <Property Name="Tooltip" Value=""/>
+                <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(3);"/>
+              </Window>
+              <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_CurrencyA_TenTimesButton_Discount">
+                <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,152.000000},{0.50000,-23.000000}}"/>
+                <Property Name="PushedImage" Value="set:Shoot2 image:TenTimesButton_Discount_JiXiang_Pushed"/>
+                <Property Name="NormalImage" Value="set:Spring13 image:TenTimesButton_Discount_JiXiang_Normal"/>
+                <Property Name="HoverImage" Value="set:Spring13 image:TenTimesButton_Discount_JiXiang_Hover"/>
+                <Property Name="Tooltip" Value=""/>
+                <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(4);"/>
+              </Window>
+            </Window>
+                             
+        </Window>
+          <Window Type="TLBB_Frame_YuanXiaoLottery_BlackBK" Name="YuanXiao_Lottery_OneDrawFrame">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_OneDraw_Title">
+              <Property Name="UnifiedSize" Value="{{0.000000,214.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,15.000000}}"/>
+              <Property Name="Image" Value="set:Spring11 image:YuanXiao_LotteryJiyang"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_OneDraw_TitleRuyi">
+              <Property Name="UnifiedSize" Value="{{0.000000,214.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,15.000000}}"/>
+              <Property Name="Image" Value="set:Spring11 image:YuanXiao_LotteryRuyi"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_OneDraw_Item1Fudai">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-85.000000},{0.500000,-95.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:Spring13 image:YuanXiao_LotteryAnimate12"/> 
+              <Window Type="TLBB_ActionButton" Name="YuanXiao_Lottery_OneDraw_Item1">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-22.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_OneDraw_Item1Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.00000,-40.000000},{1.00000,-20.000000}}"/>
+                  <Property Name="Text" Value="9999"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_OneDraw_Item1Animate">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="SuperEquip_Big"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>                       
+            <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_OneDraw_Item1Boom">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-85.000000},{0.500000,-95.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="YuanXiao_LotteryFudai"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            
+            <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_OneDraw_AgainButton_NormalCurrencyB">
+              <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.50000,65.000000}}"/>
+              <Property Name="PushedImage" Value="set:Spring13 image:OneTimesButton_Normal_RuYi_Pushed"/>
+              <Property Name="NormalImage" Value="set:Spring13 image:OneTimesButton_Normal_RuYi_Normal"/>
+              <Property Name="HoverImage" Value="set:Spring13 image:OneTimesButton_Normal_RuYi_Hover"/>
+              <Property Name="Tooltip" Value=""/>
+              <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(11);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_OneDraw_AgainButton_DiscountCurrencyB">
+              <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.50000,65.000000}}"/>
+              <Property Name="PushedImage" Value="set:Spring13 image:OneTimesButton_Discount_RuYi_Pushed"/>
+              <Property Name="NormalImage" Value="set:Spring13 image:OneTimesButton_Discount_RuYi_Normal"/>
+              <Property Name="HoverImage" Value="set:Spring13 image:OneTimesButton_Discount_RuYi_Hover"/>
+              <Property Name="Tooltip" Value=""/>
+              <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(11);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_OneDraw_AgainButton_NormalCurrencyA">
+              <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.50000,65.000000}}"/>
+              <Property Name="PushedImage" Value="set:Spring13 image:OneTimesButton_Normal_JiXiang_Pushed"/>
+              <Property Name="NormalImage" Value="set:Spring13 image:OneTimesButton_Normal_JiXiang_Normal"/>
+              <Property Name="HoverImage" Value="set:Spring13 image:OneTimesButton_Normal_JiXiang_Hover"/>
+              <Property Name="Tooltip" Value=""/>
+              <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(11);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_OneDraw_AgainButton_DiscountCurrencyA">
+              <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.50000,65.000000}}"/>
+              <Property Name="PushedImage" Value="set:Spring13 image:OneTimesButton_Discount_JiXiang_Pushed"/>
+              <Property Name="NormalImage" Value="set:Spring13 image:OneTimesButton_Discount_JiXiang_Normal"/>
+              <Property Name="HoverImage" Value="set:Spring13 image:OneTimesButton_Discount_JiXiang_Hover"/>
+              <Property Name="Tooltip" Value=""/>
+              <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(11);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_OneDraw_ReturnButton">
+              <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,2.000000},{0.50000,65.000000}}"/>
+              <Property Name="PushedImage" Value="set:caiyuanbao_2 image:YuanXiaoLottery_Return_Pushed"/>
+              <Property Name="NormalImage" Value="set:caiyuanbao_2 image:YuanXiaoLottery_Return_Normal"/>
+              <Property Name="HoverImage" Value="set:caiyuanbao_2 image:YuanXiaoLottery_Return_Hover"/>
+              <Property Name="Tooltip" Value=""/>
+              <Event Name="Clicked" Function="YuanXiao_Lottery_ShowSelectFrame();"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_YuanXiaoLottery_BlackBK" Name="YuanXiao_Lottery_TenDrawFrame">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_Title">
+              <Property Name="UnifiedSize" Value="{{0.000000,214.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,15.000000}}"/>
+              <Property Name="Image" Value="set:Spring11 image:YuanXiao_LotteryJiyang"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_TitleRuyi">
+              <Property Name="UnifiedSize" Value="{{0.000000,214.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.00000,10.000000},{0.000000,15.000000}}"/>
+              <Property Name="Image" Value="set:Spring11 image:YuanXiao_LotteryRuyi"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_Item1Fudai">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-280.000000},{0.500000,-180.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:Spring13 image:YuanXiao_LotteryAnimate12"/>
+              <Window Type="TLBB_ActionButton" Name="YuanXiao_Lottery_TenDraw_Item1">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-22.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_TenDraw_Item1Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.00000,-40.000000},{1.00000,-20.000000}}"/>
+                  <Property Name="Text" Value="9999"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item1Animate">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="SuperEquip_Big"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item1Boom">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-280.000000},{0.500000,-180.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="YuanXiao_LotteryFudai"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_Item2Fudai">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{0.500000,-180.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:Spring13 image:YuanXiao_LotteryAnimate12"/>
+              <Window Type="TLBB_ActionButton" Name="YuanXiao_Lottery_TenDraw_Item2">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-22.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_TenDraw_Item2Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.00000,-40.000000},{1.00000,-20.000000}}"/>
+                  <Property Name="Text" Value="9999"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item2Animate">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="SuperEquip_Big"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>            
+            <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item2Boom">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{0.500000,-180.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="YuanXiao_LotteryFudai"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_Item3Fudai">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.500000,-180.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:Spring13 image:YuanXiao_LotteryAnimate12"/>
+              <Window Type="TLBB_ActionButton" Name="YuanXiao_Lottery_TenDraw_Item3">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-22.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_TenDraw_Item3Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.00000,-40.000000},{1.00000,-20.000000}}"/>
+                  <Property Name="Text" Value="9999"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item3Animate">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="SuperEquip_Big"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>            
+            <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item3Boom">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.500000,-180.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="YuanXiao_LotteryFudai"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_Item4Fudai">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,20.000000},{0.500000,-180.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:Spring13 image:YuanXiao_LotteryAnimate12"/>
+              <Window Type="TLBB_ActionButton" Name="YuanXiao_Lottery_TenDraw_Item4">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-22.000000}}"/>
+              <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_TenDraw_Item4Text">
+                <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.00000,-40.000000},{1.00000,-20.000000}}"/>
+                <Property Name="Text" Value="9999"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                <Property Name="VertFormatting" Value="VertCentred"/>
+              </Window>
+              <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item4Animate">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Animate" Value="SuperEquip_Big"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+              </Window>
+            </Window>
+            </Window>  
+            <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item4Boom">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,20.000000},{0.500000,-180.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="YuanXiao_LotteryFudai"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_Item5Fudai">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,120.000000},{0.500000,-180.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:Spring13 image:YuanXiao_LotteryAnimate12"/>
+              <Window Type="TLBB_ActionButton" Name="YuanXiao_Lottery_TenDraw_Item5">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-22.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_TenDraw_Item5Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.00000,-40.000000},{1.00000,-20.000000}}"/>
+                  <Property Name="Text" Value="9999"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item5Animate">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="SuperEquip_Big"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>            
+            <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item5Boom">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,120.000000},{0.500000,-180.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="YuanXiao_LotteryFudai"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_Item6Fudai">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-280.000000},{0.500000,-50.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:Spring13 image:YuanXiao_LotteryAnimate12"/>
+              <Window Type="TLBB_ActionButton" Name="YuanXiao_Lottery_TenDraw_Item6">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-22.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_TenDraw_Item6Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.00000,-40.000000},{1.00000,-20.000000}}"/>
+                  <Property Name="Text" Value="9999"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item6Animate">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="SuperEquip_Big"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>            
+            <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item6Boom">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-280.000000},{0.500000,-50.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="YuanXiao_LotteryFudai"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_Item7Fudai">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{0.500000,-50.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:Spring13 image:YuanXiao_LotteryAnimate12"/>
+              <Window Type="TLBB_ActionButton" Name="YuanXiao_Lottery_TenDraw_Item7">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-22.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_TenDraw_Item7Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.00000,-40.000000},{1.00000,-20.000000}}"/>
+                  <Property Name="Text" Value="9999"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item7Animate">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="SuperEquip_Big"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>           
+            <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item7Boom">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-180.000000},{0.500000,-50.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="YuanXiao_LotteryFudai"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_Item8Fudai">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.500000,-50.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:Spring13 image:YuanXiao_LotteryAnimate12"/>
+              <Window Type="TLBB_ActionButton" Name="YuanXiao_Lottery_TenDraw_Item8">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-22.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_TenDraw_Item8Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.00000,-40.000000},{1.00000,-20.000000}}"/>
+                  <Property Name="Text" Value="9999"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item8Animate">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="SuperEquip_Big"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>            
+            <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item8Boom">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.500000,-50.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="YuanXiao_LotteryFudai"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_Item9Fudai">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,20.000000},{0.500000,-50.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:Spring13 image:YuanXiao_LotteryAnimate12"/>
+              <Window Type="TLBB_ActionButton" Name="YuanXiao_Lottery_TenDraw_Item9">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-22.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_TenDraw_Item9Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.00000,-40.000000},{1.00000,-20.000000}}"/>
+                  <Property Name="Text" Value="9999"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item9Animate">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="SuperEquip_Big"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>           
+            <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item9Boom">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,20.000000},{0.500000,-50.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="YuanXiao_LotteryFudai"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_TenDraw_Item10Fudai">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,120.000000},{0.500000,-50.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Image" Value="set:Spring13 image:YuanXiao_LotteryAnimate12"/>
+              <Window Type="TLBB_ActionButton" Name="YuanXiao_Lottery_TenDraw_Item10">
+                <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-22.000000}}"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_TenDraw_Item10Text">
+                  <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{1.00000,-40.000000},{1.00000,-20.000000}}"/>
+                  <Property Name="Text" Value="9999"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                </Window>
+                <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item10Animate">
+                  <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.00000,0.000000}}"/>
+                  <Property Name="MouseRButtonHollow" Value="True"/>
+                  <Property Name="MouseMoveHollow" Value="True"/>
+                  <Property Name="MouseLButtonHollow" Value="True"/>
+                  <Property Name="MouseHollow" Value="True"/>
+                  <Property Name="Animate" Value="SuperEquip_Big"/>
+                  <Property Name="AlwaysOnTop" Value="True"/>
+                </Window>
+              </Window>
+            </Window>         
+            <Window Type="TLBB_Animate" Name="YuanXiao_Lottery_TenDraw_Item10Boom">
+              <Property Name="UnifiedSize" Value="{{0.000000,169.000000},{0.000000,169.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,120.000000},{0.500000,-50.000000}}"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseHollow" Value="True"/>
+              <Property Name="Animate" Value="YuanXiao_LotteryFudai"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_TenDraw_AgainButton_NormalCurrencyB">
+              <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.50000,115.000000}}"/>
+              <Property Name="PushedImage" Value="set:Shoot6 image:TenTimesButton_Normal_RuYi_Pushed"/>
+              <Property Name="NormalImage" Value="set:Shoot6 image:TenTimesButton_Normal_RuYi_Normal"/>
+              <Property Name="HoverImage" Value="set:Shoot6 image:TenTimesButton_Normal_RuYi_Hover"/>
+              <Property Name="Tooltip" Value=""/>
+              <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(11);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_TenDraw_AgainButton_NormalCurrencyA">
+              <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.50000,115.000000}}"/>
+              <Property Name="PushedImage" Value="set:Shoot6 image:TenTimesButton_Normal_JiXiang_Pushed"/>
+              <Property Name="NormalImage" Value="set:Shoot2 image:TenTimesButton_Normal_JiXiang_Normal"/>
+              <Property Name="HoverImage" Value="set:Shoot2 image:TenTimesButton_Normal_JiXiang_Hover"/>
+              <Property Name="Tooltip" Value=""/>
+              <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(11);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_TenDraw_AgainButton_DiscountCurrencyB">
+              <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.50000,115.000000}}"/>
+              <Property Name="PushedImage" Value="set:Shoot2 image:TenTimesButton_Discount_RuYi_Pushed"/>
+              <Property Name="NormalImage" Value="set:Shoot2 image:TenTimesButton_Discount_RuYi_Normal"/>
+              <Property Name="HoverImage" Value="set:Shoot2 image:TenTimesButton_Discount_RuYi_Hover"/>
+              <Property Name="Tooltip" Value=""/>
+              <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(11);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_TenDraw_AgainButton_DiscountCurrencyA">
+              <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.50000,115.000000}}"/>
+              <Property Name="PushedImage" Value="set:Shoot2 image:TenTimesButton_Discount_JiXiang_Pushed"/>
+              <Property Name="NormalImage" Value="set:Spring13 image:TenTimesButton_Discount_JiXiang_Normal"/>
+              <Property Name="HoverImage" Value="set:Spring13 image:TenTimesButton_Discount_JiXiang_Hover"/>
+              <Property Name="Tooltip" Value=""/>
+              <Event Name="Clicked" Function="YuanXiao_Lottery_OnButtonClick(11);"/>
+            </Window>
+            <Window Type="TLBB_ButtonNULL" Name="YuanXiao_Lottery_TenDraw_ReturnButton">
+              <Property Name="UnifiedSize" Value="{{0.000000,118.000000},{0.000000,46.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,2.000000},{0.50000,115.000000}}"/>
+              <Property Name="PushedImage" Value="set:caiyuanbao_2 image:YuanXiaoLottery_Return_Pushed"/>
+              <Property Name="NormalImage" Value="set:caiyuanbao_2 image:YuanXiaoLottery_Return_Normal"/>
+              <Property Name="HoverImage" Value="set:caiyuanbao_2 image:YuanXiaoLottery_Return_Hover"/>
+              <Property Name="Tooltip" Value=""/>
+              <Event Name="Clicked" Function="YuanXiao_Lottery_ShowSelectFrame();"/>
+            </Window>
+
+          </Window>
+          <Window Type="TLBB_Frame_YuanXiaoLottery_UpBK" Name="YuanXiao_Lottery_CurrencyFrame">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,46.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-46.000000}}"/>
+            <Window Type="DefaultWindow" Name="YuanXiao_Lottery_Currency_CurrencyB">
+              <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,26.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.250000,-75.000000},{0.50000,-9.000000}}"/>
+              <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_Currency_CurrencyBIcon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.0000,0.000000},{0.50000,-13.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:Alcohol2 image:ruyi_icon"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Tooltip" Value=""/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace33" Name="YuanXiao_Lottery_Currency_CurrencyBBK">
+                <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_Currency_CurrencyBNum">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.00000,25.000000},{0.00000,0.000000}}"/>
+                  <Property Name="Text" Value="#{MHCJ_181128_22}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                  <Property Name="Tooltip" Value=""/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="YuanXiao_Lottery_Currency_CurrencyA">
+              <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,26.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-75.000000},{0.500000,-9.000000}}"/>
+              <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_Currency_CurrencyAIcon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.0000,0.000000},{0.50000,-13.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:Alcohol2 image:jixiang_icon"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Tooltip" Value=""/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace33" Name="YuanXiao_Lottery_Currency_CurrencyABK">
+                <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_Currency_CurrencyANum">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.00000,25.000000},{0.00000,0.000000}}"/>
+                  <Property Name="Text" Value="#{MHCJ_181128_23}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                  <Property Name="Tooltip" Value=""/>
+                </Window>
+              </Window>
+            </Window>
+            <Window Type="DefaultWindow" Name="YuanXiao_Lottery_Currency_Ticket">
+              <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,26.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.750000,-75.000000},{0.50000,-9.000000}}"/>
+              <Property Name="Tooltip" Value="#{MHCJ_181128_79}"/>
+              <Window Type="TLBB_StaticImageNULL" Name="YuanXiao_Lottery_Currency_TicketIcon">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.0000,0.000000},{0.50000,-13.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:Spring11 image:Icon_JinZhu"/>
+                <Property Name="AlwaysOnTop" Value="True"/>
+                <Property Name="Tooltip" Value="#{MHCJ_181128_79}"/>
+              </Window>
+              <Window Type="TLBB_Frame_Lace33" Name="YuanXiao_Lottery_Currency_TicketBK">
+                <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}"/>
+                <Property Name="Tooltip" Value="#{MHCJ_181128_79}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Window Type="TLBB_SimpleText" Name="YuanXiao_Lottery_Currency_TicketNum">
+                  <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{1.000000,0.000000}}"/>
+                  <Property Name="UnifiedPosition" Value="{{0.00000,25.000000},{0.00000,0.000000}}"/>
+                  <Property Name="Text" Value="#{MHCJ_181128_24}"/>
+                  <Property Name="RiseOnClick" Value="False"/>
+                  <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                  <Property Name="VertFormatting" Value="VertCentred"/>
+                  <Property Name="Tooltip" Value="#{MHCJ_181128_79}"/>
+                </Window>
+              </Window>
+            </Window>
+          </Window>
+          
+      </Window>
+    </Window>
+    </Window>
+ </GUILayout>

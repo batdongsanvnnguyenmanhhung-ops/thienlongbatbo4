@@ -1,0 +1,617 @@
+<?xml version="1.0"?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame6" Name="BangHui_Shop_ShopFrame">
+    <Property Name="UnifiedSize" Value="{{0.000000,658.000000},{0.000000,440.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-280.000000},{0.500000,-200.000000}}"/>
+    <Event Name="Hidden" Function="BangHui_Shop_Close();" />
+    <Window Type="TLBB_DragTitle" Name="BangHui_Shop_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:12.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="BangHui_Shop_ShopFrame"/>
+      <Window Type="TLBB_SimpleText" Name="BangHui_Shop_Text">
+        <Property Name="RelativePosition" Value="x:0.000000 y:0.000000"/>
+        <Property Name="RelativeSize" Value="w:1.000000 h:1.000000"/>
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="Text" Value="#{BHSC_140509_38}"/>
+        <Property Name="VertFormatting" Value="VertCentred"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="BangHui_Shop_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,23.000000},{0.000000,18.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000"/>
+      <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*BangHui_Shop&quot;);"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="BangHui_Shop_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-37.000000},{0.000000,18.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000"/>
+      <Event Name="Clicked" Function="BangHui_Shop_Close();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="BangHui_Shop_Background_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-63.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,40.000000}}"/>
+      <Window Type="TLBB_Frame_Lace2" Name="BangHui_Shop_BK1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,76.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,2.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="BangHui_Shop_BK1_Text">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-8.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.000000}}"/>
+          <Property Name="Text" Value="#{BHSC_140509_40}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="BangHui_Shop_Bk2">
+        <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{1.000000,-127.000000},{0.000000,79.000000}}"/>
+        <Window Type="TLBB_ButtonCheck" Name="BangHui_Shop_querengoumai" >
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}}" />
+          <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}" />
+          <Property Name="Tooltip" Value="#{YBSD_081225_053}"/>
+          <Property Name="CheckMode" Value="1" />
+          <Event Name="Clicked" Function="BangHui_Shop_querengoumai_Clicked();" />
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BangHui_Shop_querengoumai_Text">
+          <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{0.000000,1.000000}}"/>
+          <Property Name="Text" Value="#{BHSC_140509_41}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="BangHui_Shop_Action_Set">
+        <Property Name="UnifiedPosition" Value="{{0.500000,-266.000000},{0.000000,100.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{0.000000,532.000000},{0.000000,238.000000}}"/>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item1">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:1.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(1);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_1">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item2">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:41.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(2);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_2">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item3">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:81.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(3);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_3">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item4">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:121.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(4);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_4">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item5">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:161.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(5);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_5">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item6">
+          <Property Name="AbsolutePosition" Value="x:0.000000 y:201.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(6);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_6">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item7">
+          <Property Name="AbsolutePosition" Value="x:178.000000 y:1.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(7);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_7">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item8">
+          <Property Name="AbsolutePosition" Value="x:178.000000 y:41.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(8);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_8">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item9">
+          <Property Name="AbsolutePosition" Value="x:178.000000 y:81.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(9);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_9">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item10">
+          <Property Name="AbsolutePosition" Value="x:178.000000 y:121.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(10);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_10">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item11">
+          <Property Name="AbsolutePosition" Value="x:178.000000 y:161.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(11);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_11">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item12">
+          <Property Name="AbsolutePosition" Value="x:178.000000 y:201.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(12);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_12">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item13">
+          <Property Name="AbsolutePosition" Value="x:356.000000 y:1.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(13);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_13">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item14">
+          <Property Name="AbsolutePosition" Value="x:356.000000 y:41.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(14);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_14">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item15">
+          <Property Name="AbsolutePosition" Value="x:356.000000 y:81.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(15);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_15">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item16">
+          <Property Name="AbsolutePosition" Value="x:356.000000 y:121.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(16);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_16">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item17">
+          <Property Name="AbsolutePosition" Value="x:356.000000 y:161.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(17);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_17">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ActionButton" Name="BangHui_Shop_Item18">
+          <Property Name="AbsolutePosition" Value="x:356.000000 y:201.000000"/>
+          <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+          <Event Name="Clicked" Function="BangHui_Shop_GoodButton_Clicked(18);"/>
+          <Window Type="TLBB_StaticImageNULL" Name="BangHui_Shop_ItemIcon_18">
+            <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-25.000000},{0.000000,0.000000}}"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo1">
+          <Property Name="AbsolutePosition" Value="x:35.000000 y:0.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo1_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo1_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo2">
+          <Property Name="AbsolutePosition" Value="x:35.000000 y:40.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo2_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo2_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo3">
+          <Property Name="AbsolutePosition" Value="x:35.000000 y:80.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo3_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo3_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo4">
+          <Property Name="AbsolutePosition" Value="x:35.000000 y:120.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo4_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo4_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo5">
+          <Property Name="AbsolutePosition" Value="x:35.000000 y:160.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo5_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo5_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo6">
+          <Property Name="AbsolutePosition" Value="x:35.000000 y:200.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo6_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo6_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo7">
+          <Property Name="AbsolutePosition" Value="x:213.000000 y:0.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo7_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo7_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo8">
+          <Property Name="AbsolutePosition" Value="x:213.000000 y:40.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo8_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo8_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo9">
+          <Property Name="AbsolutePosition" Value="x:213.000000 y:80.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo9_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo9_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo10">
+          <Property Name="AbsolutePosition" Value="x:213.000000 y:120.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo10_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo10_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo11">
+          <Property Name="AbsolutePosition" Value="x:213.000000 y:160.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo11_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo11_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo12">
+          <Property Name="AbsolutePosition" Value="x:213.000000 y:200.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo12_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo12_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo13">
+          <Property Name="AbsolutePosition" Value="x:391.000000 y:0.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo13_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo13_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo14">
+          <Property Name="AbsolutePosition" Value="x:391.000000 y:40.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo14_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo14_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo15">
+          <Property Name="AbsolutePosition" Value="x:391.000000 y:80.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo15_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo15_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo16">
+          <Property Name="AbsolutePosition" Value="x:391.000000 y:120.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo16_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo16_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo17">
+          <Property Name="AbsolutePosition" Value="x:391.000000 y:160.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo17_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo17_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_ItemInfo18">
+          <Property Name="AbsolutePosition" Value="x:391.000000 y:200.000000"/>
+          <Property Name="AbsoluteSize" Value="w:142.000000 h:36.000000"/>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo18_Text">
+            <Property Name="AbsolutePosition" Value="x:5.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:137.000000 h:18.000000"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_ItemInfo18_GB">
+            <Property Name="AbsolutePosition" Value="x:4.000000 y:18.000000"/>
+            <Property Name="AbsoluteSize" Value="w:135.000000 h:18.000000"/>
+            <Property Name="HorzFormatting" Value="RightAligned"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="BangHui_Shop_Bk_New">
+        <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{1.000000,-38.000000}}"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{0.000000,27.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Window Type="TLBB_ButtonCommon2" Name="BangHui_Shop_MBuy">
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+          <Property Name="Tooltip" Value="#{PLGM_150306_02}"/>
+          <Property Name="Text" Value="#{PLGM_150306_01}"/>
+          <Event Name="Clicked" Function="BangHui_Shop_MultiBuyItem();"/>
+        </Window>
+        <Window Type="DefaultWindow" Name="BangHui_Shop_Bk">
+          <Property Name="UnifiedPosition" Value="{{0.500000,-82.000000},{0.000000,2.000000}}"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,164.000000},{0.000000,23.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCommon2" Name="BangHui_Shop_UpPage">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:1.000000"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+            <Property Name="Text" Value="#{YBSD_081225_078}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="BangHui_Shop_PageUp();"/>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="BangHui_Shop_CurrentlyPage">
+            <Property Name="AbsolutePosition" Value="x:52.000000 y:1.000000"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,59.000000},{0.000000,22.000000}}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="Text" Value=""/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="VertFormatting" Value="VertCentred"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon2" Name="BangHui_Shop_DownPage">
+            <Property Name="AbsolutePosition" Value="x:113.000000 y:1.000000"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,22.000000}}"/>
+            <Property Name="Text" Value="#{YBSD_081225_079}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="BangHui_Shop_PageDown();"/>
+          </Window>
+        </Window>
+          <Window Type="TLBB_SimpleText" Name="BangHui_Shop_GongXianDu">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-138.000000},{0.000000,2.000000}}"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,135.000000},{0.000000,23.000000}}"/>
+            <Property Name="Text" Value="#{BHSC_140509_61}"/>
+          </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

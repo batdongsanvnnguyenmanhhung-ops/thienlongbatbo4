@@ -1,0 +1,105 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="BT_GMRecord_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,440.000000},{0.000000,240.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-220.000000},{0.500000,-120.000000}}"/>
+    <Window Type="TLBB_DragTitle" Name="BT_GMRecord_DragTitle">
+      <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+      <Property Name="DragTarget" Value="BT_GMRecord_Frame" />
+      <Window Type="TLBB_SimpleText" Name="BT_GMRecord_Text">
+        <Property Name="Position" Value="x:0.0 y:0.0" />
+        <Property Name="Size" Value="w:1.0 h:1.0" />
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="#{DFSZ_190613_41}" />
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="BT_GMRecord_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonHelp" />
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*BT_GMRecord&quot;);' />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="BT_GMRecord_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonClose" />
+      <Event Name="Clicked" Function="BT_GMRecord_Close_Clicked();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="BT_GMRecord_Function_Frame">
+      <Property Name="AbsolutePosition" Value="x:7.000000 y:30.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}" />
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="BT_GMRecord_Bk">
+        <Property Name="UnifiedSize" Value="{{0.500000,206.000000},{1.000000,-107.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-210.000000},{0.000000,3.000000}}"/>
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_SimpleText" Name="BT_GMRecord_Info1_Text">
+          <Property Name="UnifiedSize" Value="{{1.000000,-9.000000},{1.000000,-4.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,2.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263" />
+          <Property Name="Text" Value="#{DFSZ_190613_42}" />
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="BT_GMRecord_ZhanduiA_Text">
+        <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,17.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,102.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="Text" Value="战队A的ID"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_EditBoxNormal" Name="BT_GMRecord_Input1">
+		<Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,67.000000},{0.000000,100.000000}}"/>
+        <Property Name="MaxTextLength" Value="20" />
+        <Property Name="ValidationString" Value="[^#,&apos;?]*" />
+        <Property Name="Text" Value="请在此输入战队A的ID" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="BT_GMRecord_ZhanduiB_Text">
+        <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,17.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,127.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="Text" Value="战队B的ID"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+      </Window>
+      <Window Type="TLBB_EditBoxNormal" Name="BT_GMRecord_Input2">
+        <Property Name="UnifiedSize" Value="{{0.000000,138.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,67.000000},{0.000000,125.000000}}"/>
+        <Property Name="MaxTextLength" Value="30" />
+        <Property Name="ValidationString" Value="[^#,&apos;?]*" />
+        <Property Name="Text" Value="请在此输入战队B的ID" />
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="BT_GMRecord_ChangDi_Text" >
+        <Property Name="UnifiedSize" Value="{{0.000000,57.000000},{0.000000,17.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,152.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="Text" Value="#{DFSZ_190613_123}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+      </Window>
+      <Window Type="TLBB_ComboList" Name="BT_GMRecord_ComboList" >
+        <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,67.000000},{0.000000,150.000000}}"/>
+        <Property Name="AlwaysOnTop" Value="True"/>
+        <Event Name="ListSelectionAccepted" Function="BT_GMRecord_SearchMode_Changed()" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="BT_GMRecord_but1">
+        <Property Name="UnifiedPosition" Value="{{0.000000,215.000000},{1.000000,-20.000000}" />
+        <Property Name="AbsoluteSize" Value="w:109.000000 h:20.000000" />
+        <Property Name="Text" Value="#{DFSZ_190613_43}" />
+		<Event Name="Clicked" Function="BT_GMRecord_Submit_Clicked();" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="BT_GMRecord_but2">
+        <Property Name="UnifiedPosition" Value="{{0.000000,323.000000},{1.000000,-20.000000}" />
+        <Property Name="AbsoluteSize" Value="w:100.000000 h:20.000000" />
+        <Property Name="Text" Value="#{DFSZ_190613_44}" />
+		<Event Name="Clicked" Function="BT_GMRecord_Close_Clicked();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

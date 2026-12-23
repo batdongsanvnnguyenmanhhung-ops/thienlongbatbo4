@@ -1,0 +1,718 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrameNULL" Name="ErTongJieDaiBi_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,1004.000000},{0.000000,628.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-502.000000},{0.500000,-314.000000}}"/>
+		<Event Name="Hidden" Function="ErTongJieDaiBi_Clear();" />
+		<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_BK">
+			<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+			<Property Name="RiseOnClick" Value="False"/>
+			<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Bk"/>
+		</Window>
+		<Window Type="TLBB_DragTitle" Name="ErTongJieDaiBi_DragTitle">
+			<Property Name="UnifiedSize" Value="{{1.000000,-824.000000},{0.000000,280.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,4.000000}}"/>
+			<Property Name="DragTarget" Value="ErTongJieDaiBi_Frame" />
+			<Property Name="Font" Value="YouYuan9.75" />
+			<Property Name="HorzFormatting" Value="HorzCentred" />
+			<Property Name="VertFormatting" Value="VertCentred" />
+		</Window>
+		<Window Type="TLBB_DragTitle" Name="ErTongJieDaiBi_DragTitle2">
+			<Property Name="UnifiedSize" Value="{{1.000000,-75.000000},{0.000000,46.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,6.000000}}"/>
+			<Property Name="DragTarget" Value="ErTongJieDaiBi_Frame" />
+			<Property Name="Font" Value="YouYuan9.75" />
+			<Property Name="HorzFormatting" Value="HorzCentred" />
+			<Property Name="VertFormatting" Value="VertCentred" />
+		</Window>
+		<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_Help">
+			<Property Name="UnifiedSize" Value="{{0.000000,22.000000},{0.000000,21.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-156.000000},{0.000000,98.000000}}"/>
+			<Property Name="PushedImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_Help_Pushed"/>
+			<Property Name="NormalImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_Help_Normal"/>
+			<Property Name="HoverImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_Help_Hover"/>
+			<Property Name="DisabledImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_Help_Disabled"/>
+			<Property Name="AlwaysOnTop" Value="True"/>
+			<Event Name="Clicked" Function="ErTongJieDaiBi_HelpClicked();"/>
+		</Window>
+		<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,40.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-68.000000},{0.000000,15.000000}}"/>
+			<Property Name="PushedImage" Value="set:ShuangDan_FHSX1 image:FHSX_Close_Pushed"/>
+			<Property Name="NormalImage" Value="set:ShuangDan_FHSX1 image:FHSX_Close_Normal"/>
+			<Property Name="HoverImage" Value="set:ShuangDan_FHSX1 image:FHSX_Close_Hover"/>
+			<Property Name="AlwaysOnTop" Value="True"/>
+			<Event Name="Clicked" Function="ErTongJieDaiBi_Close();"/>
+		</Window>
+
+		<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Btn_Tit">
+			<Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,285.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,5.000000}}"/>
+			<Property Name="MouseRButtonHollow" Value="True"/>
+			<Property Name="MouseMoveHollow" Value="True"/>
+			<Property Name="MouseLButtonHollow" Value="True"/>
+			<Property Name="MouseHollow" Value="True"/>
+			<Property Name="AlwaysOnTop" Value="True" />
+			<Window Type="TLBB_ButtonCheckNULL" Name="ErTongJieDaiBi_Btn1">
+				<Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,148.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,35.000000},{1.000000,-310.000000}}"/>
+				<Property Name="PushedImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tit1_H"/>
+				<Property Name="NormalImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tit1_N"/>
+				<Property Name="HoverImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tit1_H"/>
+				<Property Name="DisabledImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tit1_H"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="Clicked" Function="ErTongJieDaiBi_SwitchPage(1);"/>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Btn1_Tips">
+				<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,97.000000},{0.000000,5.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+			</Window>
+			<Window Type="TLBB_ButtonCheckNULL" Name="ErTongJieDaiBi_Btn2">
+				<Property Name="UnifiedSize" Value="{{0.000000,106.000000},{0.000000,170.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-198.000000}}"/>
+				<Property Name="PushedImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tit2_H"/>
+				<Property Name="NormalImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tit2_N"/>
+				<Property Name="HoverImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tit2_H"/>
+				<Property Name="DisabledImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tit2_H"/>
+				<Property Name="CheckMode" Value="1"/>
+				<Event Name="Clicked" Function="ErTongJieDaiBi_SwitchPage(2);"/>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Btn2_Tips">
+				<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,81.000000},{0.000000,116.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+			</Window>
+		</Window>
+		<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Client1">
+			<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+			<Property Name="MouseRButtonHollow" Value="True"/>
+			<Property Name="MouseMoveHollow" Value="True"/>
+			<Property Name="MouseLButtonHollow" Value="True"/>
+			<Property Name="MouseHollow" Value="True"/>
+			<Property Name="AlwaysOnTop" Value="True" />
+			<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_Client1_Text">
+				<Property Name="UnifiedSize" Value="{{0.000000,640.000000},{0.000000,70.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,55.000000}}"/>
+				<Property Name="TextColor" Value="FFFFF263"/>
+				<Property Name="Text" Value="#{DBZH_220419_59}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_info_BK">
+				<Property Name="UnifiedSize" Value="{{0.000000,280.000000},{0.000000,74.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,565.000000},{0.000000,430.000000}}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_"/>
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_BK">
+					<Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,18.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.000000,45.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tips_BK"/>
+					<Property Name="AlwaysOnTop" Value="True"/>
+					<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_Client1_info">
+						<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Text" Value="#{DBZH_220419_60}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+					</Window>
+				</Window>
+			</Window>
+			<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_Client1_Btn">
+				<Property Name="UnifiedSize" Value="{{0.000000,88.000000},{0.000000,26.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,270.000000},{1.000000,-160.000000}}"/>
+				<Property Name="PushedImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Canyu_Btn_P"/>
+				<Property Name="NormalImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Canyu_Btn_N"/>
+				<Property Name="HoverImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Canyu_Btn_H"/>
+				<Property Name="Tooltip" Value="#{DBZH_220419_62}"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Event Name="Clicked" Function="ErTongJieDaiBi_GoToClicked();"/>
+			</Window>
+			<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Client1_list2">
+				<Property Name="UnifiedSize" Value="{{0.000000,860.000000},{0.000000,240.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,-430.000000},{0.000000,200.000000}}"/>
+				<Property Name="AlwaysOnTop" Value="True" />
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Client1_list2_1">
+					<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{1.000000,-105.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-306.000000},{0.000000,30.000000}}"/>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_List2_1_BK">
+						<Property Name="UnifiedSize" Value="{{0.000000,92.000000},{0.000000,24.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-46.000000},{0.500000,-12.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_BK"/>
+					</Window>
+					<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_List2_Icon1">
+						<Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,46.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-31.000000},{0.500000,-40.000000}}"/>
+						<Property Name="Tooltip" Value="#{DBZH_220419_77}"/>
+						<Property Name="PushedImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_P"/>
+						<Property Name="NormalImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_N"/>
+						<Property Name="HoverImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_H"/>
+						<Event Name="Clicked" Function="ErTongJieDaiBi_CostPrize1Clicked(1);"/>
+						<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_List2_1_Mask">
+							<Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-11.000000}}"/>
+							<Property Name="MouseRButtonHollow" Value="True"/>
+							<Property Name="MouseMoveHollow" Value="True"/>
+							<Property Name="MouseLButtonHollow" Value="True"/>
+							<Property Name="MouseHollow" Value="True"/>
+							<Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+						</Window>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_List2_Icon1_Tips">
+						<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.900000,-45.000000},{0.000000,25.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_List2_Icon1_Tips_BK">
+						<Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,18.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-65.000000},{0.000000,75.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tips_BK"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+						<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_Client1_list2_Text1">
+							<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+							<Property Name="Text" Value="#{DBZH_220419_64}"/>
+							<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Client1_list2_2">
+					<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{1.000000,-105.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-173.000000},{0.000000,97.000000}}"/>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_List2_2_BK">
+						<Property Name="UnifiedSize" Value="{{0.000000,92.000000},{0.000000,24.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-46.000000},{0.500000,-12.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_BK"/>
+					</Window>
+					<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_List2_Icon2">
+						<Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,46.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-31.000000},{0.500000,-40.000000}}"/>
+						<Property Name="Tooltip" Value="#{DBZH_220419_78}"/>
+						<Property Name="PushedImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_P"/>
+						<Property Name="NormalImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_N"/>
+						<Property Name="HoverImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_H"/>
+						<Event Name="Clicked" Function="ErTongJieDaiBi_CostPrize1Clicked(2);"/>
+						<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_List2_2_Mask">
+							<Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-11.000000}}"/>
+							<Property Name="MouseRButtonHollow" Value="True"/>
+							<Property Name="MouseMoveHollow" Value="True"/>
+							<Property Name="MouseLButtonHollow" Value="True"/>
+							<Property Name="MouseHollow" Value="True"/>
+							<Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+						</Window>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_List2_Icon2_Tips">
+						<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.900000,-45.000000},{0.000000,25.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_List2_Icon2_Tips_BK">
+						<Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,18.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-65.000000},{0.000000,75.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tips_BK"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+						<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_Client1_list2_Text2">
+							<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+							<Property Name="Text" Value="#{DBZH_220419_64}"/>
+							<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Client1_list2_3">
+					<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{1.000000,-105.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.000000,31.000000}}"/>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_List2_3_BK">
+						<Property Name="UnifiedSize" Value="{{0.000000,92.000000},{0.000000,24.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-46.000000},{0.500000,-12.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_BK"/>
+					</Window>
+					<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_List2_Icon3">
+						<Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,46.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-31.000000},{0.500000,-40.000000}}"/>
+						<Property Name="Tooltip" Value="#{DBZH_220419_79}"/>
+						<Property Name="PushedImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_P"/>
+						<Property Name="NormalImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_N"/>
+						<Property Name="HoverImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_H"/>
+						<Event Name="Clicked" Function="ErTongJieDaiBi_CostPrize1Clicked(3);"/>
+						<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_List2_3_Mask">
+							<Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-11.000000}}"/>
+							<Property Name="MouseRButtonHollow" Value="True"/>
+							<Property Name="MouseMoveHollow" Value="True"/>
+							<Property Name="MouseLButtonHollow" Value="True"/>
+							<Property Name="MouseHollow" Value="True"/>
+							<Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+						</Window>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_List2_Icon3_Tips">
+						<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.900000,-45.000000},{0.000000,25.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_List2_Icon3_Tips_BK">
+						<Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,18.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-65.000000},{0.000000,75.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tips_BK"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+						<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_Client1_list2_Text3">
+							<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+							<Property Name="Text" Value="#{DBZH_220419_64}"/>
+							<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Client1_list2_4">
+					<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{1.000000,-105.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,93.000000},{0.000000,96.000000}}"/>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_List2_4_BK">
+						<Property Name="UnifiedSize" Value="{{0.000000,92.000000},{0.000000,24.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-46.000000},{0.500000,-12.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_BK"/>
+					</Window>
+					<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_List2_Icon4">
+						<Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,46.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-31.000000},{0.500000,-40.000000}}"/>
+						<Property Name="Tooltip" Value="#{DBZH_220419_80}"/>
+						<Property Name="PushedImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_P"/>
+						<Property Name="NormalImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_N"/>
+						<Property Name="HoverImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_H"/>
+						<Event Name="Clicked" Function="ErTongJieDaiBi_CostPrize1Clicked(4);"/>
+						<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_List2_4_Mask">
+							<Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-11.000000}}"/>
+							<Property Name="MouseRButtonHollow" Value="True"/>
+							<Property Name="MouseMoveHollow" Value="True"/>
+							<Property Name="MouseLButtonHollow" Value="True"/>
+							<Property Name="MouseHollow" Value="True"/>
+							<Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+						</Window>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_List2_Icon4_Tips">
+						<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.900000,-45.000000},{0.000000,25.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_List2_Icon4_Tips_BK">
+						<Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,18.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-65.000000},{0.000000,75.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tips_BK"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+						<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_Client1_list2_Text4">
+							<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+							<Property Name="Text" Value="#{DBZH_220419_64}"/>
+							<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+						</Window>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Client1_list2_5">
+					<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{1.000000,-105.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,225.000000},{0.000000,28.000000}}"/>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_List2_5_BK">
+						<Property Name="UnifiedSize" Value="{{0.000000,92.000000},{0.000000,24.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-46.000000},{0.500000,-12.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_BK"/>
+					</Window>
+					<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_List2_Icon5">
+						<Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,46.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-31.000000},{0.500000,-40.000000}}"/>
+						<Property Name="Tooltip" Value="#{DBZH_220419_81}"/>
+						<Property Name="PushedImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_P"/>
+						<Property Name="NormalImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_N"/>
+						<Property Name="HoverImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_H"/>
+						<Event Name="Clicked" Function="ErTongJieDaiBi_CostPrize1Clicked(5);"/>
+						<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Client1_List2_5_Mask">
+							<Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,23.000000}}"/>
+							<Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,-11.000000}}"/>
+							<Property Name="MouseRButtonHollow" Value="True"/>
+							<Property Name="MouseMoveHollow" Value="True"/>
+							<Property Name="MouseLButtonHollow" Value="True"/>
+							<Property Name="MouseHollow" Value="True"/>
+							<Property Name="Image" Value="set:GuanShanHai16 image:Q1_YiLingQu"/>
+						</Window>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_List2_Icon5_Tips">
+						<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.900000,-45.000000},{0.000000,25.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_List2_Icon5_Tips_BK">
+						<Property Name="UnifiedSize" Value="{{0.000000,130.000000},{0.000000,18.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-65.000000},{0.000000,75.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Tips_BK"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+						<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_Client1_list2_Text5">
+							<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+							<Property Name="Text" Value="#{DBZH_220419_64}"/>
+							<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+						</Window>
+					</Window>
+				</Window>
+			</Window>
+		</Window>
+		<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Client2">
+			<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+			<Property Name="MouseRButtonHollow" Value="True"/>
+			<Property Name="MouseMoveHollow" Value="True"/>
+			<Property Name="MouseLButtonHollow" Value="True"/>
+			<Property Name="MouseHollow" Value="True"/>
+			<Property Name="AlwaysOnTop" Value="True" />
+			<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_ItemBtnBK">
+				<Property Name="UnifiedSize" Value="{{0.000000,109.000000},{0.000000,93.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,764.000000},{0.000000,214.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="Image" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_GiftBox_BK"/>
+			</Window>
+			<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_ItemBtn">
+				<Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,44.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,283.000000},{0.000000,258.000000}}"/>
+				<Property Name="Tooltip" Value="#{DBZH_230426_03}"/>
+				<Property Name="PushedImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_GiftBox_Pushed"/>
+				<Property Name="NormalImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_GiftBox_Normal"/>
+				<Property Name="HoverImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_GiftBox_Hover"/>
+				<Property Name="DisabledImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_GiftBox_Disabled"/>
+				<Event Name="Clicked" Function="ErTongJieDaiBi_DuiHuanPrizeClicked()"/>
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_ItemBtn_Tips">
+					<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,52.000000},{0.000000,4.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+					<Property Name="AlwaysOnTop" Value="True"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_ItemOpen">
+				<Property Name="UnifiedSize" Value="{{0.000000,94.000000},{0.000000,44.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,769.000000},{0.000000,256.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="Image" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_GiftBox_Open"/>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_ItemTipsBk">
+				<Property Name="UnifiedSize" Value="{{0.000000,113.000000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,260.000000},{0.000000,300.000000}}"/>
+				<Property Name="HorzFormatting" Value="HorzCentred"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="Image" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_Tips_BK2"/>
+			</Window>
+			<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_ItemTips">
+				<Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,22.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,226.000000},{0.000000,301.000000}}"/>
+				<Property Name="Text" Value="#{DBZH_230426_13}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="HorzFormatting" Value="HorzCentred"/>
+			</Window>
+			<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_Text1">
+				<Property Name="UnifiedSize" Value="{{0.000000,640.000000},{0.000000,70.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,55.000000}}"/>
+				<Property Name="TextColor" Value="FFFFF263"/>
+				<Property Name="Text" Value="#{DBZH_220419_16}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+			</Window>
+
+			<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Text_BK">
+				<Property Name="UnifiedSize" Value="{{0.000000,230.000000},{0.000000,250.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,-240.000000},{0.500000,-132.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_text_info_Bk_L">
+					<Property Name="UnifiedSize" Value="{{0.000000,168.000000},{0.000000,284.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-94.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_HLZ_L"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_text_info_Bk_R">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,284.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,188.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_HLZ_R"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_text_info_Bk1">
+					<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,22.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.000000,213.000000}}"/>
+					<Property Name="HorzFormatting" Value="HorzCentred"/>
+					<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Loading_BK"/>
+					<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_text_info2">
+						<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+						<Property Name="Text" Value="#{DBZH_220419_37}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_Text_Btn">
+					<Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,26.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-74.000000},{0.500000,58.000000}}"/>
+					<Property Name="Tooltip" Value="#{DBZH_220419_36}"/>
+					<Property Name="PushedImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_DuihuanLow_Btn_P"/>
+					<Property Name="NormalImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_DuihuanLow_Btn_N"/>
+					<Property Name="HoverImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_DuihuanLow_Btn_H"/>
+					<Event Name="Clicked" Function="ErTongJieDaiBi_DuiHuanClicked(1);"/>
+				</Window>
+			</Window>
+			<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Text2_BK">
+				<Property Name="UnifiedSize" Value="{{0.000000,320.000000},{0.000000,355.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{0.500000,-164.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_text2_info_Bk">
+					<Property Name="UnifiedSize" Value="{{0.000000,314.000000},{0.000000,355.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-157.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_YLZ"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Text2_Tips">
+					<Property Name="Visible" Value="False"/>
+					<Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,46.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,23.000000},{0.500000,-12.000000}}"/>
+					<Property Name="Tooltip" Value="#{}"/>
+					<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Low_Btn_N"/>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_Text2_Btn">
+					<Property Name="UnifiedSize" Value="{{0.000000,148.000000},{0.000000,26.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-74.000000},{0.500000,37.000000}}"/>
+					<Property Name="Tooltip" Value="#{DBZH_220419_33}"/>
+					<Property Name="PushedImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Duihuan_Btn_P"/>
+					<Property Name="NormalImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Duihuan_Btn_N"/>
+					<Property Name="HoverImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Duihuan_Btn_H"/>
+					<Event Name="Clicked" Function="ErTongJieDaiBi_DuiHuanClicked(2);"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_text_info_Bk2">
+					<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,22.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-80.000000},{0.000000,243.000000}}"/>
+					<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Loading_BK"/>
+					<Property Name="HorzFormatting" Value="HorzCentred"/>
+					<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_text2_info">
+						<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+						<Property Name="Text" Value="#{DBZH_220419_34}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+					</Window>
+				</Window>
+			</Window>
+			<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_Text2_Preview">
+				<Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,32.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,870.000000},{0.000000,265.000000}}"/>
+				<Property Name="PushedImage" Value="set:Anniversary_Rich2 image:Anniversary_Rich_GiftRewards_Pushed"/>
+				<Property Name="NormalImage" Value="set:Anniversary_Rich2 image:Anniversary_Rich_GiftRewards_Normal"/>
+				<Property Name="HoverImage" Value="set:Anniversary_Rich2 image:Anniversary_Rich_GiftRewards_Hover"/>
+				<Property Name="DisabledImage" Value="set:Anniversary_Rich2 image:Anniversary_Rich_GiftRewards_Disabled"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Event Name="Clicked" Function="ErTongJieDaiBi_Text2_Preview_Clicked();"/>
+			</Window>
+			<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_Text2_Add">
+				<Property Name="UnifiedSize" Value="{{0.000000,19.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,890.000000},{0.000000,300.000000}}"/>
+				<Property Name="PushedImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_Add_P"/>
+				<Property Name="NormalImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_Add_N"/>
+				<Property Name="HoverImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_Add_H"/>
+				<Property Name="DisabledImage" Value="set:ErTongJieDaiBi2 image:ErTongJieDaiBi_Add_D"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Property Name="Tooltip" Value="#{DBZH_230426_19}"/>
+				<Event Name="Clicked" Function="ErTongJieDaiBi_Text2_Add_Clicked();"/>
+			</Window>
+			<Window Type="DefaultWindow" Name="ErTongJieDaiBi_IconBK">
+				<Property Name="UnifiedSize" Value="{{0.000000,180.000000},{0.000000,130.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,162.000000},{0.500000,80.000000}}"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Icon_Bk">
+					<Property Name="UnifiedSize" Value="{{0.000000,152.000000},{0.000000,76.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-76.000000},{0.500000,-38.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Pengpeng"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_text_Bk">
+					<Property Name="UnifiedSize" Value="{{0.000000,160.000000},{0.000000,22.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-75.000000},{0.000000,110.000000}}"/>
+					<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Loading_BK"/>
+					<Property Name="HorzFormatting" Value="HorzCentred"/>
+					<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_text">
+						<Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+						<Property Name="Text" Value="#{DBZH_220419_17}"/>
+						<Property Name="HorzFormatting" Value="HorzCentred"/>
+					</Window>
+				</Window>
+				<Window Type="TLBB_ButtonNULL" Name="ErTongJieDaiBi_Btn">
+					<Property Name="UnifiedSize" Value="{{0.000000,88.000000},{0.000000,26.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-44.000000},{0.500000,20.000000}}"/>
+					<Property Name="PushedImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Lingqu_Btn_P"/>
+					<Property Name="NormalImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Lingqu_Btn_N"/>
+					<Property Name="HoverImage" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Lingqu_Btn_H"/>
+					<Property Name="Tooltip" Value="#{DBZH_220419_18}"/>
+					<Event Name="Clicked" Function="ErTongJieDaiBi_HuoYueClicked();"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Btn_Tips">
+					<Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,124.000000},{0.000000,84.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:Anniversary_Guide10 image:Anniversary_Guide10_Hongdian"/>
+					<Property Name="AlwaysOnTop" Value="True"/>
+				</Window>
+
+				<Window Type="TLBB_StaticImageNULL" Name="ErTongJieDaiBi_Btn_Down">
+					<Property Name="UnifiedSize" Value="{{0.000000,88.000000},{0.000000,26.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-44.000000},{0.500000,20.000000}}"/>
+					<Property Name="Image" Value="set:ErTongJieDaiBi image:ErTongJieDaiBi_Lingqu_Btn_D"/>
+					<Property Name="AlwaysOnTop" Value="True"/>
+				</Window>
+			</Window>
+		</Window>
+		<Window Type="DefaultWindow" Name="ErTongJieDaiBi_Client3">
+			<Property Name="UnifiedSize" Value="{{0.000000,600.000000},{0.000000,25.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{0.500000,230.000000}}"/>
+			<Property Name="MouseRButtonHollow" Value="True"/>
+			<Property Name="MouseMoveHollow" Value="True"/>
+			<Property Name="MouseLButtonHollow" Value="True"/>
+			<Property Name="MouseHollow" Value="True"/>
+			<Property Name="AlwaysOnTop" Value="True"/>
+			<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_text_info1">
+				<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,0.000000}}"/>
+				<Property Name="Text" Value="#{DBZH_220419_30}"/>
+				<Property Name="Tooltip" Value="#{DBZH_220419_31}"/>
+				<Property Name="HorzFormatting" Value="LeftAligned"/>
+			</Window>
+			<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_text3_info1">
+				<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,380.000000},{0.000000,-0.000000}}"/>
+				<Property Name="Text" Value="#{DBZH_220419_24}"/>
+				<Property Name="Tooltip" Value="#{DBZH_220419_25}"/>
+				<Property Name="HorzFormatting" Value="LeftAligned"/>
+			</Window>
+			<Window Type="TLBB_SimpleText" Name="ErTongJieDaiBi_text3_info2">
+				<Property Name="UnifiedSize" Value="{{0.000000,125.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.0000000,0.000000}}"/>
+				<Property Name="Text" Value="#{DBZH_220419_26}"/>
+				<Property Name="Tooltip" Value="#{DBZH_220419_27}"/>
+				<Property Name="HorzFormatting" Value="LeftAligned"/>
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

@@ -1,0 +1,600 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="EquipRepair_Frame">
+        <Property Name="UnifiedPosition" Value="{{0.500000,-160.000000},{0.500000,-178.000000}}" />
+        <Property Name="AbsoluteSize" Value="w:292.000000 h:402.000000" />
+        <Event Name="Shown" Function="EquipRepair_OnShown();" />
+        <Event Name="Hidden" Function="EquipRepair_Clear();" />
+        <Window Type="TLBB_DragTitle" Name="EquipRepair_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:40.000000 y:4.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,26.000000}}" />
+            <Property Name="DragTarget" Value="EquipRepair_Frame" />
+            <Property Name="Font" Value="YouYuan9.75" />
+            <Property Name="Text" Value="#{INTERFACE_XML_92}" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="EquipRepair_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*Stiletto&quot;);" />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="EquipRepair_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-79.000000},{0.000000,7.000000}}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="EquipRepair_Close();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="EquipRepair_Item_Background">
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,30.000000}}" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_1">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Empty" Value="True" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Cap" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 1 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_701}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_1_Mask">
+                    <Property Name="Position" Value="x:0 y:0" />
+                    <Property Name="Size" Value="w:1 h:1" />
+                    <Property Name="MouseLButtonHollow" Value="true" />
+                    <Property Name="MouseRButtonHollow" Value="true" />
+                    <Property Name="MouseMoveHollow" Value="true" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_1_Animate">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                <Property Name="AbsoluteSize" Value="w:37.000000 h:37.000000" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_2">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:34.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Empty" Value="True" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Shoulder" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 2 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_328}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_2_Mask">
+                    <Property Name="Position" Value="x:0 y:0" />
+                    <Property Name="Size" Value="w:1 h:1" />
+                    <Property Name="MouseLButtonHollow" Value="true" />
+                    <Property Name="MouseRButtonHollow" Value="true" />
+                    <Property Name="MouseMoveHollow" Value="true" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_2_Animate">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:34.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_3">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:68.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Empty" Value="True" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Wrist" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 3 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_329}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_3_Mask">
+                    <Property Name="Position" Value="x:0 y:0" />
+                    <Property Name="Size" Value="w:1 h:1" />
+                    <Property Name="MouseLButtonHollow" Value="true" />
+                    <Property Name="MouseRButtonHollow" Value="true" />
+                    <Property Name="MouseMoveHollow" Value="true" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_3_Animate">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:68.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_4">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:102.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Hand" />
+                <Property Name="Empty" Value="True" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 4 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_652}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_4_Mask">
+                    <Property Name="Position" Value="x:0 y:0" />
+                    <Property Name="Size" Value="w:1 h:1" />
+                    <Property Name="MouseLButtonHollow" Value="true" />
+                    <Property Name="MouseRButtonHollow" Value="true" />
+                    <Property Name="MouseMoveHollow" Value="true" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_4_Animate">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:102.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_5">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:136.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Sash" />
+                <Property Name="Empty" Value="True" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 5 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_813}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_5_Mask">
+                    <Property Name="Position" Value="x:0 y:0" />
+                    <Property Name="Size" Value="w:1 h:1" />
+                    <Property Name="MouseLButtonHollow" Value="true" />
+                    <Property Name="MouseRButtonHollow" Value="true" />
+                    <Property Name="MouseMoveHollow" Value="true" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_5_Animate">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:136.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_6">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:170.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Shot" />
+                <Property Name="Empty" Value="True" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 6 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_762}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_6_Mask">
+                    <Property Name="Position" Value="x:0 y:0" />
+                    <Property Name="Size" Value="w:1 h:1" />
+                    <Property Name="MouseLButtonHollow" Value="true" />
+                    <Property Name="MouseRButtonHollow" Value="true" />
+                    <Property Name="MouseMoveHollow" Value="true" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_6_Animate">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:170.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_7">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:204.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Ring" />
+                <Property Name="Empty" Value="True" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 7 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_378}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_7_Mask">
+                    <Property Name="Position" Value="x:0 y:0" />
+                    <Property Name="Size" Value="w:1 h:1" />
+                    <Property Name="MouseLButtonHollow" Value="true" />
+                    <Property Name="MouseRButtonHollow" Value="true" />
+                    <Property Name="MouseMoveHollow" Value="true" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_7_Animate">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:204.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_8">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:238.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Ring" />
+                <Property Name="Empty" Value="True" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 8 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_378}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_8_Mask">
+                    <Property Name="Position" Value="x:0 y:0" />
+                    <Property Name="Size" Value="w:1 h:1" />
+                    <Property Name="MouseLButtonHollow" Value="true" />
+                    <Property Name="MouseRButtonHollow" Value="true" />
+                    <Property Name="MouseMoveHollow" Value="true" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_8_Animate">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:238.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_9">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:272.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Pifeng" />
+                <Property Name="Empty" Value="True" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 9 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_326}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_9_Mask">
+                    <Property Name="Position" Value="x:0 y:0" />
+                    <Property Name="Size" Value="w:1 h:1" />
+                    <Property Name="MouseLButtonHollow" Value="true" />
+                    <Property Name="MouseRButtonHollow" Value="true" />
+                    <Property Name="MouseMoveHollow" Value="true" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_9_Animate">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:272.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_10">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:306.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Pifeng" />
+                <Property Name="Empty" Value="True" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 10 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_326}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_10_Mask">
+                    <Property Name="Position" Value="x:0 y:0" />
+                    <Property Name="Size" Value="w:1 h:1" />
+                    <Property Name="MouseLButtonHollow" Value="true" />
+                    <Property Name="MouseRButtonHollow" Value="true" />
+                    <Property Name="MouseMoveHollow" Value="true" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_10_Animate">
+                <Property Name="AbsolutePosition" Value="x:0.000000 y:306.000000" />
+                <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_11">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,34.000000},{0.000000,0.000000}}" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Weapon" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 11 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_722}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_11_Mask">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                    <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_11_Animate">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,34.000000},{0.000000,0.000000}}" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_12">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,68.000000},{0.000000,0.000000}}" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Armo" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 12 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_327}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_12_Mask">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                    <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_12_Animate">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,68.000000},{0.000000,0.000000}}" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_13">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,102.000000},{0.000000,0.000000}}" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_Nacket" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 13 );" />
+                <Property Name="Tooltip" Value="#{INTERFACE_XML_756}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_13_Mask">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                    <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_13_Animate">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,102.000000},{0.000000,0.000000}}" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_14">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,136.000000},{0.000000,0.000000}}" />
+                <Property Name="BackImage" Value="set:JunXian_04 image:JunXian_Equip" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 14 );" />
+                <Property Name="Tooltip" Value="#{HXYSJ_141031_21}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_14_Mask">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                    <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_14_Animate">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,136.000000},{0.000000,0.000000}}" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_15">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,0.000000}}" />
+                <Property Name="BackImage" Value="set:MiniMap image:LongWen" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 15 );" />
+                <Property Name="Tooltip" Value="#{LW_KVK_XML_34}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_15_Mask">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                    <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_15_Animate">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,0.000000}}" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="EquipRepair_16">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,204.000000},{0.000000,0.000000}}" />
+                <Property Name="BackImage" Value="set:UIIcons image:Equip_LingPai" />
+                <Property Name="DraggingEnabled" Value="False" />
+                <Event Name="Clicked" Function="EquipRepair_ActionButton_Clk( 16 );" />
+                <Property Name="Tooltip" Value="#{BHZB_140521_1}" />
+                <Window Type="TLBB_StaticImageNULL" Name="EquipRepair_16_Mask">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}" />
+                    <Property Name="MouseLButtonHollow" Value="True" />
+                    <Property Name="MouseRButtonHollow" Value="True" />
+                    <Property Name="MouseMoveHollow" Value="True" />
+                    <Property Name="MouseHollow" Value="True" />
+                    <Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+                    <Property Name="Position" Value="x:0.000000 y:0.000000" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_Animate" Name="EquipRepair_16_Animate">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,204.000000},{0.000000,0.000000}}" />
+                <Property Name="Animate" Value="BaoShiCheck" />
+                <Property Name="AlwaysOnTop" Value="True" />
+                <Property Name="MouseRButtonHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseLButtonHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+            </Window>
+            <Window Type="DefaultWindow" Name="EquipRepair_Item_MainFunction">
+                <Property Name="UnifiedSize" Value="{{1.000000,-34.000000},{1.000000,-80.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipRepair_MainInfo">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.200000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Text" Value="#{XHRYH_170608_12}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="EquipRepair_Explain1">
+                    <Property Name="UnifiedSize" Value="{{0.600000,0.000000},{0.000000,20.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{0.250000,40.000000}}" />
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                    <Property Name="VertFormatting" Value="TopAligned" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_515}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                </Window>
+                <Window Type="TLBB_ActionButton" Name="EquipRepair_Item">
+                    <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.700000,10.000000},{0.250000,30.000000}}" />
+                    <Property Name="Empty" Value="false" />
+                    <Property Name="DraggingEnabled" Value="True" />
+                    <Property Name="DragAcceptName" Value="G33" />
+                    <Event Name="MouseRClick" Function="EquipRepair_Item_RClick();" />
+                </Window>
+                <Window Type="TLBB_SimpleText" Name="EquipRepair_Endurance">
+                    <Property Name="UnifiedSize" Value="{{0.600000,0.399994},{0.000000,38.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.050000,0.200000},{0.250000,93.750000}}" />
+                    <Property Name="Text" Value="#{XHRYH_170608_15}" />
+                    <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipRepair_Endurance_Num">
+                    <Property Name="UnifiedSize" Value="{{0.600000,-70.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.050000,160.000000},{0.250000,100.000000}}" />
+                    <Property Name="Text" Value="#{XHRYH_170608_16}" />
+                    <Property Name="HorzFormatting" Value="RightAligned" />
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipRepair_CurrentlyMoney_Text">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-65.000000}}" />
+                    <Property Name="Text" Value="#{INTERFACE_XML_789}" />
+                    <Property Name="TextColor" Value="FFFFF263" />
+                    <Property Name="HorzFormatting" Value="LeftAligned" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Window Type="TLBB_Money" Name="EquipRepair_DemandMoney">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="MoneyNumber" Value="0" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                        <Property Name="GoldIcon" Value="set:Button6 image:Lace_JiaoziJin" />
+                        <Property Name="SilverIcon" Value="set:Button6 image:Lace_JiaoziYin" />
+                        <Property Name="CopperIcon" Value="set:Button6 image:Lace_JiaoziTong" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipRepair_SelfJiaozi_Info">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-43.000000}}" />
+                    <Property Name="Text" Value="#{XHRYH_170608_20}" />
+                    <Window Type="TLBB_Money" Name="EquipRepair_SelfJiaozi">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="CopperIcon" Value="set:Button6 image:Lace_JiaoziTong" />
+                        <Property Name="GoldIcon" Value="set:Button6 image:Lace_JiaoziJin" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                        <Property Name="MoneyNumber" Value="0" />
+                        <Property Name="SilverIcon" Value="set:Button6 image:Lace_JiaoziYin" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_SimpleMulitiTextFrame" Name="EquipRepair_SelfMoney_Info">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,22.000000}}" />
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-21.000000}}" />
+                    <Property Name="Text" Value="#{XHRYH_170608_21}" />
+                    <Window Type="TLBB_Money" Name="EquipRepair_SelfMoney">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}" />
+                        <Property Name="HorzFormatting" Value="RightAligned" />
+                        <Property Name="MoneyNumber" Value="0" />
+                    </Window>
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="EquipRepair_OK">
+                <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{1.000000,-137.000000},{1.000000,-44.000000}}" />
+                <Property Name="Text" Value="#{XHRYH_170608_22}" />
+                <Event Name="Clicked" Function="EquipRepair_Buttons_Clicked();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="EquipRepair_Cancel">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-62.000000},{1.000000,-44.000000}}" />
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+                <Event Name="Clicked" Function="EquipRepair_Close();" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="EquipRepair_XiuliXian">
+                <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{1.000000,-18.000000}}" />
+                <Property Name="Text" Value="#{YJXLZB_20220818_01}" />
+                <Property Name="Tooltip" Value="#{YJXLZB_20220818_02}" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+            </Window>
+            <Window Type="TLBB_EditBoxNormal" Name="EquipRepair_Number">
+                <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,126.000000},{1.000000,-19.000000}}" />
+                <Property Name="ValidationString" Value="[0-9]*" />
+                <Property Name="MaxTextLength" Value="2" />
+                <Property Name="DefaultEditBox" Value="True" />
+                <Property Name="Text" Value="0" />
+                <Property Name="Tooltip" Value="#{YJXLZB_20220818_26}" />
+                <Event Name="TextChanged" Function="EquipRepair_OnRepairLineChanged()" />
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="EquipRepair_Text">
+                <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,163.000000},{1.000000,-19.000000}}" />
+                <Property Name="Text" Value="#{YJXLZB_20220818_25}" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="EquipRepair_YijianXiuli">
+                <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,20.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{1.000000,-72.000000},{1.000000,-20.000000}}" />
+                <Property Name="Text" Value="#{YJXLZB_20220818_24}" />
+                <Property Name="Tooltip" Value="#{YJXLZB_20220818_04}" />
+                <Event Name="Clicked" Function="EquipRepair_OnQuickRepair()" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

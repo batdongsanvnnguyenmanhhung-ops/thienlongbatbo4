@@ -1,0 +1,553 @@
+<?xml version="1.0" ?>
+<GUILayout>
+<Window Type="TLBB_MainFrame0" Name="InfantCloset_Frame">
+<Property Name="UnifiedPosition" Value="{{0.5,-277},{0.5,-215}}" />
+<Property Name="UnifiedSize" Value="{{0,554},{0,430}}" />
+<Event Name="Hidden" Function="InfantCloset_OnHidden();" />
+<Window Type="TLBB_DragTitle" Name="InfantCloset_DragTitle">
+<Property Name="UnifiedPosition" Value="{{0,25},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-50},{0,20}}" />
+<Property Name="DragTarget" Value="InfantCloset_Frame" />
+<Window Type="TLBB_SimpleText" Name="InfantCloset_Title">
+<Property Name="UnifiedPosition" Value="{{0,0},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{1,0},{1,0}}" />
+<Property Name="Font" Value="YouYuan11.25" />
+<Property Name="HorzFormatting" Value="HorzCentred" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="Text" Value="Tủ Thời Trang Con" />
+</Window>
+</Window>
+<Window Type="TLBB_ButtonClose" Name="InfantCloset_Close">
+<Property Name="UnifiedPosition" Value="{{1,-19},{0,14}}" />
+<Property Name="UnifiedSize" Value="{{0,14},{0,14}}" />
+<Property Name="Text" Value="TLBB_ButtonClose" />
+<Event Name="Clicked" Function="InfantCloset_Frame:Hide();" />
+</Window>
+<Window Type="DefaultWindow" Name="InfantCloset_Frame_Client">
+<Property Name="UnifiedPosition" Value="{{0,7},{0,36}}" />
+<Property Name="UnifiedSize" Value="{{1,-13},{1,-50}}" />
+<Window Type="TLBB_FramePlayerOther" Name="InfantCloset_ModelFrame">
+<Property Name="UnifiedPosition" Value="{{0,0},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,230},{0,376}}" />
+<Property Name="RiseOnClick" Value="False" />
+<Window Type="TLBB_MeshWindow" Name="InfantCloset_FakeObject">
+<Property Name="UnifiedPosition" Value="{{0.04,0},{0.03,0}}" />
+<Property Name="UnifiedSize" Value="{{0.92,0},{0.86,0}}" />
+<Property Name="RiseOnClick" Value="False" />
+</Window>
+<Window Type="TLBB_ButtonTurnLeft" Name="InfantCloset_TurnLeft">
+<Property Name="UnifiedPosition" Value="{{0.05,0},{1,-32}}" />
+<Property Name="UnifiedSize" Value="{{0,25},{0,25}}" />
+<Event Name="MouseButtonDown" Function="InfantCloset_Turn(1, -0.3);" />
+<Event Name="MouseButtonUp" Function="InfantCloset_Turn(0, 0);" />
+<Event Name="CaptureLost" Function="InfantCloset_Turn(0, 0);" />
+</Window>
+<Window Type="TLBB_ButtonTurnRight" Name="InfantCloset_TurnRight">
+<Property Name="UnifiedPosition" Value="{{0.95,-25},{1,-32}}" />
+<Property Name="UnifiedSize" Value="{{0,25},{0,25}}" />
+<Event Name="MouseButtonDown" Function="InfantCloset_Turn(1, 0.3);" />
+<Event Name="MouseButtonUp" Function="InfantCloset_Turn(0, 0);" />
+<Event Name="CaptureLost" Function="InfantCloset_Turn(0, 0);" />
+</Window>
+</Window>
+<Window Type="TLBB_SimpleText" Name="InfantCloset_ListTitle">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,170},{0,20}}" />
+<Property Name="Text" Value="Thời trang con" />
+<Property Name="TextColor" Value="FFFFF263" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_SimpleText" Name="InfantCloset_Count">
+<Property Name="UnifiedPosition" Value="{{0,420},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,106},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_Frame_Lace1" Name="InfantCloset_ListBK">
+<Property Name="UnifiedPosition" Value="{{0,238},{0,22}}" />
+<Property Name="UnifiedSize" Value="{{0,298},{0,204}}" />
+<Property Name="RiseOnClick" Value="False" />
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item1">
+<Property Name="UnifiedPosition" Value="{{0,8},{0,8}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(1);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item1_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item2">
+<Property Name="UnifiedPosition" Value="{{0,55},{0,8}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(2);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item2_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item3">
+<Property Name="UnifiedPosition" Value="{{0,102},{0,8}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(3);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item3_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item4">
+<Property Name="UnifiedPosition" Value="{{0,149},{0,8}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(4);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item4_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item5">
+<Property Name="UnifiedPosition" Value="{{0,196},{0,8}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(5);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item5_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item6">
+<Property Name="UnifiedPosition" Value="{{0,243},{0,8}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(6);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item6_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item7">
+<Property Name="UnifiedPosition" Value="{{0,8},{0,55}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(7);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item7_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item8">
+<Property Name="UnifiedPosition" Value="{{0,55},{0,55}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(8);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item8_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item9">
+<Property Name="UnifiedPosition" Value="{{0,102},{0,55}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(9);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item9_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item10">
+<Property Name="UnifiedPosition" Value="{{0,149},{0,55}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(10);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item10_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item11">
+<Property Name="UnifiedPosition" Value="{{0,196},{0,55}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(11);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item11_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item12">
+<Property Name="UnifiedPosition" Value="{{0,243},{0,55}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(12);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item12_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item13">
+<Property Name="UnifiedPosition" Value="{{0,8},{0,102}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(13);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item13_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item14">
+<Property Name="UnifiedPosition" Value="{{0,55},{0,102}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(14);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item14_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item15">
+<Property Name="UnifiedPosition" Value="{{0,102},{0,102}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(15);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item15_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item16">
+<Property Name="UnifiedPosition" Value="{{0,149},{0,102}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(16);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item16_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item17">
+<Property Name="UnifiedPosition" Value="{{0,196},{0,102}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(17);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item17_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item18">
+<Property Name="UnifiedPosition" Value="{{0,243},{0,102}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(18);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item18_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item19">
+<Property Name="UnifiedPosition" Value="{{0,8},{0,149}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(19);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item19_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item20">
+<Property Name="UnifiedPosition" Value="{{0,55},{0,149}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(20);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item20_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item21">
+<Property Name="UnifiedPosition" Value="{{0,102},{0,149}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(21);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item21_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item22">
+<Property Name="UnifiedPosition" Value="{{0,149},{0,149}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(22);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item22_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ActionButton" Name="InfantCloset_Item23">
+<Property Name="UnifiedPosition" Value="{{0,196},{0,149}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,42}}" />
+<Property Name="BackImage" Value="set:CommonFrame7 image:WuhunEquip" />
+<Property Name="Empty" Value="True" />
+<Property Name="DraggingEnabled" Value="False" />
+<Event Name="MouseLButtonDown" Function="InfantCloset_ItemClicked(23);" />
+<Window Type="TLBB_StaticImageNULL" Name="InfantCloset_Item23_Mask">
+<Property Name="UnifiedPosition" Value="{{0,3},{0,3}}" />
+<Property Name="UnifiedSize" Value="{{1,-6},{1,-6}}" />
+<Property Name="Image" Value="set:Face_04 image:Remind_Bak" />
+<Property Name="MouseMoveHollow" Value="True" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_Plain">
+<Property Name="UnifiedPosition" Value="{{0,243},{0,158}}" />
+<Property Name="UnifiedSize" Value="{{0,42},{0,24}}" />
+<Property Name="Text" Value="Gốc" />
+<Property Name="Tooltip" Value="Thân mặc định (không mặc thời trang)" />
+<Event Name="Clicked" Function="InfantCloset_ItemClicked(0);" />
+</Window>
+</Window>
+<Window Type="TLBB_SimpleText" Name="InfantCloset_HairTitle">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,232}}" />
+<Property Name="UnifiedSize" Value="{{0,284},{0,20}}" />
+<Property Name="Text" Value="Kiểu tóc (8 kiểu)" />
+<Property Name="TextColor" Value="FFFFF263" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="DefaultWindow" Name="InfantCloset_HairRow">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,254}}" />
+<Property Name="UnifiedSize" Value="{{0,290},{0,26}}" />
+<Property Name="RiseOnClick" Value="False" />
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_Hair0">
+<Property Name="UnifiedPosition" Value="{{0,0},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,29},{0,24}}" />
+<Property Name="Text" Value="Gốc" />
+<Property Name="Tooltip" Value="Tóc gốc" />
+<Event Name="Clicked" Function="InfantCloset_HairClicked(0);" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_Hair1">
+<Property Name="UnifiedPosition" Value="{{0,31},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,29},{0,24}}" />
+<Property Name="Text" Value="1" />
+<Property Name="Tooltip" Value="Kiểu tóc 1" />
+<Event Name="Clicked" Function="InfantCloset_HairClicked(1);" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_Hair2">
+<Property Name="UnifiedPosition" Value="{{0,62},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,29},{0,24}}" />
+<Property Name="Text" Value="2" />
+<Property Name="Tooltip" Value="Kiểu tóc 2" />
+<Event Name="Clicked" Function="InfantCloset_HairClicked(2);" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_Hair3">
+<Property Name="UnifiedPosition" Value="{{0,93},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,29},{0,24}}" />
+<Property Name="Text" Value="3" />
+<Property Name="Tooltip" Value="Kiểu tóc 3" />
+<Event Name="Clicked" Function="InfantCloset_HairClicked(3);" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_Hair4">
+<Property Name="UnifiedPosition" Value="{{0,124},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,29},{0,24}}" />
+<Property Name="Text" Value="4" />
+<Property Name="Tooltip" Value="Kiểu tóc 4" />
+<Event Name="Clicked" Function="InfantCloset_HairClicked(4);" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_Hair5">
+<Property Name="UnifiedPosition" Value="{{0,155},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,29},{0,24}}" />
+<Property Name="Text" Value="5" />
+<Property Name="Tooltip" Value="Kiểu tóc 5" />
+<Event Name="Clicked" Function="InfantCloset_HairClicked(5);" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_Hair6">
+<Property Name="UnifiedPosition" Value="{{0,186},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,29},{0,24}}" />
+<Property Name="Text" Value="6" />
+<Property Name="Tooltip" Value="Kiểu tóc 6" />
+<Event Name="Clicked" Function="InfantCloset_HairClicked(6);" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_Hair7">
+<Property Name="UnifiedPosition" Value="{{0,217},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,29},{0,24}}" />
+<Property Name="Text" Value="7" />
+<Property Name="Tooltip" Value="Kiểu tóc 7" />
+<Event Name="Clicked" Function="InfantCloset_HairClicked(7);" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_Hair8">
+<Property Name="UnifiedPosition" Value="{{0,248},{0,0}}" />
+<Property Name="UnifiedSize" Value="{{0,29},{0,24}}" />
+<Property Name="Text" Value="8" />
+<Property Name="Tooltip" Value="Kiểu tóc 8" />
+<Event Name="Clicked" Function="InfantCloset_HairClicked(8);" />
+</Window>
+</Window>
+<Window Type="TLBB_SimpleText" Name="InfantCloset_SelName">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,286}}" />
+<Property Name="UnifiedSize" Value="{{0,290},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_SimpleText" Name="InfantCloset_SelHair">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,306}}" />
+<Property Name="UnifiedSize" Value="{{0,290},{0,20}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_BtnUse">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,330}}" />
+<Property Name="UnifiedSize" Value="{{0,136},{0,24}}" />
+<Property Name="Text" Value="Mặc cho con" />
+<Event Name="Clicked" Function="InfantCloset_Use();" />
+</Window>
+<Window Type="TLBB_ButtonCommon" Name="InfantCloset_BtnClose">
+<Property Name="UnifiedPosition" Value="{{0,390},{0,330}}" />
+<Property Name="UnifiedSize" Value="{{0,136},{0,24}}" />
+<Property Name="Text" Value="Đóng" />
+<Event Name="Clicked" Function="InfantCloset_Frame:Hide();" />
+</Window>
+<Window Type="TLBB_SimpleText" Name="InfantCloset_Note">
+<Property Name="UnifiedPosition" Value="{{0,242},{0,358}}" />
+<Property Name="UnifiedSize" Value="{{0,290},{0,18}}" />
+<Property Name="Text" Value="" />
+<Property Name="TextColor" Value="FFFFFFFF" />
+<Property Name="HorzFormatting" Value="LeftAligned" />
+<Property Name="VertFormatting" Value="VertCentred" />
+<Property Name="RiseOnClick" Value="False" />
+<Property Name="MouseHollow" Value="True" />
+</Window>
+</Window>
+</Window>
+</GUILayout>

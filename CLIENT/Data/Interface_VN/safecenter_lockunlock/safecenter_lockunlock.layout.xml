@@ -1,0 +1,1147 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame5" Name="SafeCenter_LockUnlock_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,719.000000},{0.000000,510.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-360.000000},{0.500000,-300.000000}}"/>
+    <Property Name="AttachEnabled" Value="True"/>
+    <Window Type="TLBB_ButtonClose" Name="SafeCenter_LockUnlock_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="this:Hide();"/>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="SafeCenter_LockUnlock_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*SafeCenter_LockUnlock&quot;);' />
+    </Window>
+    <Window Type="TLBB_DragTitle" Name="SafeCenter_LockUnlock_TITLE">
+      <Property Name="UnifiedSize" Value="{{1.000000,-100.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,1.000000}}"/>
+      <Property Name="TextColor" Value="FFFFFF00"/>
+      <Property Name="Text" Value="#{AQZX_130812_03}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="SafeCenter_LockUnlock_Frame"/>
+    </Window>
+
+    <Window Type="DefaultWindow" Name="SafeCenter_LockUnlock_Background_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-7.000000},{1.000000,-20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,31.000000}}"/>
+      <Property Name="RiseOnClick" Value="False"/>
+      <Window Type="DefaultWindow" Name="SafeCenter_LockUnlock_BackgroundUp_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,686.000000},{0.000000,75.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,4.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_LockUnlock_MainButton_SafeScore">
+          <Property Name="Visible" Value="False" />
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_01 image:SafeCenter_BtnSafeSocre_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_01 image:SafeCenter_BtnSafeSocre_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_01 image:SafeCenter_BtnSafeSocre_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_04 image:SafeCenter_BtnSafeSocre_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_LockUnlock_OpenSafeScore();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_LockUnlock_MainButton_SafePattern">
+          <Property Name="Visible" Value="False"/>
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.132000,-5.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafePattern_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafePattern_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafePattern_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_04 image:SafeCenter_BtnSafePattern_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_LockUnlock_OpenSafePattern();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_LockUnlock_MainButton_MobilePhone">
+          <Property Name="Visible" Value="False" />
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.264000,-5.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_03 image:SafeCenter_BtnMobilePhone_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_03 image:SafeCenter_BtnMobilePhone_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_03 image:SafeCenter_BtnMobilePhone_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_04 image:SafeCenter_BtnMobilePhone_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_LockUnlock_OpenMobilePhone();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_LockUnlock_MainButton_SafeTime">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeTime_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeTime_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeTime_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnSafeTime_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_LockUnlock_OpenSafeTime();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_LockUnlock_MainButton_AccountProtection">
+          <Property Name="Visible" Value="False" />
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.528000,-11.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_04 image:SafeCenter_BtnAccountProtection_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_04 image:SafeCenter_BtnAccountProtection_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_04 image:SafeCenter_BtnAccountProtection_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnAccountProtection_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_LockUnlock_OpenAccountProtection();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_LockUnlock_MainButton_SecondPassword">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,120.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_03 image:SafeCenter_BtnSecondPassword_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_03 image:SafeCenter_BtnSecondPassword_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_03 image:SafeCenter_BtnSecondPassword_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnSecondPassword_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_LockUnlock_OpenSecondPassword();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_LockUnlock_MainButton_SafeCheck">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,320.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeCheck_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeCheck_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_02 image:SafeCenter_BtnSafeCheck_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnSafeCheck_Disable"/>
+          <Event Name="Clicked" Function="SafeCenter_LockUnlock_OpenSafeCheck();"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+        <Window Type="TLBB_ButtonCheckNULL" Name="SafeCenter_LockUnlock_MainButton_LockUnlock">
+          <Property Name="CheckMode" Value="1"/>
+          <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,70.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,220.000000},{0.000000,1.000000}}"/>
+          <Property Name="PushedImage" Value="set:SafeCenter_03 image:SafeCenter_BtnLockUnlock_Pushed"/>
+          <Property Name="NormalImage" Value="set:SafeCenter_03 image:SafeCenter_BtnLockUnlock_Normal"/>
+          <Property Name="HoverImage" Value="set:SafeCenter_03 image:SafeCenter_BtnLockUnlock_Hover"/>
+          <Property Name="DisabledImage" Value="set:SafeCenter_05 image:SafeCenter_BtnLockUnlock_Disable"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+
+        </Window>
+      </Window>
+
+      <Window Type="DefaultWindow" Name="SafeCenter_LockUnlock_BackgroundRight_Frame">
+        <Property Name="Visible" Value="False" />
+        <Property Name="UnifiedSize" Value="{{0.000000,163.000000},{0.000000,391.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,547.000000},{0.000000,79.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_LockUnlock_Image_lace1">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_LockUnlock_Image1">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_160}"/>
+            <Event Name="Clicked" Function="SafeCenter_LockUnlock_GW_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_LockUnlock_Image_lace2">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,69.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_LockUnlock_Image2">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Link_SafeCenter"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_161}"/>
+            <Event Name="Clicked" Function="SafeCenter_LockUnlock_ZHPT_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_LockUnlock_Image_lace3">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,134.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_LockUnlock_Image3">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_162}"/>
+            <Event Name="Clicked" Function="SafeCenter_LockUnlock_KFZX_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_LockUnlock_Image_2weima">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,156.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,199.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2weima">
+            <Property Name="UnifiedSize" Value="{{1.000000,-3.000000},{1.000000,-3.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="Image" Value="set:SafeCenter_07 image:SafeCenter_erweima"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="SafeCenter_LockUnlock_2weimaText">
+          <Property Name="UnifiedSize" Value="{{0.000000,157.000000},{1.000000,-355.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,356.000000}}"/>
+          <Property Name="Text" Value="#{AQZX_130812_183}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+
+      <Window Type="DefaultWindow" Name="SafeCenter_LockUnlock_WeGame_BackgroundRight_Frame">
+        <Property Name="Visible" Value="False" />
+        <Property Name="UnifiedSize" Value="{{0.000000,163.000000},{0.000000,391.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,547.000000},{0.000000,79.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_LockUnlock_WeGame_Image_lace1">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,4.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_LockUnlock_WeGame_Image1">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Link_ZhuYe"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_160}"/>
+            <Event Name="Clicked" Function="SafeCenter_LockUnlock_GW_Clicked();"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_LockUnlock_WeGame_Image_lace3">
+          <Property Name="UnifiedSize" Value="{{0.000000,156.000000},{0.000000,63.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,69.000000}}"/>
+          <Window Type="TLBB_ButtonNULL" Name="SafeCenter_LockUnlock_WeGame_Image3">
+            <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,60.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="PushedImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="NormalImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="HoverImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="DisabledImage" Value="set:SafeCenter_06 image:SafeCenter_Kefu"/>
+            <Property Name="Tooltip" Value="#{AQZX_130812_162}"/>
+            <Event Name="Clicked" Function="SafeCenter_LockUnlock_KFZX_Clicked();"/>
+          </Window>
+        </Window>
+      </Window>
+
+      <Window Type="DefaultWindow" Name="SafeCenter_LockUnlock_BackgroundDown_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,705.000000},{0.000000,408.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,76.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+
+        <!--Frame8-->
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_LockUnlock_1_BackgroundDown_Frame8">
+          <Property Name="UnifiedSize" Value="{{0.000000,703.000000},{0.000000,387.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,7.000000}}"/>
+          <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_LockUnlock_1_Frame8_Lace1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,130.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_LockUnlock_1_Lace1_SimpleText">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value="#{AQZX_130812_95}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SafeCenter_LockUnlock_1_Frame8_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,146.000000}}"/>
+            <Property Name="Text" Value="#{AQZX_130812_156}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_EditBoxNormal" Name="SafeCenter_LockUnlock_1_Frame8_EditText1">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,146.000000}}"/>
+            <Property Name="ValidationString" Value="[0-9a-z]*"/>
+            <Property Name="SoftKeyOnly" Value="True"/>
+            <Property Name="MaxTextLength" Value="15"/>
+            <Property Name="MaskText" Value="True"/>
+            <Property Name="DefaultEditBox" Value="True"/>
+            <Event Name="Activated" Function="SafeCenter_LockUnlock_SecondPassword_Input_OnActive()"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="SafeCenter_LockUnlock_1_Frame8_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,95.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,90.000000},{0.000000,185.000000}}"/>
+            <Property Name="Text" Value="#{AQZX_130812_154}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+          <Window Type="TLBB_EditBoxNormal" Name="SafeCenter_LockUnlock_1_Frame8_EditText2">
+            <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,185.000000}}"/>
+            <Property Name="ValidationString" Value="[0-9a-z]*"/>
+            <Property Name="SoftKeyOnly" Value="True"/>
+            <Property Name="MaxTextLength" Value="15"/>
+            <Property Name="MaskText" Value="True"/>
+            <Property Name="DefaultEditBox" Value="True"/>
+            <Event Name="Activated" Function="SafeCenter_LockUnlock_SecondPassword_Confirm_OnActive()" />
+          </Window>
+          <Window Type="TLBB_ButtonGreen" Name="SafeCenter_LockUnlock_1_Frame8_Button1">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,350.000000},{0.000000,185.000000}}"/>
+            <Property Name="Text" Value="#{AQZX_130812_142}"/>
+            <Event Name="Clicked" Function="SafeCenter_LockUnlock_OK_Click();" />
+          </Window>
+
+          <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_LockUnlock_1_Frame8_SoftKeyBoard_SoftKey_Client">
+            <Property Name="UnifiedSize" Value="{{0.000000,468.000000},{0.000000,159.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-234.000000},{1.000000,-165.000000}}"/>
+            <Window Type="TLBB_SoftKeyWindow" Name="SafeCenter_LockUnlock_1_Frame8_SoftKeyBoard_SoftKey">
+              <Property Name="UnifiedSize" Value="{{0.000000,465.000000},{0.000000,155.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+              <Property Name="NormalImage" Value="type:0 set:Button1 image:BtnKey_Normal" />
+              <Property Name="HoverImage" Value="type:0 set:Button1 image:BtnKey_Hover" />
+              <Property Name="PushedImage" Value="type:0 set:Button1 image:BtnKey_Pushed" />
+              <Property Name="NormalImage" Value="type:1 set:Button4 image:SoftKey_Normal" />
+              <Property Name="HoverImage" Value="type:1 set:Button4 image:SoftKey_Hover" />
+              <Property Name="PushedImage" Value="type:1 set:Button4 image:SoftKey_Pushed" />
+              <Property Name="NormalImage" Value="type:2 set:Button4 image:SoftKey_Normal" />
+              <Property Name="HoverImage" Value="type:2 set:Button4 image:SoftKey_Hover" />
+              <Property Name="PushedImage" Value="type:2 set:Button4 image:SoftKey_Pushed" />
+              <Property Name="NormalImage" Value="type:3 set:Button5 image:BtnReturn_Normal" />
+              <Property Name="HoverImage" Value="type:3 set:Button5 image:BtnReturn_Hover" />
+              <Property Name="PushedImage" Value="type:3 set:Button5 image:BtnReturn_Pushed" />
+              <Window Type="TLBB_SimpleText" Name="SafeCenter_LockUnlock_1_Frame8_SoftKeyBoard_SoftKey_Text1">
+                <Property Name="AbsolutePosition" Value="x:421.000000 y:2.000000" />
+                <Property Name="AbsoluteSize" Value="w:27.000000 h:25.000000" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="MouseHollow" Value="False" />
+                <Property Name="Text" Value="#{INTERFACE_XML_1010}" />
+                <Property Name="TextColor" Value="FFFFFFFF" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+              </Window>
+              <Window Type="TLBB_SimpleText" Name="SafeCenter_LockUnlock_1_Frame8_SoftKeyBoard_SoftKey_Text2">
+                <Property Name="AbsolutePosition" Value="x:414.000000 y:33.000000" />
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:25.000000" />
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="MouseHollow" Value="False" />
+                <Property Name="Text" Value="#{INTERFACE_XML_1011}" />
+                <Property Name="TextColor" Value="FFFFFFFF" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+              </Window>
+            </Window>
+          </Window>
+        </Window>
+        <!--Frame8-->
+        <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_LockUnlock_2_BackgroundDown_Frame9">
+          <Property Name="UnifiedSize" Value="{{0.000000,703.000000},{0.000000,387.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,7.000000}}"/>
+          <Window Type="TLBB_Frame_Lace2" Name="SafeCenter_LockUnlock_2_Frame9_Lace">
+            <Property Name="UnifiedSize" Value="{{0.000000,697.000000},{0.000000,97.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_LockUnlock_2_Lace_SimpleText">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-4.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,2.000000}}"/>
+              <Property Name="Text" Value="#{AQZX_130812_114}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="SafeCenter_LockUnlock_2_Frame9_Box1">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,226.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,132.000000}}"/>
+            <Property Name="RiseOnClick" Value="False" />
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_1">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(1);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_1">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_2">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:0.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(2);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_2">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_3">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:0.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(3);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_3">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_4">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:0.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(4);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_4">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_5">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:0.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(5);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_5">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_6">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:38.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(11);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_6">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_7">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:38.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(12);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_7">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_8">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:38.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(13);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_8">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_9">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:38.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(14);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_9">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_10">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:38.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(15);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_10">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_11">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:76.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(21);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_11">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_12">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:76.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(22);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_12">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_13">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:76.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(23);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_13">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_14">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:76.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(24);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_14">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_15">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:76.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(25);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_15">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_16">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:114.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(31);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_16">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_17">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:114.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(32);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_17">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_18">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:114.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(33);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_18">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_19">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:114.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(34);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_19">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_20">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:114.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(35);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_20">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_21">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:152.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(41);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_21">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_22">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:152.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(42);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_22">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_23">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:152.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(43);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_23">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_24">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:152.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(44);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_24">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_25">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:152.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(45);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_25">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_26">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:190.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(51);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_26">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_27">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:190.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(52);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_27">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_28">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:190.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(53);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_28">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_29">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:190.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(54);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_29">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox_30">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:190.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(55);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBoxIcon_30">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+          </Window>
+          <!--第一个BOX-->
+          <Window Type="DefaultWindow" Name="SafeCenter_LockUnlock_2_Frame9_Box2">
+            <Property Name="UnifiedSize" Value="{{0.000000,190.000000},{0.000000,226.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,197.000000},{0.000000,132.000000}}"/>
+            <Property Name="RiseOnClick" Value="False" />
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_1">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(6);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_1">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_2">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:0.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(7);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_2">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_3">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:0.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(8);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_3">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_4">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:0.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(9);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_4">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_5">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:0.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(10);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_5">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_6">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:38.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(16);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_6">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_7">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:38.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(17);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_7">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_8">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:38.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(18);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_8">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_9">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:38.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(19);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_9">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_10">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:38.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(20);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_10">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_11">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:76.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(26);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_11">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_12">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:76.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(27);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_12">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_13">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:76.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(28);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_13">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_14">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:76.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(29);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_14">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_15">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:76.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(30);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_15">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_16">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:114.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(36);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_16">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_17">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:114.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(37);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_17">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_18">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:114.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(38);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_18">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_19">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:114.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(39);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_19">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_20">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:114.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(40);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_20">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_21">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:152.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(46);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_21">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_22">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:152.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(47);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_22">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_23">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:152.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(48);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_23">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_24">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:152.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(49);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_24">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_25">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:152.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(50);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_25">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_26">
+              <Property Name="AbsolutePosition" Value="x:0.000000 y:190.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(56);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_26">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_27">
+              <Property Name="AbsolutePosition" Value="x:38.000000 y:190.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(57);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_27">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_28">
+              <Property Name="AbsolutePosition" Value="x:76.000000 y:190.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(58);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_28">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_29">
+              <Property Name="AbsolutePosition" Value="x:114.000000 y:190.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(59);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_29">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="SafeCenter_LockUnlock_2_ItemBox2_30">
+              <Property Name="AbsolutePosition" Value="x:152.000000 y:190.000000" />
+              <Property Name="AbsoluteSize" Value="w:36.000000 h:36.000000" />
+              <Property Name="Empty" Value="false" />
+              <Event Name="Clicked" Function="SafeCenter_LockUnlock_Chose_Clicked(60);" />
+              <Window Type="TLBB_StaticImageNULL" Name="SafeCenter_LockUnlock_2_ItemBox2Icon_30">
+                <Property Name="AbsolutePosition" Value="x:2.000000 y:20.000000" />
+                <Property Name="AbsoluteSize" Value="w:18.000000 h:14.000000" />
+                <Property Name="MouseHollow" Value="True" />
+                <Property Name="MouseMoveHollow" Value="True" />
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ListBoxCommon" Name="SafeCenter_ItemCoffer_PetList">
+            <Property Name="UnifiedSize" Value="{{0.000000,300.000000},{0.000000,226.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,393.000000},{0.000000,132.000000}}"/>
+            <Event Name="MouseLClick" Function="SafeCenter_LockUnlock_RefreshBaseAndMat();" />
+            <Event Name="MouseRClick" Function="SafeCenter_LockUnlock_ShowTargetPet();" />
+          </Window>
+          <Window Type="TLBB_ButtonGreen" Name="SafeCenter_LockUnlock_Lock_Clicked">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,610.000000},{0.000000,362.000000}}"/>
+            <Event Name="Clicked" Function="SafeCenter_LockUnlock_Lock_Clicked();" />
+            <Property Name="Text" Value="#{YYVN_20240723_01}"/>
+          </Window>
+          <Window Type="TLBB_ButtonGreen" Name="SafeCenter_LockUnlock_2_Frame9_Button2">
+            <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,653.000000},{0.000000,362.000000}}"/>
+            <Event Name="Clicked" Function="SafeCenter_LockUnlock_Clicked();" />
+            <Property Name="Text" Value="#{YYVN_20240723_02}"/>
+          </Window>
+          <!-- 一键加锁
+      <Window Type="TLBB_ButtonGreen" Name="SafeCenter_LockUnlock_2_Frame9_YJJS_Button">
+				<Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,20.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,481.000000},{0.000000,362.000000}}"/>    
+        <Event Name="Clicked" Function="SafeCenter_LockUnlock_AllLock();" />     
+        <Property Name="Text" Value="一键加锁"/>
+      </Window>
+      -->
+          <Window Type="TLBB_Frame_Lace3" Name="SafeCenter_LockUnlock_2_Frame9_Fenye">
+            <Property Name="UnifiedSize" Value="{{0.000000,382.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,103.000000}}"/>
+            <Window Type="TLBB_ButtonPageUp" Name="SafeCenter_LockUnlock_2_Frame9_Lace1">
+              <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Selected" Value="True"/>
+              <Property Name="Text" Value="#{AQZX_130812_115}"/>
+              <Event Name="MouseLButtonDown" Function="SafeCenter_LockUnlock_ChangeTabIndex(0);" />
+              <Window Type="TLBB_SimpleText" Name="SafeCenter_LockUnlock_2_Frame9_Lace1_Text">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Text" Value=""/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+            <Window Type="TLBB_ButtonPageUp" Name="SafeCenter_LockUnlock_2_Frame9_Lace2">
+              <Property Name="UnifiedSize" Value="{{0.000000,120.000000},{0.000000,24.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,100.000000},{0.000000,0.000000}}"/>
+              <Property Name="CheckMode" Value="1"/>
+              <Property Name="Text" Value="#{AQZX_130812_116}"/>
+              <Event Name="MouseLButtonDown" Function="SafeCenter_LockUnlock_ChangeTabIndex(1);" />
+              <Window Type="TLBB_SimpleText" Name="SafeCenter_LockUnlock_2_Frame9_Lace2_Text">
+                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                <Property Name="Text" Value=""/>
+                <Property Name="HorzFormatting" Value="HorzCentred"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace3" Name="SafeCenter_LockUnlock_2_Frame9_Lace3">
+            <Property Name="UnifiedSize" Value="{{0.000000,300.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,393.000000},{0.000000,103.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="SafeCenter_LockUnlock_2_Frame9_Lace3_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{AQZX_130812_117}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+            </Window>
+          </Window>
+        </Window>
+
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

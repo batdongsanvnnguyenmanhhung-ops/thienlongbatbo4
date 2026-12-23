@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="PetShopList_Frame">
+      <Property Name="UnifiedSize" Value="{{0.000000,236.000000},{0.000000,330.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.100000,0.000000},{0.300000,0.000000}}"/>
+        <Window Type="TLBB_DragTitle" Name="PetShopList_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="Text" Value="#{INTERFACE_XML_89}" />
+            <Property Name="DragTarget" Value="PetShopList_Frame" />
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="PetShopList_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*PetShopList&quot;);' />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="PetShopList_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Event Name="Clicked" Function="PetShopList_Refuse_Click();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="PetShopList_Frame_Client">
+            <Property Name="AbsolutePosition" Value="x:6.000000 y:32.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-41.000000}" />
+            <Window Type="TLBB_ListBoxCommon" Name="PetShopList_List">
+              <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-160.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,136.000000}}"/>
+              <Event Name="MouseRClick" Function="PetShopList_ShowTargetPet();"/>
+              <Event Name="ItemSelectionChanged" Function="PetShopList_List_Selected();"/>
+            </Window>
+            <Window Type="TLBB_Frame_Lace5" Name="PetShopList_Choose_Blank">
+                <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-86.000000},{0.000000,20.000000}" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="PetShopList_Choose_Button">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-83.000000},{1.000000,-20.000000}" />
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="#{INTERFACE_XML_797}" />
+                <Event Name="Clicked" Function="PetShopList_Choose_Click();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="PetShopList_Refuse_Button">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{1.000000,-20.000000}" />
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+                <Event Name="Clicked" Function="PetShopList_Refuse_Click();" />
+            </Window>
+          <Window Type="TLBB_SimpleText" Name="PetShopList_warn">
+            <Property Name="UnifiedSize" Value="{{0.000000,214.000000},{0.000000,131.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{JJKHD_120808_10}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+    </Window>
+</GUILayout>

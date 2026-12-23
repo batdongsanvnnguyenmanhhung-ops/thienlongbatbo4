@@ -1,0 +1,766 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame2" Name="ShideShop_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,706.000000},{0.000000,436.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-353.000000},{0.500000,-226.000000}}"/>
+    <Property Name="AttachEnabled" Value="False"/>
+    <Event Name="Hidden" Function="ShideShop_OnHiden();" />
+    <Window Type="TLBB_DragTitle" Name="ShideShop_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="DragTarget" Value="ShideShop_Frame"/>
+      <Window Type="TLBB_SimpleText" Name="ShideShop_Text">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{SDSD_150514_04}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+        <Property Name="Font" Value="YouYuan9.75"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="ShideShop_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="ShideShop_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Event Name="Clicked" Function="ShideShop_OnHiden();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="ShideShop_Background_Frame">
+      <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-38.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,30.000000}}"/>
+      <Window Type="DefaultWindow" Name="ShideShop_Bk_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,397.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_Bk_Explain">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.260000,-5.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="ShideShop_Bk_Explain1">
+            <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+            <Property Name="Text" Value="#{SDSD_150514_05}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ShideShop_YQ">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.070000,0.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.260000,0.000000}}"/>
+          <Window Type="TLBB_ButtonFenYe2" Name="ShideShop_Button01">
+            <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="Text" Value="#{SDSD_150514_35}"/>
+            <Property Name="Tooltip" Value="#{SDSD_150514_07}"/>
+            <Event Name="Clicked" Function="ShideShop_ButtonFenYe_Click( 1 )"/>
+          </Window>
+          <Window Type="TLBB_ButtonFenYe2" Name="ShideShop_Button02">
+            <Property Name="UnifiedSize" Value="{{0.000000,110.000000},{0.000000,25.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,110.000000},{0.000000,2.000000}}"/>
+            <Property Name="CheckMode" Value="1"/>
+            <Property Name="Text" Value="#{SDSD_150514_36}"/>
+            <Property Name="Tooltip" Value="#{SDSD_150514_08}"/>
+            <Event Name="Clicked" Function="ShideShop_ButtonFenYe_Click( 2 )"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ShideShop_Bk4">
+            <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-105.000000},{0.000000,3.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_ButtonCheck" Name="ShideShop_querengoumaiBind">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,5.000000}}"/>
+              <Property Name="Tooltip" Value="#{SDSD_150514_16}"/>
+              <Event Name="Clicked" Function="ShideShopBuyConfirm_Clicked()"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_querengoumaiBind_Text">
+              <Property Name="UnifiedSize" Value="{{0.800000,0.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,3.000000}}"/>
+              <Property Name="Text" Value="#{SDSD_150514_15}"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="ShideShop_Item">
+          <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.650000,-30.049988}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.280000,22.839996}}"/>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item1">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:1.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 0 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item1_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_1">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo1">
+            <Property Name="UnifiedSize" Value="{{0.000000,192.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,35.000000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo1_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo1_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item2">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:39.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 1 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item2_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_2">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo2">
+            <Property Name="AbsolutePosition" Value="x:35.000000 y:38.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo2_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo2_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>s
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item3">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:77.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 2 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item3_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_3">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo3">
+            <Property Name="AbsolutePosition" Value="x:35.000000 y:76.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo3_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo3_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item4">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:115.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 3 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item4_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_4">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo4">
+            <Property Name="AbsolutePosition" Value="x:35.000000 y:114.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo4_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo4_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item5">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:153.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 4 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item5_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_5">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo5">
+            <Property Name="AbsolutePosition" Value="x:35.000000 y:152.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo5_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo5_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item6">
+            <Property Name="AbsolutePosition" Value="x:0.000000 y:191.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 5 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item6_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_6">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo6">
+            <Property Name="AbsolutePosition" Value="x:35.000000 y:190.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo6_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo6_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item7">
+            <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,228.000000},{0.000000,1.000000}}"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 6 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item7_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_7">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo7">
+            <Property Name="AbsolutePosition" Value="x:263.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo7_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo7_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item8">
+            <Property Name="AbsolutePosition" Value="x:228.000000 y:39.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 7 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item8_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_8">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo8">
+            <Property Name="AbsolutePosition" Value="x:263.000000 y:38.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo8_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo8_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item9">
+            <Property Name="AbsolutePosition" Value="x:228.000000 y:77.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 8 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item9_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_9">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo9">
+            <Property Name="AbsolutePosition" Value="x:263.000000 y:76.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo9_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo9_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item10">
+            <Property Name="AbsolutePosition" Value="x:228.000000 y:115.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 9 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item10_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_10">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo10">
+            <Property Name="AbsolutePosition" Value="x:263.000000 y:114.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo10_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo10_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item11">
+            <Property Name="AbsolutePosition" Value="x:228.000000 y:153.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 10 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item11_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_11">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo11">
+            <Property Name="AbsolutePosition" Value="x:263.000000 y:152.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo11_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo11_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item12">
+            <Property Name="AbsolutePosition" Value="x:228.000000 y:191.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 11 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item12_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_12">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo12">
+            <Property Name="AbsolutePosition" Value="x:263.000000 y:190.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo12_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo12_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item13">
+            <Property Name="AbsolutePosition" Value="x:456.000000 y:1.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 12 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item13_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_13">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo13">
+            <Property Name="AbsolutePosition" Value="x:491.000000 y:0.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo13_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo13_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item14">
+            <Property Name="AbsolutePosition" Value="x:456.000000 y:39.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 13 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item14_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_14">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo14">
+            <Property Name="AbsolutePosition" Value="x:491.000000 y:38.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo14_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo14_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item15">
+            <Property Name="AbsolutePosition" Value="x:456.000000 y:77.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 14 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item15_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_15">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo15">
+            <Property Name="AbsolutePosition" Value="x:491.000000 y:76.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo15_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo15_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item16">
+            <Property Name="AbsolutePosition" Value="x:456.000000 y:115.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 15 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item16_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_16">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo16">
+            <Property Name="AbsolutePosition" Value="x:491.000000 y:114.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo16_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo16_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item17">
+            <Property Name="AbsolutePosition" Value="x:456.000000 y:153.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 16 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item17_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_17">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo17">
+            <Property Name="AbsolutePosition" Value="x:491.000000 y:152.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo17_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo17_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_ActionButton" Name="ShideShop_Item18">
+            <Property Name="AbsolutePosition" Value="x:456.000000 y:191.000000"/>
+            <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000"/>
+            <Event Name="Clicked" Function="ShideShop_BuyItem( 17 )"/>
+            <Window Type="TLBB_StaticImageNULL" Name="ShideShop_Item18_Mask">
+              <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="MouseLButtonHollow" Value="True"/>
+              <Property Name="MouseRButtonHollow" Value="True"/>
+              <Property Name="MouseMoveHollow" Value="True"/>
+              <Property Name="Image" Value="set:Face_04 image:Remind_Bak"/>
+              <Window Type="TLBB_StaticImageNULL" Name="ShideShop_ItemIcon_18">
+                <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-35.000000},{0.000000,0.000000}}"/>
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Property Name="MouseMoveHollow" Value="True"/>
+                <Property Name="MouseLButtonHollow" Value="True"/>
+                <Property Name="MouseHollow" Value="True"/>
+                <Property Name="Image" Value="set:CommonFrame20 image:JueWei_Shou"/>
+              </Window>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_ItemInfo18">
+            <Property Name="AbsolutePosition" Value="x:491.000000 y:190.000000"/>
+            <Property Name="AbsoluteSize" Value="w:192.000000 h:36.000000"/>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo18_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,0.000000}}"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="ShideShop_ItemInfo18_GB">
+              <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,18.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,18.000000}}"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace2" Name="ShideShop_Bk_New">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,27.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{1.000000,-28.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="TLBB_ButtonCommon2" Name="ShideShop_MBuy">
+            <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,22.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+            <Property Name="Tooltip" Value="#{SDSD_150514_14}"/>
+            <Property Name="Text" Value="#{SDSD_150514_13}"/>
+            <Event Name="Clicked" Function="ShideShop_MultiBuyItem()"/>
+          </Window>
+          <Window Type="DefaultWindow" Name="ShideShop_Bk_Bk">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,23.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-100.000000},{0.000000,2.000000}}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_ButtonCommon2" Name="ShideShop_UpPage">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,1.000000}}"/>
+              <Property Name="Text" Value="#{SDSD_150514_10}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="ShideShop_UpPageClick()"/>
+            </Window>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="ShideShop_CurrentlyPage">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.000000,1.000000}}"/>
+              <Property Name="HorzFormatting" Value="HorzCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+              <Property Name="Text" Value=""/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="VertFormatting" Value="VertCentred"/>
+            </Window>
+            <Window Type="TLBB_ButtonCommon2" Name="ShideShop_DownPage">
+              <Property Name="UnifiedSize" Value="{{0.000000,70.000000},{0.000000,22.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-70.000000},{0.000000,1.000000}}"/>
+              <Property Name="Text" Value="#{SDSD_150514_11}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Event Name="Clicked" Function="ShideShop_DownPageClick()"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="ShideShop_Text1">
+            <Property Name="UnifiedSize" Value="{{0.000000,161.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-166.000000},{0.000000,6.000000}}"/>
+            <Property Name="Text" Value="#{SDSD_150514_17}"/>
+            <Property Name="HorzFormatting" Value="WordWrapRightAligned"/>
+          </Window>
+        </Window>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

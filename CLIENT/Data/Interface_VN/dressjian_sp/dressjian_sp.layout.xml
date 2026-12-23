@@ -1,0 +1,81 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame0" Name="DressJian_sp_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,515.000000},{0.000000,325.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.000000,207.000000},{0.120000,86.360001}}"/>
+    <Event Name="Hidden" Function="DressJian_sp_OnHiden();" />
+    <Window Type="TLBB_DragTitle" Name="DressJian_sp_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,2.000000}}"/>
+      <Property Name="DragTarget" Value="DressJian_sp_Frame" />
+      <Window Type="TLBB_SimpleText" Name="DressJian_sp_PageHeader">
+        <Property Name="Position" Value="x:0.0 y:0.0" />
+        <Property Name="Size" Value="w:1.0 h:1.0" />
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Property Name="Text" Value="#{TSRS_210316_10}" />
+        <Property Name="TextColor" Value="FFFFDA00"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="DressJian_sp_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*PetJian&quot;);' />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="DressJian_sp_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="DressJian_sp_CloseOnclick();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="DressJian_sp_Frame_Client">
+      <Property Name="AbsolutePosition" Value="x:10.000000 y:35.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-60.000000}" />
+      <Window Type="TLBB_FramePet" Name="DressJian_sp_FakeObject_Frame" >
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,3.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.000000,341.000000},{0.000000,262.000000}" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_MeshWindow" Name="DressJian_sp_FakeObject" >
+          <Property Name="Position" Value="x:0.100000 y:0.100000" />
+          <Property Name="Size" Value="w:0.800000 h:0.850000" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="ShowControl" Value="DressJian_sp_Frame" />
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="DressJian_sp_FakeObject_Frame_DressJian_spHead" >
+          <Property Name="AbsolutePosition" Value="x:139.000000 y:0.000000" />
+          <Property Name="AbsoluteSize" Value="w:68.000000 h:26.000000" />
+          <Property Name="RiseOnClick" Value="False" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="DressJian_sp_Model_TurnLeft" >
+          <Property Name="UnifiedPosition" Value="{{0.100000,14.600000},{1.000000,-33.000000}" />
+          <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+          <Event Name="CaptureLost" Function="DressJian_sp_Modle_TurnLeft(0);" />
+          <Event Name="MouseButtonDown" Function="DressJian_sp_Modle_TurnLeft(1);" />
+          <Event Name="MouseButtonUp" Function="DressJian_sp_Modle_TurnLeft(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="DressJian_sp_Model_TurnRight" >
+          <Property Name="UnifiedPosition" Value="{{0.790000,0.239995},{1.000000,-33.000000}" />
+          <Property Name="AbsoluteSize" Value="w:25.000000 h:25.000000" />
+          <Event Name="CaptureLost" Function="DressJian_sp_Modle_TurnRight(0);" />
+          <Event Name="MouseButtonDown" Function="DressJian_sp_Modle_TurnRight(1);" />
+          <Event Name="MouseButtonUp" Function="DressJian_sp_Modle_TurnRight(0);" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="DressJian_sp_List_Text" >
+        <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,34.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,350.000000},{0.000000,-1.000000}}"/>
+        <Property Name="HorzFormatting" Value="HorzCentred" />
+        <Property Name="Text" Value="#{TSRS_210316_11}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_ListBoxCommon" Name="DressJian_sp_List" >
+        <Property Name="UnifiedSize" Value="{{0.000000,150.000000},{0.000000,237.000015}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,343.000000},{0.000000,27.639999}}"/>
+        <Event Name="ItemSelectionChanged" Function="DressJian_sp_List_Click();" />
+      </Window>
+    </Window>
+
+  </Window>
+</GUILayout>

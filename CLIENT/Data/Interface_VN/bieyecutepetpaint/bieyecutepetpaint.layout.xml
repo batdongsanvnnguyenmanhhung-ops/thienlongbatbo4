@@ -1,0 +1,246 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame5" Name="BieYeCutePetPaintFrame">
+    <Property Name="UnifiedSize" Value="{{0.000000,738.000000},{0.000000,480.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-275.000000},{0.500000,-240.000000}}"/>
+    <Event Name="Hidden" Function="BieYeCutePetPaint_Frame_OnHiden();" />
+    <Window Type="TLBB_DragTitle" Name="BieYeCutePetPaint_Title">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="DragTarget" Value="BieYeCutePetPaintFrame" />
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="Text" Value="#{MCFZ_20170807_85}"/>
+      <Property Name="HorzFormatting" Value="HorzCentred"/>
+      <Property Name="VertFormatting" Value="VertCentred"/>
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="BieYeCutePetPaint_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Event Name="Clicked" Function="BieYeCutePetPaint_Close();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="BieYeCutePetPaint_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-36.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,7.000000},{0.000000,28.000000}}"/>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeCutePetPaint_Explain">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-360.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+        <Property Name="Text" Value="#{MCFZ_20170807_87}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="BieYeCutePetPaint_ListContent_Lace">
+        <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,336.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,84.000000}}"/>
+        <Window Type="TLBB_Frame_Lace1" Name="BieYeCutePetPaint_ListContent_title_Lace">
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Property Name="UnifiedSize" Value="{{1.000000,1.000000},{0.000000,30.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="BieYeCutePetPaint_ListContent_title">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,30.000000}}"/>
+            <Property Name="Text" Value="#{MCFZ_20170807_86}"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_AchievementWindow" Name="BieYeCutePetPaint_ListContent">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,306.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,-2.000000},{1.000000,-306.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Event Name="ElementLClick" Function="BieYeCutePetPaint_ListContentItemClick();"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_FramePlayerOther" Name="BieYeCutePetPaint_Fitting_Frame_Client">
+        <Property Name="UnifiedSize" Value="{{0.000000,296.000000},{0.000000,180.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,210.000000},{0.000000,94.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="BieYeCutePetPaint_Text1">
+          <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,8.000000}}"/>
+          <Property Name="HorzFormatting" Value="LeftAligned"/>
+        </Window>
+        <Window Type="TLBB_MeshWindow" Name="BieYeCutePetPaint_Fitting_FakeObject">
+          <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{1.000000,-24.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,28.000000},{0.000000,16.000000}}"/>
+          <Property Name="RiseOnClick" Value="False" />
+          <Property Name="ShowControl" Value="BieYeCutePetProcreate_Frame" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnLeft" Name="BieYeCutePetPaint_Fitting_Model_TurnLeft">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{1.000000,-42.000000}}"/>
+            <Event Name="CaptureLost" Function="BieYeCutePetPaint_TurnLeft(0);" />
+            <Event Name="MouseButtonDown" Function="BieYeCutePetPaint_TurnLeft(1);" />
+            <Event Name="MouseButtonUp" Function="BieYeCutePetPaint_TurnLeft(0);" />
+        </Window>
+        <Window Type="TLBB_ButtonTurnRight" Name="BieYeCutePetPaint_Fitting_Model_TurnRight">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,240.000000},{1.000000,-42.000000}}"/>
+					<Event Name="MouseButtonUp" Function="BieYeCutePetPaint_TurnRight(0);"/>
+					<Event Name="MouseButtonDown" Function="BieYeCutePetPaint_TurnRight(1);"/>
+					<Event Name="CaptureLost" Function="BieYeCutePetPaint_TurnRight(0);"/>    
+        </Window>
+        <Window Type="TLBB_ButtonNULL" Name="BieYeCutePetPaint_Jian">
+          <Property Name="UnifiedSize" Value="{{0.000000,25.000000},{0.000000,25.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-32.000000},{0.000000,20.000000}}"/>
+          <Property Name="Tooltip" Value="#{MCFZ_20170905_149}"/>
+          <Property Name="PushedImage" Value="set:CommonFrame6 image:TuJian_Pushed"/>
+          <Property Name="NormalImage" Value="set:CommonFrame6 image:TuJian_Normal"/>
+          <Property Name="HoverImage" Value="set:CommonFrame6 image:TuJian_Hover"/>
+            <Event Name="MouseLClick" Function="BieYeCutePetPaint_Jian_Click();"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="BieYeCutePetPaint_Text2">
+          <Property Name="UnifiedSize" Value="{{1.000000,-20.000000},{0.000000,18.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-24.000000}}"/>
+          <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+          <Property Name="Text" Value=""/>
+        </Window>
+      </Window>
+      <Window Type="DefaultWindow" Name="BieYeCutePetPaint1">
+        <Property Name="UnifiedSize" Value="{{1.000000,-204.000000},{0.000000,124.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,200.000000},{0.000000,290.000000}}"/>
+        <Window Type="DefaultWindow" Name="BieYeCutePetPaint1_Lace">
+          <Property Name="UnifiedSize" Value="{{1.000000,-1.000000},{0.000000,40.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,2.000000}}"/>
+
+          <Window Type="DefaultWindow" Name="BieYeCutePetPaint1_Item_Frame">
+            <Property Name="UnifiedSize" Value="{{0.000000,391.000000},{0.000000,36.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.500000,-243.500000},{0.000000,0.000000}}"/>
+            <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeCutePetPaint1_Item_Name_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-60.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+              <Property Name="Text" Value="#{MCFZ_20170829_121}" />
+              <Property Name="HorzFormatting" Value="LeftAligned" />
+              <Property Name="VertFormatting" Value="VertCentred" />
+              <Property Name="RiseOnClick" Value="False" />
+            </Window>
+            <Window Type="TLBB_ActionButton" Name="BieYeCutePetPaint1_Item">
+              <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{1.000000,-34.000000},{0.000000,0.000000}}"/>
+              <Property Name="RiseOnClick" Value="False" />
+              <Window Type="TLBB_SimpleText" Name="BieYeCutePetPaint1_Amount">
+                <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,15.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-33.000000},{0.000000,20.000000}}"/>
+                <Property Name="HorzFormatting" Value="RightAligned" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="Text" Value="" />
+                <Property Name="MouseMoveHollow" Value="True" />
+                <Property Name="MouseHollow" Value="True" />
+              </Window>
+            </Window>
+
+          </Window>
+
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeCutePetPaint_DemandMoney_Text">
+          <Property Name="UnifiedPosition" Value="{{0.05,0.000000},{1.000000,-69.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.9,0.000000},{0.000000,22.000000}" />
+          <Property Name="Text" Value="#{JJHC_160620_25}" />
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_Money" Name="BieYeCutePetPaint_DemandMoney">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+            <Property Name="MoneyNumber" Value="0" />
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="AlignFix" Value="True" />
+            <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+            <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+            <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeCutePetPaint_CurrentlyJiaozi_Text">
+          <Property Name="UnifiedSize" Value="{{0.900000,0.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.050000,0.000000},{1.000000,-47.000000}}"/>
+          <Property Name="Text" Value="#{JJHC_160620_26}" />
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_Money" Name="BieYeCutePetPaint_CurrentlyJiaozi">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+            <Property Name="MoneyNumber" Value="0" />
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="AlignFix" Value="True" />
+            <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+            <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+            <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_SimpleMulitiTextFrame" Name="BieYeCutePetPaint_CurrentlyMoney_Text">
+          <Property Name="UnifiedPosition" Value="{{0.05,0.000000},{1.000000,-25.000000}" />
+          <Property Name="UnifiedSize" Value="{{0.9,0.000000},{0.000000,22.000000}" />
+          <Property Name="Text" Value="#{JJHC_160620_27}" />
+          <Property Name="HorzFormatting" Value="LeftAligned" />
+          <Property Name="VertFormatting" Value="VertCentred" />
+          <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_Money" Name="BieYeCutePetPaint_CurrentlyMoney">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+            <Property Name="MoneyNumber" Value="0" />
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="AlignFix" Value="True" />
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="BieYeCutePetPaint_Lace">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,24.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-24.000000}}"/>
+          <Window Type="TLBB_Frame_Lace5" Name="BieYeCutePetPaint_Blank_QuerenLace">
+            <Property Name="UnifiedSize" Value="{{0.000000,285.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,295.000000},{1.000000,-22.000000}}"/>
+            <Window Type="TLBB_ButtonCheck" Name="BieYeCutePetPaint_Blank_Queren">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,13.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,4.000000}}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+              <Property Name="Selected" Value="True"/>
+              <Event Name="Clicked" Function="BieYeCutePetPaint_Confirm_Clicked();"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="BieYeCutePetPaint_Blank_Queren_Text">
+              <Property Name="UnifiedSize" Value="{{0.000000,140.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,1.000000}}"/>
+              <Property Name="Text" Value="#{WHYH_161121_6}"/>
+              <Property Name="Tooltip" Value="#{MCFZ_20170905_170}"/>
+              <Property Name="AlwaysOnTop" Value="True"/>
+            </Window>
+          </Window>
+        <Window Type="DefaultWindow" Name="BieYeCutePetPaint2">
+          <Property Name="UnifiedSize" Value="{{0.000000,290.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+          <Window Type="TLBB_ComboList" Name="BieYeCutePetPaint_Zidong_ALLChoice">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{MCFZ_20170807_89}"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+      			<Event Name="ListSelectionAccepted" Function="BieYeCutePetPaint_DestMode_Changed()" />
+          </Window>
+          <Window Type="TLBB_StaticImageNULL" Name="BieYeCutePetPaint_Zidong_ALLChoice_Pic">
+            <Property Name="UnifiedSize" Value="{{0.000000,20.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,0.000000}}"/>
+            <Property Name="Image" Value="set:Button3 image:ComboListButton_Normal"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="BieYeCutePetPaint_Zidong">
+            <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{1.000000,0.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-85.000000},{0.000000,0.000000}}"/>
+            <Property Name="Text" Value="#{MCFZ_20170807_90}"/>
+            <Window Type="TLBB_Animate" Name="BieYeCutePetPaint_Zidong_Animate">
+              <Property Name="UnifiedSize" Value="{{0.000000,85.000000},{1.000000,0.000000}}"/>
+              <Property Name="Animate" Value="YBNotice_65"/>
+              <Event Name="Clicked" Function="BieYeCutePetPaint_Zidong_Clicked();" />
+            </Window>
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="BieYeCutePetPaint_OK">
+          <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-141.000000},{1.000000,-22.000000}}"/>
+          <Property Name="Text" Value="#{MCFZ_20170807_92}" />
+            <Event Name="Clicked" Function="BieYeCutePetPaint_OK_Clicked();" />
+        </Window>
+        <Window Type="TLBB_ButtonCommon" Name="BieYeCutePetPaint_Cancel">
+          <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{1.000000,-61.000000},{1.000000,-22.000000}}"/>
+          <Property Name="Text" Value="#{MCFZ_20170807_93}" />
+            <Event Name="Clicked" Function="BieYeCutePetPaint_Close();" />
+        </Window>
+
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

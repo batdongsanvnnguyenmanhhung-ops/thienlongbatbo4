@@ -1,0 +1,1904 @@
+<?xml version="1.0" ?>
+<GUILayout>
+	<Window Type="TLBB_MainFrameNULL" Name="LongZhengShiZai_Frame">
+		<Property Name="UnifiedSize" Value="{{0.000000,950.000000},{0.000000,620.000000}}"/>
+		<Property Name="UnifiedPosition" Value="{{0.500000,-475.000000},{0.500000,-310.000000}}"/>
+		<Event Name="Hidden" Function="LongZhengShiZai_OnClose()"/>
+		<Window Type="TLBB_DragTitle" Name="LongZhengShiZai_DragTitle">
+			<Property Name="UnifiedSize" Value="{{1.000000,-821.000000},{0.000000,595.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,18.000000},{0.000000,3.000000}}"/>
+			<Property Name="Font" Value="YouYuan9.75"/>
+			<Property Name="DragTarget" Value="LongZhengShiZai_Frame"/>
+		</Window>
+		<Window Type="TLBB_DragTitle" Name="LongZhengShiZai_DragTitle2">
+			<Property Name="UnifiedSize" Value="{{1.000000,-207.000000},{0.000000,63.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{0.000000,157.000000},{0.000000,3.000000}}"/>
+			<Property Name="Font" Value="YouYuan9.75"/>
+			<Property Name="DragTarget" Value="LongZhengShiZai_Frame"/>
+		</Window>
+		<Window Type="TLBB_ButtonNULL" Name="LongZhengShiZai_Close">
+			<Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,33.000000}}"/>
+			<Property Name="UnifiedPosition" Value="{{1.000000,-48.000000},{0.000000,25.000000}}"/>
+			<Property Name="PushedImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Close_Pushed"/>
+			<Property Name="NormalImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Close_Normal"/>
+			<Property Name="HoverImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Close_Hover"/>
+			<Property Name="AlwaysOnTop" Value="True"/>
+			<Event Name="Clicked" Function="LongZhengShiZai_OnClose()"/>
+		</Window>
+		<Window Type="DefaultWindow" Name="LongZhengShiZai_Client">
+			<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_ClientBK">
+				<Property Name="UnifiedSize" Value="{{0.000000,916.000000},{0.000000,602.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{0.000000,10.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_BK"/>
+			</Window>
+			<Window Type="TLBB_ButtonNULL" Name="LongZhengShiZai_GoOn">
+				<Property Name="UnifiedSize" Value="{{0.000000,122.000000},{0.000000,36.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,-14.000000},{0.500000,230.000000}}"/>
+				<Property Name="PushedImage" Value="set:LongZhengShiZai_01 image:Move_Pushed"/>
+				<Property Name="NormalImage" Value="set:LongZhengShiZai_01 image:Move_Normal"/>
+				<Property Name="HoverImage" Value="set:LongZhengShiZai_01 image:Move_Hover"/>
+				<Event Name="Clicked" Function="LongZhengShiZai_OnStepBtnClick()"/>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_GoOnTips">
+				<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,570.000000},{0.000000,536.000000}}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Activity1Finish">
+				<Property Name="UnifiedSize" Value="{{0.000000,104.000000},{0.000000,32.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,-5.000000},{0.500000,230.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="Image" Value="set:LongZhengShiZai_01 image:Finished"/>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_ZhuBK">
+				<Property Name="UnifiedSize" Value="{{0.000000,107.000000},{0.000000,55.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,709.000000},{1.000000,-94.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_ZhuBK"/>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Zhu">
+					<Property Name="UnifiedSize" Value="{{0.000000,32.000000},{0.000000,35.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,17.000000},{1.000000,-41.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Zhu"/>
+				</Window>	
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Steps">
+					<Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,13.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{1.000000,-29.000000}}"/>
+					<Property Name="Text" Value="#{YZTX_210310_17}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+				</Window>							
+			</Window>
+
+			<Window Type="TLBB_ButtonNULL" Name="LongZhengShiZai_Steps_Help">
+				<Property Name="UnifiedSize" Value="{{0.000000,24.000000},{0.000000,21.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{1.000000,-107.000000},{0.000000,83.000000}}"/>
+				<Property Name="PushedImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Help_Pushed"/>
+				<Property Name="NormalImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Help_Normal"/>
+				<Property Name="HoverImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Help_Hover"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Event Name="Clicked" Function="LongZhengShiZai_OnHelpBtnClick()"/>
+			</Window>
+			<Window Type="TLBB_ButtonNULL" Name="LongZhengShiZai_Buy_Btn">
+				<Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,26.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.500000,344.000000},{1.000000,-74.000000}}"/>
+				<Property Name="PushedImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Buy_Pushed"/>
+				<Property Name="NormalImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Buy_Normal"/>
+				<Property Name="HoverImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Buy_Hover"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Event Name="Clicked" Function="LongZhengShiZai_Buy_BtnClicked();"/>
+			</Window>
+			<Window Type="DefaultWindow" Name="LongZhengShiZai_Text">
+				<Property Name="UnifiedSize" Value="{{1.000000,-278.000000},{0.000000,80.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,193.000000},{0.000000,50.000000}}"/>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Instruction">
+					<Property Name="UnifiedSize" Value="{{0.000000,594.000000},{0.000000,42.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.500000,-282.000000},{0.500000,-28.000000}}"/>
+					<Property Name="Text" Value="#{YZTX_210310_09}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+				</Window>
+			</Window>
+			<Window Type="DefaultWindow" Name="LongZhengShiZai_Rewards">
+				<Property Name="UnifiedSize" Value="{{1.000000,-237.000000},{0.000000,401.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,174.000000},{0.000000,115.000000}}"/>
+				<Property Name="RiseOnClick" Value="False"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward1">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,370.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image1">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2007"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem1">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-96.000000},{1.000000,-134.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(1)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips1">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-154.000000},{1.000000,-139.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received1">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.500000,100.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot1">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-81.000000},{0.500000,151.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward2">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,370.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,30.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image2">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2008"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem2">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-58.000000},{1.000000,-131.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(2)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips2">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-117.000000},{1.000000,-136.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received2">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.500000,100.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot2">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-49.000000},{0.500000,151.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward3">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,370.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,30.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image3">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2009"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem3">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-29.000000},{1.000000,-131.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(3)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips3">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-87.000000},{1.000000,-137.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received3">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,63.000000},{0.500000,102.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot3">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-16.000000},{0.500000,151.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward4">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,395.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,45.000000},{0.000000,8.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image4">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,17.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2010"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips4">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-91.000000},{1.000000,-159.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem4">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.500000,45.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(4)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received4">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,58.000000},{0.500000,94.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot4">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-22.000000},{0.500000,160.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward5">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,395.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,81.000000},{0.000000,8.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image5">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2011"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem5">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.500000,39.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(5)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips5">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-93.000000},{1.000000,-163.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received5">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,56.000000},{0.500000,90.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot5">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-22.000000},{0.500000,160.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward6">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,395.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,117.000000},{0.000000,8.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image6">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,51.000000},{0.000000,14.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2012"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem6">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-35.000000},{0.500000,50.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(6)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips6">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-91.000000},{1.000000,-153.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received6">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,55.000000},{0.500000,98.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot6">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-22.000000},{0.500000,160.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward7">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,153.000000},{0.000000,1.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image7">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,0.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2013"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem7">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-23.000000},{0.500000,25.500000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(7)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips7">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-84.000000},{1.000000,-178.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received7">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.500000,75.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot7">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-13.000000},{0.500000,164.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward8">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,1.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image8">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,0.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2014"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem8">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-24.000000},{0.500000,28.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(8)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips8">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-84.000000},{1.000000,-176.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received8">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,66.000000},{0.500000,74.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot8">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-13.000000},{0.500000,164.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward9">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,217.000000},{0.000000,1.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image9">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,0.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2015"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem9">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-21.000000},{0.500000,24.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(9)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips9">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-82.000000},{1.000000,-180.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received9">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,67.000000},{0.500000,73.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot9">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-13.000000},{0.500000,164.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward10">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,375.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,275.000000},{0.000000,30.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image10">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,15.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2016"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem10">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-36.000000},{0.500000,50.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(10)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips10">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-94.000000},{1.000000,-142.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received10">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,54.000000},{0.500000,98.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot10">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-27.000000},{0.500000,148.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward11">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,375.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,330.000000},{0.000000,30.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image11">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2017"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem11">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-34.000000},{0.500000,50.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(11)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips11">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-92.000000},{1.000000,-143.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received11">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,55.000000},{0.500000,100.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot11">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-27.000000},{0.500000,148.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward12">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,375.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,360.000000},{0.000000,30.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image12">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2018"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips12">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-92.000000},{1.000000,-143.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem12">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-32.000000},{0.500000,50.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(12)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received12">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,55.000000},{0.500000,92.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot12">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-27.000000},{0.500000,148.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward13">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,404.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,401.000000},{0.000000,1.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image13">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2019"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem13">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-29.000000},{0.500000,40.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(13)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips13">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-87.000000},{1.000000,-168.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received13">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,61.000000},{0.500000,93.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot13">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-22.000000},{0.500000,163.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward14">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,404.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,445.000000},{0.000000,1.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image14">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_04 image:LongZhengShiZai_04_Card_2020"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem14">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-33.000000},{0.500000,37.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(14)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips14">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-91.000000},{1.000000,-171.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received14">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,57.000000},{0.500000,87.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot14">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-20.000000},{0.500000,163.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward15">
+					<Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,404.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,490.000000},{0.000000,1.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image15">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,13.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Card_2022"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem15">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-30.000000},{0.500000,35.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(15)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips15">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-86.000000},{1.000000,-172.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received15">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.500000,86.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot15">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-22.000000},{0.500000,162.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward16">
+					<Property Name="UnifiedSize" Value="{{0.000000,163.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,540.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image16">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,5.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Card_2022"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem16">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-22.000000},{0.500000,30.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(16)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips16">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-61.000000},{1.000000,-174.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received16">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.500000,77.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot16">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,-10.000000},{0.500000,164.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Reward17">
+					<Property Name="UnifiedSize" Value="{{0.000000,163.000000},{1.000000,0.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,540.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received_Image17">
+						<Property Name="UnifiedSize" Value="{{0.000000,144.000000},{0.000000,218.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,20.000000},{0.000000,0.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Card_2022"/>
+					</Window>
+					<Window Type="TLBB_ActionButton" Name="LongZhengShiZai_RewardItem17">
+						<Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,48.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,24.500000},{0.500000,27.000000}}"/>
+						<Event Name="Clicked" Function="LongZhengShiZai_OnRewardClick(17)"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_Tips17">
+						<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{1.000000,-16.000000},{1.000000,-179.000000}}"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Received17">
+						<Property Name="UnifiedSize" Value="{{0.000000,74.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.000000,94.000000},{0.500000,74.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Received"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Spot17">
+						<Property Name="UnifiedSize" Value="{{0.000000,26.000000},{0.000000,34.000000}}"/>
+						<Property Name="UnifiedPosition" Value="{{0.500000,34.000000},{0.500000,164.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Step"/>
+						<Property Name="AlwaysOnTop" Value="True"/>
+					</Window>
+				</Window>
+			</Window>
+			<Window Type="DefaultWindow" Name="LongZhengShiZai_RewardsBlocks">
+				<Property Name="UnifiedSize" Value="{{1.000000,-237.000000},{0.000000,240.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,274.000000}}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block1">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal1">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover1">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block2">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal2">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover2">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block3">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal3">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover3">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block4">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,102.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal4">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover4">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block5">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,137.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal5">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover5">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block6">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal6">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover6">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block7">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,220.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal7">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover7">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block8">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,245.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal8">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover8">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block9">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,282.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal9">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover9">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block10">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,327.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal10">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover10">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block11">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,384.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal11">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover11">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block12">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,413.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal12">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover12">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block13">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,460.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal13">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover13">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block14">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,500.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal14">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover14">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block15">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,548.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal15">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover15">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block16">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,589.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal16">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover16">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+				<Window Type="DefaultWindow" Name="LongZhengShiZai_Block17">
+					<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,635.000000},{0.000000,0.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Normal17">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Normal"/>
+					</Window>
+					<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_Hover17">
+						<Property Name="UnifiedSize" Value="{{0.000000,78.000000},{0.000000,240.000000}}"/>
+						<Property Name="RiseOnClick" Value="False"/>
+						<Property Name="MouseRButtonHollow" Value="True"/>
+						<Property Name="MouseMoveHollow" Value="True"/>
+						<Property Name="MouseLButtonHollow" Value="True"/>
+						<Property Name="MouseHollow" Value="True"/>
+						<Property Name="Image" Value="set:LongZhengShiZai_01 image:Block_Hover"/>
+					</Window>
+				</Window>
+			</Window>
+			<Window Type="DefaultWindow" Name="LongZhengShiZai_SmallSpots">
+				<Property Name="UnifiedSize" Value="{{1.000000,-294.000000},{0.000000,10.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,199.000000},{0.000000,507.000000}}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot1">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot2">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,35.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot3">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,70.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot4">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,107.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot5">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,143.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot6">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,180.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot7">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,224.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot8">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,250.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot9">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,287.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot10">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,332.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot11">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,387.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot12">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,417.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot13">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,463.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot14">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,507.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot15">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,553.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot16">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,594.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+				<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_SmallSpot17">
+					<Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,10.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,638.000000},{0.000000,0.000000}}"/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Image" Value="set:LongZhengShiZai_01 image:Spot_S"/>
+				</Window>
+			</Window>
+			<Window Type="TLBB_ButtonNULL" Name="LongZhengShiZai_LeftBtn">
+				<Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,48.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,155.000000},{0.000000,267.000000}}"/>
+				<Property Name="PushedImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Left_Pushed"/>
+				<Property Name="NormalImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Left_Normal"/>
+				<Property Name="HoverImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Left_Hover"/>
+				<Event Name="Clicked" Function="LongZhengShiZai_OnPageBtnClick(1)"/>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_LeftTips">
+				<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,176.000000},{0.000000,262.000000}}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+			</Window>
+			<Window Type="TLBB_ButtonNULL" Name="LongZhengShiZai_RightBtn">
+				<Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,48.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,865.000000},{0.000000,267.000000}}"/>
+				<Property Name="PushedImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Right_Pushed"/>
+				<Property Name="NormalImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Right_Normal"/>
+				<Property Name="HoverImage" Value="set:LongZhengShiZai_03 image:LongZhengShiZai_03_Right_Hover"/>
+				<Event Name="Clicked" Function="LongZhengShiZai_OnPageBtnClick(2)"/>
+			</Window>
+			<Window Type="TLBB_StaticImageNULL" Name="LongZhengShiZai_RewardItem_RightTips">
+				<Property Name="UnifiedSize" Value="{{0.000000,13.000000},{0.000000,13.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,868.000000},{0.000000,262.000000}}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="Image" Value="set:CommonFrame14 image:Tips"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+			</Window>
+			<Window Type="DefaultWindow" Name="LongZhengShiZai_Mile">
+				<Property Name="UnifiedSize" Value="{{1.000000,-228.000000},{0.000000,165.000000}}"/>
+				<Property Name="UnifiedPosition" Value="{{0.000000,165.000000},{0.000000,398.000000}}"/>
+				<Property Name="MouseRButtonHollow" Value="True"/>
+				<Property Name="MouseMoveHollow" Value="True"/>
+				<Property Name="MouseLButtonHollow" Value="True"/>
+				<Property Name="MouseHollow" Value="True"/>
+				<Property Name="AlwaysOnTop" Value="True"/>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile1">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,30.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile2">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,63.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile3">
+					<Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,86.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile4">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,133.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile5">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,170.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile6">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,207.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile7">
+					<Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,242.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile8">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,280.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile9">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,318.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile10">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,360.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile11">
+					<Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,403.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile12">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,445.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile13">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,489.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile14">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,535.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile15">
+					<Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,570.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile16">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,625.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_SimpleText" Name="LongZhengShiZai_Mile17">
+					<Property Name="UnifiedSize" Value="{{0.000000,20.000000},{0.000000,20.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,670.000000},{0.000000,120.000000}}"/>
+					<Property Name="Text" Value=""/>
+					<Property Name="RiseOnClick" Value="False"/>
+					<Property Name="HorzFormatting" Value="WordWrapCentred"/>
+					<Property Name="Font" Value="YouYuan13"/>
+				</Window>
+				<Window Type="TLBB_Animate" Name="LongZhengShiZai_Running">
+					<Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,52.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,16.000000},{0.000000,64.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Animate" Value="LongZhenShiZai_ChildPanda"/>
+					<Property Name="AlwaysOnTop" Value="True"/>
+					<Event Name="TweenEnd" Function="LongZhengShiZai_TweenEnd()"/>
+				</Window>
+				<Window Type="TLBB_Animate" Name="LongZhengShiZai_Running2">
+					<Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,52.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,16.000000},{0.000000,63.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Animate" Value="LongZhenShiZai_YouthPanda"/>
+					<Property Name="AlwaysOnTop" Value="True"/>
+					<Event Name="TweenEnd" Function="LongZhengShiZai_TweenEnd()"/>
+				</Window>
+				<Window Type="TLBB_Animate" Name="LongZhengShiZai_Running3">
+					<Property Name="UnifiedSize" Value="{{0.000000,42.000000},{0.000000,52.000000}}"/>
+					<Property Name="UnifiedPosition" Value="{{0.000000,16.000000},{0.000000,62.000000}}"/>
+					<Property Name="MouseRButtonHollow" Value="True"/>
+					<Property Name="MouseMoveHollow" Value="True"/>
+					<Property Name="MouseLButtonHollow" Value="True"/>
+					<Property Name="MouseHollow" Value="True"/>
+					<Property Name="Animate" Value="LongZhenShiZai_OldPanda"/>
+					<Property Name="AlwaysOnTop" Value="True"/>
+					<Event Name="TweenEnd" Function="LongZhengShiZai_TweenEnd()"/>
+				</Window>
+			</Window>
+		</Window>
+	</Window>
+</GUILayout>

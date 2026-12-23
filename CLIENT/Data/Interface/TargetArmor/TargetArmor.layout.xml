@@ -1,0 +1,546 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="TargetArmor_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,744.000000},{0.000000,547.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.120000,0.000000}}"/>
+        <Window Type="TLBB_MainFrame3" Name="TargetArmor_Client">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+            <Event Name="Hidden" Function="TargetArmor_OnHiden();" />
+            <Window Type="TLBB_DragTitle" Name="TargetArmor_DragTitle">
+                <Property Name="UnifiedSize" Value="{{1.000000,-152.000000},{0.000000,20.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,109.000000},{0.000000,2.000000}}"/>
+                <Property Name="DragTarget" Value="TargetArmor_Frame" />
+                <Window Type="TLBB_SimpleText" Name="TargetArmor_PageHeader">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="Font" Value="YouYuan11.25" />
+                    <Property Name="HorzFormatting" Value="HorzCentred" />
+                    <Property Name="VertFormatting" Value="VertCentred" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Property Name="Text" Value="#{NJBZ_220816_326}" />
+                </Window>
+            </Window>
+            <Window Type="TLBB_ButtonHelp" Name="TargetArmor_Help">
+                <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,5.000000}" />
+                <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*TargetArmor&quot;);' />
+            </Window>
+            <Window Type="TLBB_ButtonClose" Name="TargetArmor_Close">
+                <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{0.000000,5.000000}" />
+                <Event Name="Clicked" Function="this:Hide();" />
+            </Window>
+            <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_ClientBK">
+                <Property Name="UnifiedSize" Value="{{0.000000,728.000000},{0.000000,492.000000}}"/>
+                <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,30.000000}}"/>
+                <Property Name="RiseOnClick" Value="False"/>
+                <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_BK"/>
+                <Window Type="TLBB_Frame_Lace3" Name="TargetArmor_Info">
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,116.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="TLBB_SimpleText" Name="TargetArmor_InfoText">
+                        <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{1.000000,-10.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,5.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="Text" Value="#{NJBZ_220816_15}"/>
+                        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="TargetArmor_ArmorBK1">
+                    <Property Name="UnifiedSize" Value="{{0.000000,226.000000},{0.000000,256.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,183.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor1">
+                        <Property Name="UnifiedSize" Value="{{0.000000,188.000000},{0.000000,168.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-94.000000},{0.000000,62.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="Image" Value="set:SelfArmor2 image:SelfArmor_01_0"/>
+                        <Event Name="MouseLeave" Function="TargetArmor_Armor_MouseLeave(1)"/>
+                        <Event Name="MouseEnter" Function="TargetArmor_Armor_MouseEnter(1)"/>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="TargetArmor_Armor1_StarBK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,120.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,105.000000}}"/>
+                        <Property Name="MouseRButtonHollow" Value="True"/>
+                        <Property Name="MouseMoveHollow" Value="True"/>
+                        <Property Name="MouseLButtonHollow" Value="True"/>
+                        <Property Name="MouseHollow" Value="True"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor1_Star1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,17.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star1"/>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor1_Star2">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,41.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star2"/>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor1_Star3">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,67.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star3"/>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor1_Star4">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,89.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star4"/>
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="TargetArmor_Armor1_Text1BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,116.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,38.000000},{0.000000,0.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor1_Text1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,116.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Title1"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor1_Text2BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,18.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,92.000000},{0.000000,215.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_LevelBK"/>
+                        <Window Type="TLBB_SimpleText" Name="TargetArmor_Armor1_Text2">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,0.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{0.000000,0.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_200}"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor1_Text3BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,50.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,50.000000},{0.000000,200.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_StarBK1"/>
+                        <Window Type="TLBB_SimpleText" Name="TargetArmor_Armor1_Text3">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-2.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_201}"/>
+                            <Property Name="HorzFormatting" Value="HorzCentred"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_ArmorGem1BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,64.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,164.000000},{0.000000,70.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_ItemBK"/>
+                        <Window Type="TLBB_ActionButton" Name="TargetArmor_ArmorGem1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.500000,-18.000000},{0.500000,-18.000000}}"/>
+                            <Property Name="BackImage" Value="set:SelfArmor1 image:SelfArmor_ItemMask" />
+                            <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_ArmorGem1_Mask">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                                <Property Name="MouseRButtonHollow" Value="True"/>
+                                <Property Name="MouseMoveHollow" Value="True"/>
+                                <Property Name="MouseLButtonHollow" Value="True"/>
+                                <Property Name="MouseHollow" Value="True"/>
+                                <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_ItemLocked"/>
+                            </Window>
+                        </Window>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="TargetArmor_ArmorBK2">
+                    <Property Name="UnifiedSize" Value="{{0.000000,248.000000},{0.000000,256.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,237.000000},{0.000000,126.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor2">
+                        <Property Name="UnifiedSize" Value="{{0.000000,194.000000},{0.000000,168.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-94.000000},{0.000000,62.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="Image" Value="set:SelfArmor2 image:SelfArmor_02_0"/>
+                        <Event Name="MouseLeave" Function="TargetArmor_Armor_MouseLeave(2)"/>
+                        <Event Name="MouseEnter" Function="TargetArmor_Armor_MouseEnter(2)"/>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="TargetArmor_Armor2_StarBK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,120.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,16.000000},{0.000000,105.000000}}"/>
+                        <Property Name="MouseRButtonHollow" Value="True"/>
+                        <Property Name="MouseMoveHollow" Value="True"/>
+                        <Property Name="MouseLButtonHollow" Value="True"/>
+                        <Property Name="MouseHollow" Value="True"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor2_Star1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,17.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star1"/>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor2_Star2">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,41.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star2"/>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor2_Star3">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,67.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star3"/>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor2_Star4">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,89.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star4"/>
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="TargetArmor_Armor2_Text1BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,116.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,43.000000},{0.000000,5.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor2_Text1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,116.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Title2"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor2_Text2BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,18.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,104.000000},{0.000000,215.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_LevelBK"/>
+                        <Window Type="TLBB_SimpleText" Name="TargetArmor_Armor2_Text2">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,0.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{0.000000,0.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_206}"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor2_Text3BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,50.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,200.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_StarBK1"/>
+                        <Window Type="TLBB_SimpleText" Name="TargetArmor_Armor2_Text3">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-2.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_207}"/>
+                            <Property Name="HorzFormatting" Value="HorzCentred"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_ArmorGem2BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,64.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,186.000000},{0.000000,115.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_ItemBK"/>
+                        <Window Type="TLBB_ActionButton" Name="TargetArmor_ArmorGem2">
+                            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.500000,-18.000000},{0.500000,-18.000000}}"/>
+                            <Property Name="BackImage" Value="set:SelfArmor1 image:SelfArmor_ItemMask" />
+                            <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_ArmorGem2_Mask">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                                <Property Name="MouseRButtonHollow" Value="True"/>
+                                <Property Name="MouseMoveHollow" Value="True"/>
+                                <Property Name="MouseLButtonHollow" Value="True"/>
+                                <Property Name="MouseHollow" Value="True"/>
+                                <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_ItemLocked"/>
+                            </Window>
+                        </Window>
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="TargetArmor_ArmorBK3">
+                    <Property Name="UnifiedSize" Value="{{0.000000,246.000000},{0.000000,276.000000}}"/>
+                    <Property Name="UnifiedPosition" Value="{{0.000000,470.000000},{0.000000,171.000000}}"/>
+                    <Property Name="RiseOnClick" Value="False"/>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor3">
+                        <Property Name="UnifiedSize" Value="{{0.000000,198.000000},{0.000000,164.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-94.000000},{0.000000,83.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="Image" Value="set:SelfArmor2 image:SelfArmor_03_0"/>
+                        <Event Name="MouseLeave" Function="TargetArmor_Armor_MouseLeave(3)"/>
+                        <Event Name="MouseEnter" Function="TargetArmor_Armor_MouseEnter(3)"/>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="TargetArmor_Armor3_StarBK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,120.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,15.000000},{0.000000,119.000000}}"/>
+                        <Property Name="MouseRButtonHollow" Value="True"/>
+                        <Property Name="MouseMoveHollow" Value="True"/>
+                        <Property Name="MouseLButtonHollow" Value="True"/>
+                        <Property Name="MouseHollow" Value="True"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor3_Star1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,13.000000},{0.000000,17.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star1"/>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor3_Star2">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,8.000000},{0.000000,41.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star2"/>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor3_Star3">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,12.000000},{0.000000,67.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star3"/>
+                        </Window>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor3_Star4">
+                            <Property Name="UnifiedSize" Value="{{0.000000,16.000000},{0.000000,16.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,89.000000}}"/>
+                            <Property Name="MouseRButtonHollow" Value="True"/>
+                            <Property Name="MouseMoveHollow" Value="True"/>
+                            <Property Name="MouseLButtonHollow" Value="True"/>
+                            <Property Name="MouseHollow" Value="True"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Star4"/>
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="TargetArmor_Armor3_Text1BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,116.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,60.000000},{0.000000,14.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor3_Text1">
+                            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,116.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_Title3"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor3_Text2BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,72.000000},{0.000000,18.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,104.000000},{0.000000,235.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_LevelBK"/>
+                        <Window Type="TLBB_SimpleText" Name="TargetArmor_Armor3_Text2">
+                            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,0.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,14.000000},{0.000000,0.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_212}"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_Armor3_Text3BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,50.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,62.000000},{0.000000,220.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_StarBK1"/>
+                        <Window Type="TLBB_SimpleText" Name="TargetArmor_Armor3_Text3">
+                            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-2.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                            <Property Name="RiseOnClick" Value="False"/>
+                            <Property Name="Text" Value="#{NJBZ_220816_213}"/>
+                            <Property Name="HorzFormatting" Value="HorzCentred"/>
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_ArmorGem3BK">
+                        <Property Name="UnifiedSize" Value="{{0.000000,62.000000},{0.000000,64.000000}}"/>
+                        <Property Name="UnifiedPosition" Value="{{0.000000,184.000000},{0.000000,164.000000}}"/>
+                        <Property Name="RiseOnClick" Value="False"/>
+                        <Property Name="AlwaysOnTop" Value="True"/>
+                        <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_ItemBK"/>
+                        <Window Type="TLBB_ActionButton" Name="TargetArmor_ArmorGem3">
+                            <Property Name="UnifiedSize" Value="{{0.000000,36.000000},{0.000000,36.000000}}"/>
+                            <Property Name="UnifiedPosition" Value="{{0.500000,-18.000000},{0.500000,-18.000000}}"/>
+                            <Property Name="BackImage" Value="set:SelfArmor1 image:SelfArmor_ItemMask" />
+                            <Window Type="TLBB_StaticImageNULL" Name="TargetArmor_ArmorGem3_Mask">
+                                <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+                                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+                                <Property Name="MouseRButtonHollow" Value="True"/>
+                                <Property Name="MouseMoveHollow" Value="True"/>
+                                <Property Name="MouseLButtonHollow" Value="True"/>
+                                <Property Name="MouseHollow" Value="True"/>
+                                <Property Name="Image" Value="set:SelfArmor1 image:SelfArmor_ItemLocked"/>
+                            </Window>
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+        </Window>
+        <Window Type="DefaultWindow" Name="TargetArmor_Checkbox_Frame">
+            <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{1.000000,-18.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,18.000000}" />
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_Equip">
+                <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="Text" Value="#{INTERFACE_XML_877}" />
+                <Property Name="Selected" Value="true" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_Equip_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_TargetData">
+                <Property Name="UnifiedPosition" Value="{{0.000000,36.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="Text" Value="#{INTERFACE_XML_882}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_Data_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_Pet">
+                <Property Name="UnifiedPosition" Value="{{0.000000,75.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="Text" Value="#{INTERFACE_XML_854}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_Pet_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_TargetInfant">
+                <Property Name="UnifiedPosition" Value="{{0.000000,111.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="Text" Value="#{ZNJCS_130825_7}"/>
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_Infant_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_TargetWuhun">
+                <Property Name="UnifiedPosition" Value="{{0.000000,147.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,50.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="Text" Value="#{WH_xml_XX(95)}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_Wuhun_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_Miji">
+                <Property Name="UnifiedPosition" Value="{{0.000000,198.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,44.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{WLMJ_130121_54}" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_Miji_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_ZhenYuan">
+                <Property Name="UnifiedPosition" Value="{{0.000000,243.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,82.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="Text" Value="#{ZYXT_120528_154}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_ZhenYuan_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_JingMai">
+                <Property Name="UnifiedPosition" Value="{{0.000000,326.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,38.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="Text" Value="#{MPJJ_XT_XML_01}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_JingMai_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_ShenDing">
+                <Property Name="UnifiedPosition" Value="{{0.000000,365.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,66.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="Text" Value="#{XLDL_140606_04}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_ShenDing_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_JueWei">
+                <Property Name="UnifiedPosition" Value="{{0.000000,432.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,52.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{JXJW_140822_22}"/>
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="MouseRButtonHollow" Value="True"/>
+                <Event Name="MouseButtonUp" Function="TargetArmor_JueWei_Page_Switch();"/>
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_BaoJian">
+                <Property Name="UnifiedPosition" Value="{{0.000000,485.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,61.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{ZZZB_150811_113}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_BaoJian_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_WuYi">
+                <Property Name="UnifiedPosition" Value="{{0.000000,547.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{WYXT_20170807_86}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_WuYi_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_ShenQi">
+                <Property Name="UnifiedPosition" Value="{{0.000000,583.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{JXSQ_170829_216}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="CheckMode" Value="1" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_ShenQi_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_Armor">
+                <Property Name="UnifiedPosition" Value="{{0.000000,642.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="Text" Value="#{NJBZ_220816_11}" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Event Name="MouseButtonUp" Function="TargetArmor_Armor_Page_Switch();" />
+            </Window>
+            <Window Type="TLBB_ButtonPageDown" Name="TargetArmor_Ride">
+                <Property Name="UnifiedPosition" Value="{{0.000000,642.000000},{0.000000,0.000000}}" />
+                <Property Name="UnifiedSize" Value="{{0.000000,58.000000},{0.000000,18.000000}}" />
+                <Property Name="HorzLabelFormatting" Value="WordWrapCentreAligned" />
+                <Property Name="CheckMode" Value="1" />
+                <Property Name="Text" Value="#{INTERFACE_XML_497}" />
+                <Property Name="MouseRButtonHollow" Value="true" />
+                <Property Name="Visible" Value="False"/>
+                <Event Name="MouseButtonUp" Function="TargetArmor_Ride_Page_Switch();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>

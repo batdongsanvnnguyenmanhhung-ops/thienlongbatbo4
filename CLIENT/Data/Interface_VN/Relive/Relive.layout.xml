@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="DefaultWindow" Name="BackGround_Frame">
+    <Property Name="Position" Value="x:0 y:0" />
+    <Property Name="Size" Value="w:1 h:1" />
+    <Event Name="MouseButtonDown" Function="Relive_BackGround_Click()" />
+    <Window Type="TLBB_MainFrameNULL" Name="Relive_FrameBK">
+      <Property Name="UnifiedSize" Value="{{0.000000,620.000000},{0.000000,290.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.500000,-300.000000},{0.500000,-135.000000}}"/>
+      <Window Type="TLBB_MainFrame1" Name="Relive_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,618.000000},{0.000000,214.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-309.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_DragTitle" Name="Relive_DragTitle">
+          <Property Name="AbsolutePosition" Value="x:40.000000 y:4.000000" />
+          <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,20.000000}" />
+          <Property Name="DragTarget" Value="Relive_FrameBK" />
+          <Window Type="TLBB_SimpleText" Name="Relive_Text">
+            <Property Name="Position" Value="x:0.0 y:0.0" />
+            <Property Name="Size" Value="w:1.0 h:1.0" />
+            <Property Name="Font" Value="YouYuan9.75"/>
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Property Name="Text" Value="#{INTERFACE_XML_274}" />
+          </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="Relive_Help">
+          <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+          <Property Name="Text" Value="TLBB_ButtonHelp" />
+          <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*Relive&quot;);' />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="Relive_Close">
+          <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+          <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+          <Property Name="Text" Value="TLBB_ButtonClose" />
+          <Event Name="Clicked" Function="this:Hide();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="Relive_Frame_Client">
+          <Property Name="AbsolutePosition" Value="x:7.000000 y:32.000000" />
+          <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-41.000000}" />
+
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="Relive_Text1">
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,48.000000}" />
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+            <Property Name="VertFormatting" Value="TopAligned" />
+            <Property Name="TextColor" Value="FFFFF263" />
+          </Window>
+          <Window Type="TLBB_SimpleMulitiTextFrame" Name="Relive_Text2_Bk">
+            <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,48.000000}" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-5.000000},{0.000000,100.000000}" />
+            <Window Type="TLBB_ComplexWindow" Name="Relive_Text2">
+              <Property Name="Position" Value="x:0.000000 y:0.000000" />
+              <Property Name="Size" Value="w:1.0 h:1.0" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Relive_Time_Text3">
+            <Property Name="VertFormatting" Value="TopAligned"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,520.000000},{0.000000,35.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,110.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="#{GCZ_KVK_110720_166}"/>
+            <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+          </Window>
+          <Window Type="TLBB_StopWatch" Name="Relive_Time_Text4">
+            <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,67.000000},{0.000000,125.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="0：00"/>
+            <Event Name="ReachedZero" Function="Relive_Time_ZeroCityWar();" />
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Relive_Time_Text4_1">
+            <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,67.000000},{0.000000,125.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="0:00"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Relive_Time_Text5">
+            <Property Name="UnifiedSize" Value="{{0.000000,424.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,98.000000},{0.000000,124.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="#{GCZ_KVK_110720_167}"/>
+          </Window>
+          <Window Type="TLBB_StopWatch" Name="Relive_Time_Text6">
+            <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,125.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="0:00"/>
+            <Property Name="ClippedByParent" Value="False"/>
+          </Window>
+          <Window Type="TLBB_SimpleText" Name="Relive_Time_Text7">
+            <Property Name="UnifiedSize" Value="{{0.000000,380.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,98.000000},{0.000000,124.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="#{GCZ_KVK_110720_169}"/>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Relive_Fool_Button">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>
+            <Property Name="Text" Value="#{INTERFACE_XML_766}" />
+            <Event Name="Clicked" Function="Relive_Out_Fool();" />
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Relive_AddFoe_Button">
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{1.000000,-20.000000}}"/>s
+            <Property Name="Text" Value="#{CDXT_110503_01}" />
+            <Event Name="Clicked" Function="Relive_AddFoe();" />
+          </Window>
+          <Window Type="TLBB_Frame_Lace5" Name="Relive_Blank">
+            <Property Name="UnifiedSize" Value="{{1.000000,-365.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,202.000000},{1.000000,-20.000000}}"/>
+            <Property Name="RiseOnClick" Value="False" />
+          </Window>
+          <Window Type="TLBB_StopWatch" Name="Relive_Time_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,48.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,204.000000},{1.000000,-20.000000}}"/>
+            <Property Name="HorzFormatting" Value="RightAligned" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="Text" Value="00:00" />
+            <Property Name="TextColor" Value="FFFFF263" />
+            <Event Name="ReachedZero" Function="Relive_Time_Zero();" />
+          </Window>
+
+          <Window Type="TLBB_SimpleText" Name="Relive_Time_Text2">
+            <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,260.000000},{1.000000,-20.000000}}"/>
+            <Property Name="HorzFormatting" Value="LeftAligned" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="Text" Value="#{SWTS_20101029_11}" />
+            <Property Name="TextColor" Value="FFFFF263" />
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Relive_Relive_Button">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-163.000000},{1.000000,-20.000000}}"/>
+            <Property Name="Text" Value="#{INTERFACE_XML_274}" />
+            <Event Name="Clicked" Function="Relive_Relive();" />
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Relive_Release_Button">
+            <Property Name="UnifiedSize" Value="{{0.000000,80.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-83.000000},{1.000000,-20.000000}}"/>
+            <Property Name="Text" Value="#{INTERFACE_XML_186}" />
+            <Event Name="Clicked" Function="Relive_Out_Ghost();" />
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Relive_Rebirth_Button">
+            <Property Name="UnifiedSize" Value="{{0.000000,75.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-80.000000},{1.000000,-50.000000}}"/>
+            <Property Name="Text" Value="#{BZTX_220705_341}" />
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Event Name="Clicked" Function="Relive_CityWarFuHuo();" />
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace6" Name="Relive_Frame2">
+        <Property Name="UnifiedSize" Value="{{0.000000,616.000000},{0.000000,50.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.500000,-308.000000},{0.000000,214.000000}}"/>
+        <Window Type="DefaultWindow" Name="Relive_FHQ">
+          <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,30.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-15.000000}}"/>
+          <Property Name="AlwaysOnTop" Value="True"/>
+          <Window Type="DefaultWindow" Name="Relive_FHQ_Bk">
+            <Property Name="UnifiedSize" Value="{{1.000000,-85.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-25.000000}}"/>
+            <!-- <Property Name="Image" Value="set:Rune_Star02 image:RuneTipsTitleMini"/> -->
+            <Property Name="RiseOnClick" Value="False"/>
+            <Property Name="MouseRButtonHollow" Value="True"/>
+            <Property Name="MouseMoveHollow" Value="True"/>
+            <Property Name="MouseLButtonHollow" Value="True"/>
+            <Property Name="MouseHollow" Value="True"/>
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Window Type="TLBB_StopWatch" Name="Relive_FHQ_Time">
+              <Property Name="UnifiedSize" Value="{{0.000000,35.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,00.000000},{1.000000,-20.000000}}"/>
+              <Property Name="TextColor" Value="FFFFF263"/>
+              <Property Name="Text" Value="00:00"/>
+              <Property Name="HorzFormatting" Value="RightAligned"/>
+              <Event Name="ReachedZero" Function="Relive_Time_ZeroFHQ();"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="Relive_FHQ_Text">
+              <Property Name="UnifiedSize" Value="{{1.000000,-30.000000},{1.000000,0.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,2.000000}}"/>
+              <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+              <Property Name="Text" Value="#{FFZQ_220803_19}" />
+              <Property Name="TextColor" Value="FFFFF263" />
+            </Window>
+          </Window>
+          <Window Type="TLBB_ButtonCommon" Name="Relive_FHQ_Btn">
+            <Property Name="AlwaysOnTop" Value="True"/>
+            <Property Name="UnifiedSize" Value="{{0.000000,200.000000},{0.000000,20.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{1.000000,-205.000000},{1.000000,-25.000000}}"/>
+            <Property Name="Text" Value="#{FFZQ_220803_20}"/>
+            <Event Name="Clicked" Function="Relive_FHQRelive();"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="YBRelive_Button">
+        <Property Name="Visible" Value="False"/>
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,214.000000}}"/>
+        <Property Name="Text" Value="#{PGZL_YBFH_01}"/>
+        <Event Name="Clicked" Function="Relive_YBRelive();"/>
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

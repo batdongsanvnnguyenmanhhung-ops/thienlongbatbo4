@@ -1,0 +1,363 @@
+﻿<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="Infant_SkillRest_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,870.000000},{0.000000,540.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.500000,-478.000000},{0.500000,-291.000000}}"/>
+    <Property Name="AttachEnabled" Value="False"/>
+    <Event Name="Hidden" Function="Infant_SkillRest_OnHiden();" />
+    <Window Type="TLBB_DragTitle" Name="Infant_SkillRest_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="DragTarget" Value="Infant_SkillRest_Frame"/>
+      <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_NpcName">
+        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,0.000000}}"/>
+        <Property Name="HorzFormatting" Value="HorzCentred"/>
+        <Property Name="Font" Value="YouYuan9.75"/>
+        <Property Name="Text" Value="#{ZNJCS_130825_69}"/>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="Infant_SkillRest_Help">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}}"/>
+      <Property Name="Text" Value="TLBB_ButtonHelp"/>
+      <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*Infant_SkillRest&quot;);' />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="Infant_SkillRest_Close">
+      <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}}"/>
+      <Property Name="Text" Value="TLBB_ButtonClose"/>
+      <Event Name="Clicked" Function="Infant_SkillRest_CloseUI();"/>
+    </Window>
+    <Window Type="DefaultWindow" Name="Infant_SkillRest_Frame_Client">
+      <Property Name="UnifiedSize" Value="{{1.000000,-12.000000},{1.000000,-49.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.000000,31.000000}}"/>
+      <Window Type="TLBB_Frame_Lace2" Name="Infant_SkillRest_ExplainTextLace">
+        <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{0.200000,15.799998}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_ExplainText">
+          <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{1.000000,-4.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,2.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="#{ZNJCS_130825_70}"/>
+          <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="Infant_SkillRest_BabyFace_Frame">
+        <Property Name="UnifiedSize" Value="{{1.000000,-752.000000},{0.200000,164.800003}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.200000,12.000000}}"/>
+        <Property Name="RiseOnClick" Value="False"/>
+        <Window Type="TLBB_Frame_Lace2" Name="Infant_SkillRest_BabyFace_Lace">
+          <Property Name="UnifiedSize" Value="{{0.000000,56.000000},{0.000000,56.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-28.000000},{0.100000,60.000000}}"/>
+          <Window Type="TLBB_StaticImageNULL" Name="Infant_SkillRest_BabyFace_Image">
+            <Property Name="UnifiedSize" Value="{{0.000000,51.000000},{0.000000,51.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,3.000000}}"/>
+            <Property Name="Image" Value="set:PetHeader6 image:PetHeader6_3"/>
+          </Window>
+        </Window>
+        <Window Type="TLBB_Frame_Lace3" Name="Infant_SkillRest_BabyName_Lace">
+          <Property Name="UnifiedSize" Value="{{0.000000,92.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.500000,-46.000000},{0.750000,-45.000000}}"/>
+          <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_BabyName_Text">
+            <Property Name="UnifiedSize" Value="{{0.000000,90.000000},{0.000000,18.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,1.000000},{0.000000,1.000000}}"/>
+            <Property Name="TextColor" Value="FFFFF263"/>
+            <Property Name="Text" Value="Tiểu bảo bối tên"/>
+            <Property Name="HorzFormatting" Value="HorzCentred"/>
+          </Window>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="Infant_SkillRest_Back">
+        <Property Name="UnifiedSize" Value="{{1.000000,-116.000000},{0.200000,34.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,112.000000},{0.400000,-86.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_BabySkillText">
+          <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,6.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="#{WHZN_141216_38}"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Infant_SkillRest_Skill1">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.175000,-17.000000},{0.000000,35.000000}}"/>
+          <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+          <Event Name="MouseLeave" Function="Infant_SkillRest_Set_MouseLeave(1);"/>
+          <Event Name="MouseEnter" Function="Infant_SkillRest_MouseEnter(1);"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNameText1">
+          <Property Name="UnifiedSize" Value="{{0.000000,149.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.175000,-106.849998},{0.000000,75.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="Giảm Kháng Băng (Cấp 10)"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNumText1">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.175000,-17.000000},{0.000000,90.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Infant_SkillRest_Skill2">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,35.000000}}"/>
+          <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+          <Event Name="MouseLeave" Function="Infant_SkillRest_Set_MouseLeave(2);"/>
+          <Event Name="MouseEnter" Function="Infant_SkillRest_MouseEnter(2);"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNameText2">
+          <Property Name="UnifiedSize" Value="{{0.000000,151.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.350000,-65.699997},{0.000000,75.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="Giảm Kháng Băng (Cấp 10)"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNumText2">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,90.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Infant_SkillRest_Skill3">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.525000,17.000000},{0.000000,35.000000}}"/>
+          <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+          <Event Name="MouseLeave" Function="Infant_SkillRest_Set_MouseLeave(3);"/>
+          <Event Name="MouseEnter" Function="Infant_SkillRest_MouseEnter(3);"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNameText3">
+          <Property Name="UnifiedSize" Value="{{0.000000,151.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.525000,-37.549984},{0.000000,75.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="Giảm Kháng Băng (Cấp 10)"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNumText3">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.525000,17.000000},{0.000000,90.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Infant_SkillRest_Skill4">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.700000,34.000000},{0.000000,35.000000}}"/>
+          <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+          <Event Name="MouseLeave" Function="Infant_SkillRest_Set_MouseLeave(4);"/>
+          <Event Name="MouseEnter" Function="Infant_SkillRest_MouseEnter(4);"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNameText4">
+          <Property Name="UnifiedSize" Value="{{0.000000,162.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.700000,-9.399991},{0.000000,76.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="Giảm Kháng Băng (Cấp 10)"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNumText4">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.700000,34.000000},{0.000000,90.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_Frame_Lace2" Name="Infant_SkillRest_Back2">
+        <Property Name="UnifiedSize" Value="{{1.000000,-116.000000},{0.200000,34.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,112.000000},{0.600000,-54.000000}}"/>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_BabySkillText2">
+          <Property Name="UnifiedSize" Value="{{0.000000,100.000000},{0.000000,22.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,6.000000},{0.000000,6.000000}}"/>
+          <Property Name="Text" Value="#{WHZN_141216_39}"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Infant_SkillRest_Skill5">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.175000,-17.000000},{0.000000,35.000000}}"/>
+          <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+          <Event Name="MouseLeave" Function="Infant_SkillRest_Set_MouseLeave(5);"/>
+          <Event Name="MouseEnter" Function="Infant_SkillRest_MouseEnter(5);"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNameText5">
+          <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.175000,-100.849998},{0.000000,75.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="Giảm Kháng Băng (Cấp 10)"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNumText5">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.175000,-17.000000},{0.000000,90.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Infant_SkillRest_Skill6">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,35.000000}}"/>
+          <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+          <Event Name="MouseLeave" Function="Infant_SkillRest_Set_MouseLeave(6);"/>
+          <Event Name="MouseEnter" Function="Infant_SkillRest_MouseEnter(6);"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNameText6">
+          <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.350000,-60.699997},{0.000000,75.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="Giảm Kháng Băng (Cấp 10)"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNumText6">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.000000,90.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Infant_SkillRest_Skill7">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.525000,17.000000},{0.000000,35.000000}}"/>
+          <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+          <Event Name="MouseLeave" Function="Infant_SkillRest_Set_MouseLeave(7);"/>
+          <Event Name="MouseEnter" Function="Infant_SkillRest_MouseEnter(7);"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNameText7">
+          <Property Name="UnifiedSize" Value="{{0.000000,153.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.525000,-26.549982},{0.000000,76.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="Giảm Kháng Băng (Cấp 10)"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNumText7">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.525000,17.000000},{0.000000,90.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_StaticImageNULL" Name="Infant_SkillRest_Skill8">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.700000,34.000000},{0.000000,35.000000}}"/>
+          <Property Name="Image" Value="set:CommonItem image:ActionBK"/>
+          <Event Name="MouseLeave" Function="Infant_SkillRest_Set_MouseLeave(8);"/>
+          <Event Name="MouseEnter" Function="Infant_SkillRest_MouseEnter(8);"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNameText8">
+          <Property Name="UnifiedSize" Value="{{0.000000,159.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.700000,6.600009},{0.000000,75.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="Giảm Kháng Băng (Cấp 10)"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+        <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_SkillNumText8">
+          <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.700000,34.000000},{0.000000,90.000000}}"/>
+          <Property Name="TextColor" Value="FFFFF263"/>
+          <Property Name="Text" Value="+100"/>
+          <Property Name="RiseOnClick" Value="False"/>
+          <Property Name="HorzFormatting" Value="HorzCentred"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="Infant_SkillRest_Btn">
+        <Property Name="UnifiedSize" Value="{{1.000000,-665.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,659.000000},{1.000000,-112.000000}}"/>
+        <Property Name="Text" Value="#{WHZN_141216_40}"/>
+        <Event Name="Clicked" Function="Infant_SkillRest_SaveChange_Clicked();"/>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="Infant_SkillRest_Demand_Jiaozi_Text">
+        <Property Name="UnifiedSize" Value="{{0.9,30.000000},{0.000000,22.000000}" />
+        <Property Name="UnifiedPosition" Value="{{0.0500,-13.350000},{1.000000,-89.000000}" />
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="Text" Value="#{ZNJCS_130825_108}"/>
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_Money" Name="Infant_SkillRest_Demand_Jiaozi">
+          <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,20.000000}}"/>
+          <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}"/>
+          <Property Name="MoneyNumber" Value="0" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="AlignFix" Value="True" />
+          <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+          <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+          <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="Infant_SkillRest_Currently_Jiaozi_Text">
+        <Property Name="UnifiedSize" Value="{{0.9,30.000000},{0.000000,22.000000}" />
+        <Property Name="UnifiedPosition" Value="{{0.0500,-13.350000},{1.000000,-67.000000}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="Text" Value="#{ZNJCS_130825_109}"/>
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_Money" Name="Infant_SkillRest_Currently_Jiaozi">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+          <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+          <Property Name="MoneyNumber" Value="0" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="AlignFix" Value="True" />
+          <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+          <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+          <Property Name="AlwaysOnTop" Value="True"/>
+        </Window>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="Infant_SkillRest_Currently_Money_Text">
+        <Property Name="UnifiedPosition" Value="{{0.0500,-13.350000},{1.000000,-45.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.9,30.000000},{0.000000,22.000000}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="Text" Value="#{ZNJCS_130825_110}"/>
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+        <Window Type="TLBB_Money" Name="Infant_SkillRest_Currently_Money">
+          <Property Name="UnifiedPosition" Value="{{0.0,0.000000},{0.000000,0.000000}" />
+          <Property Name="UnifiedSize" Value="{{1.0,0.000000},{0.000000,20.000000}" />
+          <Property Name="HorzFormatting" Value="RightAligned" />
+          <Property Name="MoneyNumber" Value="0" />
+        </Window>
+      </Window>
+    </Window>
+    <Window Type="TLBB_ButtonCheck" Name="Infant_SkillRest_YuanBaoPay">
+      <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,10.000000},{1.000000,-26.000000}}"/>
+      <Property Name="CheckMode" Value="0"/>
+      <Property Name="Tooltip" Value="#{KXYH_170608_33}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_SimpleText" Name="Infant_SkillRest_YuanBaoPay_TXT">
+      <Property Name="UnifiedSize" Value="{{0.000000,106.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,26.000000},{1.000000,-30.000000}}"/>
+      <Property Name="Text" Value="#{KXYH_170608_32}" />
+      <Property Name="Tooltip" Value="#{KXYH_170608_33}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="Infant_SkillRest_UpLevel_Frame">
+      <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-89.000000},{1.000000,-29.000000}}"/>
+      <Property Name="Text" Value="#{WHZN_141216_41}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="Infant_SkillRest_OK();"/>
+    </Window>
+    <Window Type="TLBB_ButtonCommon" Name="Infant_SkillRest_UpJingJie_Frame">
+      <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,20.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{1.000000,-49.000000},{1.000000,-29.000000}}"/>
+      <Property Name="Text" Value="#{INTERFACE_XML_1059}"/>
+      <Property Name="AlwaysOnTop" Value="True"/>
+      <Event Name="Clicked" Function="Infant_SkillRest_CloseUI();"/>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,1076 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GUILayout>
+    <Window Type="TLBB_MainFrameNULL" Name="Packet_Frame">
+        <Property Name="UnifiedSize" Value="{{0.000000,382.000000},{0.000000,384.000000}}" />
+        <Property Name="UnifiedXPosition" Value="{1.0, -383}" />
+        <Property Name="UnifiedYPosition" Value="{1.0, -524}" />
+        <Property Name="AttachEnabled" Value="true" />
+        <Event Name="Hidden" Function="Packet_Close();" />
+        <Window Type="TLBB_StaticImageNULL" Name="Packet_Icon">
+            <Property Name="UnifiedSize" Value="{{0.000000,64.000000},{0.000000,64.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,0.000000}}" />
+            <Property Name="Image" Value="set:MainFrame3 image:MainFrame3_6" />
+            <Property Name="MouseHollow" Value="true" />
+            <Property Name="MouseMoveHollow" Value="true" />
+            <Property Name="MouseLButtonHollow" Value="true" />
+            <Property Name="MouseRButtonHollow" Value="true" />
+            <Property Name="AlwaysOnTop" Value="True" />
+        </Window>
+        <Window Type="TLBB_DragTitle" Name="Packet_Title">
+            <Property Name="UnifiedSize" Value="{{1.000000,-142.000000},{0.000000,20.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,95.000000},{0.000000,36.000000}}" />
+            <Property Name="Text" Value="#{INTERFACE_XML_18}" />
+            <Property Name="Font" Value="YouYuan11.25" />
+            <Property Name="HorzFormatting" Value="HorzCentred" />
+            <Property Name="VertFormatting" Value="VertCentred" />
+            <Property Name="DragTarget" Value="Packet_Frame" />
+            <Property Name="AlwaysOnTop" Value="True" />
+        </Window>
+        <Window Type="TLBB_MainMenuFrame" Name="Packet_MainFrame">
+            <Property Name="UnifiedSize" Value="{{0.000000,382.000000},{1.000000,-10.000000}}" />
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,10.000000}}" />
+            <Event Name="Shown" Function="Packet_OnShow();" />
+            <Property Name="RiseOnClick" Value="False" />
+            <Window Type="TLBB_ButtonClose" Name="Packet_Close">
+                <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{1.000000,-41.000000},{0.000000,29.000000}}" />
+                <Event Name="Clicked" Function="this:Hide();" />
+            </Window>
+            <Window Type="TLBB_ButtonHelp" Name="Packet_Help">
+                <Property Name="UnifiedSize" Value="{{0.000000,14.000000},{0.000000,14.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,73.000000},{0.000000,29.000000}}" />
+                <Event Name="Clicked" Function="Helper:GotoHelper(&quot;*Packet&quot;);" />
+            </Window>
+            <Window Type="DefaultWindow" Name="Packet_BackFrame">
+                <Property Name="UnifiedSize" Value="{{1.000000,-32.000000},{1.000000,-63.000000}}" />
+                <Property Name="UnifiedPosition" Value="{{0.000000,23.000000},{0.000000,54.000000}}" />
+                <Window Type="DefaultWindow" Name="Packet_CheckBox_Frame">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,3.000000},{0.000000,0.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,-6.000000},{0.000000,24.000000}}" />
+                    <Window Type="TLBB_ButtonPageUp" Name="Packet_Material">
+                        <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                        <Property Name="AbsoluteSize" Value="w:72.000000 h:24.000000" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_226}" />
+                        <Property Name="CheckMode" Value="1" />
+                        <Property Name="Selected" Value="True" />
+                        <Event Name="MouseLButtonDown" Function="Packet_ChangeTabIndex(0);" />
+                    </Window>
+                    <Window Type="TLBB_ButtonPageUp" Name="Packet_Stall">
+                        <Property Name="AbsolutePosition" Value="x:74.000000 y:0.000000" />
+                        <Property Name="AbsoluteSize" Value="w:72.000000 h:24.000000" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_146}" />
+                        <Property Name="CheckMode" Value="1" />
+                        <Event Name="MouseLButtonDown" Function="Packet_ChangeTabIndex(1);" />
+                    </Window>
+                    <Window Type="TLBB_ButtonPageUp" Name="Packet_Mission">
+                        <Property Name="AbsolutePosition" Value="x:148.000000 y:0.000000" />
+                        <Property Name="AbsoluteSize" Value="w:72.000000 h:24.000000" />
+                        <Property Name="Text" Value="#{INTERFACE_XML_570}" />
+                        <Property Name="CheckMode" Value="1" />
+                        <Event Name="MouseLButtonDown" Function="Packet_ChangeTabIndex(2);" />
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="Packet_Space_Frame">
+                    <Property Name="AbsolutePosition" Value="x:0.000000 y:25.000000" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{1.000000,-142.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="DefaultWindow" Name="Packet_Space_Line1">
+                        <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                        <Property Name="AbsoluteSize" Value="w:350.000000 h:35.000000" />
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line1_Row1_button">
+                            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(1,1);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(1,1);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line1_Row2_button">
+                            <Property Name="AbsolutePosition" Value="x:35.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(1,2);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(1,2);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line1_Row3_button">
+                            <Property Name="AbsolutePosition" Value="x:70.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(1,3);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(1,3);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line1_Row4_button">
+                            <Property Name="AbsolutePosition" Value="x:105.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(1,4);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(1,4);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line1_Row5_button">
+                            <Property Name="AbsolutePosition" Value="x:140.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(1,5);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(1,5);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line1_Row6_button">
+                            <Property Name="AbsolutePosition" Value="x:175.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(1,6);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(1,6);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line1_Row7_button">
+                            <Property Name="AbsolutePosition" Value="x:210.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(1,7);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(1,7);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line1_Row8_button">
+                            <Property Name="AbsolutePosition" Value="x:245.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(1,8);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(1,8);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line1_Row9_button">
+                            <Property Name="AbsolutePosition" Value="x:280.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(1,9);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(1,9);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line1_Row10_button">
+                            <Property Name="AbsolutePosition" Value="x:315.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(1,10);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(1,10);" />
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="Packet_Space_Line2">
+                        <Property Name="AbsolutePosition" Value="x:0.000000 y:35.000000" />
+                        <Property Name="AbsoluteSize" Value="w:350.000000 h:35.000000" />
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line2_Row1_button">
+                            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(2,1);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(2,1);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line2_Row2_button">
+                            <Property Name="AbsolutePosition" Value="x:35.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(2,2);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(2,2);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line2_Row3_button">
+                            <Property Name="AbsolutePosition" Value="x:70.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(2,3);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(2,3);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line2_Row4_button">
+                            <Property Name="AbsolutePosition" Value="x:105.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(2,4);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(2,4);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line2_Row5_button">
+                            <Property Name="AbsolutePosition" Value="x:140.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(2,5);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(2,5);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line2_Row6_button">
+                            <Property Name="AbsolutePosition" Value="x:175.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(2,6);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(2,6);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line2_Row7_button">
+                            <Property Name="AbsolutePosition" Value="x:210.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(2,7);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(2,7);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line2_Row8_button">
+                            <Property Name="AbsolutePosition" Value="x:245.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(2,8);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(2,8);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line2_Row9_button">
+                            <Property Name="AbsolutePosition" Value="x:280.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(2,9);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(2,9);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line2_Row10_button">
+                            <Property Name="AbsolutePosition" Value="x:315.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(2,10);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(2,10);" />
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="Packet_Space_Line3">
+                        <Property Name="AbsolutePosition" Value="x:0.000000 y:70.000000" />
+                        <Property Name="AbsoluteSize" Value="w:350.000000 h:35.000000" />
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line3_Row1_button">
+                            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(3,1);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(3,1);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line3_Row2_button">
+                            <Property Name="AbsolutePosition" Value="x:35.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(3,2);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(3,2);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line3_Row3_button">
+                            <Property Name="AbsolutePosition" Value="x:70.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(3,3);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(3,3);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line3_Row4_button">
+                            <Property Name="AbsolutePosition" Value="x:105.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(3,4);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(3,4);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line3_Row5_button">
+                            <Property Name="AbsolutePosition" Value="x:140.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(3,5);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(3,5);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line3_Row6_button">
+                            <Property Name="AbsolutePosition" Value="x:175.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(3,6);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(3,6);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line3_Row7_button">
+                            <Property Name="AbsolutePosition" Value="x:210.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(3,7);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(3,7);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line3_Row8_button">
+                            <Property Name="AbsolutePosition" Value="x:245.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(3,8);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(3,8);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line3_Row9_button">
+                            <Property Name="AbsolutePosition" Value="x:280.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(3,9);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(3,9);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line3_Row10_button">
+                            <Property Name="AbsolutePosition" Value="x:315.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(3,10);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(3,10);" />
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="Packet_Space_Line4">
+                        <Property Name="AbsolutePosition" Value="x:0.000000 y:105.000000" />
+                        <Property Name="AbsoluteSize" Value="w:350.000000 h:35.000000" />
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line4_Row1_button">
+                            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(4,1);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(4,1);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line4_Row2_button">
+                            <Property Name="AbsolutePosition" Value="x:35.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(4,2);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(4,2);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line4_Row3_button">
+                            <Property Name="AbsolutePosition" Value="x:70.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(4,3);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(4,3);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line4_Row4_button">
+                            <Property Name="AbsolutePosition" Value="x:105.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(4,4);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(4,4);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line4_Row5_button">
+                            <Property Name="AbsolutePosition" Value="x:140.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(4,5);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(4,5);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line4_Row6_button">
+                            <Property Name="AbsolutePosition" Value="x:175.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(4,6);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(4,6);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line4_Row7_button">
+                            <Property Name="AbsolutePosition" Value="x:210.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(4,7);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(4,7);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line4_Row8_button">
+                            <Property Name="AbsolutePosition" Value="x:245.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(4,8);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(4,8);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line4_Row9_button">
+                            <Property Name="AbsolutePosition" Value="x:280.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(4,9);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(4,9);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line4_Row10_button">
+                            <Property Name="AbsolutePosition" Value="x:315.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(4,10);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(4,10);" />
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="Packet_Space_Line5">
+                        <Property Name="AbsolutePosition" Value="x:0.000000 y:140.000000" />
+                        <Property Name="AbsoluteSize" Value="w:350.000000 h:35.000000" />
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line5_Row1_button">
+                            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(5,1);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(5,1);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line5_Row2_button">
+                            <Property Name="AbsolutePosition" Value="x:35.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(5,2);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(5,2);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line5_Row3_button">
+                            <Property Name="AbsolutePosition" Value="x:70.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(5,3);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(5,3);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line5_Row4_button">
+                            <Property Name="AbsolutePosition" Value="x:105.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(5,4);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(5,4);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line5_Row5_button">
+                            <Property Name="AbsolutePosition" Value="x:140.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(5,5);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(5,5);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line5_Row6_button">
+                            <Property Name="AbsolutePosition" Value="x:175.000000 y:-1.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(5,6);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(5,6);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line5_Row7_button">
+                            <Property Name="AbsolutePosition" Value="x:210.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(5,7);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(5,7);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line5_Row8_button">
+                            <Property Name="AbsolutePosition" Value="x:245.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(5,8);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(5,8);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line5_Row9_button">
+                            <Property Name="AbsolutePosition" Value="x:280.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(5,9);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(5,9);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line5_Row10_button">
+                            <Property Name="AbsolutePosition" Value="x:315.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(5,10);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(5,10);" />
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="Packet_Space_Line6">
+                        <Property Name="AbsolutePosition" Value="x:0.000000 y:175.000000" />
+                        <Property Name="AbsoluteSize" Value="w:350.000000 h:35.000000" />
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line6_Row1_button">
+                            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(6,1);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(6,1);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line6_Row2_button">
+                            <Property Name="AbsolutePosition" Value="x:35.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(6,2);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(6,2);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line6_Row3_button">
+                            <Property Name="AbsolutePosition" Value="x:70.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(6,3);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(6,3);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line6_Row4_button">
+                            <Property Name="AbsolutePosition" Value="x:105.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(6,4);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(6,4);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line6_Row5_button">
+                            <Property Name="AbsolutePosition" Value="x:140.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(6,5);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(6,5);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line6_Row6_button">
+                            <Property Name="AbsolutePosition" Value="x:175.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(6,6);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(6,6);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line6_Row7_button">
+                            <Property Name="AbsolutePosition" Value="x:210.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(6,7);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(6,7);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line6_Row8_button">
+                            <Property Name="AbsolutePosition" Value="x:245.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(6,8);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(6,8);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line6_Row9_button">
+                            <Property Name="AbsolutePosition" Value="x:280.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(6,9);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(6,9);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line6_Row10_button">
+                            <Property Name="AbsolutePosition" Value="x:315.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(6,10);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(6,10);" />
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="Packet_Space_Line7">
+                        <Property Name="AbsolutePosition" Value="x:0.000000 y:210.000000" />
+                        <Property Name="AbsoluteSize" Value="w:350.000000 h:35.000000" />
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line7_Row1_button">
+                            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(7,1);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(7,1);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line7_Row2_button">
+                            <Property Name="AbsolutePosition" Value="x:35.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(7,2);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(7,2);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line7_Row3_button">
+                            <Property Name="AbsolutePosition" Value="x:70.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(7,3);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(7,3);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line7_Row4_button">
+                            <Property Name="AbsolutePosition" Value="x:105.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(7,4);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(7,4);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line7_Row5_button">
+                            <Property Name="AbsolutePosition" Value="x:140.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(7,5);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(7,5);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line7_Row6_button">
+                            <Property Name="AbsolutePosition" Value="x:175.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(7,6);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(7,6);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line7_Row7_button">
+                            <Property Name="AbsolutePosition" Value="x:210.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(7,7);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(7,7);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line7_Row8_button">
+                            <Property Name="AbsolutePosition" Value="x:245.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(7,8);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(7,8);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line7_Row9_button">
+                            <Property Name="AbsolutePosition" Value="x:280.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(7,9);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(7,9);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line7_Row10_button">
+                            <Property Name="AbsolutePosition" Value="x:315.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(7,10);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(7,10);" />
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="Packet_Space_Line8">
+                        <Property Name="AbsolutePosition" Value="x:0.000000 y:245.000000" />
+                        <Property Name="AbsoluteSize" Value="w:350.000000 h:35.000000" />
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line8_Row1_button">
+                            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(8,1);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(8,1);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line8_Row2_button">
+                            <Property Name="AbsolutePosition" Value="x:35.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(8,2);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(8,2);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line8_Row3_button">
+                            <Property Name="AbsolutePosition" Value="x:70.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(8,3);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(8,3);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line8_Row4_button">
+                            <Property Name="AbsolutePosition" Value="x:105.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(8,4);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(8,4);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line8_Row5_button">
+                            <Property Name="AbsolutePosition" Value="x:140.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(8,5);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(8,5);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line8_Row6_button">
+                            <Property Name="AbsolutePosition" Value="x:175.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(8,6);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(8,6);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line8_Row7_button">
+                            <Property Name="AbsolutePosition" Value="x:210.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(8,7);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(8,7);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line8_Row8_button">
+                            <Property Name="AbsolutePosition" Value="x:245.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(8,8);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(8,8);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line8_Row9_button">
+                            <Property Name="AbsolutePosition" Value="x:280.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(8,9);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(8,9);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line8_Row10_button">
+                            <Property Name="AbsolutePosition" Value="x:315.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(8,10);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(8,10);" />
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="Packet_Space_Line9">
+                        <Property Name="AbsolutePosition" Value="x:0.000000 y:280.000000" />
+                        <Property Name="AbsoluteSize" Value="w:350.000000 h:35.000000" />
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line9_Row1_button">
+                            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(9,1);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(9,1);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line9_Row2_button">
+                            <Property Name="AbsolutePosition" Value="x:35.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(9,2);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(9,2);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line9_Row3_button">
+                            <Property Name="AbsolutePosition" Value="x:70.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(9,3);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(9,3);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line9_Row4_button">
+                            <Property Name="AbsolutePosition" Value="x:105.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(9,4);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(9,4);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line9_Row5_button">
+                            <Property Name="AbsolutePosition" Value="x:140.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(9,5);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(9,5);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line9_Row6_button">
+                            <Property Name="AbsolutePosition" Value="x:175.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(9,6);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(9,6);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line9_Row7_button">
+                            <Property Name="AbsolutePosition" Value="x:210.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(9,7);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(9,7);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line9_Row8_button">
+                            <Property Name="AbsolutePosition" Value="x:245.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(9,8);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(9,8);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line9_Row9_button">
+                            <Property Name="AbsolutePosition" Value="x:280.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(9,9);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(9,9);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line9_Row10_button">
+                            <Property Name="AbsolutePosition" Value="x:315.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(9,10);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(9,10);" />
+                        </Window>
+                    </Window>
+                    <Window Type="DefaultWindow" Name="Packet_Space_Line10">
+                        <Property Name="AbsolutePosition" Value="x:0.000000 y:315.000000" />
+                        <Property Name="AbsoluteSize" Value="w:350.000000 h:35.000000" />
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line10_Row1_button">
+                            <Property Name="AbsolutePosition" Value="x:0.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(10,1);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(10,1);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line10_Row2_button">
+                            <Property Name="AbsolutePosition" Value="x:35.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(10,2);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(10,2);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line10_Row3_button">
+                            <Property Name="AbsolutePosition" Value="x:70.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(10,3);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(10,3);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line10_Row4_button">
+                            <Property Name="AbsolutePosition" Value="x:105.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(10,4);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(10,4);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line10_Row5_button">
+                            <Property Name="AbsolutePosition" Value="x:140.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(10,5);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(10,5);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line10_Row6_button">
+                            <Property Name="AbsolutePosition" Value="x:175.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(10,6);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(10,6);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line10_Row7_button">
+                            <Property Name="AbsolutePosition" Value="x:210.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(10,7);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(10,7);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line10_Row8_button">
+                            <Property Name="AbsolutePosition" Value="x:245.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(10,8);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(10,8);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line10_Row9_button">
+                            <Property Name="AbsolutePosition" Value="x:280.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(10,9);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(10,9);" />
+                        </Window>
+                        <Window Type="TLBB_ActionButton" Name="Packet_Space_Line10_Row10_button">
+                            <Property Name="AbsolutePosition" Value="x:315.000000 y:0.000000" />
+                            <Property Name="AbsoluteSize" Value="w:35.000000 h:35.000000" />
+                            <Property Name="Empty" Value="false" />
+                            <Property Name="DraggingEnabled" Value="True" />
+                            <Event Name="RBClicked" Function="Packet_ItemBtnClicked(10,10);" />
+                            <Event Name="Clicked" Function="Packet_ItemBtnSubClicked(10,10);" />
+                        </Window>
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Lace_PacketBK" Name="Packet_EquipBK">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-178.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,-40.000000},{0.000000,42.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_ActionButton" Name="Packet_Equip_Bag">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-99.000000},{0.000000,4.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Property Name="DragAcceptName" Value="Z26" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Property Name="Tooltip" Value="#{XSYH_XML_40}" />
+                        <Property Name="BackImage" Value="set:MiniMap image:PacketIcon2" />
+                        <Event Name="Clicked" Function="Packet_Bag_Click();" />
+                    </Window>
+                    <Window Type="TLBB_ActionButton" Name="Packet_Equip_Box">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-63.000000},{0.000000,4.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:34.000000 h:34.000000" />
+                        <Property Name="AlwaysOnTop" Value="True" />
+                        <Property Name="DragAcceptName" Value="Z27" />
+                        <Property Name="DraggingEnabled" Value="True" />
+                        <Property Name="Tooltip" Value="#{XSYH_XML_41}" />
+                        <Property Name="BackImage" Value="set:MiniMap image:PacketIcon1" />
+                        <Event Name="Clicked" Function="Packet_Box_Click();" />
+                    </Window>
+                </Window>
+                <Window Type="TLBB_Frame_Lace1" Name="Packet_TemporaryBK">
+                    <Property Name="UnifiedPosition" Value="{{1.000000,-40.000000},{1.000000,-179.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{0.000000,40.000000},{0.000000,44.000000}}" />
+                    <Property Name="RiseOnClick" Value="False" />
+                    <Window Type="TLBB_ButtonNULL" Name="Packet_Temporary_Button">
+                        <Property Name="UnifiedPosition" Value="{{0.500000,-17.000000},{0.500000,-17.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,34.000000},{0.000000,34.000000}}" />
+                        <Property Name="Tooltip" Value="#{SSCK_180821_11}" />
+                        <Property Name="PushedImage" Value="set:CommonFrame37 image:Packet_TemporaryClose_Pushed" />
+                        <Property Name="NormalImage" Value="set:CommonFrame37 image:Packet_TemporaryClose_Normal" />
+                        <Property Name="HoverImage" Value="set:CommonFrame37 image:Packet_TemporaryClose_Hover" />
+                        <Property Name="DisabledImage" Value="set:CommonFrame37 image:Packet_TemporaryClose_Disable" />
+                        <Event Name="Clicked" Function="Packet_Temporary_BtnClick();" />
+                    </Window>
+                </Window>
+                <Window Type="DefaultWindow" Name="Packet_ButtonAndMoney_Back">
+                    <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-139.000000}}" />
+                    <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,139.000000}}" />
+                    <Window Type="DefaultWindow" Name="Packet_Button_Back">
+                        <Property Name="UnifiedPosition" Value="{{1.000000,-346.000000},{1.000000,-137.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.000000,306.000000},{0.000000,20.000000}}" />
+                        <Window Type="TLBB_ButtonCommon" Name="Packet_StallSale">
+                            <Property Name="UnifiedPosition" Value="{{0.500000,-153.000000},{0.000000,0.000000}}" />
+                            <Property Name="AbsoluteSize" Value="w:66.000000 h:20.000000" />
+                            <Property Name="Text" Value="#{INTERFACE_XML_122}" />
+                            <Event Name="Clicked" Function="Packet_Sale_Clicked();" />
+                        </Window>
+                        <Window Type="TLBB_ButtonCommon" Name="Packet_Classify">
+                            <Property Name="UnifiedPosition" Value="{{0.500000,-83.000000},{0.000000,0.000000}}" />
+                            <Property Name="AbsoluteSize" Value="w:66.000000 h:20.000000" />
+                            <Property Name="Text" Value="#{INTERFACE_XML_861}" />
+                            <Event Name="Clicked" Function="Packet_PackUp_Clicked();" />
+                        </Window>
+                        <Window Type="TLBB_ButtonCommon" Name="Packet_Lock">
+                            <Property Name="UnifiedPosition" Value="{{0.500000,-13.000000},{0.000000,0.000000}}" />
+                            <Property Name="AbsoluteSize" Value="w:66.000000 h:20.000000" />
+                            <Property Name="Text" Value="#{INTERFACE_XML_675}" />
+                            <Event Name="Clicked" Function="Packet_Lock_Open();" />
+                            <Property Name="Tooltip" Value="#{FDH_90316_1}" />
+                        </Window>
+                        <Window Type="TLBB_ButtonCommon" Name="Packet_Pet">
+                            <Property Name="UnifiedPosition" Value="{{0.500000,57.000000},{0.000000,0.000000}}" />
+                            <Property Name="AbsoluteSize" Value="w:66.000000 h:20.000000" />
+                            <Property Name="Text" Value="#{INTERFACE_XML_167}" />
+                            <Event Name="Clicked" Function="PrepearAsunder();" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="Packet_Money_Back">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-92.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,24.000000}}" />
+                        <Window Type="TLBB_Money" Name="Packet_Money">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.050000,0.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.800000,0.000000}}" />
+                            <Property Name="MoneyNumber" Value="0" />
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="Packet_Jiaozi_Back">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-116.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,24.000000}}" />
+                        <Window Type="TLBB_Money" Name="Packet_Jiaozi">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.050000,0.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.800000,0.000000}}" />
+                            <Property Name="MoneyNumber" Value="0" />
+                            <Property Name="HorzFormatting" Value="RightAligned" />
+                            <Property Name="GoldIcon" Value="set:Button6 image:Lace_JiaoziJin" />
+                            <Property Name="SilverIcon" Value="set:Button6 image:Lace_JiaoziYin" />
+                            <Property Name="CopperIcon" Value="set:Button6 image:Lace_JiaoziTong" />
+                            <Property Name="Tooltip" Value="#{JZT_081211_1}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="Packet_BangdingYuanbao_Back">
+                        <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,24.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-68.000000}}" />
+                        <Window Type="TLBB_SimpleText" Name="Packet_BangdingYuanbao">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="Tooltip" Value="#{BDYB_090714_13}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="Packet_Tongbao_Back">
+                        <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,24.000000}}" />
+                        <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{1.000000,-68.000000}}" />
+                        <Window Type="TLBB_SimpleText" Name="Packet_Tongbao">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="Tooltip" Value="#{LJSD_120508_02}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="Packet_YuanBao_Back2">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-44.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,24.000000}}" />
+                        <Window Type="TLBB_SimpleText" Name="Packet_YuanBao2">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="Tooltip" Value="#{INTERFACE_XML_937}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="Packet_Fanquan_Back">
+                        <Property Name="UnifiedPosition" Value="{{0.500000,0.000000},{1.000000,-44.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{0.500000,0.000000},{0.000000,24.000000}}" />
+                        <Window Type="TLBB_SimpleText" Name="Packet_Fanquan">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="Tooltip" Value="#{FQ_101210_04}" />
+                        </Window>
+                    </Window>
+                    <Window Type="TLBB_ButtonCommon" Name="Packet_Anti_Steal">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{1.000000,-20.000000}}" />
+                        <Property Name="AbsoluteSize" Value="w:140.000000 h:20.000000" />
+                        <Property Name="Text" Value="#{AQZX_130812_02}" />
+                        <Event Name="Clicked" Function="Packet_OpenSafeCenter();" />
+                        <Property Name="Tooltip" Value="#{AQZX_130812_01}" />
+                    </Window>
+                    <Window Type="TLBB_Frame_Lace1" Name="Packet_YuanBao_Back">
+                        <Property Name="UnifiedPosition" Value="{{0.000000,140.000000},{1.000000,-20.000000}}" />
+                        <Property Name="UnifiedSize" Value="{{1.000000,-140.000000},{0.000000,20.000000}}" />
+                        <Window Type="TLBB_SimpleText" Name="Packet_YuanBao">
+                            <Property Name="UnifiedPosition" Value="{{0.000000,5.000000},{0.500000,-10.000000}}" />
+                            <Property Name="UnifiedSize" Value="{{1.000000,-10.000000},{0.000000,20.000000}}" />
+                            <Property Name="HorzFormatting" Value="LeftAligned" />
+                            <Property Name="Tooltip" Value="#{INTERFACE_XML_936}" />
+                        </Window>
+                    </Window>
+                </Window>
+            </Window>
+        </Window>
+        <Property Name="Position" Value="x:0.677500 y:0.390000" />
+    </Window>
+</GUILayout>

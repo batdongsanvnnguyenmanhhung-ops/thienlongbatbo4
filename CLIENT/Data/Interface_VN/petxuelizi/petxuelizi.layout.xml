@@ -1,0 +1,127 @@
+<?xml version="1.0" ?>
+<GUILayout>
+  <Window Type="TLBB_MainFrame1" Name="PetXuelizi_Frame">
+    <Property Name="UnifiedSize" Value="{{0.000000,275.000000},{0.000000,400.000000}}"/>
+    <Property Name="UnifiedPosition" Value="{{0.350000,0.000000},{0.180000,0.000000}}"/>
+    <Event Name="Hidden" Function="PetXuelizi_OnHidden();"/>
+
+    <Window Type="TLBB_DragTitle" Name="PetXuelizi_DragTitle">
+      <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}}"/>
+      <Property Name="UnifiedPosition" Value="{{0.000000,40.000000},{0.000000,1.000000}}"/>
+      <Property Name="TextColor" Value="FFFFC000"/>
+      <Property Name="Text" Value="#{JJKHD_120808_78}"/>
+      <Property Name="Font" Value="YouYuan9.75"/>
+      <Property Name="DragTarget" Value="PetXuelizi_Frame"/>
+    </Window>
+    <Window Type="TLBB_ButtonHelp" Name="PetXuelizi_Help">
+      <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonHelp" />
+      <Event Name="Clicked" Function='Helper:GotoHelper("");' />
+    </Window>
+    <Window Type="TLBB_ButtonClose" Name="PetXuelizi_Close">
+      <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+      <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+      <Property Name="Text" Value="TLBB_ButtonClose" />
+      <Event Name="Clicked" Function="PetXuelizi_Cancel_Clicked();" />
+    </Window>
+    <Window Type="DefaultWindow" Name="PetXuelizi_Function_Frame">
+      <Property Name="AbsolutePosition" Value="x:7.000000 y:32.000000" />
+      <Property Name="UnifiedSize" Value="{{1.000000,-13.000000},{1.000000,-41.000000}" />
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetXuelizi_Text">
+        <Property Name="UnifiedSize" Value="{{1.000000,-4.000000},{0.000000,190.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{0.000000,0.000000}}"/>
+        <Property Name="TextColor" Value="FFFFF263"/>
+        <Property Name="Text" Value="#{JJKHD_120808_27}"/>
+        <Property Name="HorzFormatting" Value="WordWrapLeftAligned"/>
+      </Window>
+      <Window Type="TLBB_SimpleText" Name="PetXuelizi_Text1">
+        <Property Name="UnifiedSize" Value="{{0.000000,186.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.000000,22.000000},{0.000000,220.000000}}"/>
+        <Property Name="TextColor" Value="FFFAFFA4"/>
+        <Property Name="Text" Value="#{JJKHD_120808_61}"/>
+        <Property Name="HorzFormatting" Value="LeftAligned"/>
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetXuelizi_Pet1_Text">
+        <Property Name="UnifiedSize" Value="{{0.450000,0.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.150000,0.000000},{0.000000,245.000000}}"/>
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="PetXuelizi_PetList1_Select">
+        <Property Name="UnifiedSize" Value="{{0.250000,0.000000},{0.000000,20.000000}}"/>
+        <Property Name="UnifiedPosition" Value="{{0.630000,0.000000},{0.000000,245.000000}}"/>
+        <Property Name="Text" Value="#{INTERFACE_XML_959}"/>
+        <Event Name="Clicked" Function="PetXuelizi_SelectPet_Clicked();"/>
+
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetXuelizi_Demand_Money_Text">
+        <Property Name="UnifiedPosition" Value="{{0.0,1.000000},{1.000000,-81.000000}" />
+        <Property Name="UnifiedSize" Value="{{1.0,-3.000000},{0.000000,20.000000}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="Text" Value="#{JJKHD_120808_29}" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+      <Window Type="TLBB_Money" Name="PetXuelizi_Demand_Money">
+        <Property Name="UnifiedPosition" Value="{{0.5,0.000000},{1.000000,-81.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.5,-5.000000},{0.000000,18.000000}" />
+        <Property Name="HorzFormatting" Value="RightAligned" />
+        <Property Name="MoneyNumber" Value="0" />
+        <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+        <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+        <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetXuelizi_Currently_Jiaozi_Text">
+        <Property Name="UnifiedPosition" Value="{{0.0,1.000000},{1.000000,-62.000000}" />
+        <Property Name="UnifiedSize" Value="{{1,-3.000000},{0.000000,20.000000}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="Text" Value="#{JJKHD_120808_30}" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+      <Window Type="TLBB_Money" Name="PetXuelizi_Currently_Jiaozi">
+        <Property Name="UnifiedPosition" Value="{{0.5,0.000000},{1.000000,-62.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.5,-5.000000},{0.000000,18.000000}" />
+        <Property Name="HorzFormatting" Value="RightAligned" />
+        <Property Name="MoneyNumber" Value="0" />
+        <Property Name="GoldIcon" Value = "set:Button6 image:Lace_JiaoziJin" />
+        <Property Name="SilverIcon" Value = "set:Button6 image:Lace_JiaoziYin" />
+        <Property Name="CopperIcon" Value = "set:Button6 image:Lace_JiaoziTong" />
+      </Window>
+      <Window Type="TLBB_SimpleMulitiTextFrame" Name="PetXuelizi_Currently_Money_Text">
+        <Property Name="UnifiedPosition" Value="{{0.0,1.000000},{1.000000,-43.000000}" />
+        <Property Name="UnifiedSize" Value="{{1,-3.000000},{0.000000,20.000000}" />
+        <Property Name="TextColor" Value="FFFFF263" />
+        <Property Name="Text" Value="#{JJKHD_120808_31}" />
+        <Property Name="HorzFormatting" Value="LeftAligned" />
+        <Property Name="VertFormatting" Value="VertCentred" />
+        <Property Name="RiseOnClick" Value="False" />
+      </Window>
+      <Window Type="TLBB_Money" Name="PetXuelizi_Currently_Money">
+        <Property Name="UnifiedPosition" Value="{{0.5,0.000000},{1.000000,-43.000000}" />
+        <Property Name="UnifiedSize" Value="{{0.5,-5.000000},{0.000000,18.000000}" />
+        <Property Name="HorzFormatting" Value="RightAligned" />
+        <Property Name="MoneyNumber" Value="0" />
+      </Window>
+      <Window Type="TLBB_Frame_Lace5" Name="PetXuelizi_Blank">
+        <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}" />
+        <Property Name="UnifiedSize" Value="{{1.000000,-85.000000},{0.000000,20.000000}" />
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="PetXuelizi_OK">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-83.000000},{1.000000,-20.000000}" />
+        <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+        <Property Name="Text" Value="#{INTERFACE_XML_557}" />
+
+        <Event Name="Clicked" Function="PetXuelizi_OK_Clicked();" />
+
+      </Window>
+      <Window Type="TLBB_ButtonCommon" Name="PetXuelizi_Cancel">
+        <Property Name="UnifiedPosition" Value="{{1.000000,-43.000000},{1.000000,-20.000000}" />
+        <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+        <Property Name="Text" Value="#{INTERFACE_XML_542}" />
+        <Event Name="Clicked" Function="PetXuelizi_Cancel_Clicked();" />
+      </Window>
+    </Window>
+  </Window>
+</GUILayout>

@@ -1,0 +1,214 @@
+<?xml version="1.0" ?>
+<GUILayout>
+    <Window Type="TLBB_MainFrame1" Name="GSEvaluate_Frame">
+        <Property Name="UnifiedPosition" Value="{{0.5,-225},{0.5,-100}}" />
+        <Property Name="AbsoluteSize" Value="w:450 h:200" />
+        <Window Type="TLBB_DragTitle" Name="GSEvaluate_DragTitle">
+            <Property Name="AbsolutePosition" Value="x:40.000000 y:1.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-80.000000},{0.000000,25.000000}" />
+            <Property Name="DragTarget" Value="GSEvaluate_Frame" />
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Title">
+                <Property Name="Position" Value="x:0.0 y:0.0" />
+                <Property Name="Size" Value="w:1.0 h:1.0" />
+                <Property Name="Font" Value="YouYuan9.75"/>
+                <Property Name="HorzFormatting" Value="HorzCentred" />
+                <Property Name="VertFormatting" Value="VertCentred" />
+                <Property Name="Text" Value="服务评价" />
+            </Window>
+        </Window>
+        <Window Type="TLBB_ButtonHelp" Name="GSEvaluate_Help">
+            <Property Name="UnifiedPosition" Value="{{0.000000,25.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Property Name="Text" Value="TLBB_ButtonHelp" />
+            <Event Name="Clicked" Function='Helper:GotoHelper(&quot;*GSEvaluate&quot;);' />
+        </Window>
+        <Window Type="TLBB_ButtonClose" Name="GSEvaluate_Close">
+            <Property Name="UnifiedPosition" Value="{{1.000000,-39.000000},{0.000000,7.000000}" />
+            <Property Name="AbsoluteSize" Value="w:14.000000 h:14.000000" />
+            <Property Name="Text" Value="TLBB_ButtonClose" />
+            <Event Name="Clicked" Function="GSEvaluate_Close_Clicked();" />
+        </Window>
+        <Window Type="DefaultWindow" Name="GSEvaluate_Frame_Client">
+            <Property Name="AbsolutePosition" Value="x:7.000000 y:30.000000" />
+            <Property Name="UnifiedSize" Value="{{1.000000,-14.000000},{1.000000,-39.000000}" />
+            <Property Name="RiseOnClick" Value="False" />
+          <Window Type="TLBB_Frame_Lace3" Name="GSEvaluate_Frame1_Info">
+            <Property Name="Position" Value="x:0.0 y:0.0" />
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,50.000000}}"/>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame1_Info1">
+              <Property Name="UnifiedPosition" Value="{{0.000000,4.000000},{0.000000,1.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-8.000000},{1.000000,-1.000000}}"/>
+                <Property Name="HorzFormatting" Value="WordWrapLeftAligned" />
+                <Property Name="RiseOnClick" Value="False" />
+                <Property Name="TextColor" Value="FFFFF263" /> 
+				        <Property Name="Text" Value="    请您对名字最多七个字的服务进行评分" />
+            </Window>
+          </Window>
+          <Window Type="DefaultWindow" Name="GSEvaluate_Frame2_Info">
+            <Property Name="UnifiedSize" Value="{{1.000000,0.000000},{0.000000,100.000000}}"/>
+            <Property Name="UnifiedPosition" Value="{{0.000000,0.000000},{0.000000,50.000000}}"/>
+            <Property Name="RiseOnClick" Value="False"/>
+
+            <Window Type="TLBB_ButtonCheck" Name="GSEvaluate_Frame2_Button1">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-195.000000},{0.000000,13.000000}}"/>
+              <Event Name="Clicked" Function="GSEvaluate_MarkBtn_Clicked(1);"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="GSEvaluate_Frame2_Button2">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-153.000000},{0.000000,13.000000}}"/>
+              <Event Name="Clicked" Function="GSEvaluate_MarkBtn_Clicked(2);"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="GSEvaluate_Frame2_Button3">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-111.000000},{0.000000,13.000000}}"/>
+              <Event Name="Clicked" Function="GSEvaluate_MarkBtn_Clicked(3);"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="GSEvaluate_Frame2_Button4">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-69.000000},{0.000000,13.000000}}"/>
+              <Event Name="Clicked" Function="GSEvaluate_MarkBtn_Clicked(4);"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="GSEvaluate_Frame2_Button5">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-27.000000},{0.000000,13.000000}}"/>
+              <Event Name="Clicked" Function="GSEvaluate_MarkBtn_Clicked(5);"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="GSEvaluate_Frame2_Button6">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,15.000000},{0.000000,13.000000}}"/>
+              <Event Name="Clicked" Function="GSEvaluate_MarkBtn_Clicked(6);"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="GSEvaluate_Frame2_Button7">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,57.000000},{0.000000,13.000000}}"/>
+              <Event Name="Clicked" Function="GSEvaluate_MarkBtn_Clicked(7);"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="GSEvaluate_Frame2_Button8">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,99.000000},{0.000000,13.000000}}"/>
+              <Event Name="Clicked" Function="GSEvaluate_MarkBtn_Clicked(8);"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="GSEvaluate_Frame2_Button9">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,141.000000},{0.000000,13.000000}}"/>
+              <Event Name="Clicked" Function="GSEvaluate_MarkBtn_Clicked(9);"/>
+            </Window>
+            <Window Type="TLBB_ButtonCheck" Name="GSEvaluate_Frame2_Button10">
+              <Property Name="UnifiedSize" Value="{{0.000000,12.000000},{0.000000,12.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,183.000000},{0.000000,13.000000}}"/>
+              <Event Name="Clicked" Function="GSEvaluate_MarkBtn_Clicked(10);"/>
+            </Window>
+
+
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Info1">
+              <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-204.000000},{0.000000,35.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_22}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Info2">
+              <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-162.000000},{0.000000,35.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_23}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Info3">
+              <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-120.000000},{0.000000,35.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_24}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Info4">
+              <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-78.000000},{0.000000,35.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_25}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Info5">
+              <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-36.000000},{0.000000,35.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_26}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Info6">
+              <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,6.000000},{0.000000,35.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_27}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Info7">
+              <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,48.000000},{0.000000,35.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_28}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Info8">
+              <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,90.000000},{0.000000,35.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_29}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Info9">
+              <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,132.000000},{0.000000,35.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_30}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Info10">
+              <Property Name="UnifiedSize" Value="{{0.000000,30.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,174.000000},{0.000000,35.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_31}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Pleasure">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-219.000000},{0.000000,60.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_32}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Common">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,-9.000000},{0.000000,60.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_33}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+            <Window Type="TLBB_SimpleText" Name="GSEvaluate_Frame2_Displeasure">
+              <Property Name="UnifiedSize" Value="{{0.000000,60.000000},{0.000000,20.000000}}"/>
+              <Property Name="UnifiedPosition" Value="{{0.500000,159.000000},{0.000000,60.000000}}"/>
+              <Property Name="Text" Value="#{GS_130923_34}"/>
+              <Property Name="HorzFormatting" Value="WordWrapCentred"/>
+              <Property Name="RiseOnClick" Value="False"/>
+            </Window>
+          </Window>
+          <Window Type="TLBB_Frame_Lace5" Name="GSEvaluate_Blank">
+                <Property Name="UnifiedPosition" Value="{{0.000000,2.000000},{1.000000,-20.000000}" />
+                <Property Name="UnifiedSize" Value="{{1.000000,-84.000000},{0.000000,20.000000}" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="GSEvaluate_OK">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-82.000000},{1.000000,-20.000000}" />
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="#{LZZHD_130520_46}" />
+                <Event Name="Clicked" Function="GSEvaluate_Buttons_Clicked();" />
+            </Window>
+            <Window Type="TLBB_ButtonCommon" Name="GSEvaluate_Cancel">
+                <Property Name="UnifiedPosition" Value="{{1.000000,-42.000000},{1.000000,-20.000000}" />
+                <Property Name="AbsoluteSize" Value="w:40.000000 h:20.000000" />
+                <Property Name="Text" Value="#{LZZHD_130520_47}" />
+                <Event Name="Clicked" Function="GSEvaluate_Close_Clicked();" />
+            </Window>
+        </Window>
+    </Window>
+</GUILayout>
