@@ -1,0 +1,2811 @@
+--Ð¸nh nghîa c¤p b§c tâm pháp
+GMDATA_XINFA_LEVEL = 80
+GMDATA_YUANBAO_TAB = 100000 --Tï l® Nguyên bäo
+GMDATA_FANQUAN_TAB = 100  --Tï l® phiªu hoàn trä
+
+--KÛ nång sinh hoÕtid Mã s¯
+
+	OR_OK								= 0		--Thành công, nªu trä v« 0 tÑc là thành công, các giá tr¸ khác ð«u là th¤t bÕi
+	OR_ERROR							= -1	--L²i không xác ð¸nh!
+	OR_DIE								= -2	--các hÕ ðã chªt
+	OR_INVALID_SKILL					= -3	--KÛ nång vô hi®u
+	OR_TARGET_DIE						= -4	--Møc tiêu ðã tØ vong
+	OR_LACK_MANA						= -5	--MANAKhông ðü......
+	OR_COOL_DOWNING						= -6	--Th¶i gian làm lÕnh chßa hªt
+	OR_NO_TARGET						= -7	--Không có møc tiêu
+	OR_INVALID_TARGET					= -8	--Møc tiêu không hþp l®
+	OR_OUT_RANGE						= -9	--Vßþt quá t¥m b¡n
+	OR_IN_RANGE							= -10	--Khoäng cách quá g¥n
+	OR_NO_PLATFORM						= -11	--Không có bàn thao tác
+	OR_OUT_PLATFORM						= -12	--Cách bàn thao tác quá xa
+	OR_NO_TOOL							= -13	--Không có công cø thao tác
+	OR_STUFF_LACK						= -14	--Thiªu nguyên li®u
+	OR_BAG_OUT_OF_SPACE					= -15	--Túi ð° thiªu ch² tr¯ng
+	OR_WARNING							= -16	--Theo lý thuyªt, các l²i này s¨ ðßþc client l÷c, nªu xu¤t hi®n có th¬ ðªn t× các ph¥n m«m gian l§n
+	OR_BUSY								= -17	--Ðang làm vi®c khác
+	OR_MISSION_HAVE						= -18	--Ðã có nhi®m vø này
+	OR_MISSION_LIST_FULL				= -19	--Danh sách nhi®m vø ðã ð¥y
+	OR_MISSION_NOT_FIND					= -20	--các hÕ không có nhi®m vø này
+	OR_EXP_LACK							= -21	--Ðµ thu¥n thøc không ðü
+	OR_CHAR_DO_NOT_KNOW_THIS_SKILL		= -22	--Nhân v§t chßa biªt kÛ nång này
+	OR_NO_SCRIPT						= -23	--Møc tiêu không có script
+	OR_NOT_ENOUGH_HP					= -24	--Không ðü máu
+	OR_NOT_ENOUGH_RAGE					= -25	--Không ðü nµ khí
+	OR_NOT_ENOUGH_STRIKE_POINT			= -26	--Không ðü ði¬m liên kích
+	OR_NOT_ENOUGH_ITEM					= -27	--Không ðü v§t ph¦m
+	OR_NOT_ENOUGH_VIGOR					= -28	--Không ðü sinh lñc
+	OR_NO_LEVEL							= -29 	--C¤p kÛ nång không ðü.
+	OR_CANNOT_UPGRADE					= -30	--Bäo thÕch không th¬ thång c¤p thêm
+	OR_FAILURE							= -31	--Thao tác th¤t bÕi
+	OR_GEM_CONFLICT						= -32	--Mµt trang b¸ không cho phép g¡n cùng loÕi bäo thÕch
+	OR_NEED_IN_FURY_STANCE				= -33	--C¥n sØ døng trong trÕng thái cu°ng bÕo
+	OR_INVALID_TARGET_POS				= -34	--Ði¬m møc tiêu không hþp l®
+	OR_GEM_SLOT_LACK					= -35	--Thiªu khe c¡m bäo thÕch
+	OR_LIMIT_MOVE						= -36	--Không th¬ di chuy¬n.
+	OR_LIMIT_USE_SKILL					= -37	--Không th¬ sØ døng kÛ nång
+	OR_INACTIVE_SKILL					= -38	--SØ døng kÛ nång chßa kích hoÕt
+	OR_TOO_MUCH_HP						= -39	--HP l¾n h½n giá tr¸ gi¾i hÕn
+	OR_NEED_A_WEAPON					= -40	--C¥n mµt vû khí
+	OR_NEED_HIGH_LEVEL_XINFA			= -41	--Tâm pháp c¤p ðµ không ðü
+	OR_NEED_LEARN_SKILL_FIRST			= -42	--Chßa h÷c kÛ nång này
+	OR_NEED_MENPAI_FOR_LEVELUP			= -43	--các hÕ phäi bái sß vào mµt môn phái m¾i có th¬ tiªp tøc thång c¤p
+	OR_U_CANNT_DO_THIS_RIGHT_NOW		= -44 	--các hÕ hi®n không th¬ làm v§y
+	OR_ROBOT_TIMEOUT					= -45	--Th¶i gian treo máy quá hÕn
+	OR_NEED_HAPPINESS					= -46	--Trân thú cüa các hÕ ðµ vui vë không ðü 60, không th¬ xu¤t chiªn, c¥n thu¥n dßÞng
+	OR_NEED_HIGH_LEVEL					= -47	--C¤p ðµ cüa các hÕ không ðü
+	OR_CANNOT_GETEXP					= -48	--các hÕ Trân thú Trân thú cüa các hÕ ðã không th¬ nh§n EXP næa
+	OR_NEED_LIFE						= -49	--Trân thú cüa các hÕ tu±i th÷ b¢ng 0, không th¬ tri®u h°i næa, hãy tång tu±i th÷ cho nó
+	OR_EXP_FULL							= -50	--EXP cüa các hÕ ðã ðÕt ðªn gi¾i hÕn
+	OR_TOO_MANY_TRAPS					= -51 	--Không th¬ ð£t thêm loÕi cÕm bçy này
+	OR_PET_PLACARD_ISSUE_FAILED			= -52	--Ðång bán th¤t bÕi
+	OR_PET_PLACARD_NOT_APPOINT_PET		= -53	--Chßa chï ð¸nh Trân thú Trân thú 
+	OR_PET_PLACARD_ONLY_CAN_ISSUE_ONE	= -54	--Xin l²i., Xin l²i, ð°ng th¶i chï ðßþc ðång bán mµt Trân thú Trân thú 
+	OR_PET_PLACARD_NEED_PET_TYPE		= -55	--Xin l²i.,các hÕ Trân thú Xin l²i, Trân thú cüa các hÕ hình nhß không phäi bäo bäo nha
+	OR_PET_PLACARD_NEED_PET_LEVEL		= -56	--Xin l²i.,các hÕ Trân thú Xin l²i, c¤p b§c Trân thú cüa các hÕ còn chßa ðü nha
+	OR_PET_PLACARD_NEED_PET_HAPPINESS	= -57	--Xin l²i.,các hÕ Trân thú Xin l²i, giá tr¸ vui vë cüa Trân thú các hÕ chßa ðü cao
+	OR_PET_PLACARD_NEED_PET_LIFE		= -58	--Xin l²i.,các hÕ Trân thú Xin l²i, th÷ mÕng Trân thú cüa các hÕ không ðü
+	OR_NEED_IN_STEALTH_MODE				= -59	--C¥n sØ døng trong trÕng thái ¦n thân
+	OR_NOT_ENOUGH_ENERGY				= -60	--Xin l²i.,Sinh lñc cüa các hÕ không ðü!
+	OR_CAN_NOT_MOVE_STALL_OPEN			= -61	--Không th¬ di chuy¬n trong khi bày bán
+	OR_NEED_IN_SHIELD_MODE				= -62	--C¥n dß¾i sñ bäo v® cüa hµ th¬
+	OR_PET_DIE							= -63	--các hÕ Trân thú Trân thú cüa các hÕ ðã chªt
+	OR_PET_HADRECALL_NEEDHAPPINESS		= -64	--Trân thú cüa các hÕ có ðµ vui dß¾i 60, ðã b¸ thu h°i
+	OR_PET_HADRECALL_NEEDLIFE			= -65	--Trân thú cüa các hÕ có tu±i th÷ b¢ng 0, ðã b¸ thu h°i
+	OR_GEM_NOT_FIT_EQUIP				= -66	--LoÕi ðá quý này không th¬ khäm vào trang b¸ này
+	OR_CANNOT_ASK_PETDETIAL				= -67	--các hÕ không th¬ xem thông tin cüa Trân thú này
+	OR_ARIANCEPET_CANNOT_RETURNTOCHILD	= -68	--Trân thú biªn d¸ không th¬ hoàn ð°ng
+	OR_COMBAT_CANNOT_RETURNTOCHILD		= -69	--Trân thú xu¤t chiªn không th¬ hoàn ð°ng
+	OR_IMPASSABLE_ZONE					= -70	--Khu vñc không th¬ ði
+	OR_NEED_SETMINORPASSWORD			= -71	--C¥n thiªt l§p m§t kh¦u c¤p hai
+	OR_NEED_UNLOCKMINORPASSWORD			= -72	--C¥n m· khóa m§t kh¦u c¤p hai
+	OR_PETINEXCHANGE_CANNOT_GOFIGHT		= -73	--Trân thú ðang giao d¸ch không th¬ xu¤t chiªn
+	OR_HASSPOUSE_CANNOT_RETURNTOCHILD	= -74	--Trân thú ðã có ph¯i ngçu không th¬ hoàn ð°ng
+	OR_CAN_NOT_FIND_SPECIFIC_ITEM		= -75	--Thiªu v§t ph¦m chï ð¸nh
+	OR_HOUSE_SLOT_IS_EMPTY				= -76	--C¥n trang b¸ t÷a kÜ trß¾c
+	OR_NEED_EQUITATION_FIRST			= -77	--C¥n h÷c kÜ thu§t tß½ng Ñng trß¾c
+	OR_USE_A_DAMAGED_EQUIPMENT			= -78	--Trang b¸ ðã hß höng
+	OR_EQUIPMENT_DAMAGED				= -79	--Trang b¸ ðã hß höng
+	OR_PET_PROCREATE_HAE_REGISTER				= -80	--Trân thú cüa mµt trong hai bên ðã sinh sän tÕi ðây, không th¬ ð°ng th¶i sinh sän h½n 1 Trân thú 
+	OR_PET_PROCREATE_NO_LOCALITY				= -81	--Ðã hªt ch² tr¯ng
+	OR_PET_PROCREATE_NEED_BABY_PET				= -82	--Trân thú cüa hai bên ð«u phäi là Trân thú 
+	OR_PET_PROCREATE_NEED_SAME_PHYLE			= -83	--Trân thú cüa hai bên phäi cùng loÕi
+	OR_PET_PROCREATE_NEED_GENERATION			= -84	--Trân thú cüa hai bên ð«u phäi là Trân thú ð¶i 1
+	OR_PET_PROCREATE_NEED_HAPPINESS				= -85	--Ðµ vui vë cüa Trân thú hai bên phäi ð¥y
+	OR_PET_PROCREATE_NEED_SEX					= -86	--Trân thú hai bên phäi khác gi¾i
+	OR_PET_PROCREATE_NEED_LEEL_DIFFERENCE		= -87	--Chênh l®ch c¤p ðµ Trân thú hai bên phäi nhö h½n 5
+	OR_PET_PROCREATE_NEED_SPOUSE				= -88	--Trân thú hai bên phäi không có ph¯i ngçu ho£c là ph¯i ngçu cüa nhau
+	OR_PET_PROCREATE_NEED_MONEY					= -89	--BÕc không ðü
+	OR_PET_PROCREATE_NEED_NO_FIGHT_STATE		= -90	--Trân thú hai bên ð«u chßa xu¤t chiªn
+	OR_PET_PROCREATE_NEED_LIFE					= -91	--Tu±i th÷ Trân thú hai bên phäi l¾n h½n 1000
+	OR_PET_PROCREATE_ERROR_REGISTER				= -92	--Mµt trong hai bên không có Trân thú sinh sän tÕi ðây
+	OR_PET_PROCREATE_NO_FINISHED				= -93	--Sinh sän chßa hoàn thành
+	OR_PET_PROCREATE_HUMAN_PET_LIST_NO_SPACE	= -94	--Danh sách Trân thú cüa mµt trong hai bên không ðü ch² tr¯ng
+	OR_PET_PROCREATE_NEED_2TEAMMEMBER			= -95	--C¥n có hai ngß¶i m¾i có th¬ t± ðµi.
+	OR_PET_PROCREATE_TEAMMEMBER_TOO_FAR			= -96	--Ð°ng ðµi kia cách các hÕ quá xa.
+	OR_PET_PROCREATE_NEED_LEEL					= -97	--C¥n ðÕt ðªn c¤p ðµ tß½ng Ñng.
+	OR_PET_PROCREATE_NEED_DISTANCE_LEVEL		= -98	--Khoäng cách th¶i gian v¾i l¥n sinh sän trß¾c phäi ðÕt 20 .
+	OR_PET_PROCREATE_NEED_LEADER				= -99	--C¥n phäi là ðµi trß·ng m¾i có th¬ thao tác này.
+	OR_CANNOT_TAKE_MOREPET						= -100	--Hi®n tÕi không th¬ mang theo thêm Trân thú . Trân thú 
+	OR_CALLOFHUMAN_NOTSAMESCENE					= -101	--các hÕ không · cänh thông thß¶ng và møc tiêu không cùng cänh v¾i các hÕ.
+	OR_DRIDE_INVALID_ACCETP						= -102	--Møc tiêu ðã hüy bö l¶i m¶i cüa các hÕ.
+	OR_DRIDE_NOT_RIDE_MOUNT						= -103	--Ngß¶i m¶i chßa cßÞi t÷a kÜ.
+	OR_DRIDE_TARGET_MUST_NOT_RIDE_MOUNT			= -104	--Ngß¶i ðßþc m¶i không ðßþc cßÞi t÷a kÜ.
+	OR_DRIDE_TARGET_MUST_IDLE					= -105	--Ngß¶i ðßþc m¶i phäi · trÕng thái nhàn r²i.
+	OR_DRIDE_OUT_RANGE							= -106	--Khoäng cách giæa ngß¶i ðßþc m¶i và các hÕ quá xa.
+	OR_DRIDE_TARGET_MUST_NOT_CHANGED_MODEL		= -107	--Ngß¶i ðßþc m¶i không ðßþc hóa thân.
+	OR_DRIDE_TARGET_MUST_NOT_BY_BUS				= -108;	--Ngß¶i ðßþc m¶i không ðßþc · trên t÷a kÜ.
+	OR_DRIDE_MUST_NOT_TEAM_FOLLOW				= -109;	--Ngß¶i m¶i không ðßþc · trÕng thái theo ðµi.
+	OR_DRIDE_TARGET_MUST_NOT_TEAM_FOLLOW		= -110;	--Ngß¶i ðßþc m¶i không ðßþc · trÕng thái theo ðµi.
+
+	OR_REVENGE_NEED_TARGET_ONLINE				= -120	--Không tìm th¤y ngß¶i ch½i này.
+	OR_REVENGE_NEED_TARGET_LEVEL				= -121	--C¤p ðµ ð¯i phß½ng quá th¤p.
+	OR_REVENGE_NOT_TARGET						= -122	--các hÕ không có møc tiêu thù sát.
+	OR_REVENGE_NEED_LEVEL						= -123	--Giang h° quá nguy hi¬m, chßa thích hþp v¾i các hÕ.
+	OR_REVENGE_NEED_PKVALUE						= -124	--các hÕ sát khí quá n£ng, hãy thu tay lÕi ði
+	OR_REVENGE_NEED_NO_TARGET					= -125	--các hÕ hãy giäi quyªt m¯i thù hi®n tÕi trß¾c ðã
+	OR_REVENGE_NEED_COOLDOWN					= -126	--Hôm nay các hÕ ðã tích lûy quá nhi«u thù h§n
+	OR_REVENGE_NEED_UNLOCK_PASSWORD				= -127	--Thao tác nguy hi¬m, hãy m· m§t kh¦u c¤p hai trß¾c
+	OR_REVENGE_INVALID_TARGET					= -128	--các hÕ không th¬ thù sát møc tiêu chï ð¸nh
+                                                        --
+	OR_CANTDO_DIE								= -130	--các hÕ ðã tØ vong, không th¬ làm nhß v§y
+	OR_CANTDO_LIMIT_MOVE						= -131	--các hÕ không th¬ di chuy¬n
+	OR_CANTDO_TEAM_FOLLOW_LEADER				= -132	--các hÕ ðang trong trÕng thái t± ðµi ði theo, không th¬ làm nhß v§y
+	OR_CANTDO_TEAM_FOLLOW_MEMBER				= -133	--các hÕ ðang trong trÕng thái t± ðµi ði theo, không th¬ làm nhß v§y
+	OR_CANTDO_BUS_PASSENGER						= -134	--Hi®n tÕi các hÕ không th¬ làm nhß v§y
+	OR_CANTDO_BUS_CHAUFFEUR						= -135	--Hi®n tÕi các hÕ không th¬ làm nhß v§y
+	OR_CANTDO_MOUNT_PASSENGER					= -136	--các hÕ ðang ng°i trên t÷a kÜ, không th¬ làm nhß v§y
+	OR_CANTDO_MOUNT_CHAUFFEUR					= -137	--các hÕ ðang ng°i trên t÷a kÜ, không th¬ làm nhß v§y
+	OR_CANTDO_FOR_RIDING						= -138	--Khi cßÞi không th¬ thñc hi®n thao tác này
+	OR_CANTDO_TERROR							= -139	--TrÕng thái sþ hãi không th¬ thñc hi®n thao tác này
+	OR_CANTDO_INSTALL							= -140	--TrÕng thái bày quán không th¬ thñc hi®n thao tác này
+
+	OR_PET_COMPOUND_BUSY						= -150	--các hÕ c¥n · trÕng thái ðÑng m¾i có th¬ làm
+	OR_PET_COMPOUND_CANT_IN_SCENE				= -151	--Trân thú xu¤t chiªn không th¬ hþp thành
+	OR_PET_COMPOUND_NEED_PET_LEVEL				= -152	--các hÕ Trân thú Không ðü 30 Trân thú cüa các hÕ chßa ðü c¤p 30
+	OR_PET_COMPOUND_CANT_VARIANCE				= -153	--Trân thú d¸ biªn không th¬ hþp thành
+	OR_PET_COMPOUND_CANT_HAVE_SPOUSE			= -154	--Trân thú ðã giao ph¯i không th¬ hþp thành
+	OR_PET_PROCREATE_NO_FINISHED				= -155	--Ð×ng g¤p, Trân thú cüa các các hÕ còn chßa sinh sän xong
+	OR_PET_PROCREATE_HUMAN_PET_LIST_NO_SPACE	= -156	--Xin l²i, không gian túi ð° trên ngß¶i các hÕ không ðü 2 ô
+
+	OR_PET_NOTYOURPET                           = -157 --Con Trân thú này hi®n không thuµc các hÕ, không th¬ b¡t.
+
+	OR_PET_PROCREATE_QUERY						= -158	--Tra cÑu Trân thú Tra cÑu tiªn ðµ sinh sän Trân thú 
+
+	OR_HEALTH_IS_FULL							= -159	--HP ðã ð¥y
+	OR_MANA_IS_FULL								= -160	--Nµi lñc ðã ð¥y
+	OR_SOMETHING_IN_THE_WAY						= -161; --Trên hß¾ng di chuy¬n có chß¾ng ngÕi v§t
+	OR_PVP_MODE_SWITCH_DELAY					= -162;	--T× bây gi¶, nªu trong mß¶i phút không tham gia PK, các hÕ s¨ tñ ðµng vào chª ðµ hòa bình
+
+	OR_DUEL_CAN_NOT_FIND_USER					= -163;	--Không tìm th¤y ngß¶i ch½i này ho£c ngß¶i ch½i không trñc tuyªn
+	OR_DUEL_TARGET_LEVEL_LOW					= -164;	--C¤p ðµ ð¯i phß½ng quá th¤p.
+	OR_DUEL_LEVEL_LOW							= -165;	--C¤p ðµ cüa các hÕ quá th¤p, hành vi quyªt ð¤u chßa thích hþp cho các hÕ
+	OR_DUEL_PKVALUE_OVER_LIMIT					= -166; --các hÕ sát khí quá n£ng, hãy thu tay lÕi ði
+	OR_DUEL_ALREADY_IN_DUEL						= -167; --các hÕ ðã ðang quyªt ð¤u v¾i møc tiêu
+	OR_DUEL_LIST_FULL							= -168; --Danh sách quyªt ð¤u cüa các hÕ ðã ð¥y, hãy giäi quyªt mµt s¯ trß¾c ðã
+	OR_DUEL_TARGET_LIST_FULL					= -169; --L¸ch trình quyªt ð¤u cüa møc tiêu ðã ð¥y, các hÕ hãy ðþi mµt lát
+	OR_DUEL_BUSY								= -170;	--các hÕ hi®n ðang b§n, lát næa hãy thØ lÕi
+	OR_DUEL_TARGET_BUSY							= -171;	--Møc tiêu hi®n ðang b§n, lát næa hãy thØ lÕi
+	OR_DUEL_NEED_UNLOCK_PASSWORD				= -172; --Thao tác nguy hi¬m, hãy m· m§t kh¦u c¤p hai trß¾c
+
+	OR_ENEMY_LIST_FULL							= -173; --Danh sách tuyên chiªn ðã ð¥y
+
+	OR_BUS_PASSENGERFULL						= -200;	--Møc tiêu không còn không gian
+	OR_BUS_HASPASSENGER							= -201;	--các hÕ ðã · trên xe r°i
+	OR_BUS_NOTINBUS								= -202;	--các hÕ không · trên xe
+	OR_BUS_RUNNING								= -203;	--Xe ðã xu¤t bªn
+	OR_BUS_HASMOUNT								= -204;	--các hÕ ðã · trên t÷a kÜ r°i
+	OR_BUS_HASPET								= -205;	--Trân thú không th¬ cßÞi
+	OR_BUS_CANNOT_TEAM_FOLLOW					= -206;	--Không th¬ · trÕng thái theo ðµi
+	OR_BUS_CANNOT_DRIDE							= -207;	--Không th¬ · trÕng thái cßÞi hai ngß¶i
+	OR_BUS_CANNOT_CHANGE_MODEL					= -208;	--Không th¬ · trÕng thái biªn thân
+
+	OR_NOTENOUGH_MONEY							= -220; --Xin l²i, bÕc trên ngß¶i các hÕ không ðü
+
+	OR_NO_RIGHT_APPLY_CITY						= -230; --Các hÕ không có quy«n xin thành
+	OR_GEM_NEED_STUFF							= -237; --Xin hãy ð£t Phù khäm bäo thÕch vào
+	
+	OR_EXE_SETPASSWORD							= -258;	--M· giao di®n thiªt l§p m§t kh¦u c¤p hai
+	OR_EXE_CHANGEPASSWORD						= -259;	--M· giao di®n sØa ð±i m§t kh¦u c¤p hai
+	OR_EXE_UNLOCKPASSWORD						= -260;	--M· giao di®n m· khóa
+	OR_PET_PLACARD_AREALDY_HAD_SPOUSE = -261; --Trân thú Trân thú ðã có ph¯i ngçu
+	OR_PLAYERSHOP_SAVEBASEMONEY_SUCCESS			= -262; --CØa hàng ngß¶i ch½i nÕp v¯n thành công
+	OR_PLAYERSHOP_SAVEPROFITMONEY_SUCCESS		= -263; --CØa hàng ngß¶i ch½i gØi lþi nhu§n thành công
+	OR_GEM_EMBED_LACK							= -264;	--Xin l²i, n½i này chï có th¬ khäm ba l² ð¥u
+	OR_GEM_NO_FOUR_SLOT						= -265;	--Xin l²i, trang b¸ cüa các hÕ không có l² thÑ tß, không th¬ khäm cñc hÕn
+	OR_GEM_ENCHASE_FOUR						= -266;	--Xin l²i, trang b¸ cüa các hÕ ðã khäm cñc hÕn
+	OR_GEM_MUST_ENCHASE_THREE			= -267;	--Xin l²i, phäi khäm bäo thÕch vào cä ba l² ð¥u m¾i có th¬ khäm cñc hÕn
+	OR_GEM_NOT_ENCHASE						= -268; --Xin l²i, loÕi bäo thÕch này không th¬ khäm cñc hÕn
+	
+	
+	OR_ERROR_NOSHOW							= -999; --L²i không xác ð¸nh, nhßng không hi¬n th¸ l²i này
+
+--SØ døng Store Map LoÕi trä v«
+	USEITEM_SUCCESS			=	0
+	USEITEM_CANNT_USE		=	1
+	USEITEM_LEVEL_FAIL		=	2
+	USEITEM_TYPE_FAIL		=	3
+	USEITEM_SKILL_FAIL		=	4
+	USEITEM_INVALID			=	5
+
+--Biªn s¯ liên quan ðªn ðÕo sß kÛ nång sinh hoÕt
+ABILITY_TEACHER_SHOP = 11	--CØa hàng công cø cüa ðÕo sß
+ABILITY_STUDY = 0			--H÷c kÛ nång
+ABILITY_STUDY_OK = 2		--Xác nh§n h÷c kÛ nång
+ABILITY_STUDY_CANCEL = 3	--Hüy bö h÷c kÛ nång
+ABILITY_DIALOG = {21,22,23,24,25}	--Hµp thoÕi chú thích kÛ nång
+
+--Biªn liên quan ðªn hi®u chïnh thuµc tính nhân v§t
+REFIX_ATTACK_COLD = 21
+REFIX_ATTACK_FIRE = 23
+REFIX_ATTACK_LIGHT = 25
+REFIX_ATTACK_POISON = 27
+
+--Ð¸nh nghîa biªn NPC chÑc nång
+PET_FULL	=	40		--Sñ ki®n h°i máu và ðµ vui vë cho Trân thú (không phäi ID script)
+PET_FULL_OK	=	41		--Xác nh§n sñ ki®n h°i máu và ðµ vui vë cho Trân thú (không phäi ID script)
+
+--S¯ hi®u script chuy¬n ð±i hi¬n th¸ ti«n
+MONEY_DISPLAY_SCRIPT_ID = 701604
+
+SHIMEN_MISSION_SCRIPT_ID = 229000
+
+--C¶ tr°ng tr÷t · LÕc Dß½ng: 0 : không ai tr°ng, 1 : còn 1 mänh chßa thu hoÕch, 2 : 2 mänh chßa thu hoÕch, 3 : 3 mänh chßa thu hoÕch, 4 : 4 mänh chßa thu hoÕch
+--ÐÕi Lý 36, LÕc Dß½ng 36, Tô Châu 36, ÐÕi Lý 2 36, ÐÕi Lý 3 36, Lâu Lan 10 ; thÑ tñ: ÐÕi Lý, LÕc Dß½ng, Tô Châu, ÐÕi Lý 2, ÐÕi Lý 3, Lâu Lan
+PLANTFLAG = {0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,
+						 0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,
+				 0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,
+							0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,
+					0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 --20 c¶ b¡t ð¥u t× Lâu Lan
+			 0,0,0,0,0,0,0,0,0,0,
+			 0,0,0,0,0,0,0,0,0,0,
+			 --Thúc Hà 7 zchw
+			 0,0,0,0,0,0,0,
+	}
+
+--T÷a ðµ bù nhìn r½m tr°ng tr÷t
+--ÐÕi Lý 36, LÕc Dß½ng 36, Tô Châu 36, ÐÕi Lý 2 36, ÐÕi Lý 3 36 ; thÑ tñ: ÐÕi Lý, LÕc Dß½ng, Tô Châu, ÐÕi Lý 2, ÐÕi Lý 3
+PLANTNPC_ADDRESS ={{X=37,Z=93,Scene=2,X_MIN=35,X_MAX=40,Z_MIN=90,Z_MAX=96},
+					{X=46,Z=93,Scene=2,X_MIN=43,X_MAX=48,Z_MIN=90,Z_MAX=96},
+					{X=37,Z=101,Scene=2,X_MIN=35,X_MAX=40,Z_MIN=98,Z_MAX=104},
+					{X=46,Z=101,Scene=2,X_MIN=43,X_MAX=48,Z_MIN=98,Z_MAX=104},
+					{X=38,Z=109,Scene=2,X_MIN=35,X_MAX=40,Z_MIN=106,Z_MAX=112},
+					{X=46,Z=109,Scene=2,X_MIN=43,X_MAX=48,Z_MIN=106,Z_MAX=112},
+					{X=37,Z=117,Scene=2,X_MIN=35,X_MAX=40,Z_MIN=114,Z_MAX=120},
+					{X=46,Z=117,Scene=2,X_MIN=43,X_MAX=48,Z_MIN=114,Z_MAX=120},
+					{X=38,Z=125,Scene=2,X_MIN=35,X_MAX=40,Z_MIN=122,Z_MAX=128},
+					{X=46,Z=125,Scene=2,X_MIN=43,X_MAX=48,Z_MIN=122,Z_MAX=128},
+					{X=38,Z=134,Scene=2,X_MIN=35,X_MAX=40,Z_MIN=131,Z_MAX=137},
+					{X=46,Z=134,Scene=2,X_MIN=43,X_MAX=48,Z_MIN=131,Z_MAX=138},
+						{X=264,Z=175,Scene=2,X_MIN=262,X_MAX=266,Z_MIN=172,Z_MAX=178},
+						{X=270,Z=175,Scene=2,X_MIN=268,X_MAX=272,Z_MIN=172,Z_MAX=178},
+						{X=277,Z=175,Scene=2,X_MIN=275,X_MAX=279,Z_MIN=173,Z_MAX=178},
+						{X=287,Z=175,Scene=2,X_MIN=285,X_MAX=289,Z_MIN=172,Z_MAX=178},
+						{X=270,Z=183,Scene=2,X_MIN=268,X_MAX=272,Z_MIN=180,Z_MAX=186},
+						{X=277,Z=183,Scene=2,X_MIN=275,X_MAX=279,Z_MIN=180,Z_MAX=186},
+						{X=287,Z=183,Scene=2,X_MIN=285,X_MAX=289,Z_MIN=180,Z_MAX=186},
+						{X=270,Z=192,Scene=2,X_MIN=268,X_MAX=272,Z_MIN=189,Z_MAX=195},
+						{X=277,Z=192,Scene=2,X_MIN=275,X_MAX=279,Z_MIN=189,Z_MAX=195},
+						{X=287,Z=192,Scene=2,X_MIN=285,X_MAX=289,Z_MIN=189,Z_MAX=195},
+						{X=287,Z=200,Scene=2,X_MIN=285,X_MAX=289,Z_MIN=197,Z_MAX=203},
+						{X=287,Z=209,Scene=2,X_MIN=285,X_MAX=289,Z_MIN=206,Z_MAX=212},
+					{X=134,Z=272,Scene=2,X_MIN=132,X_MAX=136,Z_MIN=269,Z_MAX=274},
+					{X=141,Z=272,Scene=2,X_MIN=139,X_MAX=143,Z_MIN=269,Z_MAX=274},
+					{X=148,Z=272,Scene=2,X_MIN=146,X_MAX=150,Z_MIN=269,Z_MAX=275},
+					{X=173,Z=271,Scene=2,X_MIN=171,X_MAX=175,Z_MIN=268,Z_MAX=274},
+					{X=181,Z=271,Scene=2,X_MIN=179,X_MAX=183,Z_MIN=268,Z_MAX=274},
+					{X=188,Z=271,Scene=2,X_MIN=186,X_MAX=190,Z_MIN=268,Z_MAX=273},
+					{X=134,Z=279,Scene=2,X_MIN=132,X_MAX=136,Z_MIN=276,Z_MAX=281},
+					{X=141,Z=279,Scene=2,X_MIN=139,X_MAX=143,Z_MIN=276,Z_MAX=281},
+					{X=148,Z=279,Scene=2,X_MIN=146,X_MAX=150,Z_MIN=276,Z_MAX=282},
+					{X=173,Z=279,Scene=2,X_MIN=171,X_MAX=175,Z_MIN=276,Z_MAX=281},
+					{X=181,Z=279,Scene=2,X_MIN=179,X_MAX=183,Z_MIN=276,Z_MAX=281},
+					{X=188,Z=279,Scene=2,X_MIN=186,X_MAX=190,Z_MIN=276,Z_MAX=281},
+						{X=47,Z=160,Scene=0,X_MIN=44,X_MAX=50,Z_MIN=156,Z_MAX=164},
+						{X=41,Z=170,Scene=0,X_MIN=38,X_MAX=44,Z_MIN=166,Z_MAX=174},
+						{X=48,Z=170,Scene=0,X_MIN=45,X_MAX=51,Z_MIN=166,Z_MAX=174},
+						{X=56,Z=170,Scene=0,X_MIN=53,X_MAX=59,Z_MIN=166,Z_MAX=174},
+						{X=63,Z=170,Scene=0,X_MIN=60,X_MAX=66,Z_MIN=166,Z_MAX=174},
+						{X=41,Z=179,Scene=0,X_MIN=38,X_MAX=44,Z_MIN=175,Z_MAX=183},
+						{X=48,Z=179,Scene=0,X_MIN=45,X_MAX=51,Z_MIN=175,Z_MAX=183},
+						{X=56,Z=179,Scene=0,X_MIN=53,X_MAX=59,Z_MIN=175,Z_MAX=183},
+						{X=63,Z=179,Scene=0,X_MIN=60,X_MAX=66,Z_MIN=175,Z_MAX=183},
+						{X=44,Z=188,Scene=0,X_MIN=41,X_MAX=47,Z_MIN=184,Z_MAX=192},
+						{X=51,Z=188,Scene=0,X_MIN=48,X_MAX=54,Z_MIN=184,Z_MAX=192},
+						{X=51,Z=197,Scene=0,X_MIN=48,X_MAX=54,Z_MIN=193,Z_MAX=201},
+					{X=269,Z=162,Scene=0,X_MIN=266,X_MAX=272,Z_MIN=158,Z_MAX=166},
+					{X=276,Z=162,Scene=0,X_MIN=273,X_MAX=279,Z_MIN=158,Z_MAX=166},
+					{X=255,Z=170,Scene=0,X_MIN=252,X_MAX=258,Z_MIN=166,Z_MAX=174},
+					{X=262,Z=170,Scene=0,X_MIN=259,X_MAX=265,Z_MIN=166,Z_MAX=174},
+					{X=269,Z=170,Scene=0,X_MIN=266,X_MAX=272,Z_MIN=166,Z_MAX=174},
+					{X=276,Z=170,Scene=0,X_MIN=273,X_MAX=279,Z_MIN=166,Z_MAX=174},
+					{X=255,Z=178,Scene=0,X_MIN=252,X_MAX=258,Z_MIN=174,Z_MAX=182},
+					{X=262,Z=178,Scene=0,X_MIN=259,X_MAX=265,Z_MIN=174,Z_MAX=182},
+					{X=269,Z=179,Scene=0,X_MIN=266,X_MAX=272,Z_MIN=175,Z_MAX=183},
+					{X=276,Z=179,Scene=0,X_MIN=273,X_MAX=279,Z_MIN=175,Z_MAX=183},
+					{X=262,Z=187,Scene=0,X_MIN=259,X_MAX=265,Z_MIN=183,Z_MAX=191},
+					{X=269,Z=187,Scene=0,X_MIN=263,X_MAX=272,Z_MIN=183,Z_MAX=191},
+						{X=77,Z=251,Scene=0,X_MIN=74,X_MAX=80,Z_MIN=247,Z_MAX=255},
+						{X=83,Z=251,Scene=0,X_MIN=80,X_MAX=86,Z_MIN=247,Z_MAX=255},
+						{X=89,Z=251,Scene=0,X_MIN=86,X_MAX=92,Z_MIN=247,Z_MAX=255},
+						{X=94,Z=251,Scene=0,X_MIN=91,X_MAX=97,Z_MIN=247,Z_MAX=255},
+						{X=100,Z=251,Scene=0,X_MIN=97,X_MAX=103,Z_MIN=247,Z_MAX=255},
+						{X=77,Z=259,Scene=0,X_MIN=74,X_MAX=80,Z_MIN=255,Z_MAX=264},
+						{X=83,Z=259,Scene=0,X_MIN=80,X_MAX=86,Z_MIN=255,Z_MAX=264},
+						{X=89,Z=259,Scene=0,X_MIN=86,X_MAX=92,Z_MIN=255,Z_MAX=264},
+						{X=94,Z=259,Scene=0,X_MIN=91,X_MAX=97,Z_MIN=255,Z_MAX=264},
+						{X=100,Z=259,Scene=0,X_MIN=97,X_MAX=103,Z_MIN=255,Z_MAX=264},
+						{X=227,Z=251,Scene=0,X_MIN=224,X_MAX=230,Z_MIN=247,Z_MAX=255},
+						{X=235,Z=251,Scene=0,X_MIN=232,X_MAX=238,Z_MIN=247,Z_MAX=255},
+							{X=64,Z=98,Scene=1,X_MIN=61,X_MAX=66,Z_MIN=95,Z_MAX=102},
+							{X=63,Z=110,Scene=1,X_MIN=61,X_MAX=66,Z_MIN=106,Z_MAX=113},
+							{X=56,Z=121,Scene=1,X_MIN=53,X_MAX=58,Z_MIN=117,Z_MAX=124},
+							{X=64,Z=121,Scene=1,X_MIN=61,X_MAX=66,Z_MIN=117,Z_MAX=124},
+							{X=63,Z=133,Scene=1,X_MIN=61,X_MAX=66,Z_MIN=130,Z_MAX=137},
+							{X=64,Z=145,Scene=1,X_MIN=61,X_MAX=66,Z_MIN=141,Z_MAX=148},
+							{X=52,Z=216,Scene=1,X_MIN=49,X_MAX=54,Z_MIN=212,Z_MAX=219},
+							{X=62,Z=212,Scene=1,X_MIN=60,X_MAX=65,Z_MIN=208,Z_MAX=215},
+							{X=51,Z=223,Scene=1,X_MIN=49,X_MAX=54,Z_MIN=220,Z_MAX=227},
+							{X=63,Z=222,Scene=1,X_MIN=60,X_MAX=65,Z_MIN=218,Z_MAX=225},
+							{X=51,Z=232,Scene=1,X_MIN=49,X_MAX=54,Z_MIN=228,Z_MAX=235},
+							{X=63,Z=232,Scene=1,X_MIN=20,X_MAX=65,Z_MIN=228,Z_MAX=235},
+						{X=119,Z=54,Scene=1,X_MIN=116,X_MAX=121,Z_MIN=50,Z_MAX=57},
+						{X=126,Z=54,Scene=1,X_MIN=124,X_MAX=129,Z_MIN=50,Z_MAX=57},
+						{X=136,Z=54,Scene=1,X_MIN=133,X_MAX=138,Z_MIN=50,Z_MAX=57},
+						{X=145,Z=54,Scene=1,X_MIN=142,X_MAX=147,Z_MIN=50,Z_MAX=57},
+						{X=154,Z=54,Scene=1,X_MIN=151,X_MAX=156,Z_MIN=50,Z_MAX=57},
+						{X=162,Z=54,Scene=1,X_MIN=160,X_MAX=165,Z_MIN=50,Z_MAX=57},
+						{X=194,Z=53,Scene=1,X_MIN=192,X_MAX=197,Z_MIN=49,Z_MAX=56},
+						{X=203,Z=53,Scene=1,X_MIN=200,X_MAX=205,Z_MIN=49,Z_MAX=56},
+						{X=209,Z=53,Scene=1,X_MIN=207,X_MAX=212,Z_MIN=49,Z_MAX=56},
+						{X=218,Z=53,Scene=1,X_MIN=216,X_MAX=221,Z_MIN=49,Z_MAX=56},
+						{X=227,Z=53,Scene=1,X_MIN=224,X_MAX=229,Z_MIN=49,Z_MAX=56},
+						{X=235,Z=53,Scene=1,X_MIN=232,X_MAX=237,Z_MIN=49,Z_MAX=56},
+							{X=114,Z=252,Scene=1,X_MIN=111,X_MAX=116,Z_MIN=248,Z_MAX=255},
+							{X=122,Z=252,Scene=1,X_MIN=119,X_MAX=124,Z_MIN=248,Z_MAX=255},
+							{X=129,Z=252,Scene=1,X_MIN=127,X_MAX=132,Z_MIN=248,Z_MAX=255},
+							{X=137,Z=252,Scene=1,X_MIN=135,X_MAX=140,Z_MIN=248,Z_MAX=255},
+							{X=145,Z=252,Scene=1,X_MIN=143,X_MAX=148,Z_MIN=248,Z_MAX=255},
+							{X=153,Z=252,Scene=1,X_MIN=151,X_MAX=156,Z_MIN=248,Z_MAX=255},
+							{X=217,Z=251,Scene=1,X_MIN=215,X_MAX=220,Z_MIN=247,Z_MAX=254},
+							{X=223,Z=251,Scene=1,X_MIN=221,X_MAX=226,Z_MIN=247,Z_MAX=254},
+							{X=229,Z=251,Scene=1,X_MIN=227,X_MAX=232,Z_MIN=247,Z_MAX=254},
+							{X=217,Z=259,Scene=1,X_MIN=215,X_MAX=220,Z_MIN=255,Z_MAX=262},
+							{X=223,Z=259,Scene=1,X_MIN=221,X_MAX=226,Z_MIN=255,Z_MAX=262},
+							{X=229,Z=259,Scene=1,X_MIN=227,X_MAX=232,Z_MIN=255,Z_MAX=262},
+					{X=37,Z=93,Scene=71,X_MIN=35,X_MAX=40,Z_MIN=90,Z_MAX=96},
+					{X=46,Z=93,Scene=71,X_MIN=43,X_MAX=48,Z_MIN=90,Z_MAX=96},
+					{X=37,Z=101,Scene=71,X_MIN=35,X_MAX=40,Z_MIN=98,Z_MAX=104},
+					{X=46,Z=101,Scene=71,X_MIN=43,X_MAX=48,Z_MIN=98,Z_MAX=104},
+					{X=38,Z=109,Scene=71,X_MIN=35,X_MAX=40,Z_MIN=106,Z_MAX=112},
+					{X=46,Z=109,Scene=71,X_MIN=43,X_MAX=48,Z_MIN=106,Z_MAX=112},
+					{X=37,Z=117,Scene=71,X_MIN=35,X_MAX=40,Z_MIN=114,Z_MAX=120},
+					{X=46,Z=117,Scene=71,X_MIN=43,X_MAX=48,Z_MIN=114,Z_MAX=120},
+					{X=38,Z=125,Scene=71,X_MIN=35,X_MAX=40,Z_MIN=122,Z_MAX=128},
+					{X=46,Z=125,Scene=71,X_MIN=43,X_MAX=48,Z_MIN=122,Z_MAX=128},
+					{X=38,Z=134,Scene=71,X_MIN=35,X_MAX=40,Z_MIN=131,Z_MAX=137},
+					{X=46,Z=134,Scene=71,X_MIN=43,X_MAX=48,Z_MIN=131,Z_MAX=138},
+						{X=264,Z=175,Scene=71,X_MIN=262,X_MAX=266,Z_MIN=172,Z_MAX=178},
+						{X=270,Z=175,Scene=71,X_MIN=268,X_MAX=272,Z_MIN=172,Z_MAX=178},
+						{X=277,Z=175,Scene=71,X_MIN=275,X_MAX=279,Z_MIN=173,Z_MAX=178},
+						{X=287,Z=175,Scene=71,X_MIN=285,X_MAX=289,Z_MIN=172,Z_MAX=178},
+						{X=270,Z=183,Scene=71,X_MIN=268,X_MAX=272,Z_MIN=180,Z_MAX=186},
+						{X=277,Z=183,Scene=71,X_MIN=275,X_MAX=279,Z_MIN=180,Z_MAX=186},
+						{X=287,Z=183,Scene=71,X_MIN=285,X_MAX=289,Z_MIN=180,Z_MAX=186},
+						{X=270,Z=192,Scene=71,X_MIN=268,X_MAX=272,Z_MIN=189,Z_MAX=195},
+						{X=277,Z=192,Scene=71,X_MIN=275,X_MAX=279,Z_MIN=189,Z_MAX=195},
+						{X=287,Z=192,Scene=71,X_MIN=285,X_MAX=289,Z_MIN=189,Z_MAX=195},
+						{X=287,Z=200,Scene=71,X_MIN=285,X_MAX=289,Z_MIN=197,Z_MAX=203},
+						{X=287,Z=209,Scene=71,X_MIN=285,X_MAX=289,Z_MIN=206,Z_MAX=212},
+					{X=134,Z=272,Scene=71,X_MIN=132,X_MAX=136,Z_MIN=269,Z_MAX=274},
+					{X=141,Z=272,Scene=71,X_MIN=139,X_MAX=143,Z_MIN=269,Z_MAX=274},
+					{X=148,Z=272,Scene=71,X_MIN=146,X_MAX=150,Z_MIN=269,Z_MAX=275},
+					{X=173,Z=271,Scene=71,X_MIN=171,X_MAX=175,Z_MIN=268,Z_MAX=274},
+					{X=181,Z=271,Scene=71,X_MIN=179,X_MAX=183,Z_MIN=268,Z_MAX=274},
+					{X=188,Z=271,Scene=71,X_MIN=186,X_MAX=190,Z_MIN=268,Z_MAX=273},
+					{X=134,Z=279,Scene=71,X_MIN=132,X_MAX=136,Z_MIN=276,Z_MAX=281},
+					{X=141,Z=279,Scene=71,X_MIN=139,X_MAX=143,Z_MIN=276,Z_MAX=281},
+					{X=148,Z=279,Scene=71,X_MIN=146,X_MAX=150,Z_MIN=276,Z_MAX=282},
+					{X=173,Z=279,Scene=71,X_MIN=171,X_MAX=175,Z_MIN=276,Z_MAX=281},
+					{X=181,Z=279,Scene=71,X_MIN=179,X_MAX=183,Z_MIN=276,Z_MAX=281},
+					{X=188,Z=279,Scene=71,X_MIN=186,X_MAX=190,Z_MIN=276,Z_MAX=281},
+							{X=37,Z=93,Scene=72,X_MIN=35,X_MAX=40,Z_MIN=90,Z_MAX=96},
+							{X=46,Z=93,Scene=72,X_MIN=43,X_MAX=48,Z_MIN=90,Z_MAX=96},
+							{X=37,Z=101,Scene=72,X_MIN=35,X_MAX=40,Z_MIN=98,Z_MAX=104},
+							{X=46,Z=101,Scene=72,X_MIN=43,X_MAX=48,Z_MIN=98,Z_MAX=104},
+							{X=38,Z=109,Scene=72,X_MIN=35,X_MAX=40,Z_MIN=106,Z_MAX=112},
+							{X=46,Z=109,Scene=72,X_MIN=43,X_MAX=48,Z_MIN=106,Z_MAX=112},
+							{X=37,Z=117,Scene=72,X_MIN=35,X_MAX=40,Z_MIN=114,Z_MAX=120},
+							{X=46,Z=117,Scene=72,X_MIN=43,X_MAX=48,Z_MIN=114,Z_MAX=120},
+							{X=38,Z=125,Scene=72,X_MIN=35,X_MAX=40,Z_MIN=122,Z_MAX=128},
+							{X=46,Z=125,Scene=72,X_MIN=43,X_MAX=48,Z_MIN=122,Z_MAX=128},
+							{X=38,Z=134,Scene=72,X_MIN=35,X_MAX=40,Z_MIN=131,Z_MAX=137},
+							{X=46,Z=134,Scene=72,X_MIN=43,X_MAX=48,Z_MIN=131,Z_MAX=138},
+					{X=264,Z=175,Scene=72,X_MIN=262,X_MAX=266,Z_MIN=172,Z_MAX=178},
+					{X=270,Z=175,Scene=72,X_MIN=268,X_MAX=272,Z_MIN=172,Z_MAX=178},
+					{X=277,Z=175,Scene=72,X_MIN=275,X_MAX=279,Z_MIN=173,Z_MAX=178},
+					{X=287,Z=175,Scene=72,X_MIN=285,X_MAX=289,Z_MIN=172,Z_MAX=178},
+					{X=270,Z=183,Scene=72,X_MIN=268,X_MAX=272,Z_MIN=180,Z_MAX=186},
+					{X=277,Z=183,Scene=72,X_MIN=275,X_MAX=279,Z_MIN=180,Z_MAX=186},
+					{X=287,Z=183,Scene=72,X_MIN=285,X_MAX=289,Z_MIN=180,Z_MAX=186},
+					{X=270,Z=192,Scene=72,X_MIN=268,X_MAX=272,Z_MIN=189,Z_MAX=195},
+					{X=277,Z=192,Scene=72,X_MIN=275,X_MAX=279,Z_MIN=189,Z_MAX=195},
+					{X=287,Z=192,Scene=72,X_MIN=285,X_MAX=289,Z_MIN=189,Z_MAX=195},
+					{X=287,Z=200,Scene=72,X_MIN=285,X_MAX=289,Z_MIN=197,Z_MAX=203},
+					{X=287,Z=209,Scene=72,X_MIN=285,X_MAX=289,Z_MIN=206,Z_MAX=212},
+						{X=134,Z=272,Scene=72,X_MIN=132,X_MAX=136,Z_MIN=269,Z_MAX=274},
+						{X=141,Z=272,Scene=72,X_MIN=139,X_MAX=143,Z_MIN=269,Z_MAX=274},
+						{X=148,Z=272,Scene=72,X_MIN=146,X_MAX=150,Z_MIN=269,Z_MAX=275},
+						{X=173,Z=271,Scene=72,X_MIN=171,X_MAX=175,Z_MIN=268,Z_MAX=274},
+						{X=181,Z=271,Scene=72,X_MIN=179,X_MAX=183,Z_MIN=268,Z_MAX=274},
+						{X=188,Z=271,Scene=72,X_MIN=186,X_MAX=190,Z_MIN=268,Z_MAX=273},
+						{X=134,Z=279,Scene=72,X_MIN=132,X_MAX=136,Z_MIN=276,Z_MAX=281},
+						{X=141,Z=279,Scene=72,X_MIN=139,X_MAX=143,Z_MIN=276,Z_MAX=281},
+						{X=148,Z=279,Scene=72,X_MIN=146,X_MAX=150,Z_MIN=276,Z_MAX=282},
+						{X=173,Z=279,Scene=72,X_MIN=171,X_MAX=175,Z_MIN=276,Z_MAX=281},
+						{X=181,Z=279,Scene=72,X_MIN=179,X_MAX=183,Z_MIN=276,Z_MAX=281},
+						{X=188,Z=279,Scene=72,X_MIN=186,X_MAX=190,Z_MIN=276,Z_MAX=281},
+					--Ði¬m tr°ng tr÷t Lâu Lan
+					{X=35,Z=206,Scene=186,X_MIN=33,X_MAX=37,Z_MIN=203,Z_MAX=208},
+					{X=41,Z=206,Scene=186,X_MIN=39,X_MAX=43,Z_MIN=203,Z_MAX=208},
+					{X=46,Z=206,Scene=186,X_MIN=43,X_MAX=47,Z_MIN=203,Z_MAX=208},
+					{X=51,Z=206,Scene=186,X_MIN=48,X_MAX=52,Z_MIN=203,Z_MAX=208},
+					{X=57,Z=206,Scene=186,X_MIN=54,X_MAX=58,Z_MIN=203,Z_MAX=208},
+					{X=57,Z=214,Scene=186,X_MIN=55,X_MAX=59,Z_MIN=211,Z_MAX=216},
+					{X=51,Z=214,Scene=186,X_MIN=49,X_MAX=53,Z_MIN=211,Z_MAX=216},
+					{X=46,Z=214,Scene=186,X_MIN=44,X_MAX=48,Z_MIN=211,Z_MAX=216},
+					{X=41,Z=214,Scene=186,X_MIN=39,X_MAX=43,Z_MIN=211,Z_MAX=216},
+					{X=35,Z=214,Scene=186,X_MIN=33,X_MAX=37,Z_MIN=211,Z_MAX=216},
+					--M¾i m· 10 mänh ð¤t · Lâu Lan
+					{X=97,Z=197,Scene=186,X_MIN=95,X_MAX=99,Z_MIN=194,Z_MAX=199},
+					{X=104,Z=197,Scene=186,X_MIN=102,X_MAX=106,Z_MIN=194,Z_MAX=199},
+					{X=97,Z=206,Scene=186,X_MIN=95,X_MAX=99,Z_MIN=203,Z_MAX=208},
+					{X=103,Z=206,Scene=186,X_MIN=101,X_MAX=105,Z_MIN=203,Z_MAX=208},
+					{X=109,Z=206,Scene=186,X_MIN=107,X_MAX=121,Z_MIN=203,Z_MAX=208},
+					{X=96,Z=216,Scene=186,X_MIN=94,X_MAX=98,Z_MIN=213,Z_MAX=218},
+					{X=102,Z=216,Scene=186,X_MIN=100,X_MAX=104,Z_MIN=213,Z_MAX=218},
+					{X=108,Z=216,Scene=186,X_MIN=106,X_MAX=110,Z_MIN=213,Z_MAX=218},
+					{X=96,Z=234,Scene=186,X_MIN=94,X_MAX=98,Z_MIN=231,Z_MAX=236},
+					{X=102,Z=234,Scene=186,X_MIN=100,X_MAX=104,Z_MIN=231,Z_MAX=236},
+						--Ði¬m tr°ng tr÷t Thúc Hà C± Tr¤n zchw
+					{X=288,Z= 284,Scene=420,X_MIN=287,X_MAX=291,Z_MIN=283,Z_MAX=287},
+  				{X=288,Z= 276,Scene=420,X_MIN=287,X_MAX=291,Z_MIN=275,Z_MAX=279},
+  				{X=288,Z= 268,Scene=420,X_MIN=287,X_MAX=291,Z_MIN=267,Z_MAX=271},
+ 				 	{X=288,Z= 259,Scene=420,X_MIN=287,X_MAX=291,Z_MIN=258,Z_MAX=262},
+  				{X=296,Z= 258,Scene=420,X_MIN=295,X_MAX=298,Z_MIN=257,Z_MAX=261},
+  				{X=296,Z= 267,Scene=420,X_MIN=295,X_MAX=298,Z_MIN=266,Z_MAX=270},
+  				{X=296,Z= 276,Scene=420,X_MIN=295,X_MAX=298,Z_MIN=275,Z_MAX=279}, 
+				}
+--S¯ hi®u sän ph¦m tr°ng tr÷t trong commonitem
+V_ZHONGZHI_ID = {20104001,20104002,20104003,20104004,20104005,20104006,20104007,20104008,20104009,20104010,
+				20104011,20104012,20105001,20105002,20105003,20105004,20105005,20105006,20105007,20105008,
+				20105009,20105010,20105011,20105012}
+--C¤p ðµ sän ph¦m tr°ng tr÷t
+V_ZHONGZHI_NEEDLEVEL = {1,2,3,4,5,6,7,8,9,10,
+						11,12,1,2,3,4,5,6,7,8,
+						9,10,11,12}
+--Tên sän ph¦m tr°ng tr÷t
+V_ZHONGZHI_NAME = {"Ti¬u mÕch chín s¾m","ÐÕi m­ chín s¾m","Ng÷c m­ chín s¾m","Hoa sinh chín s¾m","H°ng thñ chín s¾m","Cao lß½ng chín s¾m","Chi ma chín s¾m","Løc ð§u chín s¾m","Hoàng ð§u chín s¾m","Tàm ð§u chín s¾m",
+					"Mã linh thñ chín s¾m","Dñ ð¥u chín s¾m","Træ ma chín s¾m","Thäo miên chín s¾m","Á ma chín s¾m","Mµc miên chín s¾m","Hoàng ma chín s¾m","Vân miên chín s¾m","C§n ma chín s¾m","Nhung miên chín s¾m",
+					"S¾m vø Thanh ma","S¾m vø Thäi miên","S¾m vø La B¯ ma","S¾m vø Løc ð¸a miên",
+					"Muµn vø Ti¬u mÕch","Muµn vø ÐÕi m­","Muµn vø Ng÷c m­","Muµn vø Hoa sinh","Muµn vø H°ng thØ","Muµn vø Cao lß½ng","Muµn vø Chi ma","Muµn vø Løc ð§u","Muµn vø Hoàng ð§u","Muµn vø Tàm ð§u",
+					"Muµn vø Mã linh thØ","Muµn vø Dø ð¥u","Muµn vø Træ ma","Muµn vø Thäo miên","Muµn vø Á ma","Muµn vø Mµc miên","Vãn sän Hoàng ma","Vãn sän Vân miên","Vãn sän C§n ma","Vãn sän Nhung miên",
+					"Vãn sän Thanh ma","Vãn sän Thäi miên","Vãn sän La B¯ ma","Vãn sän Løc ð¸a miên"}
+--S¯ hi®u ði¬m sinh trß·ng cüa cây non khi tr°ng trong growpoint.txt
+V_ZHONGZHI_ITEMBOX_ID = {501,504,507,510,513,516,519,522,525,528,
+					531,534,537,540,543,546,549,552,555,558,
+					561,564,567,570,
+					701,704,707,710,713,716,719,722,725,728,
+					731,734,737,740,743,746,749,752,755,758,
+					761,764,767,770}
+
+--randomseed(mytime());
+
+--Ð¸nh nghîa macro s¯ ID môn phái
+MP_SHAOLIN  = 0
+MP_MINGJIAO = 1
+MP_GAIBANG  = 2--ok
+MP_WUDANG   = 3--ok
+MP_EMEI     = 4--ok
+MP_XINGSU   = 5--ok
+MP_DALI     = 6--ok
+MP_TIANSHAN = 7--ok
+MP_XIAOYAO  = 8--ok
+MP_WUMENPAI = 9
+MP_GUSU = 10--ok
+MP_TANGMEN = 11--ok
+MP_GUIGU = 12--ok
+MP_TAOHUADAO = 13--ok
+MP_JUEJINGGU = 14--ok
+MP_ERENGU = 15--ok
+
+--Script ID sß môn cüa môn phái....
+MENPAI_SHIMEN_SCRIPTID = {
+	229000,
+	229001,
+	229008,
+	229002,
+	229003,
+	229007,
+	229004,
+	229006,
+	229005,
+	-1,
+	893259,
+}
+
+--S¯ nhi®m vø sß môn cüa môn phái....
+MENPAI_SHIMEN_MISID = {
+	1060,
+	1070,
+	1065,
+	1075,
+	1090,
+	1095,
+	1080,
+	1100,
+	1085,
+	-1,
+	2126,
+}
+
+
+--Ð¸nh nghîa macro s¯ lßþng trß¶ng cänh
+SCENE_NUMBER  = 42
+
+--Ð¸nh nghîa macro tên trß¶ng cänh
+SCENE_NAME ={ "LÕc Dß½ng", "Tô Châu", "ÐÕi Lý", "Tung S½n", "Thái H°", "Kính H°", "Vô Lßþng S½n","Kiªm Các","Ðôn Hoàng","Thiªu Lâm Tñ"," cái Bang T±ng Ðà","Quang Minh Ði®n","Võ Ðang S½n", "Thiên Long Tñ", "Lång Ba Ðµng", "Nga Mi S½n", "Tinh Túc Häi", "Thiên S½n", "NhÕn Nam", "NhÕn B¡c", "Thäo Nguyên", "Liêu Tây", "Trß¶ng BÕch S½n", "Hoàng Long Phü", "Thß½ng S½n", "Nhî Häi", "ThÕch Lâm", "Ng÷c Khê", "Nam Chiªu", "Miêu Cß½ng", "Tây H°", "Long Tuy«n", "Võ Di", "Mai Lînh", "Nam Häi", "QuÏnh Châu", "Tø Hi«n Trang", "Yên TØ ‘", "Nh¤t Ph¦m Ðß¶ng", "Dñ træ 1", "Dñ træ 2", "Dñ træ 3"}
+
+--*******************************************************************************
+--S¯ trß¶ng cänh, t÷a ðµ, script nhi®m vø tß½ng Ñng, tên cüa NPC møc tiêu nhi®m vø ðßa thß kiªm ti«n · LÕc Dß½ng
+--*******************************************************************************
+MISSION_LUOYANG_SENDMAIL ={{X=216,Z=135,SCENE=0,SCRIPT=250501,TIP="Nghiêm Bách Thäo"},
+							{X=138,Z=164,SCENE=2,SCRIPT=250502,TIP="Trß½ng Minh Cänh"}
+						}
+
+MISSION_4006=4006
+MISSION_4007=4007
+MISSION_4008=4008
+MISSION_4009=4009
+MISSION_4013=4013
+MISSION_4022=4022
+MISSION_4028=4028
+MISSION_546=546
+MISSION_564=564
+MISSION_561=561
+
+--*******************************************************************************
+--Ð¸nh nghîa biªn cu¯i cùng trong Msg 2 player, bi¬u th¸ trß¾c vån bän nh¡c nh· cüa cØa s± trò chuy®n không có vån bän khác
+--*******************************************************************************
+MSG2PLAYER_PARA=8
+
+--*******************************************************************************
+--Các giá tr¸ khä dî cüa param 0 trong thß thñc thi
+--*******************************************************************************
+MAIL_REPUDIATE				= 1			--CßÞng chª ly hôn
+MAIL_BETRAYMASTER			= 2			--Phän sß
+MAIL_EXPELPRENTICE			= 3			--Khai tr× ð° ð®
+MAIL_UPDATE_ATTR			= 4			--Làm m¾i thuµc tính
+MAIL_UNSWEAR				= 5			--Giäi tr× kªt bái
+MAIL_PRENTICE_EXP			= 6			--Ð° ð® c¯ng hiªn EXP cho sß phø
+MAIL_COMMISIONSHOP			= 7			--Thß cØa hàng ký gØi
+MAIL_HUASHANJIANGLI			=	8			--Liên quan ðªn ph¥n thß·ng Hoa S½n Lu§n Kiªm
+MAIL_SHITUPRIZE				= 9				--Ð° ð® t£ng c½ hµi rút thß·ng cho sß phø
+MAIL_SHITUPRIZE_GOODBAD = 10		--Thß·ng EXP và giá tr¸ thi®n ác
+MIAL_SHITU_CHUSHI		= 11				--Ra sß c¤p 45
+MAIL_FINDFRIEND_DELINFO = 12        --H® th¯ng kªt các hÕ, ngß¶i ch½i chü ðµng ho£c h® th¯ng thu h°i thông tin mà ngß¶i ch½i ðã phát
+MAIL_YBMARKET_MAIL		= 13		--Thß thao tác mµt ph¥n cüa th¸ trß¶ng giao d¸ch Nguyên bäo
+MAIL_QIXITOPLIST_MAIL	= 14		--Thß thao tác bäng xªp hÕng Th¤t T¸ch
+MAIL_PLAYERSHOP_SALEOUT	= 15		--Rút v¯n t× cØa hàng ngß¶i ch½i
+
+--*******************************************************************************
+--Ð¸nh nghîa macro công thÑc
+--*******************************************************************************
+USERECIPE_SCRIPT	= 713501			--Mã script sØ døng công thÑc
+
+--*******************************************************************************
+--KÛ nång sinh hoÕt
+--*******************************************************************************
+
+ABILITY_PENGREN	= 1		--S¯ hi®u kÛ nång n¤u nß¾ng
+ABILITY_ZHIYAO	= 2		--S¯ hi®u kÛ nång chª dßþc
+ABILITY_XIANGQIAN	= 3		--S¯ hi®u kÛ nång khäm nÕm
+ABILITY_ZHUZAO= 4		--S¯ hi®u kÛ nång ðúc
+ABILITY_FENGREN	= 5		--S¯ hi®u kÛ nång may vá
+ABILITY_GONGYI	= 6		--S¯ hi®u kÛ nång chª tác
+ABILITY_CAIKUANG	= 7		--S¯ hi®u kÛ nång khai thác
+ABILITY_CAIYAO	= 8		--S¯ hi®u kÛ nång hái thu¯c
+ABILITY_DIAOYU	= 9		--S¯ hi®u kÛ nång câu cá
+ABILITY_ZHONGZHI	= 10		--S¯ hi®u kÛ nång tr°ng tr÷t
+ABILITY_KAIGUANG	= 11		--S¯ hi®u kÛ nång khai quang
+ABILITY_SHENGHUOSHU	= 12		--S¯ hi®u kÛ nång thánh höa
+ABILITY_NIANGJIU	= 13		--S¯ hi®u kÛ nång n¤u rßþu
+ABILITY_XUANBINGSHU	= 14		--S¯ hi®u kÛ nång huy«n bång
+ABILITY_ZHIGU	= 15		--S¯ hi®u kÛ nång chª c±
+ABILITY_ZHIDU	= 16		--S¯ hi®u kÛ nång chª ðµc
+ABILITY_ZHIFU	= 17		--S¯ hi®u kÛ nång chª phù
+ABILITY_LIANDAN	= 18		--S¯ hi®u kÛ nång luy®n ðan
+ABILITY_QIMENDUNJIA	= 19		--Mã s¯ kÛ nång KÏ Môn Ðµn Giáp
+ABILITY_GONGCHENGXUE	= 20		--Mã s¯ kÛ nång Công Trình H÷c
+ABILITY_QUGUI	= 21		--Mã s¯ kÛ nång Khu QuÖ
+ABILITY_WABAO	= 22		--Mã s¯ kÛ nång Ðào Bäo
+ABILITY_PAOSHANG	= 23		--Mã s¯ kÛ nång ChÕy Buôn
+ABILITY_SHAJIA	= 24		--Mã s¯ kÛ nång Sát Giá
+ABILITY_REMAI	= 25		--Mã s¯ kÛ nång Nhi®t MÕi
+ABILITY_CAOZUOZHONG	= 26		--Mã s¯ kÛ nång Ðang Thao Tác
+ABILITY_YAOLI = 27		--Mã s¯ kÛ nång Dßþc Lý
+ABILITY_YANGSHENGFA = 28 --DßÞng sinh pháp
+ABILITY_FOFA = 29	--Ph§t Pháp - Thiªu Lâm - Dùng ð¬ h² trþ	Khai Quang
+ABILITY_CAIHUOSHU = 30	--Thái Höa Thu§t - Minh Giáo - Dùng ð¬ h² trþ	Thánh Höa Thu§t
+ABILITY_LIANHUALUO = 31	--Liên Hoa LÕc - Cái Bang - Dùng ð¬ h² trþ	œ Rßþu
+ABILITY_CAIBINGSHU = 32	--Thái Bång Thu§t - Thiên S½n - Dùng ð¬ h² trþ	Huy«n Bång Thu§t
+ABILITY_JINGMAIBAIJUE = 33	--Kinh MÕch Bách Quyªt - ÐÕi Lý - Dùng ð¬ h² trþ	Chª C±
+ABILITY_YINCHONGSHU = 34	--Dçn Trùng Thu§t - Tinh Túc - Dùng ð¬ h² trþ	Chª Ðµc
+ABILITY_LINGXINSHU = 35	--Linh Tâm Thu§t - Nga Mi - Dùng ð¬ h² trþ	Chª Phù
+ABILITY_DAOFA = 36	--ÐÕo Pháp - Võ Ðang - Dùng ð¬ h² trþ	Luy®n Ðan
+ABILITY_LIUYIFENGGU = 37	--Løc Ngh® Phong C¯t - Tiêu Dao - Dùng ð¬ h² trþ	KÏ Môn Ðµn Giáp
+ABILITY_QISHU	= 38	--KÜ Thu§t
+ABILITY_GPS	= 39	--Ð¸nh V¸ Phù
+ABILITY_HUOXUE	= 40	--HoÕt Huyªt
+ABILITY_YANGQI	= 41	--DßÞng khí
+ABILITY_QIANGSHEN	=	42	--Cß¶ng thân
+ABILITY_JIANTI	=	43	--Ki®n th¬
+ABILITY_XIUSHEN	=	44	--Tu thân
+ABILITY_SUTI	=	45	--T¯ th¬
+ABILITY_CAILIAOHECHENG = 49	--Ghép nguyên li®u	Ghép nguyên li®u
+ABILITY_ZHIYUANCHAOTING = 50	--Chi viên tri«u ðình
+ABILITY_GUILD_CIAKUANG = 51	--Bang hµi tuyên chiªn khai thác
+ABILITY_SHIHUA = 52	--Th¸ hoa
+ABILITY_TIAOXIANG = 53	--Ði«u Hß½ng
+
+--*******************************************************************************
+--Thông tin chi tiªt kÛ nång sinh hoÕt thành th¸, tên kÛ nång sinh hoÕt, s¯ script kÛ nång sinh hoÕt, tên hàm tß½ng Ñng
+--yangjun chü yªu t°n tÕi ð¬ tß½ng thích v¾i script kÛ nång sinh hoÕt cû ðã có
+--*******************************************************************************
+--Chï møc ID kÛ nång sinh hoÕt
+--aname là tên cüa kÛ nång sinh hoÕt này
+--script là s¯ script cüa kÛ nång sinh hoÕt này (h÷c, nâng c¤p, tìm hi¬u)
+
+CITY_ABILITY_DETAIL	=	{
+	--KÛ nång sinh hoÕt m¾i
+	[ABILITY_HUOXUE]	=	{aname="HoÕt Huyªt",script={713622,713622,713622}},
+	[ABILITY_YANGQI]	=	{aname="DßÞng khí",script={713623,713623,713623}},
+	[ABILITY_QIANGSHEN]	=	{aname="Cß¶ng thân",script={713624,713624,713624}},
+	[ABILITY_JIANTI]	=	{aname="Ki®n th¬",script={713625,713625,713625}},
+	[ABILITY_XIUSHEN]	=	{aname="Tu thân",script={713626,713626,713626}},
+	[ABILITY_SUTI]		=	{aname="T¯ th¬",script={713627,713627,713627}},
+	--KÛ nång sinh hoÕt v¯n có
+	[ABILITY_ZHUZAO]	=	{aname="Rèn",script={713505,713564,713604}},
+	[ABILITY_FENGREN]	=	{aname="May vá",script={713506,713565,713605}},
+	[ABILITY_CAIKUANG]	=	{aname="Khai thác",script={713508,713567,713607}},
+	[ABILITY_GONGYI]	=	{aname="Chª tÕo",script={713507,713566,713606}},
+	--[ABILITY_XIANGQIAN]	=	{aname="Khäm nÕm",script={ 713504, 713563, 713603 }},
+	[ABILITY_ZHONGZHI]	=	{aname="Tr°ng tr÷t",script={713511,713570,713610}},
+	[ABILITY_CAIYAO]	=	{aname="Hái thu¯c",script={713509,713568,713608}},
+	[ABILITY_DIAOYU]	=	{aname="Câu cá",script={713510,713569,713609}},
+--[ABILITY_PAOSHANG]	=	{aname="ChÕy thß½ng",script={,,}},
+--[ABILITY_GONGCHENGXUE]	=	{aname="Công trình h÷c",script={,,}},
+	[ABILITY_PENGREN]	=	{aname="N¤u ån",script={-1,713561,713601}},
+	[ABILITY_YANGSHENGFA]	=	{aname="DßÞng sinh",script={713528,713587,713621}},
+	[ABILITY_ZHIYAO]	=	{aname="Luy®n dßþc",script={713503,713562,713602}},
+	[ABILITY_YAOLI]	=	{aname="Dßþc lý",script={713527,713586,713620}},
+}
+
+--*******************************************************************************
+--Liên quan ðªn công trình thành th¸
+--*******************************************************************************
+CITY_BUILDING_XIANYA			= 0			--Huy®n nha 0
+CITY_BUILDING_XIANGFANG		= 1     --Tß½ng phòng 1
+CITY_BUILDING_JIUSI				= 2     --TØu quán 2
+CITY_BUILDING_QIANZHUANG	= 3     --Ti«n Trang 3
+CITY_BUILDING_FANGJUFANG	= 4     --Giáp 4
+CITY_BUILDING_DUANTAI			= 5     --Lò rèn 5
+CITY_BUILDING_WUJUFANG		= 6     --Võ cø 6
+CITY_BUILDING_MICANG			= 7     --Kho lß½ng 7
+CITY_BUILDING_CHENGQIANG	= 8     --Tß¶ng thành 8
+CITY_BUILDING_JIFANG			= 9     --T§p phöng 9
+CITY_BUILDING_YISHE				= 10    --Y xá 10
+CITY_BUILDING_WUFANG			= 11    --Võ phöng 11
+CITY_BUILDING_JIANTA			= 12    --Tháp tên 12
+CITY_BUILDING_SHUFANG			= 13    --Thß phòng 13
+CITY_BUILDING_QIJI				= 14    --KÏ tích 14
+CITY_BUILDING_XIAOCHANG		= 15    --Giáo Trß¶ng 15
+CITY_BUILDING_HUOBINGTA		= 16    --Tháp lØa bång 16
+CITY_BUILDING_DAQI				= 17    --ÐÕi kÏ 17
+
+CITY_IND_RATE		= 0		--Tï l® công nghi®p 0
+CITY_AGR_RATE		=	1   --Tï l® nông nghi®p 1
+CITY_COM_RATE		=	2   --Tï l® thß½ng mÕi 2
+CITY_DEF_RATE		=	3   --Tï l® phòng v® 3
+CITY_TECH_RATE	=	4   --Tï l® khoa h÷c kÛ thu§t 4
+CITY_AMBI_RATE	=	5   --Tï l® m· rµng 5
+
+--*******************************************************************************
+--Bäng tß½ng Ñng giæa công trình thành th¸ và 6 tï l®
+--*******************************************************************************
+CITY_BUILDING_SIXRATE = {
+					[CITY_BUILDING_XIANYA]			= CITY_AMBI_RATE,
+					[CITY_BUILDING_XIANGFANG]   = CITY_AMBI_RATE,
+					[CITY_BUILDING_JIUSI]       = CITY_AMBI_RATE,
+					[CITY_BUILDING_QIANZHUANG]   = CITY_AMBI_RATE,
+					[CITY_BUILDING_FANGJUFANG]   = CITY_AMBI_RATE,
+					[CITY_BUILDING_DUANTAI]     = CITY_AMBI_RATE,
+					[CITY_BUILDING_WUJUFANG]    = CITY_AMBI_RATE,
+					[CITY_BUILDING_MICANG]      = CITY_AMBI_RATE,
+					[CITY_BUILDING_CHENGQIANG]   = CITY_AMBI_RATE,
+					[CITY_BUILDING_JIFANG]      = CITY_AMBI_RATE,
+					[CITY_BUILDING_YISHE]       = CITY_AMBI_RATE,
+					[CITY_BUILDING_WUFANG]      = CITY_AMBI_RATE,
+					[CITY_BUILDING_JIANTA]      = CITY_AMBI_RATE,
+					[CITY_BUILDING_SHUFANG]     = CITY_AMBI_RATE,
+					[CITY_BUILDING_QIJI]        = CITY_AMBI_RATE,
+					[CITY_BUILDING_XIAOCHANG]   = CITY_AMBI_RATE,
+					[CITY_BUILDING_HUOBINGTA]   = CITY_AMBI_RATE,
+					[CITY_BUILDING_DAQI]	      = CITY_AMBI_RATE,
+}
+
+--*******************************************************************************
+--Bäng kÛ nång sinh hoÕt có th¬ h÷c trong tòa nhà thành th¸
+--*******************************************************************************
+CITY_BUILDING_ABILITY_LIST = {
+					--[CITY_BUILDING_SHUFANG]		= {ABILITY_XIUSHEN,ABILITY_SUTI},
+					[CITY_BUILDING_DUANTAI]		= {ABILITY_ZHUZAO,ABILITY_FENGREN,ABILITY_CAIKUANG,ABILITY_GONGYI},
+					[CITY_BUILDING_MICANG]		= {ABILITY_ZHONGZHI,ABILITY_CAIYAO,ABILITY_HUOXUE},
+					[CITY_BUILDING_JIFANG]		=	{ABILITY_DIAOYU,ABILITY_YANGQI},
+					[CITY_BUILDING_JIUSI]			=	{ABILITY_PENGREN,ABILITY_YANGSHENGFA},
+					[CITY_BUILDING_YISHE]			=	{ABILITY_ZHIYAO,ABILITY_YAOLI},
+					[CITY_BUILDING_QIANZHUANG]=	{ABILITY_QIANGSHEN,ABILITY_JIANTI},
+}
+
+--*******************************************************************************
+--Bäng c¤u hình ði«u ki®n h÷c và nâng c¤p kÛ nång sinh hoÕt trong tòa nhà thành th¸
+--CITY_BUILDING_ABILITY_RULE[ID tòa nhà][C¤p tòa nhà] = {aid=ID kÛ nång, amin=C¤p t¯i thi¬u có th¬ h÷c, amax=C¤p t¯i ða có th¬ h÷c}
+--*******************************************************************************
+CITY_BUILDING_ABILITY_RULE = {}
+CITY_BUILDING_ABILITY_RULE[CITY_BUILDING_SHUFANG]	= {
+					[2] = {
+										{aid=ABILITY_XIUSHEN,			amin=0,		amax=30},
+										{aid=ABILITY_SUTI,				amin=0,		amax=30},
+					},
+					[3] = {
+										{aid=ABILITY_XIUSHEN,			amin=0,		amax=60},
+										{aid=ABILITY_SUTI,				amin=0,		amax=60},
+					},
+					[4] = {
+										{aid=ABILITY_XIUSHEN,			amin=0,		amax=100},
+										{aid=ABILITY_SUTI,				amin=0,		amax=100},
+					},
+}
+
+CITY_BUILDING_ABILITY_RULE[CITY_BUILDING_DUANTAI]		= {
+					[0] = {
+										{aid=ABILITY_ZHUZAO,			amin=0,		amax=6},
+										{aid=ABILITY_FENGREN,			amin=0,		amax=6},
+										{aid=ABILITY_CAIKUANG,		amin=0,		amax=6},
+										{aid=ABILITY_GONGYI,			amin=0,		amax=6},
+--										{aid=ABILITY_XIANGQIAN,		amin=0,		amax=6},
+					},
+					[1] = {
+										{aid=ABILITY_ZHUZAO,			amin=0,		amax=7},
+										{aid=ABILITY_FENGREN,			amin=0,		amax=7},
+										{aid=ABILITY_CAIKUANG,		amin=0,		amax=7},
+										{aid=ABILITY_GONGYI,			amin=0,		amax=7},
+--										{aid=ABILITY_XIANGQIAN,		amin=0,		amax=7},
+					},
+					[2] = {
+										{aid=ABILITY_ZHUZAO,			amin=0,		amax=8},
+										{aid=ABILITY_FENGREN,			amin=0,		amax=8},
+										{aid=ABILITY_CAIKUANG,		amin=0,		amax=8},
+										{aid=ABILITY_GONGYI,			amin=0,		amax=8},
+--										{aid=ABILITY_XIANGQIAN,		amin=0,		amax=8},
+					},
+					[3] = {
+										{aid=ABILITY_ZHUZAO,			amin=0,		amax=9},
+										{aid=ABILITY_FENGREN,			amin=0,		amax=9},
+										{aid=ABILITY_CAIKUANG,		amin=0,		amax=9},
+										{aid=ABILITY_GONGYI,			amin=0,		amax=9},
+--										{aid=ABILITY_XIANGQIAN,		amin=0,		amax=9},
+					},
+					[4] = {
+										{aid=ABILITY_ZHUZAO,			amin=0,		amax=10},
+										{aid=ABILITY_FENGREN,			amin=0,		amax=10},
+										{aid=ABILITY_CAIKUANG,		amin=0,		amax=10},
+										{aid=ABILITY_GONGYI,			amin=0,		amax=10},
+--										{aid=ABILITY_XIANGQIAN,		amin=0,		amax=10},
+					},
+}
+
+CITY_BUILDING_ABILITY_RULE[CITY_BUILDING_MICANG]		= {
+					[0] = {
+										{aid=ABILITY_ZHONGZHI,		amin=0,		amax=6},
+										{aid=ABILITY_CAIYAO,			amin=0,		amax=6},
+					},
+					[1] = {
+										{aid=ABILITY_ZHONGZHI,		amin=0,		amax=7},
+										{aid=ABILITY_CAIYAO,			amin=0,		amax=7},
+					},
+					[2] = {
+										{aid=ABILITY_ZHONGZHI,		amin=0,		amax=8},
+										{aid=ABILITY_CAIYAO,			amin=0,		amax=8},
+										{aid=ABILITY_HUOXUE,			amin=0,		amax=30},
+					},
+					[3] = {
+										{aid=ABILITY_ZHONGZHI,		amin=0,		amax=9},
+										{aid=ABILITY_CAIYAO,			amin=0,		amax=9},
+										{aid=ABILITY_HUOXUE,			amin=0,		amax=60},
+					},
+					[4] = {
+										{aid=ABILITY_ZHONGZHI,		amin=0,		amax=10},
+										{aid=ABILITY_CAIYAO,			amin=0,		amax=10},
+										{aid=ABILITY_HUOXUE,			amin=0,		amax=100},
+					},
+}
+
+CITY_BUILDING_ABILITY_RULE[CITY_BUILDING_JIFANG]		=	{
+					[0] = {
+										{aid=ABILITY_DIAOYU,			amin=0,		amax=6},
+					},
+					[1] = {
+										{aid=ABILITY_DIAOYU,			amin=0,		amax=7},
+					},
+					[2] = {
+										{aid=ABILITY_DIAOYU,			amin=0,		amax=8},
+										{aid=ABILITY_YANGQI,			amin=0,		amax=30},
+					},
+					[3] = {
+										{aid=ABILITY_DIAOYU,			amin=0,		amax=9},
+										{aid=ABILITY_YANGQI,			amin=0,		amax=60},
+					},
+					[4] = {
+										{aid=ABILITY_DIAOYU,			amin=0,		amax=10},
+										{aid=ABILITY_YANGQI,			amin=0,		amax=100},
+					},
+}
+
+CITY_BUILDING_ABILITY_RULE[CITY_BUILDING_JIUSI]			=	{
+					[1] = {
+										{aid=ABILITY_PENGREN,			amin=0,		amax=7},
+										{aid=ABILITY_YANGSHENGFA,	amin=0,		amax=50},
+					},
+					[2] = {
+										{aid=ABILITY_PENGREN,			amin=0,		amax=9},
+										{aid=ABILITY_YANGSHENGFA,	amin=0,		amax=70},
+					},
+					[3] = {
+										{aid=ABILITY_PENGREN,			amin=0,		amax=10},
+										{aid=ABILITY_YANGSHENGFA,	amin=0,		amax=99},
+					},
+}
+
+CITY_BUILDING_ABILITY_RULE[CITY_BUILDING_YISHE]			=	{
+					[1] = {
+										{aid=ABILITY_ZHIYAO,			amin=0,		amax=7},
+										{aid=ABILITY_YAOLI,				amin=0,		amax=50},
+					},
+					[2] = {
+										{aid=ABILITY_ZHIYAO,			amin=0,		amax=9},
+										{aid=ABILITY_YAOLI,				amin=0,		amax=70},
+					},
+					[3] = {
+										{aid=ABILITY_ZHIYAO,			amin=0,		amax=10},
+										{aid=ABILITY_YAOLI,				amin=0,		amax=99},
+					},
+}
+
+CITY_BUILDING_ABILITY_RULE[CITY_BUILDING_QIANZHUANG]=	{
+					[2] = {
+										{aid=ABILITY_QIANGSHEN,		amin=0,		amax=30},
+										{aid=ABILITY_JIANTI,			amin=0,		amax=30},
+					},
+					[3] = {
+										{aid=ABILITY_QIANGSHEN,		amin=0,		amax=60},
+										{aid=ABILITY_JIANTI,			amin=0,		amax=60},
+					},
+					[4] = {
+										{aid=ABILITY_QIANGSHEN,		amin=0,		amax=100},
+										{aid=ABILITY_JIANTI,			amin=0,		amax=100},
+					},
+}
+
+CITY_BUILDING_ABILITY_SCRIPT	=	600022
+--*******************************************************************************
+--Phân loÕi nguyên li®u hþp thành và sän ph¦m
+--*******************************************************************************
+ZHIYAO_CAILIAO1 = 1
+ZHIYAO_CAILIAO2 = 2
+ZHIYAO_CAILIAO3 = 3
+ZHIYAO_CAILIAO4 = 4
+ZHIYAO_CAILIAO5 = 5
+ZHIYAO_CAILIAO6 = 6
+ZHIYAO_CAILIAO7 = 7
+ZHIYAO_CAILIAO8 = 8
+ZHIYAO_CAILIAO9 = 9
+ZHIYAO_CAILIAO10 = 10
+
+ZHIYAO_CHANPIN1 = 1
+ZHIYAO_CHANPIN2 = 2
+ZHIYAO_CHANPIN3 = 3
+ZHIYAO_CHANPIN4 = 4
+ZHIYAO_CHANPIN5 = 5
+ZHIYAO_CHANPIN6 = 6
+ZHIYAO_CHANPIN7 = 7
+ZHIYAO_CHANPIN8 = 8
+ZHIYAO_CHANPIN9 = 9
+ZHIYAO_CHANPIN10 = 10
+
+ZHIYAO_CHANPINCHUJI = 11
+ZHIYAO_CHANPINZHONGJI = 12
+ZHIYAO_CHANPINGAOJI = 13
+
+PENGREN_CAILIAO_GUWU1 = 11
+PENGREN_CAILIAO_GUWU2 = 12
+PENGREN_CAILIAO_GUWU3 = 13
+PENGREN_CAILIAO_GUWU4 = 14
+PENGREN_CAILIAO_GUWU5 = 15
+PENGREN_CAILIAO_GUWU6 = 16
+PENGREN_CAILIAO_GUWU7 = 17
+PENGREN_CAILIAO_GUWU8 = 18
+PENGREN_CAILIAO_GUWU9 = 19
+PENGREN_CAILIAO_GUWU10 = 20
+
+PENGREN_CHANPIN_GUWU1 = 14
+PENGREN_CHANPIN_GUWU2 = 15
+PENGREN_CHANPIN_GUWU3 = 16
+PENGREN_CHANPIN_GUWU4 = 17
+PENGREN_CHANPIN_GUWU5 = 18
+PENGREN_CHANPIN_GUWU6 = 19
+PENGREN_CHANPIN_GUWU7 = 20
+PENGREN_CHANPIN_GUWU8 = 21
+PENGREN_CHANPIN_GUWU9 = 22
+PENGREN_CHANPIN_GUWU10 = 23
+
+PENGREN_CHANPIN_GUWUCHUJI = 24
+PENGREN_CHANPIN_GUWUZHONGJI = 25
+PENGREN_CHANPIN_GUWUGAOJI = 26
+
+PENGREN_CAILIAO_ZAWU1 = 21
+PENGREN_CAILIAO_ZAWU2 = 22
+PENGREN_CAILIAO_ZAWU3 = 23
+PENGREN_CAILIAO_ZAWU4 = 24
+PENGREN_CAILIAO_ZAWU5 = 25
+PENGREN_CAILIAO_ZAWU6 = 26
+PENGREN_CAILIAO_ZAWU7 = 27
+PENGREN_CAILIAO_ZAWU8 = 28
+PENGREN_CAILIAO_ZAWU9 = 29
+PENGREN_CAILIAO_ZAWU10 = 30
+
+PENGREN_CHANPIN_ZAWU1 = 27
+PENGREN_CHANPIN_ZAWU2 = 28
+PENGREN_CHANPIN_ZAWU3 = 29
+PENGREN_CHANPIN_ZAWU4 = 30
+PENGREN_CHANPIN_ZAWU5 = 31
+PENGREN_CHANPIN_ZAWU6 = 32
+PENGREN_CHANPIN_ZAWU7 = 33
+PENGREN_CHANPIN_ZAWU8 = 34
+PENGREN_CHANPIN_ZAWU9 = 35
+PENGREN_CHANPIN_ZAWU10 = 36
+
+PENGREN_CHANPIN_ZAWUCHUJI = 37
+PENGREN_CHANPIN_ZAWUZHONGJI = 38
+PENGREN_CHANPIN_ZAWUGAOJI = 39
+
+--*******************************************************************************
+--Liên quan ðªn sØ døng kÛ nång sinh hoÕt
+--*******************************************************************************
+--Vigor HoÕt lñc Energy Tinh lñc
+--CONSUME_ABILITY_CAIYAO={{Vigor=10,Energy=0},
+--						{Vigor=20,Energy=0},
+--						{Vigor=30,Energy=0},
+--						{Vigor=40,Energy=0},
+--						{Vigor=50,Energy=0},
+--						{Vigor=60,Energy=0},
+--						{Vigor=70,Energy=0},
+--						{Vigor=80,Energy=0},
+--						{Vigor=90,Energy=0},
+--						{Vigor=100,Energy=0},
+--						{Vigor=110,Energy=0},
+--						{Vigor=120,Energy=0},
+--						}
+
+--*******************************************************************************
+--ABILITYLOGIC
+--*******************************************************************************
+ABILITYLOGIC_ID = 701601
+
+
+--*******************************************************************************
+--Ð¸nh nghîa các dæ li®u trong Mission Data, hi®n tÕi t¯i ða ðªn 991
+--*******************************************************************************
+MD_PINPAN_DAYCOUNT			= 0		--Bµi s¯ cüa 100000 là s¯ vòng hi®n ðã hoàn thành, s¯ nhö h½n 100000 là th¶i gian
+MD_PINPAN_HUAN				= 1		--Bình phän
+MD_WABAO_DAYCOUNT			= 2		--Bµi s¯ cüa 100000 là s¯ vòng hi®n ðã hoàn thành, s¯ nhö h½n 100000 là th¶i gian
+MD_WABAO_HUAN				= 3		--Ðào bäo
+MD_BAIMASI_DAYCOUNT			= 4		--SØa l²i nåm sâu, v¸ trí này chï lßu s¯ vòng nhi®m vø BÕch Mã Tñ, sØa b·i zhangguoxin 090207
+MD_BAIMASI_HUAN				= 5		--BÕch Mã Tñ
+MD_SHUILAO_DAYCOUNT			= 6		--Bµi s¯ cüa 100000 là s¯ vòng hi®n ðã hoàn thành, s¯ nhö h½n 100000 là th¶i gian
+MD_SHUILAO_HUAN				= 7		--Thüy Lao
+MD_MURENXIANG_DAYCOUNT			= 8		--Bµi s¯ cüa 100000 là s¯ vòng hi®n ðã hoàn thành, s¯ nhö h½n 100000 là th¶i gian
+MD_MURENXIANG_HUAN			= 9		--Mµc Nhân HÕng
+MD_WENDA_DAYCOUNT			=10		--Bµi s¯ cüa 100000 là s¯ vòng hi®n ðã hoàn thành, s¯ nhö h½n 100000 là th¶i gian
+MD_WENDA_HUAN				=11		--Höi ðáp
+MD_LINGLONG_DAYCOUNT			=12		--Bµi s¯ cüa 100000 là s¯ vòng hi®n ðã hoàn thành, s¯ nhö h½n 100000 là th¶i gian
+MD_LINGLONG_HUAN			=13		--Linh Lung
+MD_CAOYUN_DAYCOUNT			=14		--SØa l²i nåm sâu, v¸ trí này chï lßu s¯ vòng nhi®m vø tào v§n, sØa b·i zhangguoxin 090207
+MD_CAOYUN_HUAN				=15		--Tào v§n
+MD_SHIMEN_DAYCOUNT			=16		--SØa l²i nåm sâu, v¸ trí này chï lßu s¯ l¥n nhi®m vø sß môn, sØa b·i zhangguoxin 090208
+MD_SHIMEN_HUAN				=17		--Nhi®m vø sß môn cüa chín môn phái l¾n
+MD_GAME_FLAG0				=18		--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG1				=19		--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG2				=20		--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG3				=21		--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG4				=22		--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG5				=23		--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG6				=24		--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG7				=25		--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG8				=26		--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG9				=27		--V¸ trí ðánh d¤u trong game
+MD_TIAOZHAN_SCRIPT			=28		--S¯ hi®u script phó bän khiêu chiªn lôi ðài
+MD_ZHONGZHI_TIME			=29		--Thiªt l§p th¶i gian tr°ng tr÷t, tránh mµt ngß¶i ch½i tr°ng quá nhi«u ð¤t cùng lúc
+MD_FASONGTONGZHI_HUAN			=30		--S¯ vòng gØi thông báo
+MD_PREV_CAMP				=31		--Bµ nh¾ ð®m s¯ hi®u tr§n doanh, hi®n chï dùng ð¬ lßu s¯ hi®u tr§n doanh trß¾c khi vào lôi ðài
+MD_CATCH_PET				=32		--LÕc Dß½ng b¡t Trân thú Nhi®m vø, ghi lÕi s¯ vòng
+MD_SEND_MAIL				=33		--LÕc Dß½ng gØi thß nhi®m vø, ghi lÕi s¯ vòng
+MD_RENWULIAN_DAYCOUNT			=34		--Nhi®m vø liên hoàn: bµi s¯ cüa 100000 là s¯ vòng ðã hoàn thành, s¯ nhö h½n 100000 là th¶i gian
+MD_RENWULIAN_HUAN			=35		--S¯ vòng nhi®m vø liên hoàn
+MD_CAOYUN_MONSTERTIMER			=36		--S¯ l¥n xu¤t hi®n quái v§t Tào v§n
+MD_QUIZ_DAYCOUNT			=37		--S¯ l¥n làm Ð¯ vui trí tu® m²i ngày, bµi s¯ cüa 100000 là s¯ vòng ðã hoàn thành, s¯ nhö h½n 100000 là th¶i gian
+MD_CITY_ENGINEERING_ROUND		=38		--Nhi®m vø nµi chính: công trình
+MD_CITY_ENGINEERING_TIME		=39		--Th¶i gian bö nhi®m vø nµi chính: công trình
+MD_CITY_DEVELOPMENT_ROUND		=40		--Nhi®m vø nµi chính: phát tri¬n
+MD_CITY_DEVELOPMENT_TIME		=41		--Th¶i gian bö nhi®m vø nµi chính: phát tri¬n
+MD_CITY_SCITECH_ROUND			=42		--Nhi®m vø nµi chính: khoa kÛ
+MD_CITY_SCITECH_TIME			=43		--Th¶i gian bö nhi®m vø nµi chính: khoa kÛ
+MD_CITY_MARKET_ROUND			=44		--Nhi®m vø nµi chính: chþ
+MD_CITY_MARKET_TIME			=45		--Th¶i gian bö nhi®m vø nµi chính: chþ
+MD_FASONGTONGZHI_DAYCOUNT		=46		--SØa l²i nåm, v¸ trí này chï lßu s¯ l¥n gØi thông báo modified by zhangguoxin 090207
+MD_CAPTUREPETABANDON_TIME		=47		--B¡t Trân thú Th¶i gian t× bö.Steven.Han 2006 - 8 - 15 14 : 18
+MD_SHIMEN_DOUBLE_EXP			=48		--C¶ hi®u sß môn có phäi là EXP g¤p ðôi hay không
+MD_CHENGXIONGDATU_DAYCOUNT		=49		--SØa l²i nåm, v¸ trí này chï lßu s¯ l¥n Tr× hung ðánh bän ð° modified by zhangguoxin 090208
+MD_CAOYUN_SUMTIME			=50		--T±ng s¯ l¥n Tào v§n
+MD_CAOYUN_BARGAINUP			=51		--Th¶i gian tång giá Tào v§n
+MD_CAOYUN_BARGAINDOWN			=52		--Th¶i gian giäm giá Tào v§n
+MD_QUIZ_ASKTIME				=53		--Th¶i gian höi cüa Ð¯ vui trí tu®
+MD_MIDAUTUMN_SCORE			=54		--Ði¬m tích lûy Trung Thu
+MD_CITY_EXPAND_ROUND			=55		--Nhi®m vø m· rµng nµi chính thành ph¯
+MD_RENWULIAN_ACCPETTIME			=56 		--Th¶i gian nh§n chu²i nhi®m vø
+MD_STOPWATCH_PAUSE_FLAG			=57
+MD_CITY_EXPAND_TIME			=58		--Th¶i gian bö nhi®m vø m· rµng nµi chính thành ph¯
+MD_CITY_CONSTRUCT_ROUND			=59		--Nhi®m vø xây dñng nµi chính thành ph¯
+MD_CITY_CONSTRUCT_TIME			=60		--Th¶i gian t× bö nhi®m vø xây dñng nµi chính thành ph¯
+MD_CITY_RESEARCH_ROUND			=61		--Nhi®m vø nghiên cÑu nµi chính thành ph¯
+MD_CITY_RESEARCH_TIME			=62		--Th¶i gian t× bö nhi®m vø nghiên cÑu nµi chính thành ph¯
+MD_ThiefSoldierInvade			=63		--Ði¬m tích lûy xâm nh§p t£c binh
+MD_FUBENPARAM0				=64 		--Tham s¯ phó bän 1
+MD_FUBENPARAM1				=65 		--Tham s¯ phó bän 2
+MD_FUBENPARAM2				=66 		--Tham s¯ phó bän 3
+MD_FUBENPARAM3				=67 		--Tham s¯ phó bän 4
+MD_FUBENPARAM4				=68 		--Tham s¯ phó bän 5
+MD_FUBENPARAM5				=69 		--Tham s¯ phó bän 6
+MD_FUBENPARAM6				=70 		--Tham s¯ phó bän 7
+MD_FUBENPARAM7				=71 		--Tham s¯ phó bän 8
+MD_EXAM_TARGETID			=72			--ID NPC Nh¤p chuµt trong h® th¯ng khoa cØ
+MD_EXAM_STARTTIME			=73			--Th¶i gian b¡t ð¥u cüa h® th¯ng khoa cØ
+MD_EXAM_SEQUENCE			=74			--ThÑ tñ câu höi cüa h® th¯ng khoa cØ
+MD_EXAM_ASKTIME				=75			--Th¶i gian ð£t câu höi cüa h® th¯ng khoa cØ
+MD_EXAM_FLAG					=76			--Ðánh d¤u cüa h® th¯ng khoa cØ
+MD_ZHONGZHI_FLAG			=77		--Thiªt l§p ðánh d¤u tr°ng tr÷t, là tr°ng s¾m hay tr°ng muµn
+MD_LAST_QIJU_DAY			=78		--Ngày cu¯i cùng cüa hoÕt ðµng c¶ vây
+MD_CITY_MILITARY_ROUND	= 79	--Nhi®m vø qu¯c phòng nµi chính thành th¸
+MD_CITY_MILITARY_TIME		= 80	--Th¶i gian t× bö nhi®m vø qu¯c phòng nµi chính thành th¸
+MD_DATAOSHA_ROUND				= 81	--S¯ hi®p tÖ võ cüa ÐÕi Ðào Sát
+MD_DATAOSHA_RESULT			= 82	--Kªt quä tÖ võ cüa ÐÕi Ðào Sát
+MD_EXAM_FEE_FLAG			=83			--Ðánh d¤u có ðóng phí hay không cüa khoa cØ
+MD_CAOYUN_TARGETID		=84			--Ghi lÕi NPC ðã Nh¤p chuµt trong Tào v§n
+MD_EXAM_BRIBE_FLAG		=85			--Ðánh d¤u có h¯i lµ trong Khoa cØ hay không
+MD_EXAM_FIGHT_FLAG		=86			--Ðánh d¤u có Phó bän trong Khoa cØ hay không
+MD_BUCHANG_MONEY      =87     --B°i thß¶ng xóa ðþt ðã nh§n BÕc chßa
+MD_BUCHANG_STONE      =88     --B°i thß¶ng xóa ðþt ðã nh§n Ðá chßa
+MD_BUCHANG_EQUIP       =89     --B°i thß¶ng xóa ðþt ðã nh§n Trang b¸ chßa
+MD_EXAM_QUESTION       =90     --Trong Khoa cØ, câu höi hi®n tÕi là câu nào.
+MD_RELATION_ABANDON			= 91		--Th¶i gian hÕn chª sau khi bö Nhi®m vø Quan h®
+MD_RELATION_MUWANQING		= 92		--Mµc Uy¬n Thanh nhi®m vø
+MD_RELATION_ZHONGLING		= 93		--Nhi®m vø Chung Linh
+MD_RELATION_DUANYANQING		= 94		--Nhi®m vø Ðoàn Diên Khánh
+MD_RELATION_DUANYU			= 95		--Nhi®m vø Ðoàn Dñ
+MD_RELATION_AZHU			= 96		--Nhi®m vø A Chu
+MD_RELATION_ABI				= 97		--Nhi®m vø A Bích
+MD_RELATION_WANGYUYAN		= 98		--Nhi®m vø Vß½ng Ngæ Yên
+MD_RELATION_XIAOFENG		= 99		--Tiêu Phong Nhi®m Vø
+MD_RELATION_AZI				= 100		--Nhi®m vø A TØ
+MD_RELATION_MURONGFU		= 101		--Nhi®m vø Mµ Dung Phøc
+MD_RELATION_XUZHU			= 102		--Nhi®m vø Hß Trúc
+MD_RELATION_JIUMOZHI		= 103		--Nhi®m vø Cßu Ma Trí
+MD_RELATION_YINCHUAN		= 104		--Nhi®m vø Ngân Xuyên công chúa
+MD_QUIZ_TARGET  	     =105     --ID cüa NPC ðã Nh¤p chuµt trong Trí lñc v¤n ðáp
+MD_MENPAI_BOUNTY  	     =106     --Tiêu ký thß·ng môn phái
+MD_MILITARY_ROND_POSITION = 107 --Nhi®m vø Qu¯c phòng yêu c¥u
+MD_RENWULIAN_HONGYUN_LASTTIME = 108 --Dæ li®u th¶i gian ði«u khi¬n r½i H°ng v§n cüa Nhi®m vø liên
+MD_FAVOROFGUILD_LASTTIME = 109 --Th¶i gian l¥n trß¾c nh§n Bang phái quan hoài
+MD_MENPAI_BOUNTY_SHIZHUANG		=110     --Trang phøc Môn phái m²i ngß¶i chï nh§n 1 l¥n
+MD_RENWULIAN_EXCHANGEITEM = 111 --Th¶i gian hÕn chª ð±i v§t ph¦m b¢ng Thi®n ác giá tr¸ trong Nhi®m vø liên
+
+MD_EXCHANGE_MIJIORYAOJUE		=112     --Ðã nh§n Bí kíp và Yªu quyªt chßa
+
+MD_ROUNDMISSION1			= 113		--Mµt ngß¶i cûng không ðßþc chÕy, không th¬ tùy ti®n bö næa!
+MD_CIRCUS_DAYCOUNT			= 114		--RÕp xiªc: bµi s¯ cüa 100000 là s¯ vòng ðã hoàn thành hi®n tÕi, s¯ nhö h½n 100000 là th¶i gian
+
+MD_ROUNDMISSION2			= 115		--Th¶i gian h°i chiêu sau khi bö Nhi®m vø, nhi®m vø (Tr× hÕi) không th¬ tùy ti®n bö næa!
+MD_ROUNDMISSION3			= 116		--Th¶i gian h°i chiêu sau khi bö Nhi®m vø, nhi®m vø (Ti­u phï) không th¬ tùy ti®n bö næa!
+MD_NPC_DELMISSION           = 117       --Không th¬ tùy ti®n xóa nhi®m vø tÕi NPC! Ngày mai m¾i có th¬ xóa tiªp.
+
+MD_JU_XUNHUAN_MUWANQING		= 118
+MD_JU_XUNHUAN_MUWANQING_1		= 119
+MD_JU_XUNHUAN_ZHONGLING		= 120
+MD_JU_XUNHUAN_ZHONGLING_1		= 121
+MD_JU_XUNHUAN_DUANYANQING	= 122
+MD_JU_XUNHUAN_DUANYANQING_1	= 123
+MD_JU_XUNHUAN_DUANYU			= 124
+MD_JU_XUNHUAN_DUANYU_1			= 125
+MD_JU_XUNHUAN_AZHU			  = 126
+MD_JU_XUNHUAN_AZHU_1			  = 127
+MD_JU_XUNHUAN_ABI				  = 128
+MD_JU_XUNHUAN_ABI_1				  = 129
+MD_JU_XUNHUAN_WANGYUYAN		= 130
+MD_JU_XUNHUAN_WANGYUYAN_1		= 131
+MD_JU_XUNHUAN_XIAOFENG		= 132
+MD_JU_XUNHUAN_XIAOFENG_1		= 133
+MD_JU_XUNHUAN_AZI				  = 134
+MD_JU_XUNHUAN_AZI_1				  = 135
+MD_JU_XUNHUAN_MURONGFU		= 136
+MD_JU_XUNHUAN_MURONGFU_1		= 137
+MD_JU_XUNHUAN_XUZHU			  = 138
+MD_JU_XUNHUAN_XUZHU_1			  = 139
+MD_JU_XUNHUAN_JIUMOZHI		= 140
+MD_JU_XUNHUAN_JIUMOZHI_1		= 141
+MD_JU_XUNHUAN_YINCHUAN		= 142
+MD_JU_XUNHUAN_YINCHUAN_1		= 143
+MD_GUILDTICKET_TAKENTIMES	= 144		--S¯ l¥n nh§n ngân phiªu bang hµi trong mµt ngày
+MD_GUILD_MIS_COUNT_TODAY	= 145  			--S¯ l¥n làm nhi®m vø bang hµi hôm nay
+MD_PRE_GUILD_MIS_TIME     = 146				--Th¶i gian hoàn thành nhi®m vø bang hµi l¥n trß¾c
+
+MD_ROUNDMISSION1_TIMES		= 147		--S¯ l¥n nh§n nhi®m vø 'Mµt Kë Cûng Không Thoát' m²i ngày
+MD_ROUNDMISSION2_TIMES		= 148		--S¯ l¥n nh§n nhi®m vø 'Tr× HÕi' m²i ngày
+MD_ROUNDMISSION3_TIMES		= 149		--S¯ l¥n nh§n nhi®m vø 'Ti­u Phï' m²i ngày
+
+MD_KILL_CAOYUN_PAOSHANG_CT = 150  --S¯ l¥n cß¾p thß½ng nhân và ngß¶i v§n chuy¬n ðß¶ng thüy trong mµt ngày
+MD_KILL_CAOYUN_PAOSHANG_PRE_TIME = 151 --Th¶i gian cß¾p l¥n trß¾c
+
+--Nhi®m vø tu¥n hoàn c¯t truy®n cüa m²i NPC, m²i ngày t¯i ða có th¬ làm 50 l¥n.
+MD_JQXH_MUWANQING_LIMITI			= 152		--Bµi s¯ cüa 100000 là s¯ vòng hi®n ðã hoàn thành, s¯ nhö h½n 100000 là th¶i gian
+MD_JQXH_ZHONGLING_LIMITI			= 153		--Ð°ng thßþng
+MD_JQXH_DUANYANQING_LIMITI		= 154		--Ð°ng thßþng
+MD_JQXH_DUANYU_LIMITI					= 155		--Ð°ng thßþng
+MD_JQXH_AZHU_LIMITI				  	= 156		--Ð°ng thßþng
+MD_JQXH_ABI_LIMITI					  = 157		--Ð°ng thßþng
+MD_JQXH_WANGYUYAN_LIMITI			= 158		--Ð°ng thßþng
+MD_JQXH_XIAOFENG_LIMITI				= 159		--Ð°ng thßþng
+MD_JQXH_AZI_LIMITI					  = 160		--Ð°ng thßþng
+MD_JQXH_MURONGFU_LIMITI				= 161		--Ð°ng thßþng
+MD_JQXH_XUZHU_LIMITI				  = 162		--Ð°ng thßþng
+MD_JQXH_JIUMOZHI_LIMITI				= 163		--Ð°ng thßþng
+MD_JQXH_YINCHUAN_LIMITI				= 164		--Ð°ng thßþng
+
+MD_RELATION_QIANHONGYU		= 165		--Giá tr¸ quan h® v¾i Ti«n H°ng Vû
+MD_CAOYUN_COMPLETE_TIME		= 166		--S¯ l¥n và th¶i gian hoàn thành v§n chuy¬n ðß¶ng thüy
+MD_DRAWPAY_TIME				= 167		--Th¶i gian lãnh lß½ng
+MD_SALARY_PAYTIME			= 168		--Th¶i gian phát lß½ng server phong tr¡c
+MD_YUANBAO_PRIZE_GEM_COUNT	= 169		--S¯ l¥n thß·ng ðá quý b¢ng Nguyên bäo
+MD_JIAOFEI_TIMES			= 170   --S¯ l¥n ti­u phï m²i ngày, ghi lÕi th¶i gian và s¯ l¥n
+MD_JIAOFEI_PRE_TIME			= 171   --S¯ l¥n ti­u phï m²i ngày, ghi lÕi th¶i gian và s¯ l¥n
+MD_TDZ_TIME						= 172		--Mµt s¯ dæ li®u c¥n thiªt khi sØ døng dßþc v§t Th± Ðµn Châu, bu°n bñc, ð¬ · ðây
+MD_TDZ_SCENE					= 173
+MD_TDZ_X							= 174
+MD_TDZ_Y							= 175
+MD_SPEAKER_STATE			= 176		--S¯ chï møc v§t ph¦m loa nhö ðang sØ døng
+MD_BLUEHALO_DAYTIME		= 177		--Th¶i gian l¥n trß¾c nh§n Quang Hoàn Xanh M¾i
+MD_HUASHANJIANGLI_TIME	=	178	--Th¶i gian thß·ng Hoa S½n Lu§n Kiªm
+MD_PEXP_GP_VALUE	=	179	--Nh§n EXP sß phø t× c¯ng hiªn bang hµi
+MD_PEXP_GP_TIME		=	180	--Th¶i gian nh§n EXP sß phø t× c¯ng hiªn bang hµi
+MD_SHUILAO_ACCEPT_COUNT	=	181	--S¯ l¥n nh§n nhi®m vø Thüy Lao m²i ngày
+MD_SHUILAO_ACCEPT_TIME	=	182	--Th¶i gian nh§n nhi®m vø Thüy Lao
+MD_JIAOFEI_KILL_BOSS_TIME = 183 --T±ng s¯ l¥n giªt Boss trong T¸nh H° ti­u phï
+MD_SHANG_YUE_FANG_YIAN_HUA = 184 --H° Tây ð©p ðêm trång ng¡m trång thä pháo hoa
+MD_ZHONGQIU_TUANYUANPIE1_DAYTIME		= 185		--Th¶i gian nh§n bánh Trung Thu Ðoàn Viên Hoan Khánh v¾i tß cách cá nhân l¥n trß¾c
+MD_ZHONGQIU_TUANYUANPIE2_DAYTIME		= 186		--Th¶i gian nh§n bánh Trung Thu Ðoàn Viên Hoan Khánh v¾i tß cách vþ ch°ng l¥n trß¾c
+MD_ZHONGQIU_TUANYUANPIE3_DAYTIME		= 187		--Th¶i gian nh§n bánh Trung Thu Ðoàn Viên Hoan Khánh v¾i tß cách kªt bái l¥n trß¾c
+MD_ZHONGQIU_TUANYUANPIE4A_DAYTIME		= 188		--Th¶i gian nh§n bánh Trung Thu Ðoàn Viên Hoan Khánh v¾i tß cách sß phø l¥n trß¾c
+MD_ZHONGQIU_TUANYUANPIE4B_DAYTIME		= 189 	--Th¶i gian nh§n bánh Trung Thu Ðoàn Viên Hoan Khánh v¾i tß cách ð° ð® l¥n trß¾c
+MD_AZHU_TUERDUO_COUNT = 190 --Nhi®m vø tu¥n hoàn A Châu - Ðªm tai thö
+MD_PRISON_SHENYUAN_DAYTIME = 191 --Ngày khiªu nÕi l¥n trß¾c
+MD_COUPLEQUESTION_DAYTIME	= 192 --Th¶i gian vþ ch°ng trä l¶i câu höi, m²i ngày mµt l¥n
+MD_CUJU_PRE_TIME = 193					--Th¶i gian tham gia hoÕt ðµng cúc c¥u l¥n trß¾c
+MD_MISSHENBING_WEAPONLEVEL	= 194 --C¤p vû khí b¸ tr× trong nhi®m vø Huyªt Døc Th¥n Binh
+MD_YANZIWU_TIMES			=	195  --S¯ l¥n vào Yªn TØ Ô m²i ngày
+MD_PRE_YANZIWU_TIME		=	196  --Th¶i gian ði Yªn TØ Ô l¥n trß¾c
+MD_SHITU_PRIZE_COUNT = 197			--S¯ l¥n rút thåm sß ð°
+MD_JOINMEIPAI_DAYTIME = 198		--Ngày gi¾i thi®u ngß¶i ch½i gia nh§p môn phái l¥n trß¾c
+MD_JOINMEIPAI_COUNT = 199		--             
+MD_LASTPLAYER_ID = 200 			--       ID
+MD_XICONGTIANJIANG_LASTLV = 201	--07       _HÖ tòng thiên giáng             
+MD_GETGIFT_COUNT = 202		  --            
+MD_GETGIFT_TIME = 203		  --            
+MD_DAOJISHIDATI_YUANDAN_DAYTIME = 204 --07       _              
+MD_DAOJISHIDATI_EXP = 205 						--07       _              
+MD_QIANXUN_FUQI_DAYTIME 	= 206		--             
+MD_QIANXUN_JIEBAI_DAYTIME = 207		--             
+MD_QIANXUN_SHITU_DAYTIME 	= 208		--             
+MD_QIANXUN_SELECT_MISSIONTYPE = 209	--           
+MD_HANYUBED_USEBOOK_LASTDAY = 210	--               
+MD_XINGYUN_DATA = 211	--          3       
+MD_HANYUBED_CANADDEXP_COUNT = 212	--               (       )
+MD_XINGYUN_TIME_INFO = 213	--        
+MD_50WAN_TIME_INFO = 214	--50        
+
+MD_CHUNJIE_TUANYUANJIAOZI1_DAYTIME		= 215		--                
+MD_CHUNJIE_TUANYUANJIAOZI2_DAYTIME		= 216		--                
+MD_CHUNJIE_TUANYUANJIAOZI3_DAYTIME		= 217		--                
+MD_CHUNJIE_TUANYUANJIAOZI4A_DAYTIME		= 218		--                
+MD_CHUNJIE_TUANYUANJIAOZI4B_DAYTIME		= 219 	--                
+MD_CHUNJIE_BIANPAO_DAYTIME		= 220		--Th¶i gian nh§n pháo l¥n trß¾c
+MD_CHUNJIE_BIANPAO_NUMBER			= 221		--S¯ pháo nh§n ðßþc hôm nay
+MD_SPRING07DENGMI_DAYTIME = 222	--Th¶i gian trä l¶i câu ð¯ ðèn l°ng l¥n trß¾c (hoÕt ðµng Tªt Nguyên Tiêu 07 )
+MD_SHUANGXIANGPAO_LASTTIME = 223	--Ngày và s¯ l¥n rút thß·ng l¥n trß¾c (hoÕt ðµng Pháo Ðôi)
+MD_GUILD_MANAGER_DRAW_BONUS = 224	--Th¶i gian nh§n phúc lþi t× quan chÑc bang hµi
+MD_YURENJIE_LASTTIME = 225	--Th¶i gian nh§n l¥n trß¾c cüa hoÕt ðµng Cá tháng Tß (ð½n v¸ ngày)
+MD_GODOFFIRE_DAYTIME = 226	--Th¶i gian tham gia hoÕt ðµng Truy«n lØa Thánh höa l¥n trß¾c
+
+MD_LINGQUZHAOPAI_HAVESENDMAIL	=	227			--Ðã nh§n thß t× hoÕt ðµng Nh§n giäi Ngû Nh¤t chßa
+MD_LINGQUZHAOPAI_LASTDATE = 228					--Ngày nh§n l¥n trß¾c cüa hoÕt ðµng Nh§n giäi Ngû Nh¤t (ð½n v¸ ngày)
+MD_GODOFFIRE_COMPLETE_COUNT	=	229				--S¯ l¥n ngß¶i ch½i hoàn thành hoÕt ðµng Thánh höa
+MD_GODOFFIRE_COMPLETE_STEPNUM	=	230			--Bß¾c thÑ m¤y trong chu²i nhi®m vø hoÕt ðµng Thánh höa
+MD_GODOFFIRE_COMPLETE_DAYTIME	=	231			--Th¶i gian hoàn thành hoÕt ðµng Thánh höa (ð½n v¸ ngày)
+MD_PIAOMIAOFENG_LASTTIME			= 232			--Ngày và s¯ l¥n khiêu chiªn Phiêu Mi¬u Phong l¥n trß¾c
+MD_SHITUZONGDONGYUAN_PRIZE_COUNT	=	233			--S¯ l¥n nh§n thß·ng trong ngày cüa hoÕt ðµng Sß ð° t±ng ðµng viên
+MD_PIAOMIAOFENG_SMALL_LASTTIME		= 234		--Ngày và s¯ l¥n khiêu chiªn Phiêu Mi¬u Phong bän ð½n giän l¥n trß¾c
+MD_EX_HUMAN_QIANNENG_SUBJOIN = 235			--Thao tác tång thêm ði¬m ti«m nång cüa ngß¶i ch½i
+MD_SHITU_XINLIANXIN		= 236  --Th¶i gian nh§n thß·ng Sß ð° tâm liên tâm
+MD_GIFT_OUTLINE = 237            --LoÕi t£ng EXP ngoÕi tuyªn
+MD_SIGNATURE_GETPRIZE_TIME 	= 238 --Th¶i gian ð±i thß·ng hoÕt ðµng Ký tên zchw
+MD_SPY_DAYCOUNT 						= 239	--S¯ l¥n hoàn thành nhi®m vø Dò la tin tÑc trong ngày (hàng ð½n v¸ là s¯ l¥n, bµi s¯ cüa 10 là th¶i gian tính theo ngày) zchw
+MD_SEEK_TREASURE 						= 240 --HoÕt ðµng t¥m bäo zchw
+MD_XINSANHUAN_1_LAST	= 241 --Th¶i gian hüy bö cu¯i cùng cüa nhi®m vø Hoàng Kim Chi Liên - vòng 1 nhi®m vø Tân Tam Hoàn
+MD_XINSANHUAN_1_DAYTIME	= 242 --S¯ l¥n trong ngày cüa nhi®m vø Hoàng Kim Chi Liên - vòng 1 nhi®m vø Tân Tam Hoàn
+MD_XINSANHUAN_2_LAST	= 243 --Th¶i gian hüy bö cu¯i cùng cüa nhi®m vø Huy«n Ph§t Châu - vòng 2 nhi®m vø Tân Tam Hoàn
+MD_XINSANHUAN_2_DAYTIME	= 244 --S¯ l¥n trong ngày cüa nhi®m vø Huy«n Ph§t Châu - vòng 2 nhi®m vø Tân Tam Hoàn
+MD_XINSANHUAN_3_LAST	= 245 --Th¶i gian hüy bö cu¯i cùng cüa nhi®m vø Dung Nham Chi Ð¸a - vòng 3 nhi®m vø Tân Tam Hoàn
+MD_XINSANHUAN_3_DAYTIME	= 246 --S¯ l¥n trong ngày cüa nhi®m vø Dung Nham Chi Ð¸a - vòng 3 nhi®m vø Tân Tam Hoàn
+MD_BANGGONGPAI_DAYTIME	= 247 --S¯ l¥n trong ngày cüa bài bang c¯ng
+MD_GUILD_COLLECT_DATA		= 248 --Dæ li®u hoÕt ðµng thu th§p cüa bang phái zchw
+MD_REEXPERIENCE_WEDDING	= 249 --H°i tß·ng hôn l­ zchw
+MD_SHIMENCAIJI_COUNT          =250 --S¯ l¥n trong ngày cüa sß môn thái t§p
+MD_SHIMENCAIJI_DAY            =251 --Ngày cüa sß môn thái t§p
+MD_QINGRENJIE_ARROWDAY        =252  --Ngày l¥n trß¾c nh§n Ái Th¥n Chi Ti­n trong hoÕt ðµng Tình Nhân Tiªt
+MD_QINGRENJIE_KISSDAY         =253  --Ngày l¥n trß¾c nh§n Ái Th¥n Chi Vçn trong hoÕt ðµng Tình Nhân Tiªt
+MD_SHIMENCAIJI_ABANDON        =254  --S¯ l¥n hüy bö trong ngày cüa hoÕt ðµng sß môn thái t§p
+MD_RESET_PMFSMALL_COUNT_LASTTIME	= 255	--Ngày và s¯ l¥n cüa l¥n reset trß¾c khiêu chiªn Ti¬u Phiêu Mi¬u Phong
+MD_FINDFRIENDAD_DELTIME_MARRY = 256      --Th¶i gian l¥n trß¾c ngß¶i ch½i hüy bö thông tin c¥u hôn trong h® th¯ng tìm các hÕ --Ðã m· rµng, có th¬ thêm 256
+MD_FINDFRIENDAD_DELTIME_GUILD = 257      --Th¶i gian l¥n trß¾c ngß¶i ch½i hüy bö thông tin chiêu mµ thành viên bang phái trong h® th¯ng tìm các hÕ
+MD_FINDFRIENDAD_DELTIME_TEACHER = 258      --Th¶i gian l¥n trß¾c ngß¶i ch½i hüy bö thông tin tìm sß ð° trong h® th¯ng tìm các hÕ
+MD_FINDFRIENDAD_DELTIME_BROTHER = 259      --Th¶i gian l¥n trß¾c ngß¶i ch½i hüy bö thông tin kªt nghîa huynh ð® trong h® th¯ng tìm các hÕ
+MD_GUILDBATTLE_SCORE 			= 260      --Ði¬m tích cá nhân bang chiªn
+MD_GUILDBATTLE_FLAG 			= 261      --S¯ l¥n cá nhân chiªm ÐÕi kÏ trong Bang chiªn
+MD_GUILDBATTLE_RES 				= 262      --S¯ tài nguyên cá nhân thu th§p trong Bang chiªn
+MD_GUILDBATTLE_PRIZESCORE = 263      --Ði¬m vinh dñ cá nhân trong Bang chiªn
+MD_TW_REEXPERIENCE_WEDDING_TODAY_COUNT	= 264--S¯ l¥n ôn lÕi hôn l­ hôm nay xiehong
+MD_TW_REEXPERIENCE_WEDDING_TOTAL_COUNT	= 265--T±ng s¯ l¥n ôn lÕi hôn l­ xiehong
+MD_TW_HANYU_SPOUSEBOOK_LASTUSEDAY = 266 --Yªu quyªt hành ðµng phu thê zchw
+MD_HEXIE_GUANGHUAN_DATE	= 267		--Ngày thêm BUFF l¥n trß¾c cüa hoÕt ðµng Quang hoàn hài hòa ( 26 / 3 / 2009 ðªn 9 / 5 / 2009 ) xiehong
+MD_HEXIE_GUANGHUAN_MAIL_DATE	= 268		--Ngày gØi thß l¥n trß¾c cüa hoÕt ðµng Quang hoàn hài hòa ( 26 / 3 / 2009 ðªn 9 / 5 / 2009 ) xiehong
+MD_LUOYANG_CITYMONEY = 269      		 --Th¶i gian nh§n lß½ng thành LÕc Dß½ng l¥n cu¯i
+MD_BAIBIANLIANPU_TIME = 270              --Th¶i gian tham gia hoÕt ðµng Bách biªn ki¬u ph± l¥n trß¾c
+MD_MUWANQING_TUERDUO_COUNT = 271				 --Phân t± tìm ð° cüa Mµc Uy¬n Thanh - Ðªm tai thö zchw
+
+MD_TW_YURENJIE_LAST_LOGIN_DATE = 272 --Th¶i gian ðång nh§p l¥n trß¾c trong Cá tháng Tß xiehong
+MD_TW_YURENJIE_LAST_GET_EXP_DATE = 273 --Th¶i gian nh§n EXP l¥n trß¾c trong Cá tháng Tß xiehong
+MD_JQXH_DUANYANQING_COUNT = 274			--Ðªm nhi®m vø cüa Ðoàn Diên Khánh [tx]
+--****begin**** Ph¥n sau là missiondata ðßþc thêm ð¬ sØa l²i niên trùng do zhangguoxin 090207 thêm vào *********************
+MD_CAOYUN_DAYTIME										= 275			--Dæ li®u th¶i gian nhi®m vø Tào v§n
+MD_FASONGTONGZHI_DAYTIME						= 276			--Dæ li®u th¶i gian gØi thông báo
+MD_BAIMASI_DAYTIME									= 277			--Nhi®m vø BÕch Mã Tñ Ghi chép th¶i gian
+MD_CHENGXIONGDATU_DAYTIME						= 278			--Dæ li®u th¶i gian Sính hung ðä ð°
+MD_SHIMEN_DAYTIME										= 279			--Dæ li®u th¶i gian nhi®m vø Sß môn
+--****end****** missiondata ðßþc thêm ð¬ sØa l²i niên trùng do zhangguoxin 090207 thêm vào *******************************
+MD_LIXIAN_POOLEXP	= 280 	--Dæ li®u h° EXP ngoÕi tuyªn
+MD_TW_QIANDAO_LAST_JOIN_TIME	= 281 --Th¶i gian ði¬m danh l¥n trß¾c xiehong
+MD_TW_QIANDAO_JOIN_COUNT		= 282 --S¯ l¥n ði¬m danh xiehong
+MD_TW_XINGFUMOTIANLUN_LAST_MAIL_DATE		= 283 --Vòng quay hÕnh phúc, ngày nh§n thß xiehong
+
+MD_TW_JIANIANHUA_XUANMU_DATE = 284 --Th¶i gian tham gia hoÕt ðµng L­ hµi - Vòng ngña g²
+MD_TW_BRAVERYCHALLENGE_RESET = 285 --Ðánh d¤u tu¥n reset C¥u trßþt dûng sî --zz
+MD_TW_BRAVERYCHALLENGE_GIFT  = 286 --Nh§n thß·ng C¥u trßþt dûng sî --zz
+MD_DAY_TO_HAVE_DWJKL  = 297	--Th¶i gian nh§n Tªt Ðoan Ng÷ vui vë [tx] hoÕt ðµng 1 / 5
+MD_HK_TW_DAY_H1N1_COUNT	=	306	--S¯ ðªm hàng ngày hoÕt ðµng H 1 N 1 Ðài Loan H°ng Kông
+MD_LAST_CHANGENAME_TIME	= 307	--Th¶i gian ANSI l¥n ð±i tên nhân v§t trß¾c
+MD_ROUNDMISSION_CHUE_DAYHUAN = 308 --S¯ vòng hi®n tÕi Thiên Kiªp Lâu tr× ác, theo client task lua MD chiªm 308
+
+MDEX_TEMPDATA_LONG = 309
+MDEX_SUPERWEAPON_DATA = 310
+
+MDEX_WZPXJ = 311
+
+YUSHOU_QILING = 314 --Ti«m Linh
+YISHOU_POINT = 315 --Ti«m Linh
+
+MD_MIJI1 = 316  --Bí kíp giæ ch²
+MD_MIJI2 = 317  --Bí kíp giæ ch²
+MD_CHARTELTL = 318  --Bí kíp giæ ch²
+MD_GONGLIDAN = 319  --Công Lñc Ðan
+
+MD_TARGUID_DATA = 320 --Nh§n di®n ngß¶i ch½i møc tiêu nµi bµ
+
+
+MD_XYJ_ZHENFAINFO_1 = 321 --Thông tin tr§n pháp
+MD_XYJ_ZHENFAINFO_2 = 322
+MD_XYJ_ZHENFAINFO_3 = 323
+MD_XYJ_ZHENFAINFO_4 = 324
+XYJ_ZHENFA_TOTAL_POINT = 325 --Tu vi tr§n pháp
+XYJ_QINGYIZHI = 326 --Tình Nghîa.
+--327 Súc Ð¸a Thành Th¯n c¥n mµt biªn
+MD_MANTUOHUA = 328  --Giá tr¸ cµng cäm
+MD_TAOHUALIRENOU = 329  --Ly Nhân Ngçu
+MD_DAOYU = 330  --Ðao Vñc
+MD_DAOYI = 331  --Ðao ý
+--L¶i g÷i th¶i gian riêng 332
+--333 KÛ nång tuy®t h÷c c¥n th¶i gian CD
+
+--334 Phiªu hoàn trä
+--335 L­ kim
+--336 T£ng ði¬m
+--337 ÐÕi t®
+
+MD_ZONGMEN_CENGSHU	= 338 --T¥ng s¯ phó bän tông môn
+MD_ZONGMEN_TIMER	= 339 --Ðªm ngßþc thách thÑc tông môn
+
+MD_QIANKUN_NUM = 340 --Nh§n thß·ng thång c¤p ði¬m danh
+CHONG_ZHI_ZENGD = 341  --Ði¬m s¯ nÕp
+CHONG_ZHI_YUANBAO = 342  --Ði¬m s¯ nÕp
+--343 Th¶i gian Ngôi sao may m¡n giang h°
+--344 Ði¬m chôn giá tr¸ may m¡n
+
+--345 MD phø th¬ t¥ng dß¾i engine
+--346 MD phø th¬ ðã lßu
+--347 Bách Binh Tinh Thông MD
+MD_AchievementDaiBi = 348 --C¥n bút v¨
+--†n phän h°i
+
+MD_QZG_LYS = 349 --Ngân Linh Sß½ng: QuÏnh Trân Các
+MD_QZG_JYL = 350 --Kim Ng÷c Lµ: QuÏnh Trân Các
+
+
+--362 Ðánh d¤u EXP quä c¥u EXP???
+MD_PRIZE_EXCHANGE_POINT_STATE_1 = 360 --Ký hi®u ð±i tích lûy
+MD_PRIZE_EXCHANGE_POINT_STATE_2 = 361 --Ký hi®u ð±i tích lûy
+MD_PRIZE_EXCHANGE_POINT_STATE_3 = 362 --Ký hi®u ð±i tích lûy
+MD_PRIZE_EXCHANGE_POINT_STATE_4 = 363 --Ký hi®u ð±i tích lûy
+--********************************************************************************Bäng hoa Th¤t T¸ch
+MD_SEVENFESTIVAL_1 = 381 --Chiªm døng bäng Th¤t T¸ch
+MD_SEVENFESTIVAL_2 = 382 --Chiªm døng bäng Th¤t T¸ch
+MD_SEVENFESTIVAL_3 = 383 --Chiªm døng bäng Th¤t T¸ch
+MD_SEVENFESTIVAL_DATA = 384 --Bäng hoa Th¤t T¸ch
+--********************************************************************************Danh ðµng giang h°
+MD_MINGDONGJIANGHU_POINT = 385 --Danh ðµng giang h° lînh ði¬m dñ lßu - dñ lßu
+MD_MINGDONGTOPLIST_GIFTDATA = 386 --L¸ch sØ nh§n thß·ng Bäng danh ðµng - dñ lßu
+
+
+--387 Di Hoa Tiªp Mµc h°i chiêu
+--388 Di Hoa Tiªp Mµc ðªm
+
+MD_BUCHANG = 390 --Dñ b¸
+MD_BUCHANG1 = 391 --Dñ b¸
+MD_BUCHANG2 = 392 --Dñ b¸
+MD_BUCHANG3 = 393 --Dñ b¸
+MD_BUCHANG4 = 394 --Dñ b¸
+MD_BUCHANG5 = 395 --Dñ b¸
+MD_BUCHANG6 = 396 --Dñ b¸
+
+MD_ZHANQUPOINT_1 = 397 --Danh ðµng Nguyên bäo tiêu phí ghi chép 1
+MD_ZHANQUPOINT_2 = 398 --Danh ðµng giá tr¸ có th¬ ð±i
+
+HUMAN_BAG_ITEMID = 470  --Túi ð° chiªm døng
+HUMAN_BOX_ITEMID = 471  --Rß½ng chiªm døng
+
+--472 ngày ghi chép
+--473 hàm s¯ tu¥n
+
+--Ch² này tÕm chiªm døng, trong chß½ng trình n½i này ðßþc khai báo làm v¸ trí ðánh d¤u
+MD_GAME_FLAG10				=502	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG11				=503	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG12				=504	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG13				=505	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG14				=506	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG15				=507	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG16				=508	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG17				=509	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG18				=510	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG19				=511	--V¸ trí ðánh d¤u trong game
+
+--534 bäy ngày ðång nh§p ghi chép
+--535 bäy ngày nh§n thß·ng ghi chép
+--536 Giang h° may m¡n tinh s¯ l¥n ðánh d¤u
+--537 Giang h° may m¡n tinh th¶i gian ðánh d¤u
+MD_QIXITOPLIST_ID1_SEND = 605	--Bäng hoa - Bäng t£ng hoa Bµ Hoa Gian
+MD_QIXITOPLIST_ID1_RECV = 606	--Bäng hoa - Bäng nh§n hoa Bµ Hoa Gian
+
+MD_QIXITOPLIST_ID2_SEND = 607	--Bäng Hoa - Bäng t£ng hoa Túy Hoa Âm
+MD_QIXITOPLIST_ID2_RECV = 608	--Bäng Hoa - Bäng thu hoa Túy Hoa Âm
+
+MD_QIXITOPLIST_ID3_SEND = 609	--Bäng Hoa - Bäng t£ng hoa Uyên ¿½ng Mµng
+MD_QIXITOPLIST_ID3_RECV = 610	--Bäng Hoa - Bäng thu hoa Uyên ¿½ng Mµng
+
+MD_XIULIAN_MISSION_NUM	= 628	--Dæ li®u s¯ vòng nhi®m vø tu luy®n Võ ÐÕo
+
+--Ch² này tÕm chiªm døng, trong chß½ng trình n½i này ðßþc khai báo làm v¸ trí ðánh d¤u
+MD_GAME_FLAG20				=720	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG21				=721	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG22				=722	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG23				=723	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG24				=724	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG25				=725	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG26				=726	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG27				=727	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG28				=728	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG29				=729	--V¸ trí ðánh d¤u trong game
+
+MD_XIULIANPINGFENG = 730
+--Chiªm døng Phßþng Hoàng Tranh Bá    
+
+MD_MY_KILLNUM2					= 731
+MD_HUMAN_KILLMAXNUM2			= 732
+MD_BAN_KILLMAXNUM2  			= 733
+MD_GONGZI_KUZANG7  		 		= 734
+MD_XiaoXiang_FHBZCH 			= 735
+MD_OTHER_KILLMYNUM2 			= 736
+
+--Chiªm døng Phßþng Hoàng Tranh Bá    
+--Ch² này tÕm chiªm døng, trong chß½ng trình n½i này ðßþc khai báo làm v¸ trí ðánh d¤u
+MD_GAME_FLAG30				=904	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG31				=905	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG32				=906	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG33				=907	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG34				=908	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG35				=909	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG36				=910	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG37				=911	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG38				=912	--V¸ trí ðánh d¤u trong game
+MD_GAME_FLAG39				=913	--V¸ trí ðánh d¤u trong game
+MD_PLAYERSERVERID 			=989 	--ID container g¯c cüa ngß¶i ch½i
+MD_HUMAN_DATACONTAINER_ID 	=990 	--ID container g¯c cüa ngß¶i ch½i
+--*******************************************************************************
+--Bit ðánh d¤u game, hi®n tÕi t¯i ða ðÕt 1279
+--*******************************************************************************
+MF_Dialog_01				= 0		--Ðánh d¤u hµi thoÕi Tri®u Thiên Sß
+MF_GetAwardFlag				= 1		--Có kích hoÕt ði«u ki®n nh§n thß·ng CD-KEY
+MF_GetAward0Flag			= 2		--Ðã nh§n ph¥n thß·ng CD-Key s½ c¤p hay chßa
+MF_GetAward1Flag			= 3		--Ðã nh§n ph¥n thß·ng CD-Key c¤p 30 hay chßa
+MF_GetAward2Flag			= 4		--Ðã nh§n ph¥n thß·ng CD-Key c¤p 60 hay chßa
+MF_BUCHANG_MONEY    =5     --B°i thß¶ng xóa ðþt ðã nh§n BÕc chßa
+MF_BUCHANG_STONE     =6     --B°i thß¶ng xóa ðþt ðã nh§n Ðá chßa
+MF_BUCHANG_EQUIP      =7     --B°i thß¶ng xóa ðþt ðã nh§n Trang b¸ chßa
+MF_ActiveNewUserCard	=8		--Có kích hoÕt thë tân thü, 558
+MF_GetNewUserCard0		=9		--Ðã nh§n ph¥n thß·ng thë tân thü c¤p 1, 588
+MF_GetNewUserCard1		=10		--Ðã nh§n ph¥n thß·ng thë tân thü c¤p 15, 588
+MF_GetNewUserCard2		=11		--Ðã nh§n ph¥n thß·ng thë tân thü c¤p 30, 588
+MF_GetNewUserCard3		=12		--Ðã nh§n ph¥n thß·ng thë tân thü c¤p 40, 588
+MF_GetNewUserCard4		=13		--Ðã nh§n ph¥n thß·ng thë tân thü c¤p 50, 588
+MF_GetNewUserCard5		=14		--Ðã nh§n thß·ng thë tân thü c¤p 60 mã 588 chßa?
+MF_GetNewUserCard6		=15		--Ðã nh§n thß·ng thë tân thü c¤p 70 mã 588 chßa?
+MF_GetNewUserCard7		=16		--Ðã nh§n thß·ng thë tân thü c¤p 80 mã 588 chßa?
+MF_ActiveSportsCard		=17		--Ðã nh§n thß·ng dñ ðoán th¬ thao chßa?
+MF_ActiveJuCard				=18		--Ðã nh§n thß·ng hoÕt ðµng tø hµi chßa?
+MF_LunjianJiangli01		=19		--M¯c thß·ng Hoa S½n Lu§n Kiªm 01
+MF_LunjianJiangli02		=20		--M¯c thß·ng Hoa S½n Lu§n Kiªm 02
+MF_LunjianJiangli03		=21		--M¯c thß·ng Hoa S½n Lu§n Kiªm 03
+MF_AZHU_RELATION_RESET	=22		--Giá tr¸ quan h® A Châu ðã reset chßa?
+MF_CannotPrisonShenyuan =23	--Hi®n tÕi có c¤m kêu oan không?
+MF_TianGongJiangli60		=24		--M¯c thß·ng Thiên Công Khai V§t c¤p 60
+MF_TianGongJiangli70		=25		--M¯c thß·ng Thiên Công Khai V§t c¤p 70
+MF_TianGongJiangli80		=26		--M¯c thß·ng Thiên Công Khai V§t c¤p 80
+MF_CHOUJIANGDALIBAO01   =27   --Gói quà rút thåm c¤p 1
+MF_CHOUJIANGDALIBAO02   =28   --Gói quà rút thåm c¤p 2
+MF_DATAOSHA_WIN					=29		--Ðánh d¤u chiªn th¡ng mµt hi®p ÐÕi Ðào Sát
+MF_ActiveWenZhouCard		=30		--Ðánh d¤u hoÕt ðµng quäng bá Ôn Châu
+MF_CHRISTMAS07_GIFT			=31		--HoÕt ðµng Giáng Sinh - Tªt Dß½ng l¸ch 2007 : Ðánh d¤u nh§n quà canh ðêm Giáng Sinh
+MF_LABORDAY_PETCAGE_GIFT		=32		--Ðã tham gia hoÕt ðµng t£ng chu°ng thú ngày 01 / 05 / 2008 chßa?
+MF_LABORDAY_PETCAGE_MAIL		=33		--Ðã nh§n ðßþc thß hoÕt ðµng t£ng chu°ng thú ngày 01 / 05 / 2008 chßa?
+MF_ShiTuHelp_Mail		=34		--Có gØi thß hoÕt ðµng t±ng ðµng viên sß ð° không
+MF_ShiTuHelp_30_prentice	=35		--Bän thân ðã lînh thß·ng c¤p 30 chßa
+MF_ShiTuHelp_30_master		=36		--Sß phø ðã lînh thß·ng c¤p 30 chßa
+MF_ShiTuHelp_45_prentice	=37		--Bän thân ðã lînh thß·ng c¤p 30 chßa
+MF_ShiTuHelp_45_master		=38		--Sß phø ðã lînh thß·ng c¤p 30 chßa
+MF_ShiTu_ChuShi_Flag			= 39  --Ðã xu¤t sß chßa
+MF_DianHuaMiBao_Gift	= 40 --Ðã lînh quà t£ng m§t bäo ði®n thoÕi chßa by LB JIA 2008 - 7 - 29 10 : 26 : 30
+MF_AnBaoDaLiBao_Gift		=41 --Ðã lînh ðÕi l­ bao an bäo chßa
+MF_ActiveNewUserCard666	=42		--Ðã kích hoÕt thë tân thü 666 chßa
+MF_GetNewUserCard0_666		=43		--Ðã lînh thß·ng thë tân thü c¤p 1 666 chßa
+MF_GetNewUserCard1_666		=44		--Ðã lînh thß·ng thë tân thü c¤p 15 666 chßa
+MF_GetNewUserCard2_666		=45		--Ðã lînh thß·ng thë tân thü c¤p 30 666 chßa
+MF_GetNewUserCard3_666		=46		--Ðã lînh thß·ng thë tân thü c¤p 40 666 chßa
+MF_GetNewUserCard4_666		=47		--Ðã lînh thß·ng thë tân thü c¤p 50 666 chßa
+MF_GetNewUserCard5_666		=48		--Ðã lînh thß·ng thë tân thü c¤p 60 666 chßa
+MF_GetNewUserCard6_666		=49		--Ðã lînh thß·ng thë tân thü c¤p 70 666 chßa
+MF_GetNewUserCard7_666		=50		--Ðã lînh thß·ng thë tân thü c¤p 80 666 chßa
+MF_Xueshengzhuang_flag      =51     --ngày 17 tháng 9 Ðã tham gia hoÕt ðµng h÷c sinh phøc ngày 17 tháng 9 chßa
+MF_BangZhan_Kill_Flag = 52      --Thß·ng sau bang chiªn (lînh danh hi®u giªt ngß¶i nhi«u nh¤t)
+MF_BangZhan_Flag_Flag = 53      --Thß·ng sau bang chiªn (lînh danh hi®u chiªm c¶ nhi«u nh¤t)
+MF_BangZhan_Source_Flag = 54      --Thß·ng sau bang chiªn (lînh danh hi®u thu th§p tài nguyên nhi«u nh¤t)
+MF_CHRISTMAS08_GIFT			= 55		--HoÕt ðµng Giáng Sinh Nåm M¾i 08 _Ðánh d¤u lînh quà canh ðêm Giáng Sinh zchw
+MF_NEWPLAYER10_USED     =56     --L­ bao tân thü (c¤p 10 ) ðã sØ døng chßa
+MF_GEM_PRIZE_FLAG			=57	
+MF_TW_SCHOOLUNIFORM_JOIN =58       --Ðã tham gia kª hoÕch nuôi dßÞng h÷c phøc thiên th¥n häi ngoÕi chßa
+MF_TW_EXPDAN10           =59       --Ðã sØ døng Ðan kinh nghi®m c¤p 10 chßa
+MF_TW_EXPDAN20           =60       --Ðã sØ døng Ðan kinh nghi®m c¤p 20 chßa
+MF_TW_EXPDAN30           =61       --Ðã sØ døng Ðan kinh nghi®m c¤p 30 chßa
+MF_TW_EXPDAN40           =62       --Ðã sØ døng Ðan kinh nghi®m c¤p 40 chßa
+MF_TW_EXPDAN50           =63       --Ðã sØ døng Ðan kinh nghi®m c¤p 50 chßa
+MF_DARK_NOTIFYMAIL       =64
+MF_TW_ZONGHENGSIHAI_JOIN =65 --Thiên Long Gia Niên Hoa chi Túng Hoành TÑ Häi hoÕt ðµng ðã tham gia xiehong
+MF_TW_BRAVERYCHALLENGE1   =66       --Ðài Loan 50 Dûng Giä qua Xa S½n nhi®m vø mµt tiêu chí--zz
+MF_TW_BRAVERYCHALLENGE2   =67       --Ðài Loan 50 Dûng Giä qua Xa S½n nhi®m vø hai tiêu chí--zz (tÕm bö) do thu§t toán Mission Flag có v¤n ð«, 67 s¨ dçn ðªn kªt quä sai
+MF_TW_BRAVERYCHALLENGE3   =68       --Ðài Loan 50 Dûng Giä qua Xa S½n nhi®m vø ba tiêu chí--zz
+MF_TW_BRAVERYCHALLENGE22   =69       --Ðài Loan 50 Dûng Giä qua Xa S½n nhi®m vø hai tiêu chí--zz
+MF_GetQianKunDai  =70       --Ðã nh§n túi Càn Khôn Giang H° (nh§n khi lên game và nh§n bù) chßa
+MF_BankSwitchType = 71		--TrÕng thái m· trang m· rµng ngân hàng chß½ng trình
+MF_IS_PVP_FASONGEMAIL = 120 --PVP - D¸ch Quyªt S½n Hà bang hµi chiªn th¡ng có gØi thß cho ngß¶i ch½i hay không
+
+
+MF_ExteriorNewLogin = 550		--Nhân v§t ð° giám l¥n ð¥u lên game ch¤m ðö + TØ næ ð° giám l¥n ð¥u lên game ch¤m ðö
+MF_GetNewUserCardUP1	=551		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP2	=552		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP3	=553		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP4	=554		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP5	=555		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP6	=556		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP7	=557		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP8	=558		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP9	=559		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP10	=560		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP11	=561		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP12	=562		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP13	=563		--Ðánh d¤u nh§n thß·ng thång c¤p
+
+
+MF_GetGiftsForLimitedSaveUp1	=565		--Ðánh d¤u nh§n nÕp th¶i hÕn
+MF_GetGiftsForLimitedSaveUp2	=566		--Ðánh d¤u nh§n nÕp th¶i hÕn
+MF_GetGiftsForLimitedSaveUp3	=567		--Ðánh d¤u nh§n nÕp th¶i hÕn
+
+MF_GetSuperSaveUp1	=	568		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp2	=	569		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp3	=	570		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp4	=	571		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp5	=	572		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp6	=	573		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp7	=	574		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp8	=	575		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp9	=	576		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp10=	577		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp11=	578		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp12=	579		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp13=	580		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp14=	581		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp15=	582		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp16=	583		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp17=	584		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp18=	585		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp19=	586		--Ðánh d¤u nh§n h°i báo nÕp
+MF_GetSuperSaveUp20=	587		--Ðánh d¤u nh§n h°i báo nÕp
+
+MF_SJDW_NUM1	= 589	--Ðánh d¤u nh§n thß·ng giao di®n Song Cñc Ðiêu Vån
+MF_SJDW_NUM2	= 590	--Ðánh d¤u nh§n thß·ng giao di®n Song Cñc Ðiêu Vån
+MF_SJDW_NUM3	= 591	--Ðánh d¤u nh§n thß·ng giao di®n Song Cñc Ðiêu Vån
+MF_SJDW_NUM4	= 592	--Ðánh d¤u nh§n thß·ng giao di®n Song Cñc Ðiêu Vån
+MF_QYJD_NUM1	= 593	--Danh Mãn Càn Khôn 1 nh§n thß·ng ðánh d¤u
+MF_QYJD_NUM2	= 594	--Danh Mãn Càn Khôn 1 nh§n thß·ng ðánh d¤u
+MF_QYJD_NUM3	= 595	--Danh Mãn Càn Khôn 1 nh§n thß·ng ðánh d¤u
+MF_QYJD_NUM4	= 596	--Danh Mãn Càn Khôn 1 nh§n thß·ng ðánh d¤u
+MF_QYJD_NUM5	= 597	--Danh Mãn Càn Khôn 1 nh§n thß·ng ðánh d¤u
+MF_QYJD_NUM6	= 598	--Danh Mãn Càn Khôn 1 nh§n thß·ng ðánh d¤u
+MF_KWJD_NUM1	= 599	--Danh Mãn Càn Khôn 2 nh§n thß·ng ðánh d¤u
+MF_KWJD_NUM2	= 600	--Danh Mãn Càn Khôn 2 nh§n thß·ng ðánh d¤u
+MF_KWJD_NUM3	= 601	--Danh Mãn Càn Khôn 2 nh§n thß·ng ðánh d¤u
+MF_KWJD_NUM4	= 602	--Danh Mãn Càn Khôn 2 nh§n thß·ng ðánh d¤u
+MF_KWJD_NUM5	= 603	--Danh Mãn Càn Khôn 2 nh§n thß·ng ðánh d¤u
+MF_KWJD_NUM6	= 604	--Danh Mãn Càn Khôn 2 nh§n thß·ng ðánh d¤u
+
+MF_GetGiftsForHeroBag1	= 605	--Bách Bäo Nang mua ðánh d¤u
+MF_GetGiftsForHeroBag2	= 606	--Bách Bäo Nang mua ðánh d¤u
+MF_GetGiftsForHeroBag3	= 607	--Bách Bäo Nang mua ðánh d¤u
+MF_GetGiftsForHeroBag4	= 608	--Bách Bäo Nang mua ðánh d¤u
+MF_GetGiftsForHeroBag5	= 609	--Bách Bäo Nang mua ðánh d¤u
+MF_GetGiftsForHeroBag6	= 610	--Bách Bäo Nang mua ðánh d¤u
+
+MF_7DAY_1_2023_1	= 611	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_1_2023_2	= 612	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_1_2023_3	= 613	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_1_2023_4	= 614	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_1_2023_5	= 615	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_1_2023_6	= 616	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_1_2023_7	= 617	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_2_2023_1	= 618	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_2_2023_2	= 619	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_2_2023_3	= 620	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_2_2023_4	= 621	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_2_2023_5	= 622	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_2_2023_6	= 623	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_2_2023_7	= 624	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_3_2023_1	= 625	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_3_2023_2	= 626	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_3_2023_3	= 627	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_3_2023_4	= 628	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_3_2023_5	= 629	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_3_2023_6	= 630	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+MF_7DAY_3_2023_7	= 631	--Th¤t Nh§t Häo L­ nh§n ðánh d¤u
+
+MF_GetGiftsForSaveUp1	=632		--Thü sung nh§n ðánh d¤u
+MF_GetGiftsForSaveUp2	=633		--Thü sung nh§n ðánh d¤u
+MF_GetGiftsForSaveUp3	=634		--Thü sung nh§n ðánh d¤u
+
+MF_GetNewUserCardUP11	=635		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP12	=636		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP13	=637		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP14	=638		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP15	=639		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP16	=640		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP17	=641		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP18	=642		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP19	=643		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP110	=644		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP111	=645		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP112	=646		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP113	=647		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP21	=648		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP22	=649		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP23	=650		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP24	=651		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP25	=652		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP26	=653		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP27	=654		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP28	=655		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP29	=656		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP210	=657		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP211	=658		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP212	=659		--Ðánh d¤u nh§n thß·ng thång c¤p
+MF_GetNewUserCardUP213	=660		--Ðánh d¤u nh§n thß·ng thång c¤p
+
+MF_PrizeLingJiang1 = 661
+MF_PrizeLingJiang2 = 662
+MF_PrizeLingJiang3 = 663
+
+MF_Prize1 = 664
+MF_Prize2 = 665
+MF_Prize3 = 666
+MF_Prize4 = 667
+MF_Prize5 = 668
+MF_Prize6 = 669
+MF_Prize7 = 670
+
+MF_PetHIT = 671
+
+MF_JUEXINGPET_DAY = 672
+
+--673 - 6 ngày 76 673 - 6 ngày 76 hoÕt ðµng nh§n thß·ng
+--677 - 678 tu¥n hoÕt ðµng nh§n thß·ng
+--680 ðánh d¤u EXP c¥u?
+--*******************************************************************************
+--Global Data Ex ðánh d¤u hi®n tÕi t¯i ða ðªn 1024
+--*******************************************************************************
+GMDATA_PETISLAND_DPS = 5 --Thª gi¾i Boss bän ð° ð¸nh nghîa tÕm ð¸nh DÕ Tây H°
+GMDATA_PVP_ID = 1  --Thª gi¾i Boss ID ðánh d¤u v¸ trí, không ðµng, ðã · engine t¥ng dß¾i tác døng
+GMDATA_PVP_PD = 2  --Quái v§t tØ vong? 1 là tØ vong, 0 là chßa tØ vong
+
+--*******************************************************************************
+--Mission Data Ex trong các dæ li®u ð¸nh nghîa, hi®n tÕi t¯i ða ðªn 1024
+--*******************************************************************************
+MDEX_GAME_FLAG0				=0		--V¸ trí ðánh d¤u trong game
+MDEX_GAME_FLAG1				=1		--V¸ trí ðánh d¤u trong game
+MDEX_GAME_FLAG2				=2		--V¸ trí ðánh d¤u trong game
+MDEX_GAME_FLAG3				=3		--V¸ trí ðánh d¤u trong game
+MDEX_GAME_FLAG4				=4		--V¸ trí ðánh d¤u trong game
+MDEX_GAME_FLAG5				=5		--V¸ trí ðánh d¤u trong game
+MDEX_GAME_FLAG6				=6		--V¸ trí ðánh d¤u trong game
+MDEX_GAME_FLAG7				=7		--V¸ trí ðánh d¤u trong game
+MDEX_GAME_FLAG8				=8		--V¸ trí ðánh d¤u trong game
+MDEX_GAME_FLAG9				=9		--V¸ trí ðánh d¤u trong game
+MDEX_SEVENDAYTIME			=10		--Tân thü th¤t nh§t hào l­ ðång nh§p th¶i gian
+MDEX_SEVENDAYTIME_DATA		=11		--Tân thü th¤t nh§t hào l­ nh§n ghi chép
+MDEX_LANDREWARD_DAYTIME		=12		--Trâm Hoa †m Trà Nghênh Xuân Phân ðång løc th¶i gian ghi chép
+MDEX_LANDREWARD_DAYTIME_DATA =13	--Trâm Hoa †m Trà Nghênh Xuân Phân nh§n ghi chép
+--MDEX_TOPCHONGZHI_DATA = 14 -- Nh¤t Tr¸ch Hào L­ Thiên Kim Tình nh§n ghi chép [phª bö]
+MDEX_NEWPLAYERGIFT_DATA		= 15	--Tân thü ðªm ngßþc nh§n thß·ng ghi chép
+MDEX_NEWPLAYERGIFT_TIME		= 16	--Tân thü ðªm ngßþc thß·ng l¥n trß¾c nh§n thß·ng th¶i gian ghi chép
+MDEX_WISHES_DAYTIME			= 17	--Ghi lÕi th¶i gian hoàn thành nhi®m vø hàng ngày cüa 'Mµt Ngàn Lë Mµt Ði«u ¿¾c'
+MDEX_WISHES_COUNT			= 18	--Ghi lÕi s¯ l¥n sØ døng Su¯i Linh Nguy®n cüa ngß¶i ch½i trong 'Mµt Ngàn Lë Mµt Ði«u ¿¾c'
+MDEX_YBMARKET_CANBUSHOUCOUNT= 19	--S¯ lßþng Nguyên bäo có th¬ thu bù tÕi chþ giao d¸ch Nguyên bäo
+MDEX_YBMARKET_BUYDAY = 20			--Hôm nay ðã mua bao nhiêu v§t ph¦m tÕi chþ giao d¸ch Nguyên bäo (chß½ng trình)
+MDEX_YBMARKET_SELLDAY = 21			--Hôm nay ðã bán bao nhiêu v§t ph¦m tÕi chþ giao d¸ch Nguyên bäo (chß½ng trình)
+MDEX_HUMANRMBFACE_DATA0		= 22	--Dung lßþng chß½ng trình gói bi¬u cäm chiªm døng
+MDEX_HUMANRMBFACE_DATA1		= 23	--Dung lßþng chß½ng trình gói bi¬u cäm chiªm døng
+MDEX_HUMANRMBFACE_DATA2		= 24	--Dung lßþng chß½ng trình gói bi¬u cäm chiªm døng
+MDEX_HUMANRMBFACE_DATA3		= 25	--Dung lßþng chß½ng trình gói bi¬u cäm chiªm døng
+MDEX_HUMANRMBFACE_DATA4		= 26	--Dung lßþng chß½ng trình gói bi¬u cäm chiªm døng
+MDEX_SERVER_DAYTIME			= 27	--Ghi lÕi th¶i gian xØ lý dæ li®u hàng ngày
+MDEX_GONGLIDAN_DATA			= 28	--Dæ li®u Công lñc ðan
+MDEX_MONTHCARD_LIFE_TIME 	= 29	--Th¶i gian kªt thúc thë tháng (th¶i gian ANSI)
+MDEX_WUHUN_TUPU_UPDATE_TIME	= 30	--Dæ li®u nâng c¤p hàng ngày cüa H°n Äo
+MDEX_TGQF_DAY_MARRY			= 31	--Ghi lÕi c¥u phúc hàng ngày cüa vþ ch°ng trong 'Thiên Quan KÏ Phúc'
+MDEX_TGQF_DAY_SHITU			= 32	--Ghi lÕi c¥u phúc hàng ngày cüa sß ð° trong 'Thiên Quan KÏ Phúc'
+MDEX_TGQF_DAY_SWEAR			= 33	--Ghi lÕi c¥u phúc hàng ngày cüa kªt bái trong 'Thiên Quan KÏ Phúc'
+MDEX_SYSZ_DAYTIME			= 34	--Ghi lÕi th¶i gian liên quan hoÕt ðµng Thüy Nguy®t S½n Trang
+MDEX_YXDH_MISSION			= 35	--Ðµ hoàn thành nhi®m vø dçn d¡t c¯t truy®n huynh Hùng ÐÕi Hµi
+MDEX_QSJSDAYTIME			= 36	--Ghi lÕi hàng ngày cüa 'Ti«n Thª Kim Sinh'
+MDEX_ZHONGXIACHUMO			= 37	--Ghi lÕi tiªn ðµ nhi®m vø tr× ma Tr÷ng HÕ
+MDEX_ZLHEROYXZ_POTAL		= 38	--Dæ li®u huynh hùng giá tr¸
+MDEX_ZLHEROYXZ_GIFT			= 39	--Tiªn ðµ nh§n thß·ng huynh Hùng ÐÕi Hµi
+MDEX_FEEDBACK300TIME		= 40	--Th¶i gian canh giæ khäo c± Trß¶ng Trú Tiêu Nhiên
+MDEX_FEEDBACK300TIME_DATA	= 41	--Ghi chép nh§n thß·ng khäo c± Trß¶ng Trú Tiêu Nhiên
+MDEX_FEEDBACK200TIME		= 42	--Th¶i gian T¥m Long huynh Hùng Yªn
+MDEX_FEEDBACK200TIME_DATA	= 43	--Ghi chép nh§n thß·ng T¥m Long huynh Hùng Yªn
+MDEX_FEEDBACK100TIME		= 44	--Th¶i gian Giang H° Bách Nh§t Yªn
+MDEX_FEEDBACK100TIME_DATA	= 45	--Ghi chép nh§n thß·ng Giang H° Bách Nh§t Yªn
+MDEX_FEEDBACKTIME			= 46	--Th¶i gian Mãn Nguy®t Cäm TÕ L­
+MDEX_FEEDBACKTIME_DATA		= 47	--Ghi chép nh§n thß·ng Mãn Nguy®t Cäm TÕ L­
+MDEX_HERO_LEFTTIME			= 48	--L­ v§t huynh hùng quy lai - th¶i gian tr· lÕi giang h° còn lÕi [dành cho chß½ng trình]
+MDEX_HERO_LOGINDAYS			= 49	--L­ v§t huynh hùng quy lai - ðång nh§p ngày thÑ m¤y
+MDEX_HERO_PRIZEFLAG			= 50	--Ghi chép nh§n thß·ng L­ v§t huynh hùng quy lai
+MDEX_SHAXING_COUNT			= 54	--S¯ l¥n tham gia nh§n nhi®m vø Sát Tinh
+MDEX_SHAXING_YIRONGDAN_COUNT= 55	--Ghi chép s¯ l¥n sØ døng D¸ch Dung Ðan Sát Tinh
+MDEX_SHAXING_SONGJIANG		= 56	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: T¯ng Khß½ng
+MDEX_SHAXING_LUJUNYI		= 57	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: Lß Quân D§t
+MDEX_SHAXING_WUYONG			= 58	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: Ngô Vînh
+MDEX_SHAXING_LIKUI			= 59	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: Lý Khôi
+MDEX_SHAXING_GONGSUNSHENG	= 60	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: Công Tôn Thánh
+MDEX_SHAXING_GUANSHENG		= 61	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: Quan Th¸nh
+MDEX_SHAXING_LINCHONG		= 62	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: Lâm Sung
+MDEX_SHAXING_QINMING		= 63	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: T¥n Minh
+MDEX_SHAXING_HUARONG		= 64	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: Hoa Dung
+MDEX_SHAXING_WUSONG			= 65	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: Võ Tøng
+MDEX_SHAXING_LUZHISHENG		= 66	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: L² Trí Sinh
+MDEX_SHAXING_HUYANZHUO		= 67	--Ghi chép s¯ l¥n ðánh bÕi Sát Tinh: Hô Diên Chß¾c
+MDEX_2020_HUILIU_SHOP_BUY_1 = 68	--Ghi chép s¯ lßþng mua v§t ph¦m Ðß¶ng huynh Hùng
+MDEX_2020_HUILIU_SHOP_BUY_2 = 69	--Ghi chép s¯ lßþng mua v§t ph¦m Ðß¶ng huynh Hùng
+MDEX_2020_HUILIU_SHOP_BUY_3 = 70	--Ghi chép s¯ lßþng mua v§t ph¦m Ðß¶ng huynh Hùng
+MDEX_2020_HUILIU_MDAY_1		= 71	--Ðß¶ng huynh hùng thÑ 1 ngày Nhi®m vø
+MDEX_2020_HUILIU_MDAY_2		= 72	--Ðß¶ng huynh hùng thÑ 2 ngày Nhi®m vø
+MDEX_2020_HUILIU_MDAY_3		= 73	--Ðß¶ng huynh hùng thÑ 3 ngày Nhi®m vø
+MDEX_2020_HUILIU_MDAY_4		= 74	--Ðß¶ng huynh hùng thÑ 4 ngày Nhi®m vø
+MDEX_2020_HUILIU_MDAY_5		= 75	--Ðß¶ng huynh hùng thÑ 5 ngày Nhi®m vø
+MDEX_2020_HUILIU_MDAY_6		= 76	--Ðß¶ng huynh hùng thÑ 6 ngày Nhi®m vø
+MDEX_2020_HUILIU_MDAY_7		= 77	--Ðß¶ng huynh hùng thÑ 7 ngày Nhi®m vø
+MDEX_2020_HUILIU_PRIZE_1	= 78	--Ðß¶ng huynh hùng thÑ 1 ngày Ghi chép nh§n nhi®m vø ngày thÑ 1 Ðß¶ng huynh Hùng
+MDEX_2020_HUILIU_PRIZE_2	= 79	--Ðß¶ng huynh hùng thÑ 2 ngày Ghi chép nh§n nhi®m vø ngày thÑ 2 Ðß¶ng huynh Hùng
+MDEX_2020_HUILIU_PRIZE_3	= 80	--Ðß¶ng huynh hùng thÑ 3 ngày Ghi chép nh§n nhi®m vø ngày thÑ 3 Ðß¶ng huynh Hùng
+MDEX_2020_HUILIU_PRIZE_4	= 81	--Ðß¶ng huynh hùng thÑ 4 ngày Ghi chép nh§n nhi®m vø ngày thÑ 4 Ðß¶ng huynh Hùng
+MDEX_2020_HUILIU_PRIZE_5	= 82	--Ðß¶ng huynh hùng thÑ 5 ngày Ghi chép nh§n nhi®m vø ngày thÑ 5 Ðß¶ng huynh Hùng
+MDEX_2020_HUILIU_PRIZE_6	= 83	--Ðß¶ng huynh hùng thÑ 6 ngày Ghi chép nh§n nhi®m vø ngày thÑ 6 Ðß¶ng huynh Hùng
+MDEX_2020_HUILIU_PRIZE_7	= 84	--Ðß¶ng huynh hùng thÑ 7 ngày Ghi chép nh§n nhi®m vø ngày thÑ 7 Ðß¶ng huynh Hùng
+MDEX_2020_HUILIU_DAIBI		= 85	--L®nh vinh quy Ðß¶ng huynh Hùng
+MDEX_FEEDBACK300_LOGIN		= 86	--Ghi chép ðång nh§p hoÕt ðµng khäo c± Trß¶ng Trú Tiêu Nhiên
+MDEX_PROTECT_GOODS_APPLY	= 87	--Th¶i gian yêu c¥u hüy v§t ph¦m quý giá [dùng cho chß½ng trình]
+MDEX_PROTECT_PET_APPLY		= 88	--Th¶i gian yêu c¥u luy®n chª Trân thú quý giá [dùng cho chß½ng trình]
+MDEX_QIXICHARGE_POINT		= 89	--Ghi chép ði¬m s¯ hoÕt ðµng Th¤t T¸ch
+MDEX_QIXITOPLIST_ENDTIME	= 90	--Ghi chép s¯ l¥n m· bäng
+MDEX_PRIZE_ADDEXPCOUNT		= 91	--Ghi chép s¯ l¥n nh§n EXP nµi tr¡c
+MDEX_SUQINGSHOP_DATA		= 92	--Ghi chép ð±i thß·ng cØa hàng Th¤t T¸ch
+MDEX_LAST_MODIFYMENPAI_TIME = 93	--Th¶i gian chuy¬n môn phái l¥n trß¾c
+MDEX_LAST_MODIFYMENPAI_OLDID = 94	--Môn phái cû
+MDEX_LAST_ABANDON_XIULIANMISSION = 95	--Th¶i gian chü ðµng t× bö nhi®m vø tu¥n hoàn võ ðÕo l¥n trß¾c
+MDEX_XIULIAN_MISSION_NUM	= 96	--Dæ li®u s¯ vòng nhi®m vø tu luy®n Võ ÐÕo
+MDEX_LAST_SWITCH_TALENT 	= 97	--Th¶i gian ð±i lßu phái võ ðÕo l¥n trß¾c
+MDEX_PETSOUL_HUNCHEN 		= 98 --S¯ lßþng h°n tr¥n hi®n có
+MDEX_PETSOUL_HUNCHENGAMETIME = 99 --S¯ l¥n còn lÕi trong ngày cüa trò ch½i h°n tr¥n
+MDEX_XILIAN_SHEN 			= 100 	--S¯ l¥n t¦y luy®n th¥n h°n
+MDEX_XILIAN_HUANG 			= 101	--S¯ l¥n t¦y luy®n hoang h°n
+MDEX_XILIAN_LING 			= 102 	--S¯ l¥n t¦y luy®n linh h°n
+MDEX_PETSOUL_CUIHUNYE 		= 103 	--S¯ lßþng d¸ch t¦y h°n sØ døng
+MDEX_PETSOUL_CUIHUNSUI 		= 104 	--S¯ lßþng tüy tinh h°n sØ døng
+MDEX_PETSOUL_CUIHUNSHUI 	= 105	--S¯ lßþng thüy t¦y h°n sØ døng
+MDEX_FEEDBACK600TIME		= 106	--Th¶i gian sinh Trân thú h°n
+MDEX_FEEDBACK600TIME_DATA	= 107	--L¸ch sØ nh§n Trân thú h°n sinh
+MDEX_FENHUNLUDAYINDEX 		= 108 	--Th¶i gian phong h°n løc
+MDEX_PETSOUL_FENGHUNLU_POS1 = 109	--Thông tin ghi chép liên quan ðªn phong h°n løc (ði¬m chôn c½ bän)
+MDEX_PETSOUL_FENGHUNLU_POS2 = 110	--Thông tin ghi chép liên quan ðªn phong h°n løc (ði¬m chôn c½ bän)
+MDEX_PETSOUL_FENGHUNLU_AWORD1 = 111	--Thông tin ghi chép liên quan ðªn phong h°n løc (ði¬m chôn c½ bän)
+MDEX_PETSOUL_FENGHUNLU_AWORD2 = 112	--Thông tin ghi chép liên quan ðªn phong h°n løc (ði¬m chôn c½ bän)
+MDEX_SECT_LEARNED_POINT	= 113		--Ði¬m võ ðÕo ðã dùng ð¬ h÷c võ ðÕo
+MDEX_JSGONGLIDAN_DATA = 114	--Tø Th¥n Công Lñc Ðan
+MDEX_PETSOUL_SUOLING = 115 --Biªn tång s¯ l¥n nh§n phù khóa linh th¥n thú b¸ tr×
+MD_BINGSHENGQIZHEN = 116 --Binh Thánh KÏ Tr§n
+
+MD_PVP_JIFEN = 598 --PVP D¸ch Quyªt S½n Hà - Ði¬m tích lûy ngß¶i ch½i
+MD_PVP_PAIMING = 599 --PVP D¸ch Quyªt S½n Hà - Xªp hÕng ngß¶i ch½i
+MD_PVP_QIZITIMER = 600 --PVP D¸ch Quyªt S½n Hà - Th¶i gian ðªm sau khi nh£t quân c¶
+MD_PVP_MONEY_A = 601 --Huy«n Giáp L®nh
+MD_PVP_MONEY_B = 602 --Trß¶ng Qua Phù
+MD_PVP_LINGQUJIFEN = 603 --Nh§n thß·ng
+MD_FB_AZHBG_COUNT = 604 --S¯ l¥n Áo chiªn Hàn Bång C¯c
+HXY_MILITARYEXCHANGE = 610 --Chiªn công
+
+MDEX_ChouJiangJ = 611 --S¯ l¥n rút thß·ng
+
+-- 700
+
+
+--*******************************************************************************
+--C¶ ðánh d¤u game dành riêng cho server, hi®n tÕi t¯i ða có th¬ ðªn 319
+--*******************************************************************************
+MFEX_TEST_0					=0
+MFEX_GetNewUserCard8_666	=1		--666 Thë Tài Phú thß·ng c¤p 70
+MFEX_GetNewUserCard9_666	=2		--666 Thë Tài Phú thß·ng c¤p 80
+MFEX_GetNewUserCard10_666	=3		--666 Thë Tài Phú thß·ng c¤p 90
+MFEX_GetNewUserCard11_666	=4		--666 Thë Tài Phú thß·ng c¤p 100
+MFEX_Precharge_1000			=5		--Ðánh d¤u nh§n thß·ng nÕp trß¾c 1000 t®
+MFEX_Precharge_3000			=6		--Ðánh d¤u nh§n thß·ng nÕp trß¾c 2000 t®
+MFEX_Precharge_5000			=7		--Ðánh d¤u nh§n thß·ng nÕp trß¾c 3000 t®
+MFEX_Precharge_MaxYuanBao	=8		--Ðánh d¤u m· khóa nh§n Nguyên bäo vô hÕn sau khi ðÕt ði«u ki®n nÕp trß¾c
+MFEX_YuYuePacket			=9		--Ðánh d¤u nh§n gói quà ð£t trß¾c
+MFEX_Precharge_20000		=10		--Ðánh d¤u nh§n thß·ng nÕp trß¾c 5000 t®
+MFEX_Precharge_50000		=11		--Ðánh d¤u nh§n thß·ng nÕp trß¾c 10000 t®
+MFEX_BuChangPacket			=12		--Ðánh d¤u nh§n gói quà b°i thß¶ng bäo trì
+MFEX_QiXicharge_500			=13		--Ðánh d¤u nh§n hoÕt ðµng nÕp thë Th¤t t¸ch
+MFEX_QiXicharge_1000		=14		--Ðánh d¤u nh§n hoÕt ðµng nÕp thë Th¤t t¸ch
+MFEX_QiXicharge_3000		=15		--Ðánh d¤u nh§n hoÕt ðµng nÕp thë Th¤t t¸ch
+MFEX_LANSEYAOJI_999			=16		--Ðánh d¤u th¶i trang t£ng hoa Th¤t t¸ch
+MFEX_QIXITOPLISTSEND_1_PRIZE = 17		--Bäng Hoa Tñ - Bäng t£ng hoa Bµ Hoa Gian ghi chép nh§n thß·ng
+MFEX_QIXITOPLISTSEND_2_PRIZE = 18		--Bäng Hoa Tñ - Bäng t£ng hoa Uyên ¿½ng Mµng ghi chép nh§n thß·ng
+MFEX_QIXITOPLISTSEND_3_PRIZE = 19		--Bäng Hoa Tñ - Bäng t£ng hoa Túy Hoa Âm ghi chép nh§n thß·ng
+MFEX_QIXITOPLISTRECEIVE_1_PRIZE = 20	--Bäng Hoa Tñ - Bäng nh§n hoa Bµ Hoa Gian ghi chép nh§n thß·ng
+MFEX_QIXITOPLISTRECEIVE_2_PRIZE = 21	--Hoa tñ bäng - Uyên ¿½ng Mµng thu hoa bäng lînh thß·ng ký løc
+MFEX_QIXITOPLISTRECEIVE_3_PRIZE = 22	--Hoa tñ bäng - Túy Hoa Âm thu hoa bäng lînh thß·ng ký løc
+MFEX_Precharge_30000		=23		--Dñ nÕp 30000 Nguyên bäo ðßþc ðánh d¤u nh§n thß·ng
+MFEX_QianDingShangHui = 24			--Càn Ðïnh Thß½ng Hµi có khai m· hay không
+MFEX_TopChongZhiFlag_1 = 25			--Ðánh d¤u nh§n hào l­ nh¤t trích thiên kim
+MFEX_TopChongZhiFlag_2 = 26			--Ðánh d¤u nh§n hào l­ nh¤t trích thiên kim
+MFEX_TopChongZhiFlag_3 = 27			--Ðánh d¤u nh§n hào l­ nh¤t trích thiên kim
+MFEX_TopChongZhiFlag_4 = 28			--Ðánh d¤u nh§n hào l­ nh¤t trích thiên kim
+MFEX_TopChongZhiFlag_5 = 29			--Ðánh d¤u nh§n hào l­ nh¤t trích thiên kim
+MFEX_TopChongZhiFlag_6 = 30			--Ðánh d¤u nh§n hào l­ nh¤t trích thiên kim
+MFEX_TopChongZhiFlag_7 = 31			--Ðánh d¤u nh§n hào l­ nh¤t trích thiên kim
+MFEX_TopChongZhiFlag_8 = 32			--Ðánh d¤u nh§n hào l­ nh¤t trích thiên kim
+MFEX_Charge_1 = 33					--Thß·ng hoÕt ðµng nÕp thë
+MFEX_Charge_2 = 34					--Thß·ng hoÕt ðµng nÕp thë
+MFEX_Charge_3 = 35					--Thß·ng hoÕt ðµng nÕp thë
+MFEX_Charge_4 = 36					--Thß·ng hoÕt ðµng nÕp thë
+MFEX_Charge_5 = 37					--Thß·ng hoÕt ðµng nÕp thë
+MFEX_Charge_6 = 38					--Thß·ng hoÕt ðµng nÕp thë
+MFEX_Charge_7 = 39					--Thß·ng hoÕt ðµng nÕp thë
+MFEX_Charge_8 = 40					--Thß·ng hoÕt ðµng nÕp thë
+MFEX_Charge_9 = 41					--Thß·ng hoÕt ðµng nÕp thë
+MFEX_Charge_10 = 42					--Thß·ng hoÕt ðµng nÕp thë
+MFEX_DIANJING_NUM_WEEK = 43;
+--*******************************************************************************
+--Mã hi®u cänh
+--*******************************************************************************
+SCENE_SCRIPT_ID		= 888888
+ALONENPC_SCRIPT_ID	= 888898
+ALONENPC_TARGET_ID	= -123
+PRIZE_SCRIPT_ID		= 888899
+
+--Phó bän lßu træ chênh l®ch c¤p trung bình ngß¶i ch½i v¾i c¤p m£c ð¸nh cüa quái, chênh l®ch dùng ði«u chïnh c¤p quái khi kh·i tÕo cänh, mã hi®u này c¯ ð¸nh không th¬ ð±i
+--Trong scene.lua cûng có khai báo, khai báo · ðây chï ð¬ script ki¬m tra không b¸ l²i
+CopyScene_LevelGap	= 31
+
+SCENE_LUOYANG			= 0		--LÕc Dß½ng
+SCENE_SUZHOU			= 1		--Tô Châu
+SCENE_DALI				= 2		--ÐÕi Lý
+SCENE_SONGSHAN			= 3		--Tung S½n
+SCENE_TAIHU				= 4		--Thái H°
+SCENE_JINGHU			= 5		--Kính H°
+SCENE_WULIANG			= 6		--Vô Lßþng S½n
+SCENE_JIANGE			= 7		--Kiªm Các
+SCENE_DUNHUANG			= 8		--Ðôn Hoàng
+SCENE_SHAOLIN			= 9		--Thiªu Lâm Tñ
+SCENE_GAIBANG			= 10	--Cái Bang T±ng Ðà
+SCENE_PETISLAND			= 39	--Huy«n Vû Ðäo
+SCENE_PETISLAND2		= 40	--Huy«n Vû Ðäo Kính (nhi®m vø)
+SCENE_PETISLANDPVP		= 41	--Huy«n Vû Ðäo Kính
+SCENE_DIFU				= 77	--Ð¸a phü
+SCENE_PRISON			= 151	--Ngøc Giam
+SCENE_QIANZHAUNG		= 181	--Ti«n Trang
+SCENE_LOULAN			= 186	--Lâu Lan--add by xindefeng
+SCENE_SHUHE				= 420	--Thúc Hà C± Tr¤n
+SCENE_PHOENIXPLAIN		= 443	--Phßþng Hoàng C± Thành
+
+--*******************************************************************************
+--Bäng mã hi®u trang b¸
+--*******************************************************************************
+HEQUIP_WEAPON			= 0		--Vû khí	WEAPON
+HEQUIP_CAP				= 1		--Mû	DEFENCE
+HEQUIP_ARMOR			= 2		--Khôi giáp	DEFENCE
+HEQUIP_CUFF				= 3		--Hµ oän	DEFENCE
+HEQUIP_BOOT				= 4		--Giày	DEFENCE
+HEQUIP_SASH				= 5		--Th¡t lßng	ADORN
+HEQUIP_RING				= 6		--Gi¾i tØ	ADORN
+HEQUIP_NECKLACE			= 7		--Dây chuy«n	ADORN
+HEQUIP_RIDE				= 8		--T÷a kÜ
+HEQUIP_RING_2			= 11	--Nhçn 2	ADORN
+HEQUIP_CHARM			= 12	--Hµ phù	DEFENCE
+HEQUIP_CHARM_2			= 13	--Hµ phù thÑ hai	DEFENCE
+HEQUIP_WRIST			= 14	--Hµ oän	DEFENCE
+HEQUIP_SHOULDER			= 15	--Hµ kiên	ADORN
+HEQUIP_DRESS			= 16	--Th¶i trang
+HEQUIP_DARK				= 17	--Ám khí
+HEQUIP_KFS				= 18	--Võ h°n
+
+--Trân thú K¸ch bän
+PETCOMMON				= 335000
+
+--LoÕi phó bän
+FUBEN_EXAMPLE			= 999
+FUBEN_MURENXIANG_7 		= 998
+FUBEN_MURENXIANG_9		= 997
+FUBEN_MURENXIANG		= 996
+FUBEN_SHUILAO			= 995
+FUBEN_ZHENGLONG			= 994
+FUBEN_PVP_LEITAI		= 993
+FUBEN_BOZANG			= 992
+FUBEN_TAOHUAZHEN		= 991
+FUBEN_JIUJIAO			= 990
+FUBEN_GUANGMINGDONG		= 989
+FUBEN_TALIN				= 988
+FUBEN_TADI				= 987
+FUBEN_ZHEMEIFENG		= 986
+FUBEN_LINGXINGFENG		= 985
+FUBEN_GUDI				= 984
+FUBEN_WUSHENDONG		= 983
+FUBEN_RENWULIAN			= 982
+FUBEN_MINE				= 981
+FUBEN_KILLVERMIN		= 980
+FUBEN_CHUCKOUTVILLAIN	= 979
+FUBEN_CONVOYPET			= 978
+FUBEN_BIANGUAN			= 977	--Dùng cho nhi®m vø Trung Thu
+FUBEN_JIAOCHANG			= 976
+FUBEN_TALIN1			= 975
+FUBEN_GUANGMINGDONG1	= 974
+FUBEN_JIUJIAO1			= 973
+FUBEN_LINGXINGFENG1		= 972
+FUBEN_TAOHUAZHEN1		= 971
+FUBEN_TADI1				= 970
+FUBEN_WUSHENDONG1		= 969
+FUBEN_ZHEMEIFENG1		= 968
+FUBEN_GUDI1				= 967
+FUBEN_SHIJI2			= 966
+FUBEN_GONGDI			= 965
+FUBEN_SHIJI1			= 964
+FUBEN_KAOCHANG			= 963
+FUBEN_WEDDING			= 962
+FUBEN_DATAOSHA			= 961
+FUBEN_SONGLIAO			= 960
+FUBEN_ZHULIN			= 959
+FUBEN_FEIZHAI			= 958
+FUBEN_ZEIBINGRUQIN	    = 957
+FUBEN_JUQING			= 956
+FUBEN_GUOFANG			= 955
+FUBEN_BAOZANG			= 954
+FUBEN_TIANLONG1			= 953
+FUBEN_SHAOLIN1			= 952
+FUBEN_MINGJIAO1			= 951
+FUBEN_GAIBANG1			= 950
+FUBEN_EMEI1				= 949
+FUBEN_XINGXIU1			= 948
+FUBEN_XIAOYAO1			= 947
+FUBEN_WUDANG1			= 946
+FUBEN_TIANSHAN1			= 945
+FUBEN_YMGTAISHOUFU		= 944
+FUBEN_JIAOFEI			= 943
+FUBEN_CUJU					= 942
+FUBEN_PORTECT_PET	= 941
+FUBEN_CATCH_PET		= 940
+FUBEN_DAZHAN_YZW	= 939
+FUBEN_GODFIRE			= 938
+FUBEN_PIAOMIAOFENG	= 937
+FUBEN_PROTECTGUILD		= 936
+FUBEN_XINSHENGSHOUSHAN = 935
+FUBEN_SEEK_TREASURE		 = 934 -- zchw
+FUBEN_HUANGJINZHILIAN	= 933
+FUBEN_XUANFOUZHU	= 932
+FUBEN_RONGYANZHIDI	= 931
+FUBEN_BANGZHAN	= 930
+FUBEN_JUQING_CANGMANGSHAN = 929
+FUBEN_SHAXING	= 928 --Th§p Nh¸ Sát Tinh
+FUBEN_BIBLESTORED_ROOM	= 927 --Tàng Kinh Các
+FUBEN_SHUIYUESHANZHAUNG	= 926 --Thüy Nguy®t S½n Trang
+FUBEN_YETANSHUIYUESHANZHAUNG = 925 --DÕ thám Thüy Nguy®t S½n Trang
+FUBEN_PHOENIXMAZE = 924 --Phßþng Hoàng Lång Mµ
+FUBEN_MENPAIEPI = 923	--Ác ð° môn phái
+FUBEN_CANWUQIECUO = 922	--TÖ thí võ công
+FUBEN_ZHENGSHOUJINGDI = 921 --Thanh Khâu
+FUBEN_HAOYUEZHOU = 920	--HÕo Nguy®t Châu
+FUBEN_MANTUO1 = 919	--MÕn Ðà S½n Trang ð¥u t§p kích môn phái
+FUBEN_MANTUO1 = 919	--MÕn Ðà S½n Trang ð¥u t§p kích môn phái
+FUBEN_PVP_YDSH = 918 --D¸ch Quyªt S½n Hà
+FUBEN_AZHBG = 917 --Ác chiªn Hàn Bång C¯c
+FUBEN_SHAOSHISHAN =916 --Thiªu Th¤t S½n
+FUBEN_SIJUEZHUANG = 915 --TÑ Tuy®t tÕi
+FUBEN_LANGHUAN = 914 --Lang hoán phúc ð¸a
+FUBEN_JUNTIAN = 913 --Lang hoán phúc ð¸a
+FUBEN_SANSHENHUANJING = 912 --Lang hoán phúc ð¸a
+FUBEN_ZONGMEN = 911 --Tông môn
+FUBEN_BINGSHENZHEN = 910 --Binh Thánh KÏ Tr§n
+--Sñ ki®n thß½ng v§n
+PRE_TIME = 0
+DUA_TIME = 0
+EVENT_NOW = 0
+TRAFFICKER_CLICK_TIMES = 0
+CANDIDATE_EXAM = {
+{time = 99999, guid =0},
+{time = 99999, guid =0},
+{time = 99999, guid =0},
+{time = 99999, guid =0},
+{time = 99999, guid =0},
+
+{time = 99999, guid =0},
+{time = 99999, guid =0},
+{time = 99999, guid =0},
+{time = 99999, guid =0},
+{time = 99999, guid =0}
+}
+
+TOP_3_EXAM = {
+{time = 99999, guid =0},
+{time = 99999, guid =0},
+{time = 99999, guid =0}
+}
+--Giá tr¸ enum bang hµi
+GUILD_IND_LEVEL		= 0			--Công nghi®p 0
+GUILD_AGR_LEVEL		= 1			--Nông nghi®p 1
+GUILD_COM_LEVEL		= 2			--Thß½ng nghi®p 2
+GUILD_DEF_LEVEL		= 3			--Phòng v® 3
+GUILD_TECH_LEVEL	= 4			--Khoa kÛ 4
+GUILD_AMBI_LEVEL	= 5			--M· rµng 5
+GUILD_CONTRIB_POINT	= 6		--C¯ng hiªn 6
+GUILD_MONEY				= 7			--QuÛ bang hµi 7
+GUILD_IND_RATE		= 8			--Công nghi®p su¤t 8
+GUILD_AGR_RATE		= 9			--Nông nghi®p su¤t 9
+GUILD_COM_RATE		= 10		--Thß½ng nghi®p su¤t 10
+GUILD_DEF_RATE		= 11		--Qu¯c phòng su¤t 11
+GUILD_TECH_RATE		= 12		--Khoa kÛ su¤t 12
+GUILD_AMBI_RATE		= 13		--M· rµng su¤t 13
+GUILD_SALARY		= 14		--S¯ l¥n trä lß½ng 14
+--Biªn s¯ c¥n cho Tuy®t V÷ng Chi Ð¸a
+x026000_nDescIndex	= 0
+
+--Chi phí h÷c khinh công môn phái ( 50 bÕc)
+STUDY_MENPAI_QINGGONG_SPEND = 100
+
+--ChÑc vø bang hµi
+GUILD_POSITION_INVALID			= 0			--V¸ trí không hþp l®
+GUILD_POSITION_TRAINEE			=	1			--Bang chúng dñ b¸, ch¶ phê duy®t
+GUILD_POSITION_MEMBER				=	2			--Bang chúng thß¶ng
+GUILD_POSITION_ELITE_MEMBER	=	3			--Bang chúng tinh huynh
+GUILD_POSITION_COM					=	4			--Quan thß½ng nghi®p
+GUILD_POSITION_AGRI					=	5			--Quan nông nghi®p
+GUILD_POSITION_INDUSTRY			=	6			--Công Nghi®p Quan Viên
+GUILD_POSITION_HR						=	7			--Nhân Sñ Quan Viên
+GUILD_POSITION_ASS_CHIEFTAIN=	8			--Phó bang chü
+GUILD_POSITION_CHIEFTAIN		=	9			--Bang chü
+
+--Ngân phiªu biªn tham
+TICKET_ITEM_PARAM_CUR_MONEY_START	= 0		--start dæ li®u ti«n m£t hi®n tÕi trên ngân phiªu buôn bán
+TICKET_ITEM_PARAM_CUR_MONEY_TYPE	= 2		--type dæ li®u ti«n m£t hi®n tÕi trên ngân phiªu buôn bán
+TICKET_ITEM_PARAM_MAX_MONEY_START	= 4		--start gi¾i hÕn ti«n m£t hi®n tÕi trên ngân phiªu buôn bán
+TICKET_ITEM_PARAM_MAX_MONEY_TYPE	= 2		--type gi¾i hÕn ti«n m£t hi®n tÕi trên ngân phiªu buôn bán
+TICKET_ITEM_PARAM_MAX_MAX_MONEY_START = 8	--start gi¾i hÕn t¯i ða ti«n m£t hi®n tÕi trên ngân phiªu buôn bán
+TICKET_ITEM_PARAM_MAX_MAX_MONEY_TYPE = 2	--type gi¾i hÕn t¯i ða ti«n m£t hi®n tÕi trên ngân phiªu buôn bán
+
+--Nhãn liên quan ðªn hoÕt ðµng
+EACTIVITY_BEFOREHAND_START = 0		--Giai ðoÕn thông báo trß¾c
+EACTIVITY_SOON_START = 1					--S¡p b¡t ð¥u
+EACTIVITY_JUSTNOW_START = 2				--V×a b¡t ð¥u
+EACTIVITY_INPROCESS = 3						--Ðang tiªn hành...
+EACTIVITY_BEFOREHAND_STOP = 4			--S¡p kªt thúc
+
+--Quy t¡c sinh ph¦m ch¤t v§t ph¦m
+QUALITY_MUST_BE_CHANGE        = 0 --Có th¬ c¥n ðßþc sØa (giá tr¸ tham s¯ này cu¯i cùng s¨ ðßþc sØa thành giá tr¸ bên dß¾i)
+QUALITY_CREATE_DEFAULT        = 0 --Quy t¡c m£c ð¸nh
+QUALITY_CREATE_BY_MONSTER     = 0 --Quy t¡c r½i quái v§t
+QUALITY_CREATE_BY_BOSS        = 1 --Quy t¡c r½i BOSS
+QUALITY_CREATE_BY_FOUNDRY_NOR = 2 --Chª tÕo nguyên li®u c¤p th¤p
+QUALITY_CREATE_BY_FOUNDRY_ADV = 3 --Chª tÕo nguyên li®u c¤p cao
+
+--Liên quan ðªn dßþc ðïnh
+JINGHU_YAODING_CREATER_NAME	  =""
+
+--Liên quan ðªn thë cá cßþc th¬ thao
+SPORTS_CARD_PRIZE = {
+50101001,50101002,50102001,50102002,50102003,50102004,
+50103001,50104002,50111001,50111002,50112001,50112002,
+50112003,50112004,50113001,50113002,50113003,50113004,
+50113005,50114001
+}
+
+--LoÕi công t¡c chÑc nång (xØ lý trß¾c hþp nh¤t máy chü)
+ONOFF_T_PETPRO		= 0	--Trân thú Ph¯i gi¯ng
+ONOFF_T_GUILD		= 1	--Xây dñng bang hµi
+ONOFF_T_CITY		= 2	--Xây dñng thành
+ONOFF_T_PSHOP		= 3	--CØa hàng ngß¶i ch½i
+ONOFF_T_CSHOP		= 4	--CØa hàng ký gØi
+ONOFF_T_YBCASH		= 5	--Phiªu Nguyên bäo NPCÐ±i thß·ng
+ONOFF_T_YBUSE		= 6	--SØ døng nguyên bäo phiªu
+ONOFF_T_YBMARKET	= 7	--Chþ giao d¸ch Nguyên bäo
+
+--Script liên quan ðªn gÞ l²i
+DEBUGHOOK_SCRIPT	= 777777
+--Chª ðµ gÞ l²i (phân bi®t mµt s¯ chÑc nång LUA có b§t hay không)
+DEBUG_MODEL_G		= 1
+
+--Mã nh§t ký liên quan ðªn vþ ch°ng
+COUPLE_LOG_STARTQUESTION 			= 1
+COUPLE_LOG_STOPQUESTION				= 2
+COUPLE_LOG_FINISHQUESTION			= 3
+COUPLE_LOG_LEARNSKILL					= 4
+COUPLE_LOG_LEVELUPSKILL				= 5
+
+--Thông tin nh§t ký tß½ng Ñng v¾i mã nh§t ký vþ ch°ng
+COUPLE_LOG_DETAIL = {
+	[COUPLE_LOG_STARTQUESTION]	= "COUPLE_LOG_STARTQUESTION",
+	[COUPLE_LOG_STOPQUESTION]		= "COUPLE_LOG_STOPQUESTION",
+	[COUPLE_LOG_FINISHQUESTION]	= "COUPLE_LOG_FINISHQUESTION",
+	[COUPLE_LOG_LEARNSKILL]			= "COUPLE_LOG_LEARNSKILL",
+	[COUPLE_LOG_LEVELUPSKILL]		= "COUPLE_LOG_LEVELUPSKILL",
+}
+
+--Mã nh§t ký rút thß·ng
+PRIZE_LOG_XINSHOUSHITU				= 1	--Rút thß·ng sß ð° tân thü
+
+
+--Phúc lþi quän lý bang phái
+MIN_APPOINT_TIME_FOR_BONUS          = 7200  --Yêu c¥u th¶i gian giæ chÑc ð¬ nh§n phúc lþi bang phái (ð½n v¸ phút) Nåm ngày
+
+--Bäng ti«n nh§n phúc lþi bang hµi, ti«n nh§n = min( ti«n bang phái * cµt 1, c¤p bang hµi * cµt 2 )
+GUILD_MANAGER_BONUS_MONEY_TABLE = {
+    [GUILD_POSITION_INVALID]			=   { 0.0, 0},			--V¸ trí không hþp l®
+    [GUILD_POSITION_TRAINEE]			=	{ 0.0, 0},			--Bang chúng dñ b¸, ch¶ phê duy®t
+    [GUILD_POSITION_MEMBER]				=	{ 0.0, 0},			--Bang chúng thß¶ng
+    [GUILD_POSITION_ELITE_MEMBER]	    =	{ 0.0, 0},			--Bang chúng tinh huynh
+    [GUILD_POSITION_COM]			    =	{ 0.01, 10000},			--Quan thß½ng nghi®p
+    [GUILD_POSITION_AGRI]				=	{ 0.01, 10000},			--Quan nông nghi®p
+    [GUILD_POSITION_INDUSTRY]			=	{ 0.01, 10000},			--Công Nghi®p Quan Viên
+    [GUILD_POSITION_HR]					=	{ 0.01, 10000},			--Nhân Sñ Quan Viên
+    [GUILD_POSITION_ASS_CHIEFTAIN]      =	{ 0.03, 30000},			--Phó bang chü
+    [GUILD_POSITION_CHIEFTAIN]		    =	{ 0.05, 50000},			--Bang chü
+}
+
+--Bäng EXP nh§n phúc lþi bang hµi, EXP nh§n ðßþc = c¤p bang hµi * c¤p bang hµi * dæ li®u bäng chÑc vø
+GUILD_MANAGER_BONUS_EXP_TABLE = {
+    [GUILD_POSITION_INVALID]			=   0,			--V¸ trí không hþp l®
+    [GUILD_POSITION_TRAINEE]			=	0,			--Bang chúng dñ b¸, ch¶ phê duy®t
+    [GUILD_POSITION_MEMBER]				=	0,			--Bang chúng thß¶ng
+    [GUILD_POSITION_ELITE_MEMBER]	    =	0,			--Bang chúng tinh huynh
+    [GUILD_POSITION_COM]			    =	100,			--Quan thß½ng nghi®p
+    [GUILD_POSITION_AGRI]				=	100,			--Quan nông nghi®p
+    [GUILD_POSITION_INDUSTRY]			=	100,			--Công Nghi®p Quan Viên
+    [GUILD_POSITION_HR]					=	100,			--Nhân Sñ Quan Viên
+    [GUILD_POSITION_ASS_CHIEFTAIN]      =	200,			--Phó bang chü
+    [GUILD_POSITION_CHIEFTAIN]		    =	300,			--Bang chü
+}
+
+--Tên chÑc vø bang phái
+GUILD_POSITION_NAME_TABLE = {
+    [GUILD_POSITION_INVALID]			=   "Vô hi®u",			--V¸ trí không hþp l®
+    [GUILD_POSITION_TRAINEE]			=	"Dñ b¸ qu¥n chúng",			--Bang chúng dñ b¸, ch¶ phê duy®t
+    [GUILD_POSITION_MEMBER]				=	"Bang chúng",			--Bang chúng thß¶ng
+    [GUILD_POSITION_ELITE_MEMBER]	    =	"Tinh huynh",			--Bang chúng tinh huynh
+    [GUILD_POSITION_COM]			    =	"Thß½ng nhân",			--Quan thß½ng nghi®p
+    [GUILD_POSITION_AGRI]				=	"Ho¢ng Hóa SÑ",			--Quan nông nghi®p
+    [GUILD_POSITION_INDUSTRY]			=	"Công Vø SÑ",			--Công Nghi®p Quan Viên
+    [GUILD_POSITION_HR]					=	"Nµi Vø SÑ",			--Nhân Sñ Quan Viên
+    [GUILD_POSITION_ASS_CHIEFTAIN]      =	"Phó bang chü",			--Phó bang chü
+    [GUILD_POSITION_CHIEFTAIN]		    =	"Bang chü",			--Bang chü
+}
+
+
+---------------------------------------------------------------
+--Liên quan hoÕt ðµng, hoÕt ðµng s¨ liên quan ðªn N script ph¯i hþp, do ðó ð¸nh nghîa mµt s¯ biªn công cµng
+--Lßu Thuçn 2008 - 04 - 17
+---------------------------------------------------------------
+--2008 - 04 - 17 HoÕt ðµng t£ng thú lan
+GlobalLaborDayActivityTable = {
+	PetCageCardID					= 40004446, --ID v§t ph¦m thë ký tên
+	PetCageLv1 						= 30509500, --ID v§t ph¦m thú lan c¤p 1
+	PetCageDelayBuff 				= 5941,
+	
+	PetCagePresentStartTime 		= 20080501, --Th¶i gian b¡t ð¥u ð±i thú lan
+	PetCagePresentEndTime 			= 20080504, --Th¶i gian kªt thúc ð±i thú lan
+	
+	CardPresentStartTime 			= 20080501,	--Th¶i gian b¡t ð¥u ð±i thë ký tên
+	CardPresentEndTime 				= 20080503,	--Th¶i gian kªt thúc ð±i thë ký tên
+	
+	MailStartDayTime 				= 20080501,	--Th¶i gian b¡t ð¥u gØi thß
+	MailEndDayTime 					= 20080503	--Th¶i gian kªt thúc gØi thß
+}
+
+
+---------------------------------------------------------------
+--World Global Data dùng toàn cøc
+--Hi®n tÕi khu vñc cho phép ghi LUA là 57 - 76, các khu vñc khác c¤m ghi LUA, chï ð÷c
+---------------------------------------------------------------
+W_GIDX_LUAUSE_START = 57
+W_GIDX_LUAUSE_WISHES_ALLCOUNT = 58 	--KÖ løc t±ng s¯ l¥n ß¾c nguy®n cüa toàn bµ ngß¶i ch½i trên cây ði«u ß¾c Nghìn Lë Mµt Ði«u ¿¾c
+W_GIDX_LUAUSE_WISHES_1001Count = 59 	--KÖ løc bùng n± 1001 l¥n cüa cây ði«u ß¾c Nghìn Lë Mµt Ði«u ¿¾c.
+W_GIDX_LUAUSE_MYSTERYSHOPID	= 60  	--ID cØa hàng th¥n bí hi®n tÕi
+W_GIDX_LUAUSE_MYSTERYDAYTIME = 61	--Ngày ghi cüa cØa hàng th¥n bí hi®n tÕi
+W_GIDX_LUAUSE_ISBIGBOXEXIST = 62	--Rß½ng BÕch Mang · Thánh Thú S½n có t°n tÕi không
+W_GIDX_LUAUSE_ISBIGBOXOPENING = 63	--Rß½ng BÕch Mang · Thánh Thú S½n có ngß¶i ðang m· không
+W_GIDX_LUAUSE_ISBIGBOXPLAYERID = 64	--Thánh Thú S½n BÕch Mãng bäo rß½ng ðang ðßþc ai m·, ghi lÕi ID tÕm th¶i cüa trß¶ng cänh
+W_GIDX_LUAUSE_PLAYEROPENINGTIME = 65	--Thánh Thú S½n BÕch Mãng bäo rß½ng: th¶i gian ngß¶i ðang m· rß½ng b¡t ð¥u m· rß½ng
+W_GIDX_LUAUSE_SPEAKEROPENCLICK	= 66	--Nút b§t/t¡t loa
+W_GIDX_LUAUSE_PaoDian = 67 --Công t¡c ði¬m sôi
+W_GIDX_LUAUSE_PUSHEVENT = 68 --Ghi lÕi sñ ki®n thao tác GM nµi bµ
+W_GIDX_LUAUSE_DATA = 69 --Ghi lÕi dæ li®u thao tác GM nµi bµ
+W_GIDX_LUAUSE_DATA_2 = 70 --Ghi lÕi dæ li®u dñ træ
+W_GIDX_LUAUSE_GUID = 71 --Lßu træ GUID s¡p thao tác
+W_GIDX_LUAUSE_SEVENFESTIVAL = 72 --Bäng hoa Th¤t T¸ch
+W_GIDX_LUAUSE_SEVENFESTIVAL_BUTTON = 73 --Nút b§t/t¡t bäng hoa Th¤t T¸ch
+
+W_GIDX_LUAUSE_END = 76
+
+
+--Liên quan ðªn trình quän lý nhi®m vø bang hµi
+
+CITY_MISSION_TYPE_BUILDING	= 	0		--Nhi®m vø xây dñng
+CITY_MISSION_TYPE_RESEARCH	=	1		--Nhi®m vø nghiên cÑu
+CITY_MISSION_TYPE_KUOZHANG	=	2		--Nhi®m vø M· rµng
+CITY_MISSION_TYPE_GONGCHENG	=	3		--Nhi®m vø Công trình
+CITY_MISSION_TYPE_KEJI		=	4		--Nhi®m vø Khoa h÷c
+CITY_MISSION_TYPE_FAZHAN	=	5		--Nhi®m vø Phát tri¬n
+CITY_MISSION_TYPE_SHIJI		=	6		--Nhi®m vø Chþ
+CITY_MISSION_TYPE_GUOFANG	=	7		--Nhi®m vø Qu¯c phòng
+CITY_MISSION_TYPE_MAX		=	8		--Giá tr¸ l¾n nh¤t cüa loÕi
+
+
+CITY_MISSION_VALUE_TYPE_MONEY		=	0	--LoÕi ti«n t® cüa trình quän lý nhi®m vø
+CITY_MISSION_VALUE_TYPE_CONTRI		=	1	--LoÕi c¯ng hiªn bang hµi cüa trình quän lý nhi®m vø
+CITY_MISSION_VALUE_TYPE_CLOSED		=	2	--B§t/t¡t trình quän lý nhi®m vø
+CITY_MISSION_VALUE_TYPE_MONEY_SUM	=	3	--Ti«n t® còn lÕi cüa trình quän lý nhi®m vø
+CITY_MISSION_VALUE_TYPE_CONTRI_SUM	=	4	--C¯ng hiªn bang hµi còn lÕi cüa trình quän lý nhi®m vø
+CITY_MISSION_VALUE_TYPE_MAX			=	5	--Giá tr¸ l¾n nh¤t cüa loÕi
+
+CITY_MISSION_MGR_VALUE_TABLE_OFFSET	=	5
+CITY_MISSION_MGR_VALUE_TABLE = {
+	[0]		=	{	ContriCtrl = -5,	MoneyCtrl = 0.5 },
+	[1]		=	{	ContriCtrl = -4,	MoneyCtrl = 0.6 },
+	[2]		=	{	ContriCtrl = -3,	MoneyCtrl = 0.7 },
+	[3]		=	{	ContriCtrl = -2,	MoneyCtrl = 0.8 },
+	[4]		=	{	ContriCtrl = -1,	MoneyCtrl = 0.9 },
+	[5]		=	{	ContriCtrl = 0,		MoneyCtrl = 1 },
+	[6]		=	{	ContriCtrl = 1,		MoneyCtrl = 1.1 },
+	[7]		=	{	ContriCtrl = 2,		MoneyCtrl = 1.2 },
+	[8]		=	{	ContriCtrl = 3,		MoneyCtrl = 1.3 },
+	[9]		=	{	ContriCtrl = 4,		MoneyCtrl = 1.4 },
+	[10]	=	{	ContriCtrl = 5,		MoneyCtrl = 1.5 },
+}
+
+---------------------------------------------------------------
+--Ð¸nh nghîa các hoÕt ðµng nhß phó bän
+--— ðây chính là chï s¯ phó bän trong tính nång quét phó bän tr× 1
+---------------------------------------------------------------
+SECKILL_SCRIPT = 891062				--Script ði«u khi¬n quét
+CAMPAIGN_YIGEDOUBUNENGPAO = 0		--Mµt tên cûng không chÕy thoát
+CAMPAIGN_YANZIWU = 1				--Thäo phÕt Yªn TØ Ô
+CAMPAIGN_SIJUEZHUANG = 2			--TÑ Tuy®t Trang
+CAMPAIGN_SHAOSHISHAN = 3			--Thiªu Th¤t S½n
+CAMPAIGN_WANGLING = 4				--Vß½ng lång
+CAMPAIGN_PIAOMIAO = 5				--Khiêu chiªn Phiêu Mi¬u Phong
+CAMPAIGN_SANSHEN = 6				--Tam Th¥n
+CAMPAIGN_LANGHUAN = 7				--Lang hoán phúc ð¸a
+CAMPAIGN_PIAOMIAO2 = 8				--Khiêu chiªn Phiêu Mi¬u Phong
+
+--LUA_AUDIT_ID BEGIN
+
+---------------------------------------------------------------
+--Ð¸nh nghîa liên quan ðªn Tranh ðoÕt Phßþng Hoàng C± Thành
+---------------------------------------------------------------
+PHOENIXPLAIN_CONTROL_SCRIPT_ID	=	403004
+
+LUAAUDIT_EXAMPLE = 1;
+LUAAUDIT_BANGZHAN_CREATEFUBEN = 2;	--TÕo phó bän Bang chiªn
+LUAAUDIT_BANGZHAN_RESOURCE = 3;			--S¯ lßþng tài nguyên nµp trong phó bän Trác Lµc m²i ngày
+LUAAUDIT_BANGZHAN_FLAG = 4;					--S¯ l¥n chiªm lînh c¶ · chiªn trß¶ng trung tâm Bang chiªn
+LUAAUDIT_BANGZHAN_HONOUR = 5;				--S¯ lßþng ði¬m danh dñ phát ra t× phó bän Bang chiªn
+LUAAUDIT_BANGZHAN_EXCHANGEHONOUR = 6;--S¯ lßþng giäi thß·ng ð±i b¢ng ði¬m danh dñ Bang chiªn
+LUAAUDIT_BANGZHAN_TITLE_BUFF = 7;		--S¯ l¥n nh§n buff và danh hi®u cá nhân chinh thäo bang hµi trong Bang chiªn
+LUAAUDIT_PETSHELIZI = 8;	--S¯ ngß¶i và s¯ l¥n luy®n chª Xá Lþi TØ Trân thú 
+LUAAUDIT_LOVEDAY = 9;			--S¯ lßþt ngß¶i tham gia hoÕt ðµng m²i ngày trong sñ ki®n L­ Tình Nhân
+LUAAUDIT_DENGMI_START = 10;	--Ngß¶i ch½i m· giao di®n trong sñ ki®n Ðèn l°ng Tªt Nguyên Tiêu
+LUAAUDIT_DENGMI_END = 11;		--Ngß¶i ch½i hoàn thành t¤t cä câu höi trong sñ ki®n Ðèn l°ng Tªt Nguyên Tiêu
+--hzp 2009-1-14
+LUAAUDIT_TSLB10 = 12;
+LUAAUDIT_TSLB20 = 13;
+LUAAUDIT_TSLB30 = 14;
+LUAAUDIT_TSLB40 = 15;
+
+LUAAUDIT_TSLBOUT = 16;
+LUAAUDIT_SNOW = 17;			--HoÕt ðµng 'Tuyªt lành báo hi®u nåm bµi thu'
+LUAAUDIT_MPCARD_EXCHANGE = 18;	--S¯ ngß¶i tham gia ð±i phù tiªt l­ trong sñ ki®n Thiªp m×ng môn phái
+LUAAUDIT_MPCARD_PRIZE = 19;			--S¯ ngß¶i tham gia rút thåm tÕi Gia Cát Kh±ng Lßþng và quà t£ng nh§n ðßþc trong sñ ki®n Thiªp m×ng môn phái
+LUAAUDIT_FEIHUANGSHI = 20;--[tx 43454 ]Ð±i Phi Hoàng ThÕch
+LUAAUDIT_FEIHUANGSHI_BOUND = 21;--[tx 43454 ]Ð±i Phi Hoàng ThÕch khóa
+LUAAUDIT_MEIHUABIAO = 22;--[tx 43454 ]Ð±i Mai Hoa Tiêu
+LUAAUDIT_MWQ_TUERDUO = 23; --Th¯ng kê v§t ph¦m Tai Thö phát ra trong sñ ki®n Tìm ð° theo nhóm Mµc Uy¬n Thanh
+LUAAUDIT_UNIVERSEBAG =24 --Th¯ng kê sØ døng Càn Khôn ÐÕi Giang H°
+LUAAUDIT_ANQITUPO = 25; --Ám khí Th¯ng kê ðµt phá bình cänh Ám khí
+LUAAUDIT_QIANKUNDAI_BULING_LEVEL1 = 33 ;--B± lînh Càn Khôn ÐÕi
+LUAAUDIT_LINGQU_DWJKL = 44; --Nh§n thành công nhi®m vø Tªt Ðoan Ng÷
+LUAAUDIT_USE_MWZONGZI = 45; --SØ døng bánh ú th½m ngon
+LUAAUDIT_MWZONGZI_PRIZE = 46; --Ph¥n thß·ng ngçu nhiên sau khi dùng bánh ú
+LUAAUDIT_H1N1_WUXINGLINGPAI = 47;	--Nh§n ðßþc Ngû hành l®nh bài
+LUAAUDIT_H1N1_CHONGLOUYU = 48;	--Ð±i Tr÷ng Lâu Ng÷c
+LUAAUDIT_FUBEN_SHUIYUE = 49;	--Phó bän Thüy Nguy®t S½n Trang
+LUAAUDIT_PHOENIX_PLAIN_WAR = 50;	--Chiªn trß¶ng Phßþng Hoàng
+LUAAUDIT_GOODS_PROTECT_DELETE = 51;	--Hüy v§t ph¦m quý giá
+LUAAUDIT_FUBEN_QINGQIU = 52;		--Phó bän Thanh Khâu
+
+--LUA_AUDIT_ID END
+
+LUAAUDIT_TYPE_STRING =
+{
+	[LUAAUDIT_EXAMPLE] = "LUAAUDIT_EXAMPLE",
+	[LUAAUDIT_BANGZHAN_CREATEFUBEN] = "LUAAUDIT_BANGZHAN_CREATEFUBEN",
+	[LUAAUDIT_BANGZHAN_RESOURCE] = "LUAAUDIT_BANGZHAN_RESOURCE",
+	[LUAAUDIT_BANGZHAN_FLAG] = "LUAAUDIT_BANGZHAN_FLAG",
+	[LUAAUDIT_BANGZHAN_HONOUR] = "LUAAUDIT_BANGZHAN_HONOUR",
+	[LUAAUDIT_BANGZHAN_EXCHANGEHONOUR] = "LUAAUDIT_BANGZHAN_EXCHANGEHONOUR",
+	[LUAAUDIT_BANGZHAN_TITLE_BUFF] = "LUAAUDIT_BANGZHAN_TITLE_BUFF",
+	[LUAAUDIT_PETSHELIZI] = "LUAAUDIT_PETSHELIZI",
+	[LUAAUDIT_LOVEDAY] = "LUAAUDIT_LOVEDAY",
+	[LUAAUDIT_DENGMI_START] = "LUAAUDIT_DENGMI_START",
+	[LUAAUDIT_DENGMI_END] = "LUAAUDIT_DENGMI_END",
+	--hzp 2009-1-14
+	[LUAAUDIT_TSLB10] = "LUAAUDIT_TSLB10",
+	[LUAAUDIT_TSLB20] = "LUAAUDIT_TSLB20",
+	[LUAAUDIT_TSLB30] = "LUAAUDIT_TSLB30",
+	[LUAAUDIT_TSLB40] = "LUAAUDIT_TSLB40",
+	[LUAAUDIT_TSLBOUT]	= "LUAAUDIT_TSLBOUT",
+	[LUAAUDIT_SNOW] = "LUAAUDIT_SNOW",
+	[LUAAUDIT_MPCARD_EXCHANGE] = "LUAAUDIT_MPCARD_EXCHANGE",
+	[LUAAUDIT_MPCARD_PRIZE] = "LUAAUDIT_MPCARD_PRIZE",
+	[LUAAUDIT_FEIHUANGSHI] = "LUAAUDIT_FEIHUANGSHI",	--[tx43454]	
+	[LUAAUDIT_FEIHUANGSHI_BOUND] = "LUAAUDIT_FEIHUANGSHI_BOUND",	--[tx43454]	
+	[LUAAUDIT_MEIHUABIAO] = "LUAAUDIT_MEIHUABIAO", --[tx43454]
+	[LUAAUDIT_MWQ_TUERDUO] = "LUAAUDIT_MWQ_TUERDUO",
+	[LUAAUDIT_UNIVERSEBAG]= "LUAAUDIT_UNIVERSEBAG",
+	[LUAAUDIT_ANQITUPO] = "LUAAUDIT_ANQITUPO",
+	[LUAAUDIT_QIANKUNDAI_BULING_LEVEL1] = "LUAAUDIT_QIANKUNDAI_BULING_LEVEL1",
+	[LUAAUDIT_LINGQU_DWJKL]="LUAAUDIT_LINGQU_DWJKL",
+	[LUAAUDIT_USE_MWZONGZI]="LUAAUDIT_USE_MWZONGZI",
+	[LUAAUDIT_MWZONGZI_PRIZE]="LUAAUDIT_MWZONGZI_PRIZE",
+	[LUAAUDIT_H1N1_WUXINGLINGPAI]="LUAAUDIT_H1N1_WUXINGLINGPAI",
+	[LUAAUDIT_H1N1_CHONGLOUYU]="LUAAUDIT_H1N1_CHONGLOUYU",
+	[LUAAUDIT_FUBEN_SHUIYUE]="LUAAUDIT_FUBEN_SHUIYUE",
+	[LUAAUDIT_PHOENIX_PLAIN_WAR]="LUAAUDIT_PHOENIX_PLAIN_WAR",
+	[LUAAUDIT_GOODS_PROTECT_DELETE]="LUAAUDIT_GOODS_PROTECT_DELETE",
+	[LUAAUDIT_FUBEN_QINGQIU]="LUAAUDIT_FUBEN_QINGQIU",
+}
+
+
+--******************************************************
+--Giao di®n nh§t ký ki¬m toán thông døng
+--type:	Nh§n dÕng nh§t ký th¯ng kê, phäi dùng LUAAUDIT làm ti«n t¯.
+--log Str: Chu²i nh§t ký tñ ð¸nh nghîa.
+--Ngß¶i thêm: zchw
+--******************************************************
+function ScriptGlobal_AuditGeneralLog(type, guid, logStr)
+	if type >= 1  and type <= getn(LUAAUDIT_TYPE_STRING) then
+		local str;
+		if logStr == nil then
+			str = format("%s,0X%08X,", LUAAUDIT_TYPE_STRING[type], guid);
+		else
+			str = format("%s,0X%08X,%s,", LUAAUDIT_TYPE_STRING[type], guid, logStr);
+		end		
+		LuaFnAuditGeneralLog(str);
+		return 1;
+	end
+	return 0;
+end
+--*- Sau này xóa
+LUA_CACHE_DATA = {}
+
+function LuaFnSetGlobalPlayerCacheData(sceneId, selfId, nAppName, nKey, nValue)--Thêm lßu træ giao di®n tÕm th¶i
+	local nPlayerTag = LuaFnGetGUID(sceneId, selfId)
+	if LUA_CACHE_DATA[nPlayerTag] == nil then
+		LUA_CACHE_DATA[nPlayerTag] = {}
+	end
+	if LUA_CACHE_DATA[nPlayerTag][nAppName] == nil then
+		LUA_CACHE_DATA[nPlayerTag][nAppName] = {}
+	end
+	LUA_CACHE_DATA[nPlayerTag][nAppName][nKey] = nValue
+end
+
+
+function LuaFnGetGlobalPlayerCacheData(sceneId, selfId, nAppName, nKey, nDefault)
+	local nPlayerTag = LuaFnGetGUID(sceneId, selfId)
+	if nDefault == nil then
+		nDefault = -1
+	end
+	if LUA_CACHE_DATA[nPlayerTag] == nil then
+		LUA_CACHE_DATA[nPlayerTag] = {}
+	end
+	if LUA_CACHE_DATA[nPlayerTag][nAppName] == nil then
+		LUA_CACHE_DATA[nPlayerTag][nAppName] = {}
+		return nDefault
+	end
+	local ret = LUA_CACHE_DATA[nPlayerTag][nAppName][nKey]
+	if ret == nil then
+		return nDefault
+	end
+	return ret
+end
+--******************************************************
+--Xác ð¸nh t¤t cä s¯ nguyên dß½ng trong bäng có trùng l£p không, chú ý, t¤t cä s¯ âm, nil ð«u b¸ bö qua
+--Tham s¯: container bäng num Table
+--Không có ph¥n tØ trùng l£p trä v« 1 ;
+--Không có ph¥n tØ ho£c truy«n vào nil, trä v« 0
+--dun.liu 2009.2.5
+--******************************************************
+function ScriptGlobal_IsUniqueNumberTable( numTable )
+	
+	local isUnique = 1;
+	
+	if( numTable == nil ) then
+		return 0;
+	end
+	
+	local tableLen = getn(numTable)
+	if(tableLen <= 0) then
+		return 0;
+	end
+	
+	for i = 1, tableLen do
+		if numTable[i] ~= nil and numTable[i] >= 0  then
+		    for j = 1, tableLen do
+		        if i ~= j and numTable[i] == numTable[j] then
+		            isUnique = 0;
+		            return isUnique;
+		        end
+		    end
+	    end
+	end
+	
+	return isUnique;
+	
+end
+
+function LuaFnRefreshHumanData(sceneId,selfId)
+	CallScriptFunction(999994,"StartComputeHumanData",sceneId,selfId)
+end
+
+function LuaFnSetZhouHuoYueInt(sceneId,selfId,nIndex)
+	local nPint = GetPointCount( sceneId, selfId, nIndex)
+	SetPointCount( sceneId, selfId, nIndex,nPint +1 )
+end
+--******************************************************
+--Bµ công cø mäng
+--Ví dø: Truy«n tham s¯ mµt MD ho£c MDEX ðªn, tách, ví dø l£p 8 l¥n, tách thành 00000000
+--Tß½ng tñ, có th¬ ð÷c và ghi. Chú thích: trä v« n Tab là ð÷c, trä v« n Finl Data là ghi.
+--******************************************************
+function ScriptGlobal_MathCilCompute_1_Out(nData)
+	local nFinalData = 0
+	for i = 1,8 do
+		nFinalData = nFinalData + nData[i] * 10 ^ (i - 1)
+	end
+	return nFinalData
+end
+function ScriptGlobal_MathCilCompute_1_In(nData)
+	local nTab = {}
+	for i = 1,8 do
+		nTab[i] = mod(floor(nData/10 ^ (i - 1)),10)
+	end
+	return nTab
+end
+--
+function ScriptGlobal_MathCilCompute_1_InEx(nData)
+	local nTab = {}
+	for i = 1,10 do
+		nTab[i] = mod(floor(nData/10 ^ (i - 1)),10)
+	end
+	return nTab
+end
+function ScriptGlobal_MathCilCompute_1_OutEx(nData)
+	local nFinalData = 0
+	for i = 1,10 do
+		nFinalData = nFinalData + nData[i] * 10 ^ (i - 1)
+	end
+	return nFinalData
+end
+--
+function ScriptGlobal_MathCilCompute_4_Out(nData)
+	local nFinalData = 0
+	for i = 1,4 do
+		nFinalData = nFinalData + nData[i] * 10 ^ (2 * (i - 1))
+	end
+	return nFinalData
+end
+function ScriptGlobal_MathCilCompute_4_In(nData)
+	local nTab = {}
+	for i = 1,4 do
+		nTab[i] = mod(floor(nData/10 ^ (2 * (i - 1))),100)
+	end
+	return nTab
+end
+
+function PushDebugMessage( sceneId, selfId, str )
+	BeginEvent( sceneId )
+		AddText( sceneId, str )
+	EndEvent( sceneId )
+	DispatchMissionTips( sceneId, selfId )
+end
+function PushDebugMessageAllHuman( sceneId, Str )
+
+	local nHumanNum = LuaFnGetCopyScene_HumanCount(sceneId)
+	for i=0, nHumanNum-1  do
+		local PlayerId = LuaFnGetCopyScene_HumanObjId(sceneId, i)
+		if LuaFnIsObjValid( sceneId, PlayerId ) == 1 and LuaFnIsCanDoScriptLogic( sceneId, PlayerId ) == 1 then
+			PushDebugMessage( sceneId, PlayerId, Str )
+		end
+	end
+
+end
+
+
+--PVP M¾i - D¸ch Quyªt S½n Hà 2024 - 3 - 24 18 : 06 : 58 QWZ
+function NumberToString(number,num)
+	if num <= 0 then
+		num = 1
+	end
+	if number <= 0 then
+		number = 0
+	end
+	local ilen = strlen(tostring(number))
+	if num < ilen then
+		num = ilen
+	end
+	local str = ""
+	if number >= 0 then
+		for i=1,num - ilen do
+			str = str.."0"
+		end
+		str = str..tostring(number)
+	end
+	return str
+end
+function LuaFnGetPVPGuildAchievement(sceneId,Line)
+	local fil = openfile("./XYD_DataBase/PVP/GuildID_"..tostring(Line)..".db", "r")
+	local Data = {iAchievement = 0}
+	if fil and nil ~= fil then
+		closefile(fil)
+		Data = dofile("./XYD_DataBase/PVP/GuildID_"..tostring(Line)..".db")
+	end
+	return tonumber(Data.iAchievement)
+end
+function LuaFnSetPVPGuildAchievement(sceneId,Line,nAchievement)
+	if tonumber(nAchievement) == nil then
+		nAchievement = 0
+	end
+	local GuildInfo = {
+		iAchievement = nAchievement,
+	}
+	LuaFnSetPVPGuildData(sceneId,Line,GuildInfo)
+end
+function LuaFnGetPVPGuildSceneID(sceneId,Line)
+	local fil = openfile("./XYD_DataBase/PVP/GuildID_"..tostring(Line)..".db", "r")
+	local Data = {iSceneID = -1}
+	if fil and nil ~= fil then
+		closefile(fil)
+		Data = dofile("./XYD_DataBase/PVP/GuildID_"..tostring(Line)..".db")
+	end
+	return tonumber(Data.iSceneID)
+end
+function LuaFnSetPVPGuildSceneID(sceneId,Line,nSceneID)
+	if tonumber(nSceneID) == nil then
+		nSceneID = -1
+	end
+	local GuildInfo = {
+		iSceneID = nSceneID,
+	}
+	LuaFnSetPVPGuildData(sceneId,Line,GuildInfo)
+end
+function LuaFnGetPVPGuildList(sceneId,Line)
+	local fil = openfile("./XYD_DataBase/PVP/GuildID_"..tostring(Line)..".db", "r")
+	local Data = {iList = {}}
+	if fil and nil ~= fil then
+		closefile(fil)
+		Data = dofile("./XYD_DataBase/PVP/GuildID_"..tostring(Line)..".db")
+	end
+	return Data.iList
+end
+function LuaFnSetPVPGuildList(sceneId,Line,nList)
+	if nList == nil then
+		nList = {}
+	end
+	GuildInfo = {
+		iTimer = 0,
+		iSceneID = -1,
+		iAchievement = 0,
+		iList = nList
+	}
+
+	LuaFnSavePVPGuildData(sceneId,Line,GuildInfo)
+end
+function LuaFnGetPVPGuildTimer(sceneId,Line)
+	local fil = openfile("./XYD_DataBase/PVP/GuildID_"..tostring(Line)..".db", "r")
+	local Data = {iTimer = 0}
+	if fil and nil ~= fil then
+		closefile(fil)
+		Data = dofile("./XYD_DataBase/PVP/GuildID_"..tostring(Line)..".db")
+	end
+	return tonumber(Data.iTimer)
+end
+function LuaFnSetPVPGuildTimer(sceneId,Line,nTimer)
+	if tonumber(nTimer) == nil then
+		nTimer = 0
+	end
+	local GuildInfo = {
+		iTimer = nTimer,
+	}
+	LuaFnSetPVPGuildData(sceneId,Line,GuildInfo)
+end
+function LuaFnSetPVPGuildData(sceneId,Line,iValue)
+	local Value = dofile("./XYD_DataBase/PVP/GuildID_"..tostring(Line)..".db")
+	if iValue.iTimer then
+		Value.iTimer = iValue.iTimer
+	end
+	if iValue.iSceneID then
+		Value.iSceneID = iValue.iSceneID
+	end
+	if iValue.iAchievement then
+		Value.iAchievement = iValue.iAchievement
+	end
+	if iValue.iList then
+		Value.iList = iValue.iList
+	end
+	LuaFnSavePVPGuildData(sceneId,Line,Value)
+end
+function LuaFnSavePVPGuildData(sceneId,Line,Value)
+-- local GuildInfo = {
+	-- iTimer = 0,
+	-- iSceneID = 1,
+	-- iAchievement = 0,
+	-- iList = {
+	-- }
+-- }
+	local StrStart = "local GuildInfo = {\n\tiTimer = "..tostring(Value.iTimer)..",\n\tiSceneID = "..tostring(Value.iSceneID)..",\n\tiAchievement = "..tostring(Value.iAchievement)..",\n\tiList = {"
+	local StrEnd = "\n\t}\n}\nreturn GuildInfo"
+	local StrCentre = ""
+	for i=1,getn(Value.iList) do
+		StrCentre = StrCentre.."\n\t\t"..tostring(Value.iList[i])..","
+	end
+	local DataStr = StrStart..StrCentre..StrEnd
+	local fil = openfile("./XYD_DataBase/PVP/GuildID_"..tostring(Line)..".db", "w")
+	if fil and nil ~= fil then
+		write(fil, tostring(DataStr))
+		closefile(fil)
+	end
+end
+function LuaFnEstablishRanking(sceneId,selfId) 
+	local nGuID = LuaFnGetGUID(sceneId, selfId)
+	local nGuildid = GetHumanGuildID(sceneId, selfId) + 1
+	local fil = openfile("./XYD_DataBase/PVP/Ranking_"..tostring(nGuildid)..".db", "r")
+	if fil and nil ~= fil then 
+		closefile(fil)
+		--Tìm xem có thông tin cüa bän thân không, nªu có chÑng tö ðã b¸ r¾t mÕng và ðång nh§p lÕi.
+		local nList = dofile("./XYD_DataBase/PVP/Ranking_"..tostring(nGuildid)..".db")
+		local nBZ = 0
+		for i=1,getn(nList) do
+			if nList[i].iGuID == nGuID then
+				nBZ = 1
+				break
+			end
+		end
+		if nBZ == 0 then
+			local Data = {iGuID = nGuID,iName = GetName(sceneId,selfId),iKill = 0,iScore = 0,iDamage = 0,iFlagNum = 0,iCure = 0,iContinuityKillNum = 0,iMaxKill = 0}
+			LuaFnSetRankingData(sceneId,selfId,Data)
+		end
+	else
+		local Value = {{iGuID = nGuID,iName = GetName(sceneId,selfId),iKill = 0,iScore = 0,iDamage = 0,iFlagNum = 0,iCure = 0,iContinuityKillNum = 0,iMaxKill = 0}}
+		LuaFnSavePVPRankingData(sceneId,selfId,Value)
+	end
+end
+function LuaFnGetRankingData(sceneId,selfId)
+	local nGuildid = GetHumanGuildID(sceneId, selfId) + 1
+	local nGuID = LuaFnGetGUID(sceneId, selfId)
+	local nList = dofile("./XYD_DataBase/PVP/Ranking_"..tostring(nGuildid)..".db")
+	local Data = {iGuID = nGuID,iName = GetName(sceneId,selfId),iKill = 0,iScore = 0,iDamage = 0,iFlagNum = 0,iCure = 0,iContinuityKillNum = 0,iMaxKill = 0}
+	for i=1,getn(nList) do
+		if nList[i].iGuID == nGuID then
+			Data = nList[i]
+			break
+		end
+	end
+	return Data
+end
+function LuaFnSetRankingData(sceneId,selfId,iValue)
+	local nGuildid = GetHumanGuildID(sceneId, selfId) + 1
+	local nGuID = LuaFnGetGUID(sceneId, selfId)
+	local Value = dofile("./XYD_DataBase/PVP/Ranking_"..tostring(nGuildid)..".db")
+	local nBz = 0
+	for i=1,getn(Value) do
+		if Value[i].iGuID == nGuID then
+			if iValue.iGuID then
+				Value[i].iGuID = iValue.iGuID
+			end
+			if iValue.iName then
+				Value[i].iName = iValue.iName
+			end
+			if iValue.iKill then
+				Value[i].iKill = iValue.iKill
+			end
+			if iValue.iScore then
+				Value[i].iScore = iValue.iScore
+			end
+			if iValue.iDamage then
+				Value[i].iDamage = iValue.iDamage
+			end
+			if iValue.iFlagNum then
+				Value[i].iFlagNum = iValue.iFlagNum
+			end
+			if iValue.iCure then
+				Value[i].iCure = iValue.iCure
+			end
+			if iValue.iContinuityKillNum then
+				Value[i].iContinuityKillNum = iValue.iContinuityKillNum
+			end
+			if iValue.iMaxKill then
+				Value[i].iMaxKill = iValue.iMaxKill
+			end
+			nBz = 1
+			break
+		end
+	end
+	if nBz == 0 then
+		local Data = {iGuID = nGuID,iName = GetName(sceneId,selfId),iKill = 0,iScore = 0,iDamage = 0,iFlagNum = 0,iCure = 0,iContinuityKillNum = 0,iMaxKill = 0}
+		if iValue.iGuID then
+			Data.iGuID = iValue.iGuID
+		end
+		if iValue.iName then
+			Data.iName = iValue.iName
+		end
+		if iValue.iKill then
+			Data.iKill = iValue.iKill
+		end
+		if iValue.iScore then
+			Data.iScore = iValue.iScore
+		end
+		if iValue.iDamage then
+			Data.iDamage = iValue.iDamage
+		end
+		if iValue.iFlagNum then
+			Data.iFlagNum = iValue.iFlagNum
+		end
+		if iValue.iCure then
+			Data.iCure = iValue.iCure
+		end
+		if iValue.iContinuityKillNum then
+			Data.iContinuityKillNum = iValue.iContinuityKillNum
+		end
+		if iValue.iMaxKill then
+			Data.iMaxKill = iValue.iMaxKill
+		end
+		tinsert(Value,Data)
+	end
+	LuaFnSavePVPRankingData(sceneId,selfId,Value)
+end
+function LuaFnSavePVPRankingData(sceneId,selfId,Value)
+	local nGuildid = GetHumanGuildID(sceneId, selfId) + 1
+	local StrStart = "local Ranking = {"
+	local StrEnd = "\n}\nreturn Ranking"
+	local StrCentre = ""
+	for i=1,getn(Value) do
+		StrCentre = StrCentre.."\n\t{iGuID = "..tostring(Value[i].iGuID)..',iName = "'..tostring(Value[i].iName)..'",iKill = '..tostring(Value[i].iKill)..",iScore = "..tostring(Value[i].iScore)..",iDamage = "..tostring(Value[i].iDamage)..",iFlagNum = "..tostring(Value[i].iFlagNum)..",iCure = "..tostring(Value[i].iCure)..",iContinuityKillNum = "..tostring(Value[i].iContinuityKillNum)..",iMaxKill = "..tostring(Value[i].iMaxKill).."},"                               
+	end
+	local DataStr = StrStart..StrCentre..StrEnd
+	local fil = openfile("./XYD_DataBase/PVP/Ranking_"..tostring(nGuildid)..".db", "w")
+	if fil and nil ~= fil then
+		write(fil, tostring(DataStr))
+		closefile(fil)
+	end
+end
+function LuaFnDeletPVPRanking(sceneId,nGuildid)
+	local StrStart = "local Ranking = {"
+	local StrEnd = "\n}\nreturn Ranking"
+	local fil = openfile("./XYD_DataBase/PVP/Ranking_"..tostring(nGuildid)..".db", "w")
+	if fil and nil ~= fil then
+		write(fil, tostring(StrStart..StrEnd))
+		closefile(fil)
+	end
+end

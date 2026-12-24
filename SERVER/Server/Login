@@ -1,0 +1,4 @@
+#!/bin/sh
+# tlbb_src Login (replaces the original Login binary); --any-addr = listen on every interface (real server)
+cd "$(dirname "$0")" || exit 1
+exec ./srcbin/Login --server-dir "$PWD" --layout "$PWD/srcbin/fud_layout.json" --any-addr "$@"

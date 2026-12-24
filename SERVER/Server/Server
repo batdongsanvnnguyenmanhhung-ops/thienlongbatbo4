@@ -1,0 +1,9 @@
+#!/bin/sh
+# tlbb_src GameServer (replaces the original Server binary; Serverhook.so is built in, never preloaded).
+# --load-scenes all: every normal scene loads at boot like the original's InitStaticServer (activity monsters in scenes nobody entered).
+cd "$(dirname "$0")" || exit 1
+unset LD_PRELOAD
+# 28/10 owner: answers at once (commands handled on arrival, as before the scene rounds); the attack cadence stays the original's.
+# Remove this line (then stop.sh / start.sh) for the original's timing: commands in the scene's next round, answers 10..100 ms later.
+export TLBB_GS_FAST_REPLY=1
+exec ./srcbin/Server --server-dir "$PWD" --any-addr --allow-live-shm --allow-live-world --load-scenes all "$@"

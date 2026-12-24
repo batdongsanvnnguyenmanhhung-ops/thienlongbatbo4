@@ -1,0 +1,43 @@
+;宗门Boss_AI_无崖子
+[common]
+[commonend]
+
+;注意物理攻击技能优先级应该比远程技能优先级高
+[skill]
+0:if(AIS_IsCanSkill(0)=1){AIS_ToSkill(1067);AIS_SetTimes(-1);AIS_SetPRI(30);};如果能使用0号技能则释放，次数不限（普通攻击）
+1:if(AIS_GetAIState()=SATTACK&AIS_Rand()<=15&AIS_IsCanSkill(1077)=1){AIS_ToSpeak(2493,1);AIS_ToSkill(1077);AIS_SetTimes(-1);AIS_SetPRI(43);};万箭齐发
+2:if(AIS_GetAIState()=SATTACK&AIS_Rand()>=85&AIS_IsCanSkill(1074)=1){AIS_ToSpeak(2492,1);AIS_ToSkill(1085);AIS_SetTimes(-1);AIS_SetPRI(44);};含笑半步癫
+3:if(AIS_GetAIState()=SATTACK&AIS_GetHP()<=66&AIS_IsCanSkill(1076)=1){AIS_ToSpeak(2495,1);AIS_ToSkill(1076);AIS_SetTimes(1);AIS_SetPRI(48);};蝎尾针
+4:if(AIS_GetAIState()=SATTACK&AIS_GetHP()<=33&AIS_IsCanSkill(1076)=1){AIS_ToSpeak(2495,1);AIS_ToSkill(1076);AIS_SetTimes(1);AIS_SetPRI(49);};蝎尾针
+[skillend]
+
+[beskill]
+[beskillend]
+
+[damage]
+[damageend]
+
+[dead]
+[deadend]
+
+
+
+165	m01_TM_zm_无崖子_万箭齐发_施法_01	m01_TM_zm_无崖子_万箭齐发_施法_01	m01_TM_zm_无崖子_万箭齐发_施法_01	m01_TM_zm_无崖子_万箭齐发_施法_01	m01_TM_zm_无崖子_万箭齐发_施法_01	m01_TM_zm_无崖子_万箭齐发_施法_01	m01_TM_zm_无崖子_万箭齐发_施法_01	m01_TM_zm_无崖子_万箭齐发_施法_01	m01_TM_zm_无崖子_万箭齐发_施法_01	0	-1	m01_TM_zm_无崖子_万箭齐发_施法_01	m01_TM_zm_无崖子_万箭齐发_施法_01	m01_TM_zm_无崖子_万箭齐发_施法_01	m01_TM_zm_无崖子_万箭齐发_施法_01
+166	g01_xx_zm_无崖子_吸星噬月	g01_xx_zm_无崖子_吸星噬月	g01_xx_zm_无崖子_吸星噬月	g01_xx_zm_无崖子_吸星噬月	g01_xx_zm_无崖子_吸星噬月	g01_xx_zm_无崖子_吸星噬月	g01_xx_zm_无崖子_吸星噬月	g01_xx_zm_无崖子_吸星噬月	g01_xx_zm_无崖子_吸星噬月	0	-1	g01_xx_zm_无崖子_吸星噬月	g01_xx_zm_无崖子_吸星噬月	g01_xx_zm_无崖子_吸星噬月	g01_xx_zm_无崖子_吸星噬月
+167	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	0	-1	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二	m01_xx_zm_无崖子_sf_蝎尾针_状态动作二
+168	m01_GG_zm_无崖子_缩地成寸_聚气	m01_GG_zm_无崖子_缩地成寸_聚气	m01_GG_zm_无崖子_缩地成寸_聚气	m01_GG_zm_无崖子_缩地成寸_聚气	m01_GG_zm_无崖子_缩地成寸_聚气	m01_GG_zm_无崖子_缩地成寸_聚气	m01_GG_zm_无崖子_缩地成寸_聚气	m01_GG_zm_无崖子_缩地成寸_聚气	m01_GG_zm_无崖子_缩地成寸_聚气	0	-1	m01_GG_zm_无崖子_缩地成寸_聚气	m01_GG_zm_无崖子_缩地成寸_聚气	m01_GG_zm_无崖子_缩地成寸_聚气	m01_GG_zm_无崖子_缩地成寸_聚气
+
+
+麻了 万箭齐发是绝学的 万剑擦 就是创建特效的那个... 得了采取跟天山童姥 一样的办法把
+
+2491	蝎尾一出，疾若雷霆！就以这招来试出少侠的身手！  	蝎尾针 15s 距离目标越远 受到的伤害越高....
+2492	此招一出，便有无穷威力，少侠可小心了！一笑藏毒，万物无生！	含笑半步癫
+2493	此招已出，便有无穷威力，少侠可小心了！一笑藏毒，万物无生！ 	 万箭齐发
+2494	少侠果然厉害，老身要出全力了！耀月天星，聚！	长生阵
+
+
+ 靠！！！ 天山童姥的 破天式喊话也有问题 麻了..！！！
+ 
+ 万箭齐发，长生阵，蝎尾针  目前就这三个技能....
+ 
+ 
